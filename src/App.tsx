@@ -1113,8 +1113,16 @@ export function App() {
                 type="button"
                 className="btn btn-primary btn-sm"
                 onClick={() => {
+                  let reloaded = false;
+                  const doReload = () => {
+                    if (reloaded) return;
+                    reloaded = true;
+                    window.location.reload();
+                  };
+                  navigator.serviceWorker?.addEventListener('controllerchange', doReload, { once: true });
                   swUpdateWaiting.postMessage({ type: 'SKIP_WAITING' });
-                  window.location.reload();
+                  setSwUpdateWaiting(null);
+                  window.setTimeout(doReload, 700);
                 }}
               >
                 Update Now

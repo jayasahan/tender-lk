@@ -85,11 +85,13 @@
 .nav-section {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
   flex: 1;
   overflow-y: auto;
   overflow-x: hidden;
   padding-right: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
 }
 
 .nav-group {
@@ -99,8 +101,8 @@
 }
 
 .nav-group + .nav-group {
-  margin-top: 4px;
-  padding-top: 6px;
+  margin-top: 3px;
+  padding-top: 5px;
   border-top: 1px solid color-mix(in srgb, var(--border-hairline) 55%, transparent);
 }
 
@@ -110,10 +112,10 @@
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-tertiary);
-  padding: 6px 10px 4px;
+  padding: 5px 10px 3px;
   white-space: nowrap;
   overflow: hidden;
-  max-height: 28px;
+  max-height: 26px;
   opacity: 1;
   transition: opacity 0.22s var(--ease-fluid, cubic-bezier(0.22, 1, 0.36, 1)),
     max-height 0.28s var(--ease-fluid, cubic-bezier(0.22, 1, 0.36, 1)),
@@ -124,21 +126,21 @@
   position: relative;
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 7px 11px;
+  gap: 9px;
+  padding: 6px 10px;
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   background: transparent;
   color: var(--text-secondary);
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 500;
   text-align: left;
-  transition: background-color var(--duration-fast) var(--ease-standard),
-    color var(--duration-fast) var(--ease-standard),
-    border-color var(--duration-fast) var(--ease-standard),
+  transition: background-color var(--duration-fast) var(--ease-fluid),
+    color var(--duration-fast) var(--ease-fluid),
+    border-color var(--duration-fast) var(--ease-fluid),
     padding 0.28s var(--ease-fluid, cubic-bezier(0.22, 1, 0.36, 1));
   width: 100%;
-  min-height: calc(var(--control-height) - 2px);
+  min-height: 34px;
 }
 
 .nav-item svg {

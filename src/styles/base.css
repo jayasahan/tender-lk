@@ -67,6 +67,10 @@ summary:focus-visible,
   outline-offset: 2px;
 }
 
+svg path:focus:not(:focus-visible) {
+  outline: none;
+}
+
 /* Skip Link for Keyboard / Screen Reader Users */
 .skip-link {
   position: absolute;
