@@ -65,6 +65,21 @@ Per Microsoft's official Smart App Control guidance:
 - **SignPath Foundation** (https://signpath.org/) — officially listed by Microsoft Learn (`Code signing options for Windows app developers`) — provides **free OV-level Authenticode code-signing certificates** from a Microsoft Trusted Root CA for qualifying public open-source repositories via a verifiable GitHub Actions CI signing pipeline ($0/year).
 - Because SignPath Foundation requires an explicit application and identity review by the repository owner (`jayasahan`), it cannot be enrolled automatically inside this conversation. Until an OSS signing certificate is enrolled and configured in GitHub Actions, Windows binaries remain honestly labeled **Unsigned (Zero-Cost Build)**.
 
+### Observed Authenticode Signature Audit (`windows-latest`, `Get-AuthenticodeSignature`)
+
+| Packaged PE Binary | Authenticode Status | Signer Certificate |
+| :--- | :--- | :--- |
+| `d3dcompiler_47.dll` | `Valid` | `CN=Microsoft Corporation, L=Redmond, S=Washington, C=US` |
+| `TenderLK-Setup-x64.exe` | `NotSigned` | *(none — zero-cost unsigned build)* |
+| `TenderLK-Portable-x64.exe` | `NotSigned` | *(none — zero-cost unsigned build)* |
+| `Tender LK.exe` | `NotSigned` | *(upstream Electron 35 Windows binary ships unsigned)* |
+| `ffmpeg.dll` | `NotSigned` | *(upstream Electron 35 binary)* |
+| `libEGL.dll` | `NotSigned` | *(upstream Electron 35 binary)* |
+| `libGLESv2.dll` | `NotSigned` | *(upstream Electron 35 binary)* |
+| `vk_swiftshader.dll` | `NotSigned` | *(upstream Electron 35 binary)* |
+| `vulkan-1.dll` | `NotSigned` | *(upstream Electron 35 binary)* |
+| NSIS plugins (`Nsis7z.dll`, `StdUtils.dll`, `nsExec.dll`, `Uninstall Tender LK.exe`) | `NotSigned` | *(present only in Setup/Portable; **absent** in `TenderLK-Windows-x64.zip`)* |
+
 ### How to Inspect Blocked Components on Windows 11
 1. Open **Event Viewer** (`eventvwr.msc`).
 2. Navigate to:

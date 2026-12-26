@@ -140,6 +140,7 @@ jobs:
           if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "TEST 5 FAILED: Uninstall deleted user data!" }
           $taskAfterUninst = schtasks.exe /Query /TN "TenderLK-AutoCrawl-Slot1" 2>&1
           if ($LASTEXITCODE -eq 0) { throw "TEST 5 FAILED: Orphaned TenderLK-AutoCrawl-Slot1 task survived uninstall!" }
+          $global:LASTEXITCODE = 0
           # Reinstall cleanly
           $pRe = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
           if ($pRe.ExitCode -ne 0) { throw "TEST 5 FAILED: Reinstall exited with $($pRe.ExitCode)" }
@@ -166,6 +167,7 @@ jobs:
           if ($smoke3.diagnostics.installMode -ne "zip-extract") { throw "TEST 7 FAILED: Expected installMode=zip-extract, got $($smoke3.diagnostics.installMode)" }
 
           Write-Host "ALL 7 WINDOWS INSTALL, RECOVERY, PORTABLE & ZIP LAUNCH TESTS PASSED!"
+          exit 0
 
       - name: Upload Windows Release Artifacts
         uses: actions/upload-artifact@v4
