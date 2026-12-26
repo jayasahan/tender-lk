@@ -17,6 +17,7 @@ import type {
 } from '../types/tender';
 import type { RecentViewEntry } from '../lib/storage';
 import { formatColomboDateTime, formatRelativeTime } from '../lib/format';
+import { useAnimatedNumber } from '../lib/motion';
 import { TenderCard } from '../components/TenderCard';
 
 interface DashboardPageProps {
@@ -88,6 +89,13 @@ export function DashboardPage({
     month: 'short',
     day: 'numeric',
   }).format(new Date());
+
+  const animActive = useAnimatedNumber(activeTenders.length);
+  const animNew = useAnimatedNumber(newTenders.length);
+  const animClosing = useAnimatedNumber(closingSoon.length);
+  const animRelevant = useAnimatedNumber(relevantTenders.length);
+  const animSaved = useAnimatedNumber(savedTenders.length);
+  const animAmended = useAnimatedNumber(amendedTenders.length);
 
   return (
     <div>
@@ -167,7 +175,7 @@ export function DashboardPage({
           <span className="kpi-label">
             Active Opportunities <TrendingUp size={15} />
           </span>
-          <span className="kpi-value">{activeTenders.length}</span>
+          <span className="kpi-value">{animActive}</span>
           <span className="kpi-meta">{tenders.length} total indexed notices</span>
         </button>
 
@@ -175,7 +183,7 @@ export function DashboardPage({
           <span className="kpi-label">
             Newly Indexed (48h) <Sparkles size={15} />
           </span>
-          <span className="kpi-value">{newTenders.length}</span>
+          <span className="kpi-value">{animNew}</span>
           <span className="kpi-meta">Fresh official publications</span>
         </button>
 
@@ -184,7 +192,7 @@ export function DashboardPage({
             Closing Within 7d <Clock size={15} />
           </span>
           <span className="kpi-value" style={{ color: closingSoon.length > 0 ? 'var(--status-danger)' : undefined }}>
-            {closingSoon.length}
+            {animClosing}
           </span>
           <span className="kpi-meta">Priority deadline alerts</span>
         </button>
@@ -192,7 +200,7 @@ export function DashboardPage({
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate(activeProfile ? 'explore' : 'settings')}>
           <span className="kpi-label">Relevant Fit</span>
           <span className="kpi-value" style={{ color: 'var(--brand)' }}>
-            {activeProfile ? relevantTenders.length : '—'}
+            {activeProfile ? animRelevant : '—'}
           </span>
           <span className="kpi-meta">
             {activeProfile ? `Profile: ${activeProfile.name}` : 'Configure business profile'}
@@ -203,7 +211,7 @@ export function DashboardPage({
           <span className="kpi-label">
             Shortlisted <BookmarkCheck size={15} />
           </span>
-          <span className="kpi-value">{savedTenders.length}</span>
+          <span className="kpi-value">{animSaved}</span>
           <span className="kpi-meta">Stored privately on device</span>
         </button>
 
@@ -211,7 +219,7 @@ export function DashboardPage({
           <span className="kpi-label">
             Amended <AlertTriangle size={15} />
           </span>
-          <span className="kpi-value">{amendedTenders.length}</span>
+          <span className="kpi-value">{animAmended}</span>
           <span className="kpi-meta">Detected addenda & edits</span>
         </button>
       </section>

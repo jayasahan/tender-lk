@@ -374,18 +374,18 @@
   .desktop-sidebar,
   .desktop-only,
   .topbar-search .search-kbd {
-    display: none;
+    display: none !important;
   }
 
   .main-stage {
-    margin-left: 0;
-    padding-bottom: calc(var(--mobile-tab-height) + env(safe-area-inset-bottom) + 18px);
+    margin-left: 0 !important;
+    padding-bottom: calc(var(--mobile-tab-height) + env(safe-area-inset-bottom) + 22px);
   }
 
   .topbar {
-    padding: 10px 14px;
-    padding-top: max(10px, env(safe-area-inset-top));
-    gap: 8px;
+    padding: 8px 12px;
+    padding-top: max(8px, env(safe-area-inset-top));
+    gap: 6px;
   }
 
   .topbar-search input {

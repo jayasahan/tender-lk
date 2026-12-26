@@ -1,0 +1,230 @@
+name: Build & Publish Tender LK Multi-Platform Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release tag to attach artifacts (e.g. v1.3.0)'
+        required: false
+        default: 'v1.3.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Windows Installer (TenderLK-Setup.exe)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install root dependencies & build web bundle
+        shell: bash
+        run: |
+          npm ci
+          VITE_BASE_PATH='./' npm run build
+
+      - name: Install desktop dependencies & build NSIS installer
+        working-directory: desktop
+        shell: bash
+        run: |
+          npm install --no-audit --no-fund
+          npm run build:win
+          ls -lh release/TenderLK-Setup.exe
+
+      - name: Automated Windows Install, Upgrade & Uninstall Verification
+        shell: pwsh
+        run: |
+          $installer = (Resolve-Path "desktop/release/TenderLK-Setup.exe").Path
+          $installDir = "$env:LOCALAPPDATA\Programs\Tender LK"
+          $appDataDir = "$env:APPDATA\Tender LK"
+
+          Write-Host "1. Running silent per-user install..."
+          $p1 = Start-Process -FilePath $installer -ArgumentList "/S" -Wait -PassThru
+          if ($p1.ExitCode -ne 0) { throw "Install failed with exit code $($p1.ExitCode)" }
+          if (!(Test-Path "$installDir\Tender LK.exe")) { throw "Installed executable missing at $installDir\Tender LK.exe" }
+
+          Write-Host "2. Creating mock user data & running silent upgrade..."
+          New-Item -ItemType Directory -Force -Path $appDataDir | Out-Null
+          Set-Content -Path "$appDataDir\upgrade-preserve-test.txt" -Value "preserved"
+          $p2 = Start-Process -FilePath $installer -ArgumentList "/S" -Wait -PassThru
+          if ($p2.ExitCode -ne 0) { throw "Upgrade failed with exit code $($p2.ExitCode)" }
+          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "Upgrade deleted user data!" }
+
+          Write-Host "3. Running silent uninstall..."
+          $uninstaller = "$installDir\Uninstall Tender LK.exe"
+          if (!(Test-Path $uninstaller)) { throw "Uninstaller missing at $uninstaller" }
+          $p3 = Start-Process -FilePath $uninstaller -ArgumentList "/S" -Wait -PassThru
+          if ($p3.ExitCode -ne 0) { throw "Uninstall failed with exit code $($p3.ExitCode)" }
+          Start-Sleep -Seconds 3
+          if (Test-Path "$installDir\Tender LK.exe") { throw "Executable still present after uninstall!" }
+          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "Uninstall deleted user data despite deleteAppDataOnUninstall=false!" }
+          Write-Host "Windows install/upgrade/uninstall verification PASSED!"
+
+      - name: Upload Windows Installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-windows
+          path: desktop/release/TenderLK-Setup.exe
+
+  build-macos-and-shortcut:
+    name: macOS DMGs (arm64 + x64) & Apple Shortcut
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install root dependencies & build web bundle
+        run: |
+          npm ci
+          VITE_BASE_PATH='./' npm run build
+
+      - name: Build macOS Apple Silicon & Intel DMGs
+        working-directory: desktop
+        run: |
+          npm install --no-audit --no-fund
+          npm run build:mac-arm64
+          npm run build:mac-x64
+          ls -lh release/*.dmg
+
+      - name: Build & attempt official Apple Shortcut signing
+        run: |
+          node scripts/build-apple-shortcut.mjs
+          mkdir -p shortcut-out
+          if command -v shortcuts >/dev/null 2>&1; then
+            echo "Attempting official Apple shortcuts sign --mode anyone..."
+            if shortcuts sign --mode anyone --input shortcuts/TenderLK-Crawl-PROMISe-unsigned.shortcut --output shortcut-out/TenderLK-Crawl-PROMISe.shortcut; then
+              if [ -s shortcut-out/TenderLK-Crawl-PROMISe.shortcut ]; then
+                echo "Apple Shortcut signed successfully!"
+                ls -lh shortcut-out/TenderLK-Crawl-PROMISe.shortcut
+              else
+                rm -f shortcut-out/TenderLK-Crawl-PROMISe.shortcut
+                cp shortcuts/TenderLK-Crawl-PROMISe-unsigned.shortcut shortcut-out/
+              fi
+            else
+              echo "Apple shortcuts sign requires an Apple Account on macOS; publishing unsigned blueprint honestly."
+              cp shortcuts/TenderLK-Crawl-PROMISe-unsigned.shortcut shortcut-out/
+            fi
+          else
+            cp shortcuts/TenderLK-Crawl-PROMISe-unsigned.shortcut shortcut-out/
+          fi
+          ls -lh shortcut-out/
+
+      - name: Upload macOS & Shortcut artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-macos
+          path: |
+            desktop/release/TenderLK-macOS-arm64.dmg
+            desktop/release/TenderLK-macOS-x64.dmg
+            shortcut-out/*
+
+  build-android:
+    name: Android APK (TenderLK-android.apk)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Install dependencies & sync Capacitor Android
+        run: |
+          npm ci
+          VITE_BASE_PATH='./' npm run build
+          npx cap sync android
+
+      - name: Build installable Android APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Verify APK artifact
+        run: |
+          APK_PATH="android/app/build/outputs/apk/debug/app-debug.apk"
+          test -s "$APK_PATH"
+          cp "$APK_PATH" TenderLK-android.apk
+          ls -lh TenderLK-android.apk
+
+      - name: Upload Android APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-android
+          path: TenderLK-android.apk
+
+  publish-release:
+    name: Compute SHA-256 & Publish GitHub Release
+    runs-on: ubuntu-latest
+    needs: [build-windows, build-macos-and-shortcut, build-android]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download all platform artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-bundle
+          merge-multiple: true
+
+      - name: Generate SHA256SUMS.txt
+        working-directory: release-bundle
+        run: |
+          ls -lh
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.ref_type == 'tag' && github.ref_name || inputs.release_tag || 'v1.3.0' }}"
+          NOTES_FILE=$(mktemp)
+          cat << 'EOF' > "$NOTES_FILE"
+          ### Tender LK v1.3.0 — Enhanced Liquid Glass, Fluid UX & One-Click Cross-Platform Installation
+
+          - **Enhanced Apple Liquid Glass Light Default:** Pearl-white frosted layers, subtle sky-blue ambient illumination, inner specular rims, and configurable **Glass Intensity** (`Subtle` / `Balanced` / `Enhanced`) while retaining all 6 design systems (`#/appearance`).
+          - **Fluid Native-Like UX:** View Transitions API navigation, spring micro-interactions, collapsible desktop sidebar, skeleton loading states, animated KPI counters, crawler progress visualization, and live **SSE streaming Gemini Chat**.
+          - **One-Click Downloads & Devices (`#/downloads`):** Live GitHub Release discovery, auto-recommended platform setup, actual file sizes, and SHA-256 verification.
+          - **Windows Single-File Installer (`TenderLK-Setup.exe`):** Unified Electron desktop app with native Sri Lankan PROMISe crawling, DPAPI secret storage, `tenderlk://crawl` deep links, and graphical Task Scheduler controls (08:00/12:00/18:00 LKT + login catch-up) — zero PowerShell/Git/Node commands. Verified with automated silent install, upgrade, and uninstall on `windows-latest`.
+          - **macOS Desktop App (`TenderLK-macOS-arm64.dmg`, `TenderLK-macOS-x64.dmg`):** Unified macOS app for Apple Silicon and Intel Macs with Keychain secret storage and optional user LaunchAgent scheduling.
+          - **iPhone, iPad & macOS Apple Shortcut:** `Tender LK — Crawl PROMISe` supporting both direct fetch and Safari Share Sheet extraction (zero credentials stored).
+          - **Android APK (`TenderLK-android.apk`):** Rebuilt `lk.tender.app` v1.3.0 with native `CapacitorHttp` Sri Lankan crawling.
+
+          > **Zero-Cost Signing Disclosure:** Because Tender LK maintains $0 recurring infrastructure costs without paid code-signing certificates, Windows and macOS installers are unsigned. Always verify artifacts against `SHA256SUMS.txt` and never disable SmartScreen, Gatekeeper, or antivirus protection.
+          EOF
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" --notes-file "$NOTES_FILE"
+            gh release upload "$TAG" release-bundle/* --clobber
+          else
+            gh release create "$TAG" release-bundle/* \
+              --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" \
+              --notes-file "$NOTES_FILE"
+          fi

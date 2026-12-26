@@ -32,7 +32,10 @@ describe('Tender LK v1.2 UI — Appearance & Themes + Compact Crawler Telemetry'
     expect(screen.getByTestId('theme-card-editorial-newspaper')).toBeInTheDocument();
 
     fireEvent.click(screen.getByTestId('theme-card-editorial-newspaper'));
-    expect(onUpdate).toHaveBeenCalledWith({ designSystem: 'editorial-newspaper' });
+    expect(onUpdate).toHaveBeenCalledWith({
+      designSystem: 'editorial-newspaper',
+      explicitThemeChoice: true,
+    });
 
     fireEvent.click(screen.getByTestId('color-mode-dark'));
     expect(onUpdate).toHaveBeenCalledWith({ colorMode: 'dark' });
@@ -88,7 +91,7 @@ describe('Tender LK v1.2 UI — Appearance & Themes + Compact Crawler Telemetry'
 
     expect(screen.getByTestId('crawler-state-badge')).toHaveTextContent('Unsupported in browser');
     expect(screen.queryByTestId('crawler-stats-strip')).not.toBeInTheDocument();
-    expect(screen.getByText(/Technical Diagnostics/i)).toBeInTheDocument();
+    expect(screen.getByText(/Advanced Details & Technical Diagnostics/i)).toBeInTheDocument();
   });
 
   it('renders compact numeric stat strip when pages or notices were actually retrieved', () => {

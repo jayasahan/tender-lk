@@ -36,12 +36,14 @@ describe('Tender LK v1.2 — Multi-Design-System Theme Engine', () => {
     document.documentElement.removeAttribute('data-high-contrast');
   });
 
-  it('exposes all 6 distinct design systems with Swiss Brutalism as default', () => {
+  it('exposes all 6 distinct design systems with Apple Liquid Glass Light (Enhanced) as default', () => {
     expect(DESIGN_SYSTEMS).toHaveLength(6);
-    expect(DEFAULT_APPEARANCE.designSystem).toBe('swiss-brutalism');
+    expect(DEFAULT_APPEARANCE.designSystem).toBe('apple-liquid-glass');
+    expect(DEFAULT_APPEARANCE.colorMode).toBe('light');
+    expect(DEFAULT_APPEARANCE.glassIntensity).toBe('enhanced');
     expect(DESIGN_SYSTEMS.map((d) => d.id)).toEqual([
-      'swiss-brutalism',
       'apple-liquid-glass',
+      'swiss-brutalism',
       'material-3-expressive',
       'minimal-linear',
       'fluent-2',
@@ -49,16 +51,19 @@ describe('Tender LK v1.2 — Multi-Design-System Theme Engine', () => {
     ]);
   });
 
-  it('persists and reloads theme, density, font size, accent, and accessibility flags', () => {
+  it('persists and reloads theme, glassIntensity, density, font size, accent, and accessibility flags', () => {
     const custom: AppearanceSettings = {
+      schemaVersion: 2,
       designSystem: 'material-3-expressive',
       colorMode: 'dark',
       density: 'compact',
       fontSize: 'lg',
+      glassIntensity: 'balanced',
       accentPreset: 'emerald',
       reducedMotion: true,
       reducedTransparency: true,
       highContrast: true,
+      explicitThemeChoice: true,
     };
     saveAppearanceSettings(custom);
     const loaded = loadAppearanceSettings();
@@ -68,19 +73,19 @@ describe('Tender LK v1.2 — Multi-Design-System Theme Engine', () => {
     expect(resolved).toBe('dark');
     expect(document.documentElement.getAttribute('data-design-system')).toBe('material-3-expressive');
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
+    expect(document.documentElement.getAttribute('data-glass-intensity')).toBe('balanced');
     expect(document.documentElement.getAttribute('data-density')).toBe('compact');
     expect(document.documentElement.getAttribute('data-font-size')).toBe('lg');
     expect(document.documentElement.getAttribute('data-reduced-motion')).toBe('true');
     expect(document.documentElement.getAttribute('data-reduced-transparency')).toBe('true');
     expect(document.documentElement.getAttribute('data-high-contrast')).toBe('true');
-    // Material 3 tonal container CSS custom properties populated for non-default accent
     expect(document.documentElement.style.getPropertyValue('--m3-primary-container')).toBe('#005138');
   });
 
-  it('migrates legacy v1.1 tender-lk-prefs colorMode cleanly without losing user preference', () => {
+  it('migrates legacy v1.1 tender-lk-prefs colorMode cleanly onto Apple Liquid Glass default', () => {
     localStorage.setItem('tender-lk-prefs', JSON.stringify({ theme: 'dark', viewMode: 'cards' }));
     const loaded = loadAppearanceSettings();
-    expect(loaded.designSystem).toBe('swiss-brutalism');
+    expect(loaded.designSystem).toBe('apple-liquid-glass');
     expect(loaded.colorMode).toBe('dark');
   });
 
@@ -95,18 +100,21 @@ describe('Tender LK v1.2 — Multi-Design-System Theme Engine', () => {
     }
   });
 
-  it('resets appearance cleanly back to default Swiss Brutalism and clears custom accent vars', () => {
+  it('resets appearance cleanly back to default Apple Liquid Glass Light and clears custom accent vars', () => {
     saveAppearanceSettings({
       ...DEFAULT_APPEARANCE,
       designSystem: 'editorial-newspaper',
       colorMode: 'dark',
       accentPreset: 'burgundy',
+      explicitThemeChoice: true,
     });
     applyAppearanceToDocument(loadAppearanceSettings());
     const reset = resetAppearanceSettings();
     expect(reset).toEqual(DEFAULT_APPEARANCE);
     expect(localStorage.getItem(APPEARANCE_STORAGE_KEY)).toBeNull();
-    expect(document.documentElement.getAttribute('data-design-system')).toBe('swiss-brutalism');
+    expect(document.documentElement.getAttribute('data-design-system')).toBe('apple-liquid-glass');
+    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+    expect(document.documentElement.getAttribute('data-glass-intensity')).toBe('enhanced');
     expect(document.documentElement.style.getPropertyValue('--brand')).toBe('');
   });
 
@@ -183,7 +191,7 @@ describe('Tender LK v1.2 — Crawler Platform Detection & Compact Telemetry Diag
       userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
     });
     expect(win.platform).toBe('windows-desktop');
-    expect(win.recommendedMethod).toBe('windows-local');
+    expect(win.recommendedMethod).toBe('windows-desktop-app');
   });
 
   it('defines all 13 crawler states and maps legacy telemetry gracefully', () => {

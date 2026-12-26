@@ -109,6 +109,8 @@ export interface TenderRecord {
 export type CrawlExecutionMethod =
   | 'direct-pwa-cors'
   | 'android-native-capacitor'
+  | 'windows-desktop-app'
+  | 'macos-desktop-app'
   | 'ios-shortcut'
   | 'windows-local'
   | 'manual-fallback';

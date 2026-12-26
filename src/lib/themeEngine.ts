@@ -1,6 +1,6 @@
 export type DesignSystemId =
-  | 'swiss-brutalism'
   | 'apple-liquid-glass'
+  | 'swiss-brutalism'
   | 'material-3-expressive'
   | 'minimal-linear'
   | 'fluent-2'
@@ -9,6 +9,7 @@ export type DesignSystemId =
 export type ColorMode = 'system' | 'light' | 'dark';
 export type DensityMode = 'comfortable' | 'compact';
 export type FontSizeScale = 'sm' | 'md' | 'lg';
+export type GlassIntensity = 'subtle' | 'balanced' | 'enhanced';
 export type AccentPresetId =
   | 'default'
   | 'swiss-red'
@@ -19,14 +20,18 @@ export type AccentPresetId =
   | 'slate';
 
 export interface AppearanceSettings {
+  schemaVersion: number;
   designSystem: DesignSystemId;
   colorMode: ColorMode;
   density: DensityMode;
   fontSize: FontSizeScale;
+  glassIntensity: GlassIntensity;
   accentPreset: AccentPresetId;
   reducedMotion: boolean;
   reducedTransparency: boolean;
   highContrast: boolean;
+  /** Tracks whether the user intentionally chose a specific design system */
+  explicitThemeChoice?: boolean;
 }
 
 export interface DesignSystemMeta {
@@ -36,6 +41,7 @@ export interface DesignSystemMeta {
   tagline: string;
   description: string;
   supportsCustomAccent: boolean;
+  supportsGlassIntensity?: boolean;
   preview: {
     lightBg: string;
     lightSurface: string;
@@ -52,24 +58,51 @@ export interface DesignSystemMeta {
 }
 
 export const APPEARANCE_STORAGE_KEY = 'tender-lk-appearance-v1';
+export const CURRENT_APPEARANCE_SCHEMA_VERSION = 2;
 
 export const DEFAULT_APPEARANCE: AppearanceSettings = {
-  designSystem: 'swiss-brutalism',
-  colorMode: 'system',
+  schemaVersion: CURRENT_APPEARANCE_SCHEMA_VERSION,
+  designSystem: 'apple-liquid-glass',
+  colorMode: 'light',
   density: 'comfortable',
   fontSize: 'md',
+  glassIntensity: 'enhanced',
   accentPreset: 'default',
   reducedMotion: false,
   reducedTransparency: false,
   highContrast: false,
+  explicitThemeChoice: false,
 };
 
 export const DESIGN_SYSTEMS: DesignSystemMeta[] = [
   {
-    id: 'swiss-brutalism',
+    id: 'apple-liquid-glass',
     code: '01',
+    name: 'Apple Liquid Glass',
+    tagline: 'Default · Pearl Frosted Glass & Optical Depth',
+    description:
+      'Web-compatible interpretation of Apple Liquid Glass: pearl-white frosted layers, soft sky-blue ambient lighting, delicate specular inner borders, floating chrome, and configurable Glass Intensity.',
+    supportsCustomAccent: true,
+    supportsGlassIntensity: true,
+    preview: {
+      lightBg: 'linear-gradient(145deg, #EEF4FC 0%, #F6F8FB 52%, #E8F0FA 100%)',
+      lightSurface: 'rgba(255, 255, 255, 0.78)',
+      lightText: '#14181F',
+      lightBorder: 'rgba(255, 255, 255, 0.85)',
+      lightAccent: '#0071E3',
+      darkBg: 'linear-gradient(145deg, #090E17 0%, #0E1522 100%)',
+      darkSurface: 'rgba(30, 38, 52, 0.76)',
+      darkAccent: '#409CFF',
+      radius: '18px',
+      borderWidth: '1px',
+      headlineFont: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif",
+    },
+  },
+  {
+    id: 'swiss-brutalism',
+    code: '02',
     name: 'Swiss Brutalism',
-    tagline: 'Default · International Typographic Terminal',
+    tagline: 'International Typographic Terminal',
     description:
       'Modular grid discipline, sharp rectangular rules, high-contrast archival paper & press ink, large tabular statistics, and restrained Swiss red accents.',
     supportsCustomAccent: true,
@@ -85,28 +118,6 @@ export const DESIGN_SYSTEMS: DesignSystemMeta[] = [
       radius: '0px',
       borderWidth: '2px',
       headlineFont: "'Helvetica Neue', Arial, sans-serif",
-    },
-  },
-  {
-    id: 'apple-liquid-glass',
-    code: '02',
-    name: 'Apple Liquid Glass',
-    tagline: 'Translucent Navigation · Optical Depth',
-    description:
-      'Web-compatible interpretation of Apple Liquid Glass: translucent floating chrome and controls over crisp, visually stable tender surfaces with reduced-transparency fallbacks.',
-    supportsCustomAccent: true,
-    preview: {
-      lightBg: '#F2F2F7',
-      lightSurface: '#FFFFFF',
-      lightText: '#1C1C1E',
-      lightBorder: 'rgba(60, 60, 67, 0.14)',
-      lightAccent: '#007AFF',
-      darkBg: '#000000',
-      darkSurface: '#1C1C1E',
-      darkAccent: '#0A84FF',
-      radius: '16px',
-      borderWidth: '1px',
-      headlineFont: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif",
     },
   },
   {
@@ -219,7 +230,7 @@ export const ACCENT_PRESETS: AccentPreset[] = [
   {
     id: 'default',
     label: 'Theme Default',
-    swatch: '#111111',
+    swatch: '#0071E3',
     lightHex: '',
     lightHover: '',
     darkHex: '',
@@ -335,35 +346,76 @@ export function loadAppearanceSettings(): AppearanceSettings {
   try {
     const raw = localStorage.getItem(APPEARANCE_STORAGE_KEY);
     if (!raw) {
-      // Preserve prior v1.1 light/dark preference cleanly if user had customized it
+      // Migrate legacy v1.1 light/dark preference cleanly onto the new Liquid Glass default
       const legacyRaw = localStorage.getItem('tender-lk-prefs');
       if (legacyRaw) {
         const legacy = JSON.parse(legacyRaw) as { theme?: ColorMode };
-        if (legacy.theme === 'light' || legacy.theme === 'dark' || legacy.theme === 'system') {
+        if (legacy.theme === 'light' || legacy.theme === 'dark') {
           return { ...DEFAULT_APPEARANCE, colorMode: legacy.theme };
         }
       }
       return { ...DEFAULT_APPEARANCE };
     }
+
     const parsed = JSON.parse(raw) as Partial<AppearanceSettings>;
+    const priorSchemaVersion = typeof parsed.schemaVersion === 'number' ? parsed.schemaVersion : 1;
+
     const validTheme = DESIGN_SYSTEMS.some((d) => d.id === parsed.designSystem)
       ? parsed.designSystem!
       : DEFAULT_APPEARANCE.designSystem;
     const validAccent = ACCENT_PRESETS.some((a) => a.id === parsed.accentPreset)
       ? parsed.accentPreset!
       : 'default';
-    return {
-      designSystem: validTheme,
-      colorMode: parsed.colorMode === 'light' || parsed.colorMode === 'dark' || parsed.colorMode === 'system'
+    const validGlass: GlassIntensity =
+      parsed.glassIntensity === 'subtle' ||
+      parsed.glassIntensity === 'balanced' ||
+      parsed.glassIntensity === 'enhanced'
+        ? parsed.glassIntensity
+        : 'enhanced';
+
+    // Smart v1.2 -> v1.3 migration:
+    // If an existing v1.2 install never explicitly selected a theme (still on old v1.2 default Swiss Brutalism + system),
+    // upgrade smoothly to the new v1.3 default Apple Liquid Glass Light while keeping density/font/a11y intact.
+    const isUnmodifiedV12Default =
+      priorSchemaVersion < CURRENT_APPEARANCE_SCHEMA_VERSION &&
+      parsed.explicitThemeChoice !== true &&
+      validTheme === 'swiss-brutalism';
+
+    const migratedDesignSystem: DesignSystemId = isUnmodifiedV12Default
+      ? 'apple-liquid-glass'
+      : validTheme;
+
+    const migratedColorMode: ColorMode = isUnmodifiedV12Default
+      ? parsed.colorMode === 'dark'
+        ? 'dark'
+        : 'light'
+      : parsed.colorMode === 'light' || parsed.colorMode === 'dark' || parsed.colorMode === 'system'
         ? parsed.colorMode
-        : 'system',
+        : DEFAULT_APPEARANCE.colorMode;
+
+    const result: AppearanceSettings = {
+      schemaVersion: CURRENT_APPEARANCE_SCHEMA_VERSION,
+      designSystem: migratedDesignSystem,
+      colorMode: migratedColorMode,
       density: parsed.density === 'compact' ? 'compact' : 'comfortable',
       fontSize: parsed.fontSize === 'sm' || parsed.fontSize === 'lg' ? parsed.fontSize : 'md',
+      glassIntensity: validGlass,
       accentPreset: validAccent,
       reducedMotion: Boolean(parsed.reducedMotion),
       reducedTransparency: Boolean(parsed.reducedTransparency),
       highContrast: Boolean(parsed.highContrast),
+      explicitThemeChoice: isUnmodifiedV12Default
+        ? false
+        : parsed.explicitThemeChoice !== undefined
+          ? Boolean(parsed.explicitThemeChoice)
+          : true,
     };
+
+    if (isUnmodifiedV12Default) {
+      saveAppearanceSettings(result);
+    }
+
+    return result;
   } catch {
     return { ...DEFAULT_APPEARANCE };
   }
@@ -371,7 +423,10 @@ export function loadAppearanceSettings(): AppearanceSettings {
 
 export function saveAppearanceSettings(settings: AppearanceSettings): void {
   try {
-    localStorage.setItem(APPEARANCE_STORAGE_KEY, JSON.stringify(settings));
+    localStorage.setItem(
+      APPEARANCE_STORAGE_KEY,
+      JSON.stringify({ ...settings, schemaVersion: CURRENT_APPEARANCE_SCHEMA_VERSION }),
+    );
   } catch {
     // ignore storage errors
   }
@@ -397,6 +452,7 @@ export function applyAppearanceToDocument(settings: AppearanceSettings): 'light'
   root.setAttribute('data-theme', resolvedMode);
   root.setAttribute('data-density', settings.density);
   root.setAttribute('data-font-size', settings.fontSize);
+  root.setAttribute('data-glass-intensity', settings.glassIntensity || 'enhanced');
   root.setAttribute('data-reduced-motion', String(settings.reducedMotion));
   root.setAttribute('data-reduced-transparency', String(settings.reducedTransparency));
   root.setAttribute('data-high-contrast', String(settings.highContrast));

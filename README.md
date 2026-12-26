@@ -8,12 +8,12 @@
 
 ## Key Highlights
 
-- **Multi-Design-System Theme Engine (v1.2):** Choose from 6 genuinely distinct design systems (**Swiss Brutalism** default, **Apple Liquid Glass**, **Material 3 Expressive**, **Minimal / Linear**, **Microsoft Fluent 2**, and **Editorial Newspaper**) with live previews, adaptive light/dark/system modes, compact density, custom accent seeds, and WCAG 2.2 AA accessibility controls (`#/appearance`) — all with zero-FOUC pre-paint initialization.
-- **Zero Billable Infrastructure:** No Google Cloud project, no Cloud Run, no Firebase/Firestore, no billing account, no always-on PC.
-- **Real Official Sri Lankan Procurement Data:** Aggregates official public notices from the Ministry of Finance Sri Lanka (`treasury.gov.lk`, with automated PDF fact extraction), the World Bank Official Procurement Notices API for Sri Lanka, plus on-demand Sri Lankan network PROMISe (`promise.lk`) crawling via Android APK (`CapacitorHttp`), Apple Shortcut (iOS), Windows Local Crawler, or sanitized manual import.
-- **Unattended 3× Daily Cloud Sync:** Persistent GitHub Actions scheduler runs at **08:00, 12:00, and 18:00 `Asia/Colombo`** (LKT), ingesting updates, detecting amendments, and publishing updated public JSON to GitHub Pages.
-- **Privacy-First Local Storage:** All bookmarks, workflow stages, private notes, tasks, and business profiles stay strictly inside your browser's **IndexedDB** (`tender-lk-private-v1`) — never uploaded to GitHub.
-- **Integrated Gemini BYOK + AI Pro Handoff:** Optional free-tier Google AI Studio API key (`#/ai-settings`) for retrieval-grounded chat (`#/gemini`) and post-crawl summaries, alongside zero-key Gemini AI Pro web handoff.
+- **Enhanced Apple Liquid Glass Light Default & 6 Design Systems (v1.3):** Pearl-frosted Liquid Glass Light (with configurable **Subtle / Balanced / Enhanced** Glass Intensity) is now the default across PWA, Android, Windows, and macOS — alongside Swiss Brutalism, Material 3 Expressive, Minimal / Linear, Microsoft Fluent 2, and Editorial Newspaper (`#/appearance`).
+- **One-Click Cross-Platform Downloads (`#/downloads`):** Single-file Windows installer (`TenderLK-Setup.exe`), macOS Apple Silicon & Intel DMGs (`TenderLK-macOS-arm64.dmg`, `x64.dmg`), Apple Shortcut (`Tender LK — Crawl PROMISe`), and Capacitor Android APK (`TenderLK-android.apk`) — with zero manual Git/Node/PowerShell setup and published `SHA256SUMS.txt`.
+- **Fluid Native-Like UX & Live Streaming Gemini:** View Transitions API navigation, spring micro-interactions, collapsible desktop sidebar, skeleton loaders, animated KPI counters, crawler progress bar, and token-by-token **SSE streaming Gemini Chat** (`#/gemini`).
+- **Zero Billable Infrastructure:** No Google Cloud project, no Cloud Run, no Firebase/Firestore, no billing account, no paid signing certificates, no always-on PC.
+- **Unattended 3× Daily Cloud Sync:** Persistent GitHub Actions scheduler runs at **08:00, 12:00, and 18:00 `Asia/Colombo`** (LKT), ingesting updates from Ministry of Finance Treasury & World Bank Sri Lanka and publishing updated public JSON to GitHub Pages.
+- **Privacy-First Local Storage:** All bookmarks, notes, tasks, and business profiles stay strictly on your device (IndexedDB + OS DPAPI/Keychain encryption on desktop) — never uploaded to GitHub.
 
 ## Quick Start (Local Development)
 
@@ -22,7 +22,7 @@ npm install
 npm run ingest          # Run live deterministic procurement ingestion
 npm run validate:data   # Verify dataset schema, zero fixtures, zero secrets
 npm run dev             # Start Vite dev server
-npm run test            # Run Vitest unit, security & UI tests (41 tests)
+npm run test            # Run Vitest unit, security & UI tests (52 tests)
 npm run build           # Build production PWA bundle
 ```
 
@@ -30,7 +30,14 @@ npm run build           # Build production PWA bundle
 
 | Document | Purpose |
 | --- | --- |
-| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular v1.2 CSS architecture, semantic tokens & adding themes |
+| [DOWNLOADS_AND_DEVICES.md](docs/DOWNLOADS_AND_DEVICES.md) | 1-click setup guide for Windows, macOS, iPhone, iPad & Android |
+| [WINDOWS_INSTALLER.md](docs/WINDOWS_INSTALLER.md) | `TenderLK-Setup.exe` installation, graphical scheduling & signing disclosure |
+| [MACOS_INSTALLER.md](docs/MACOS_INSTALLER.md) | Apple Silicon & Intel `.dmg`, LaunchAgents & Apple Shortcut alternative |
+| [APPLE_SHORTCUT.md](docs/APPLE_SHORTCUT.md) | `Tender LK — Crawl PROMISe` direct fetch, Safari Share Sheet & Apple signing rules |
+| [LIQUID_GLASS.md](docs/LIQUID_GLASS.md) | Enhanced Liquid Glass Light default, Glass Intensity & v1.2 migration |
+| [UX_MOTION.md](docs/UX_MOTION.md) | View Transitions API, spring motion, skeletons & streaming Gemini |
+| [RELEASE_PACKAGING.md](docs/RELEASE_PACKAGING.md) | Multi-platform GitHub Actions release matrix & reproducible builds |
+| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular CSS architecture, semantic tokens & adding themes |
 | [THEMES.md](docs/THEMES.md) | All 6 design systems, light/dark palettes & web-compatibility disclosures |
 | [APPEARANCE_SETTINGS.md](docs/APPEARANCE_SETTINGS.md) | Live theme switcher, zero-FOUC loader, accent seeds & privacy isolation |
 | [CRAWLER_DIAGNOSTICS.md](docs/CRAWLER_DIAGNOSTICS.md) | 13-state crawler telemetry, compatibility cache & platform recovery matrix |
@@ -42,18 +49,18 @@ npm run build           # Build production PWA bundle
 | [DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) | Public JSON dataset schemas & private IndexedDB stores |
 | [INGESTION.md](docs/INGESTION.md) | Deterministic ingestion, PDF extraction, deduplication & amendment tracking |
 | [AUTOMATIONS.md](docs/AUTOMATIONS.md) | Scheduled cloud ingestion (`08:00`, `12:00`, `18:00 Asia/Colombo`) & verification |
-| [GEMINI_INTEGRATION.md](docs/GEMINI_INTEGRATION.md) | BYOK Gemini chat, optional CI summaries & Gemini AI Pro handoff |
+| [GEMINI_INTEGRATION.md](docs/GEMINI_INTEGRATION.md) | BYOK streaming Gemini chat, optional CI summaries & Gemini AI Pro handoff |
 | [SECURITY.md](docs/SECURITY.md) | SSRF guards, prompt-injection fencing, public/private isolation & secret scanning |
 | [DEPLOYMENT.md](docs/DEPLOYMENT.md) | GitHub Pages CI/CD deployment & recovery instructions |
 | [USER_GUIDE.md](docs/USER_GUIDE.md) | Installing on iOS/Android/macOS/Windows, profiles, offline & sharing |
-| [TEST_REPORT.md](docs/TEST_REPORT.md) | Actual automated, 6-theme visual QA & live HTTPS results |
+| [TEST_REPORT.md](docs/TEST_REPORT.md) | Actual automated, visual QA, Windows install & live HTTPS results |
 | [COST_AND_QUOTAS.md](docs/COST_AND_QUOTAS.md) | Zero-cost breakdown & GitHub/Gemini free-tier quota management |
 | [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Diagnostics for PROMISe reachability, Pages deploys & offline cache |
-| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (v1.0.0, v1.1.0 & v1.2.0) |
+| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (v1.0.0 – v1.3.0) |
 | [ROADMAP.md](docs/ROADMAP.md) | Planned enhancements & 2027 PROMISe v2 OCDS readiness |
 | [MOBILE_CRAWLER.md](docs/MOBILE_CRAWLER.md) | Universal crawler architecture, CORS analysis & platform compatibility matrix |
 | [ANDROID_SETUP.md](docs/ANDROID_SETUP.md) | Free Tender LK Capacitor Android APK install & 1-tap PROMISe crawl guide |
 | [IOS_SETUP.md](docs/IOS_SETUP.md) | Free iPhone/iPad Apple Shortcut + Safari PWA crawl setup |
-| [WINDOWS_CRAWLER.md](docs/WINDOWS_CRAWLER.md) | Optional Windows PowerShell local crawler & Task Scheduler setup |
+| [WINDOWS_CRAWLER.md](docs/WINDOWS_CRAWLER.md) | Legacy Windows PowerShell scripts (superseded by `TenderLK-Setup.exe`) |
 | [MOBILE_SYNC.md](docs/MOBILE_SYNC.md) | Cross-device public GitHub PR synchronization & fine-grained token security |
 | [BYOK_SECURITY.md](docs/BYOK_SECURITY.md) | Google AI Studio BYOK key setup, free-tier models, CSP & privacy terms |

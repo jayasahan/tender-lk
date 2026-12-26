@@ -12,9 +12,12 @@ import {
   parsePromisePageUniversal,
   PROMISE_PUBLIC_URLS,
 } from './crawlerCore';
+import { getDesktopBridge } from './desktopBridge';
 
 export type DetectedPlatform =
   | 'capacitor-android'
+  | 'desktop-windows'
+  | 'desktop-macos'
   | 'android-browser'
   | 'ios-browser'
   | 'windows-desktop'
@@ -25,6 +28,7 @@ export interface PlatformCapability {
   platform: DetectedPlatform;
   platformLabel: string;
   isNativeCapacitor: boolean;
+  isDesktopApp: boolean;
   recommendedMethod: CrawlExecutionMethod;
   supportsDirectNativeCrawl: boolean;
   summary: string;
@@ -34,12 +38,49 @@ export interface PlatformCapability {
 export interface PlatformDetectionInput {
   isNativePlatform?: boolean;
   nativePlatform?: string;
+  desktopPlatform?: 'win32' | 'darwin' | 'linux' | null;
   userAgent?: string;
   navigatorPlatform?: string;
   maxTouchPoints?: number;
 }
 
 export function detectPlatformCapability(override?: PlatformDetectionInput): PlatformCapability {
+  const desktopBridge = getDesktopBridge();
+  const desktopPlatform =
+    override?.desktopPlatform !== undefined
+      ? override.desktopPlatform
+      : desktopBridge
+        ? desktopBridge.platform
+        : null;
+
+  if (desktopPlatform === 'win32') {
+    return {
+      platform: 'desktop-windows',
+      platformLabel: 'Tender LK for Windows (Native Desktop)',
+      isNativeCapacitor: false,
+      isDesktopApp: true,
+      recommendedMethod: 'windows-desktop-app',
+      supportsDirectNativeCrawl: true,
+      summary:
+        'Native Windows HTTPS engine active (zero browser CORS limits, standard TLS validation). Click Crawl PROMISe Now to fetch public notices over your Sri Lankan connection.',
+      recommendedNextAction: 'Click Crawl PROMISe Now or turn on optional automatic desktop scheduling below.',
+    };
+  }
+
+  if (desktopPlatform === 'darwin') {
+    return {
+      platform: 'desktop-macos',
+      platformLabel: 'Tender LK for macOS (Native Desktop)',
+      isNativeCapacitor: false,
+      isDesktopApp: true,
+      recommendedMethod: 'macos-desktop-app',
+      supportsDirectNativeCrawl: true,
+      summary:
+        'Native macOS HTTPS engine active (zero browser CORS limits, standard TLS validation). Click Crawl PROMISe Now to collect public notices over your Mac connection.',
+      recommendedNextAction: 'Click Crawl PROMISe Now or configure optional user-level scheduling below.',
+    };
+  }
+
   const isNative =
     override?.isNativePlatform !== undefined
       ? override.isNativePlatform
@@ -57,6 +98,7 @@ export function detectPlatformCapability(override?: PlatformDetectionInput): Pla
       platform: 'capacitor-android',
       platformLabel: 'Tender LK Android App (Native)',
       isNativeCapacitor: true,
+      isDesktopApp: false,
       recommendedMethod: 'android-native-capacitor',
       supportsDirectNativeCrawl: true,
       summary:
@@ -76,12 +118,13 @@ export function detectPlatformCapability(override?: PlatformDetectionInput): Pla
       platform: 'android-browser',
       platformLabel: 'Android Mobile Browser (PWA)',
       isNativeCapacitor: false,
+      isDesktopApp: false,
       recommendedMethod: 'android-native-capacitor',
       supportsDirectNativeCrawl: false,
       summary:
-        'Mobile browsers cannot read cross-origin HTML from promise.lk unless the portal enables CORS headers. Use the free Tender LK Android APK for 1-tap native crawling over your Sri Lankan connection.',
+        'Download the free Tender LK Android app for 1-tap native PROMISe crawling over your Sri Lankan mobile or Wi-Fi connection.',
       recommendedNextAction:
-        'Install or open the Tender LK Android APK (tenderlk://crawl) for native crawling, or use Manual HTML Import.',
+        'Download the Tender LK Android APK or tap Open Installed App (tenderlk://crawl).',
     };
   }
 
@@ -90,39 +133,42 @@ export function detectPlatformCapability(override?: PlatformDetectionInput): Pla
       platform: 'ios-browser',
       platformLabel: 'iPhone / iPad (iOS Safari PWA)',
       isNativeCapacitor: false,
+      isDesktopApp: false,
       recommendedMethod: 'ios-shortcut',
       supportsDirectNativeCrawl: false,
       summary:
-        'iOS Safari restricts cross-origin reads from promise.lk. Run the free Apple Shortcut ("Tender LK Crawl PROMISe") over your Sri Lankan network and return directly for 1-tap clipboard import.',
-      recommendedNextAction: 'Run the Apple Shortcut and tap Import from Clipboard (zero developer fees).',
+        'Run the free "Tender LK — Crawl PROMISe" Apple Shortcut over your iPhone Sri Lankan connection and return directly to import your new tenders.',
+      recommendedNextAction: 'Tap Add iPhone Crawler once, then tap Crawl PROMISe Now whenever you want updates.',
     };
   }
 
   if (/Windows/i.test(ua)) {
     return {
       platform: 'windows-desktop',
-      platformLabel: 'Windows Desktop Browser',
+      platformLabel: 'Windows Web Browser (PWA)',
       isNativeCapacitor: false,
-      recommendedMethod: 'windows-local',
+      isDesktopApp: false,
+      recommendedMethod: 'windows-desktop-app',
       supportsDirectNativeCrawl: false,
       summary:
-        'Standard desktop browsers cannot read promise.lk HTML if CORS is disabled. Use the optional Windows Local Crawler for automated Sri Lankan crawling or import saved PROMISe HTML/CSV files.',
+        'Download the single-file Tender LK Windows installer (TenderLK-Setup.exe) for 1-click native PROMISe crawling and optional scheduling — no scripts, Git, or Node.js required.',
       recommendedNextAction:
-        'Run the optional Windows Local Crawler or save the official PROMISe page and use Manual Import.',
+        'Download TenderLK-Setup.exe from Downloads & Devices, or launch your installed app via tenderlk://crawl.',
     };
   }
 
   if (/Macintosh|Mac OS/i.test(ua)) {
     return {
       platform: 'macos-desktop',
-      platformLabel: 'macOS Desktop Browser',
+      platformLabel: 'macOS Web Browser (PWA)',
       isNativeCapacitor: false,
-      recommendedMethod: 'manual-fallback',
+      isDesktopApp: false,
+      recommendedMethod: 'macos-desktop-app',
       supportsDirectNativeCrawl: false,
       summary:
-        'Web browsers enforce same-origin rules when promise.lk does not send CORS headers. Open the official PROMISe portal to check connectivity, run the local CLI crawler, or import saved HTML/CSV.',
+        'Use the Tender LK macOS desktop app (Apple Silicon & Intel) or the free Apple Shortcut to crawl PROMISe over your Mac Sri Lankan connection.',
       recommendedNextAction:
-        'Open promise.lk to verify access from your network, then use Manual HTML/CSV/JSON Import.',
+        'Open Downloads & Devices for macOS DMG & Apple Shortcut options, or use Manual Import.',
     };
   }
 
@@ -130,12 +176,13 @@ export function detectPlatformCapability(override?: PlatformDetectionInput): Pla
     platform: 'other-desktop',
     platformLabel: 'Web Browser (PWA)',
     isNativeCapacitor: false,
+    isDesktopApp: false,
     recommendedMethod: 'manual-fallback',
     supportsDirectNativeCrawl: false,
     summary:
-      'Direct cross-origin browser crawling requires promise.lk to expose CORS headers. Use the Android APK, Apple Shortcut, Windows Local Crawler, or sanitized Manual Import.',
+      'Use the Android app, Windows installer, macOS app/Shortcut, or sanitized Manual Import to collect public PROMISe tenders over your Sri Lankan connection.',
     recommendedNextAction:
-      'Use the Android APK, Apple Shortcut, Windows Crawler, or Manual HTML/CSV/JSON Import.',
+      'Open Downloads & Devices to install Tender LK on your phone or computer, or use Manual Import.',
   };
 }
 
@@ -277,28 +324,42 @@ export const ANDROID_APK_RELEASE_URL =
   'https://github.com/jayasahan/tender-lk/releases/latest';
 export const ANDROID_DEEP_LINK_CRAWL = 'tenderlk://crawl';
 
-export const IOS_SHORTCUT_NAME = 'Tender LK Crawl PROMISe';
+export const IOS_SHORTCUT_NAME = 'Tender LK — Crawl PROMISe';
 export const IOS_SHORTCUT_RUN_URL = `shortcuts://run-shortcut?name=${encodeURIComponent(IOS_SHORTCUT_NAME)}`;
 
 export const IOS_SHORTCUT_STEPS = [
-  'Open Apple Shortcuts on your iPhone/iPad and tap "+" to create a Shortcut named "Tender LK Crawl PROMISe".',
-  'Add action "URL" → enter https://www.promise.lk/',
-  'Add action "Get Contents of URL" (uses your iPhone Sri Lankan mobile/Wi-Fi network directly, no CORS block).',
-  'Add action "Copy to Clipboard" (copies the retrieved HTML page).',
-  'Add action "Open URLs" → enter https://jayasahan.github.io/tender-lk/#/crawl?import=clipboard',
-  'Save once! Now tapping "Launch Apple Shortcut" in Tender LK fetches PROMISe and brings you right back for 1-tap import.',
+  'Download "TenderLK-Crawl-PROMISe.shortcut" from Downloads & Devices (or create it once in Apple Shortcuts named "Tender LK — Crawl PROMISe").',
+  'It fetches https://www.promise.lk/ over your iPhone/iPad Sri Lankan network (or captures a JavaScript-rendered page from Safari Share Sheet).',
+  'It copies the public HTML to your clipboard safely (no credentials or large data in URLs) and opens Tender LK automatically.',
+  'Tap "Import Crawl Results" in Tender LK to parse, deduplicate, and view your new tenders immediately.',
 ];
 
 async function sleep(ms: number): Promise<void> {
   await new Promise((r) => setTimeout(r, ms));
 }
 
+export type LiveCrawlTransportMethod =
+  | 'android-native-capacitor'
+  | 'windows-desktop-app'
+  | 'macos-desktop-app'
+  | 'direct-pwa-cors';
+
 async function fetchUrlForCrawler(
   url: string,
-  method: 'android-native-capacitor' | 'direct-pwa-cors',
+  method: LiveCrawlTransportMethod,
   signal: AbortSignal,
 ): Promise<{ status: number; body: string }> {
   assertOfficialProcurementUrl(url, true);
+
+  if (method === 'windows-desktop-app' || method === 'macos-desktop-app') {
+    if (signal.aborted) throw new Error('Crawl cancelled by user.');
+    const bridge = getDesktopBridge();
+    if (!bridge) {
+      throw new Error('Tender LK Desktop native runtime is not active in this window.');
+    }
+    const res = await bridge.fetchOfficialUrl(url);
+    return { status: res.status, body: res.body };
+  }
 
   if (method === 'android-native-capacitor') {
     if (signal.aborted) throw new Error('Crawl cancelled by user.');
@@ -308,7 +369,7 @@ async function fetchUrlForCrawler(
       readTimeout: 20000,
       headers: {
         Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-        'User-Agent': 'TenderLK-Mobile/1.2 (+https://github.com/jayasahan/tender-lk)',
+        'User-Agent': 'TenderLK-Mobile/1.3 (+https://github.com/jayasahan/tender-lk)',
       },
     });
     const body = typeof res.data === 'string' ? res.data : JSON.stringify(res.data ?? '');
@@ -337,7 +398,7 @@ async function fetchUrlForCrawler(
 }
 
 export interface RunPromiseCrawlOptions {
-  method: 'android-native-capacitor' | 'direct-pwa-cors';
+  method: LiveCrawlTransportMethod;
   existingTenders: TenderRecord[];
   maxPages?: number;
   signal: AbortSignal;
@@ -390,7 +451,11 @@ export async function runPromiseLiveCrawl(
   options.onProgress({ ...telemetry });
 
   const crawlChannel: TenderRecord['crawlChannel'] =
-    options.method === 'android-native-capacitor' ? 'mobile-capacitor' : 'mobile-pwa';
+    options.method === 'android-native-capacitor'
+      ? 'mobile-capacitor'
+      : options.method === 'windows-desktop-app' || options.method === 'macos-desktop-app'
+        ? 'windows-local'
+        : 'mobile-pwa';
 
   while (queue.length > 0 && telemetry.pagesProcessed < maxPages) {
     if (options.signal.aborted) {

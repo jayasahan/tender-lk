@@ -845,7 +845,7 @@ export function SettingsPage({
         </div>
       </div>
 
-      {/* Unified Settings Hub Navigation Cards (Sections 01 - 04) */}
+      {/* Unified Settings Hub Navigation Cards */}
       <div className="settings-hub-grid" style={{ marginBottom: 20 }}>
         <button type="button" className="settings-hub-card" onClick={() => onNavigate('appearance')}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
@@ -854,7 +854,18 @@ export function SettingsPage({
           </div>
           <strong style={{ fontSize: 15 }}>Appearance &amp; Themes</strong>
           <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            6 design systems · {appearance.colorMode} mode · {appearance.density} density
+            6 design systems · {appearance.colorMode} · {appearance.glassIntensity} glass
+          </span>
+        </button>
+
+        <button type="button" className="settings-hub-card" onClick={() => onNavigate('downloads')}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+            <Download size={18} color="var(--brand)" />
+            <span className="badge badge-ok">Win · Mac · iOS · Android</span>
+          </div>
+          <strong style={{ fontSize: 15 }}>Downloads &amp; Devices</strong>
+          <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            1-click Windows installer, macOS app, iPhone Apple Shortcut &amp; Android APK
           </span>
         </button>
 
@@ -867,7 +878,7 @@ export function SettingsPage({
           </div>
           <strong style={{ fontSize: 15 }}>AI &amp; API Key</strong>
           <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            Google AI Studio free-tier key, model selector, token budget &amp; quota guard
+            Google AI Studio free-tier key, model selector, token budget &amp; streaming chat
           </span>
         </button>
 
@@ -878,7 +889,7 @@ export function SettingsPage({
           </div>
           <strong style={{ fontSize: 15 }}>Crawler Settings</strong>
           <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            {capability.platformLabel} · Android APK, iOS Shortcut, Windows Crawler &amp; Manual Import
+            {capability.platformLabel} · Native PROMISe crawling &amp; optional scheduling
           </span>
         </button>
 
@@ -1176,10 +1187,10 @@ export function SettingsPage({
             <Info size={16} /> <span className="section-index">08</span> About &amp; Diagnostics
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            <div><strong>Version:</strong> Tender LK v1.2.0 (Zero-Cost Architecture)</div>
-            <div><strong>Active Design System:</strong> {activeThemeMeta.name} ({appearance.colorMode} · {appearance.density})</div>
+            <div><strong>Version:</strong> Tender LK v1.3.0 (Zero-Cost Architecture)</div>
+            <div><strong>Active Design System:</strong> {activeThemeMeta.name} ({appearance.colorMode} · {appearance.glassIntensity} glass · {appearance.density})</div>
             <div><strong>Runtime Platform:</strong> {capability.platformLabel}</div>
-            <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? 'Supported (v1.2.0 cache)' : 'Unavailable'}</div>
+            <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? 'Supported (v1.3.0 cache)' : 'Unavailable'}</div>
             <div><strong>Cloud Dataset Freshness:</strong> {syncStatus?.lastSuccessfulAt ? formatColomboDateTime(syncStatus.lastSuccessfulAt) : 'Cached / Loading'}</div>
             <div><strong>Hosting Cost:</strong> $0 / month (GitHub Pages + GitHub Actions Free)</div>
           </div>

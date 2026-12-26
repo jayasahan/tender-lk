@@ -30,7 +30,12 @@ import {
   resolveCrawlerState,
   runPromiseLiveCrawl,
   type BrowserCompatCheck,
+  type LiveCrawlTransportMethod,
 } from '../lib/mobileCrawler';
+import {
+  getDesktopBridge,
+  type DesktopScheduleConfig,
+} from '../lib/desktopBridge';
 import { parseStructuredImportUniversal, mergeCrawledTenders } from '../lib/crawlerCore';
 import {
   enrichTendersWithGemini,
@@ -55,6 +60,7 @@ interface CrawlPromisePageProps {
   onOpenDashboard: () => void;
   onOpenGeminiChat: () => void;
   onOpenAiSettings: () => void;
+  onOpenDownloads?: () => void;
   onOpenImportModal: () => void;
   onToast: (msg: string) => void;
 }
@@ -69,10 +75,12 @@ export function CrawlPromisePage({
   onOpenDashboard,
   onOpenGeminiChat,
   onOpenAiSettings,
+  onOpenDownloads,
   onOpenImportModal,
   onToast,
 }: CrawlPromisePageProps) {
   const capability = detectPlatformCapability();
+  const desktopBridge = getDesktopBridge();
   const [compat, setCompat] = useState<BrowserCompatCheck>(() => loadCachedBrowserCompat());
   const [checkingCompat, setCheckingCompat] = useState(false);
   const [telemetry, setTelemetry] = useState<CrawlRunTelemetry | null>(crawlHistory[0] ?? null);
@@ -84,6 +92,9 @@ export function CrawlPromisePage({
   const [publishing, setPublishing] = useState(false);
   const [prUrl, setPrUrl] = useState<string | null>(null);
   const [confirmPublicPublish, setConfirmPublicPublish] = useState(false);
+  const [scheduleCfg, setScheduleCfg] = useState<DesktopScheduleConfig | null>(null);
+  const [savingSchedule, setSavingSchedule] = useState(false);
+  const [desktopLogs, setDesktopLogs] = useState<string[]>([]);
   const abortRef = useRef<AbortController | null>(null);
 
   const hasGeminiKey = getStoredGeminiApiKey().trim().length > 0;
@@ -94,7 +105,7 @@ export function CrawlPromisePage({
 
   const activeState = checkingCompat
     ? 'checking-compatibility'
-    : !capability.isNativeCapacitor && compat.status === 'unsupported' && !telemetry
+    : !capability.supportsDirectNativeCrawl && compat.status === 'unsupported' && !telemetry
       ? 'unsupported-method'
       : resolveCrawlerState(telemetry);
   const stateMeta = CRAWLER_STATE_META[activeState];
@@ -104,9 +115,30 @@ export function CrawlPromisePage({
 
   useEffect(() => {
     if (autoImportClipboard) {
-      onToast('Returned from Apple Shortcut — tap "Import from Clipboard" to load fetched PROMISe notices.');
+      onToast('Returned from Apple Shortcut — tap "Import Crawl Results" to load fetched PROMISe notices.');
     }
   }, [autoImportClipboard, onToast]);
+
+  useEffect(() => {
+    if (!desktopBridge) return;
+    void desktopBridge.getScheduleConfig().then(setScheduleCfg);
+    void desktopBridge.getDesktopLogs().then(setDesktopLogs);
+  }, [desktopBridge]);
+
+  const handleSaveDesktopSchedule = async (patch: Partial<DesktopScheduleConfig>) => {
+    if (!desktopBridge || !scheduleCfg) return;
+    setSavingSchedule(true);
+    try {
+      const next = { ...scheduleCfg, ...patch };
+      const res = await desktopBridge.saveScheduleConfig(next);
+      setScheduleCfg(res.config);
+      onToast(res.config.statusNote);
+    } catch (err) {
+      onToast(err instanceof Error ? err.message : 'Could not update desktop schedule.');
+    } finally {
+      setSavingSchedule(false);
+    }
+  };
 
   const handleCheckCompatibility = async () => {
     setCheckingCompat(true);
@@ -123,11 +155,16 @@ export function CrawlPromisePage({
     }
   };
 
-  const handleStartCrawl = async (methodOverride?: 'android-native-capacitor' | 'direct-pwa-cors') => {
-    // Strictly prioritize native Capacitor HTTP inside Android APK
-    const method: 'android-native-capacitor' | 'direct-pwa-cors' =
-      methodOverride ??
-      (capability.isNativeCapacitor ? 'android-native-capacitor' : 'direct-pwa-cors');
+  const handleStartCrawl = async (methodOverride?: LiveCrawlTransportMethod) => {
+    const defaultNativeMethod: LiveCrawlTransportMethod = capability.isNativeCapacitor
+      ? 'android-native-capacitor'
+      : capability.platform === 'desktop-windows'
+        ? 'windows-desktop-app'
+        : capability.platform === 'desktop-macos'
+          ? 'macos-desktop-app'
+          : 'direct-pwa-cors';
+
+    const method: LiveCrawlTransportMethod = methodOverride ?? defaultNativeMethod;
 
     const controller = new AbortController();
     abortRef.current = controller;
@@ -145,6 +182,9 @@ export function CrawlPromisePage({
 
       if (method === 'direct-pwa-cors') {
         setCompat(loadCachedBrowserCompat());
+      }
+      if (desktopBridge) {
+        void desktopBridge.getDesktopLogs().then(setDesktopLogs);
       }
 
       await onSaveCrawlRun(res.telemetry);
@@ -294,13 +334,18 @@ export function CrawlPromisePage({
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          {onOpenDownloads && (
+            <button type="button" className="btn btn-primary" onClick={onOpenDownloads}>
+              <Download size={14} /> Downloads &amp; Devices
+            </button>
+          )}
           <a
             className="btn"
             href="https://www.promise.lk/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <ExternalLink size={14} /> Check promise.lk Connectivity
+            <ExternalLink size={14} /> Troubleshoot Connection
           </a>
           <button type="button" className="btn btn-ghost" onClick={onOpenDashboard}>
             Dashboard
@@ -335,12 +380,12 @@ export function CrawlPromisePage({
               <button type="button" className="btn btn-danger" onClick={handleCancel}>
                 <Square size={14} /> Cancel Crawl
               </button>
-            ) : capability.isNativeCapacitor ? (
+            ) : capability.supportsDirectNativeCrawl ? (
               <button
                 type="button"
                 className="btn btn-primary"
                 disabled={!navigator.onLine}
-                onClick={() => handleStartCrawl('android-native-capacitor')}
+                onClick={() => handleStartCrawl()}
                 data-testid="crawl-native-btn"
               >
                 <Play size={15} /> Crawl PROMISe Now
@@ -363,10 +408,32 @@ export function CrawlPromisePage({
             ) : capability.platform === 'ios-browser' ? (
               <>
                 <a className="btn btn-primary" href={IOS_SHORTCUT_RUN_URL}>
-                  <Play size={14} /> Launch Apple Shortcut
+                  <Play size={14} /> Crawl PROMISe Now
                 </a>
                 <button type="button" className="btn" onClick={handleClipboardImport}>
-                  <ClipboardPaste size={14} /> Import Clipboard
+                  <ClipboardPaste size={14} /> Import Crawl Results
+                </button>
+                {onOpenDownloads && (
+                  <button type="button" className="btn" onClick={onOpenDownloads}>
+                    <Download size={14} /> Add iPhone Crawler
+                  </button>
+                )}
+              </>
+            ) : capability.platform === 'windows-desktop' || capability.platform === 'macos-desktop' ? (
+              <>
+                {onOpenDownloads && (
+                  <button type="button" className="btn btn-primary" onClick={onOpenDownloads}>
+                    <Download size={14} />
+                    {capability.platform === 'windows-desktop'
+                      ? 'Download Windows Installer'
+                      : 'Get macOS App / Shortcut'}
+                  </button>
+                )}
+                <a className="btn" href={ANDROID_DEEP_LINK_CRAWL}>
+                  <Laptop size={14} /> Open Installed App
+                </a>
+                <button type="button" className="btn" onClick={onOpenImportModal}>
+                  <Upload size={14} /> Manual Import
                 </button>
               </>
             ) : (
@@ -403,6 +470,22 @@ export function CrawlPromisePage({
             )}
           </div>
         </div>
+
+        {/* Smooth Animated Crawler Progress Bar */}
+        {(running || stateMeta.isActive) && (
+          <div className="crawl-progress-track" role="progressbar" aria-label="Crawl progress">
+            <div
+              className={`crawl-progress-fill ${
+                !telemetry || telemetry.pagesProcessed === 0 ? 'indeterminate' : ''
+              }`}
+              style={
+                telemetry && telemetry.pagesProcessed > 0
+                  ? { width: `${Math.min(100, Math.round((telemetry.pagesProcessed / 6) * 100))}%` }
+                  : undefined
+              }
+            />
+          </div>
+        )}
 
         {/* Concise Metadata Line */}
         <div className="crawler-meta-line">
@@ -475,11 +558,11 @@ export function CrawlPromisePage({
 
         {/* Secondary Action Row */}
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          {capability.isNativeCapacitor && telemetry && !running && (
+          {capability.supportsDirectNativeCrawl && telemetry && !running && (
             <button
               type="button"
               className="btn btn-sm"
-              onClick={() => handleStartCrawl('android-native-capacitor')}
+              onClick={() => handleStartCrawl()}
             >
               <RefreshCw size={13} /> Retry Crawl
             </button>
@@ -511,14 +594,14 @@ export function CrawlPromisePage({
           )}
         </div>
 
-        {/* Expandable Technical Diagnostics Drawer */}
+        {/* Progressive Disclosure: Advanced Details & Diagnostics */}
         <details className="diagnostics-details">
-          <summary>Technical Diagnostics &amp; Compatibility Details</summary>
+          <summary>Advanced Details &amp; Technical Diagnostics</summary>
           <div style={{ marginTop: 10, display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
               <strong>Browser Compatibility Check:</strong> {compat.status}
               {compat.checkedAt ? ` (checked ${formatColomboDateTime(compat.checkedAt)})` : ''}
-              {!capability.isNativeCapacitor && compat.status !== 'untested' && (
+              {!capability.supportsDirectNativeCrawl && compat.status !== 'untested' && (
                 <button
                   type="button"
                   className="btn btn-ghost btn-sm"
@@ -553,7 +636,26 @@ export function CrawlPromisePage({
                 • {d}
               </div>
             ))}
-            {!telemetry && (
+            {desktopLogs.length > 0 && (
+              <div style={{ marginTop: 6 }}>
+                <strong style={{ fontSize: 12 }}>Desktop Crawler Log (latest entries):</strong>
+                <pre
+                  style={{
+                    margin: '6px 0 0',
+                    padding: 10,
+                    background: 'var(--bg-canvas)',
+                    border: '1px solid var(--border-hairline)',
+                    borderRadius: 'var(--radius-xs)',
+                    fontSize: 11,
+                    maxHeight: 160,
+                    overflow: 'auto',
+                  }}
+                >
+                  {desktopLogs.slice(-20).join('\n')}
+                </pre>
+              </div>
+            )}
+            {!telemetry && desktopLogs.length === 0 && (
               <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>
                 No crawl execution log recorded in this session yet.
               </div>
@@ -561,6 +663,85 @@ export function CrawlPromisePage({
           </div>
         </details>
       </section>
+
+      {/* Graphical Automatic Desktop Scheduling (Electron Windows & macOS only, explicit opt-in) */}
+      {desktopBridge && scheduleCfg && (
+        <section className="surface surface-padded" style={{ marginBottom: 18 }} data-testid="desktop-scheduler-card">
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginBottom: 8 }}>
+            <h2 style={{ margin: 0, fontSize: 15.5, fontFamily: 'var(--font-display)' }}>
+              Optional Automatic Desktop Crawling ({scheduleCfg.timezone})
+            </h2>
+            <span className={`badge ${scheduleCfg.enabled ? 'badge-ok' : 'badge-muted'}`}>
+              {scheduleCfg.enabled ? 'Enabled' : 'Disabled'}
+            </span>
+          </div>
+          <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-secondary)' }}>
+            Configure automatic local Sri Lankan PROMISe crawls with zero scripts or admin rights. Only runs while
+            your computer is powered on (cannot run while completely switched off; cloud ingestion runs separately).
+          </p>
+
+          <div className="toggle-row">
+            <div>
+              <div style={{ fontWeight: 600, fontSize: 13.5 }}>Enable Automatic Crawling</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                Automatically configures {capability.platform === 'desktop-windows' ? 'Windows Task Scheduler' : 'macOS user LaunchAgent'}
+              </div>
+            </div>
+            <input
+              type="checkbox"
+              aria-label="Enable Automatic Crawling"
+              disabled={savingSchedule}
+              checked={scheduleCfg.enabled}
+              onChange={(e) => void handleSaveDesktopSchedule({ enabled: e.target.checked })}
+              style={{ width: 20, height: 20, accentColor: 'var(--brand)' }}
+            />
+          </div>
+
+          <div className="toggle-row">
+            <div>
+              <div style={{ fontWeight: 600, fontSize: 13.5 }}>Run at Login &amp; Catch Up on Missed Crawls</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                Collects missed opportunities automatically when your computer wakes up
+              </div>
+            </div>
+            <input
+              type="checkbox"
+              aria-label="Run at Login"
+              disabled={savingSchedule || !scheduleCfg.enabled}
+              checked={scheduleCfg.runAtLogin}
+              onChange={(e) =>
+                void handleSaveDesktopSchedule({ runAtLogin: e.target.checked, catchUpMissed: true })
+              }
+              style={{ width: 20, height: 20, accentColor: 'var(--brand)' }}
+            />
+          </div>
+
+          <div style={{ marginTop: 10, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
+            <span style={{ fontSize: 12.5, fontWeight: 600 }}>Daily Crawl Slots (LKT):</span>
+            {scheduleCfg.slots.map((slot, idx) => (
+              <input
+                key={idx}
+                type="time"
+                aria-label={`Crawl slot ${idx + 1}`}
+                className="field-input"
+                style={{ width: 120 }}
+                disabled={savingSchedule || !scheduleCfg.enabled}
+                value={slot}
+                onChange={(e) => {
+                  const nextSlots = [...scheduleCfg.slots];
+                  nextSlots[idx] = e.target.value;
+                  void handleSaveDesktopSchedule({ slots: nextSlots });
+                }}
+              />
+            ))}
+          </div>
+          {scheduleCfg.statusNote && (
+            <div style={{ marginTop: 10, fontSize: 12, color: 'var(--text-tertiary)' }}>
+              {scheduleCfg.statusNote}
+            </div>
+          )}
+        </section>
+      )}
 
       {/* Authenticated Public GitHub PR Sync Drawer */}
       {(showPublishPanel || unsyncedLocal.length > 0) && (

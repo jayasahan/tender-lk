@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.0 — 2026-12-26
+- **Enhanced Apple Liquid Glass Light Default:** Switched default appearance to **Apple Liquid Glass (Light, Enhanced)** with pearl-frosted surfaces, subtle sky-blue ambient canvas lighting, specular inner rim borders, and configurable **Glass Intensity** (`Subtle` / `Balanced` / `Enhanced`). Unmodified v1.2 installs migrate automatically while intentionally chosen themes are preserved.
+- **Fluid Native-Like UX & Streaming Gemini (`src/styles/motion.css`, `src/lib/motion.ts`):** Added View Transitions API navigation, spring micro-interactions, collapsible desktop sidebar, animated search expansion, `LoadingSkeleton` shimmer cards, subtle animated KPI count-ups, smooth crawler progress bar, and real token-by-token **SSE streaming Gemini Chat** (`streamGenerateContent?alt=sse`).
+- **Unified Windows & macOS Desktop App (`desktop/`):** Single-file Windows NSIS installer (`TenderLK-Setup.exe`, per-user, no admin/Git/Node/PowerShell required) and macOS Apple Silicon & Intel DMGs (`TenderLK-macOS-arm64.dmg`, `TenderLK-macOS-x64.dmg`) reusing 100% of the Tender LK UI + native HTTPS crawler + DPAPI/Keychain secret protection + `tenderlk://crawl` deep links + graphical Task Scheduler & LaunchAgent scheduling controls.
+- **Installable Apple Shortcut (`scripts/build-apple-shortcut.mjs`):** Built `Tender LK — Crawl PROMISe` supporting both direct `Get Contents of URL` fetch and Safari Share Sheet extraction for JS-rendered pages, with automated `macos-latest` CI `shortcuts sign --mode anyone` signing and honest signing disclosures.
+- **Unified Downloads & Devices Page (`#/downloads`):** Auto-detects the current device, queries live GitHub Releases for real download sizes and update availability, and exposes `SHA256SUMS.txt` + transparent zero-cost signing disclosures.
+- **Rebuilt Android APK (`v1.3.0`) & Multi-Platform CI (`.github/workflows/release-artifacts.yml`):** Release-only build matrix producing Windows installer (with automated silent install, upgrade, and uninstall test on `windows-latest`), macOS DMGs, Apple Shortcut, Android APK (`lk.tender.app` `versionCode 3`), and `SHA256SUMS.txt`.
+- **Expanded Tests & Documentation:** Grew suite to **52 / 52 passing tests** across 9 test files and added `DOWNLOADS_AND_DEVICES.md`, `WINDOWS_INSTALLER.md`, `MACOS_INSTALLER.md`, `APPLE_SHORTCUT.md`, `LIQUID_GLASS.md`, `UX_MOTION.md`, and `RELEASE_PACKAGING.md`.
+
 ## v1.2.0 — 2026-12-26
 - **Modular Multi-Design-System Architecture (`src/styles/`, `src/lib/themeEngine.ts`, `public/theme-init.js`):** Replaced the monolithic stylesheet with semantic tokens + six genuinely distinct design systems in a single `8.1 kB` gzip CSS bundle, applied synchronously before first paint (zero FOUC, CSP-compliant `script-src 'self'`).
 - **Six Selectable Themes (Light & Dark Modes):**

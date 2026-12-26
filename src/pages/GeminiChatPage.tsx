@@ -61,6 +61,7 @@ export function GeminiChatPage({
   const [selectedTenderId, setSelectedTenderId] = useState<string>(focusedTenderId || tenders[0]?.id || '');
   const [input, setInput] = useState('');
   const [sending, setSending] = useState(false);
+  const [streamingText, setStreamingText] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [settings, setSettings] = useState(loadGeminiSettings);
 
@@ -102,6 +103,7 @@ export function GeminiChatPage({
     await onAddChatMessage(userMsg);
     if (!promptOverride) setInput('');
     setSending(true);
+    setStreamingText('');
 
     try {
       const res = await chatWithGeminiGrounded({
@@ -115,6 +117,7 @@ export function GeminiChatPage({
         includeProfile: settings.includeProfileConsent,
         includeNotes: settings.includePrivateNotesConsent,
         maxOutputTokens: settings.maxOutputTokens,
+        onChunk: (accumulated) => setStreamingText(accumulated),
       });
 
       const modelMsg: GeminiChatMessage = {
@@ -131,6 +134,7 @@ export function GeminiChatPage({
       setError(err instanceof GeminiApiError ? err.message : String(err));
     } finally {
       setSending(false);
+      setStreamingText('');
     }
   };
 
@@ -318,6 +322,25 @@ export function GeminiChatPage({
                 )}
               </div>
             ))}
+            {sending && (
+              <div
+                style={{
+                  alignSelf: 'flex-start',
+                  maxWidth: '88%',
+                  padding: '12px 14px',
+                  borderRadius: 'var(--radius-md)',
+                  background: 'var(--bg-canvas)',
+                  color: 'var(--text-primary)',
+                  border: '1px solid var(--border-hairline)',
+                }}
+                aria-live="polite"
+              >
+                <div style={{ whiteSpace: 'pre-wrap', fontSize: 14, lineHeight: 1.55 }}>
+                  {streamingText || 'Retrieving relevant Sri Lankan procurement notices…'}
+                  <span className="streaming-cursor" aria-hidden="true" />
+                </div>
+              </div>
+            )}
           </div>
         )}
 

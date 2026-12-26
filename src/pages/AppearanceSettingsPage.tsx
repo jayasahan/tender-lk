@@ -10,6 +10,7 @@ import {
   type DensityMode,
   type DesignSystemId,
   type FontSizeScale,
+  type GlassIntensity,
 } from '../lib/themeEngine';
 
 interface AppearanceSettingsPageProps {
@@ -32,11 +33,11 @@ export function AppearanceSettingsPage({
     <div>
       <div className="page-header">
         <div>
-          <div className="page-eyebrow">01 // Design System & Accessibility</div>
-          <h1 className="page-title">Appearance & Themes</h1>
+          <div className="page-eyebrow">01 // Design System &amp; Accessibility</div>
+          <h1 className="page-title">Appearance &amp; Themes</h1>
           <p className="page-subtitle">
-            Switch between six genuinely distinct design systems with live preview, adaptive light/dark modes,
-            density controls, and WCAG 2.2 AA accessibility preferences.
+            Apple Liquid Glass Light (Enhanced) is the default. Switch between six distinct design systems with live
+            preview, Glass Intensity controls, density options, and WCAG 2.2 AA accessibility preferences.
           </p>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -84,7 +85,12 @@ export function AppearanceSettingsPage({
               aria-checked={isSelected}
               className={`theme-card ${isSelected ? 'active' : ''}`}
               data-testid={`theme-card-${theme.id}`}
-              onClick={() => onUpdateAppearance({ designSystem: theme.id as DesignSystemId })}
+              onClick={() =>
+                onUpdateAppearance({
+                  designSystem: theme.id as DesignSystemId,
+                  explicitThemeChoice: true,
+                })
+              }
             >
               {/* Miniature Visual Preview */}
               <div
@@ -191,12 +197,12 @@ export function AppearanceSettingsPage({
         })}
       </div>
 
-      {/* Section 02: Color Mode, Density, Typography & Accent */}
+      {/* Section 02: Color Mode, Glass Intensity, Density & Typography */}
       <div className="two-col-grid" style={{ marginTop: 22 }}>
         <div className="surface surface-padded">
           <div className="section-heading" style={{ marginTop: 0 }}>
             <h2>
-              <span className="section-index">02</span> Mode, Density & Type Scale
+              <span className="section-index">02</span> Mode, Glass Intensity &amp; Density
             </h2>
           </div>
 
@@ -226,6 +232,37 @@ export function AppearanceSettingsPage({
                 >
                   <Icon size={12} style={{ verticalAlign: '-2px', marginRight: 4 }} />
                   {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="toggle-row">
+            <div>
+              <div style={{ fontWeight: 600, fontSize: 13.5, display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Sparkles size={14} /> Glass Intensity
+              </div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                Controls Liquid Glass blur, translucency, specular highlights &amp; depth
+              </div>
+            </div>
+            <div className="segmented-control" role="group" aria-label="Glass intensity">
+              {(
+                [
+                  { id: 'subtle', label: 'Subtle' },
+                  { id: 'balanced', label: 'Balanced' },
+                  { id: 'enhanced', label: 'Enhanced' },
+                ] as { id: GlassIntensity; label: string }[]
+              ).map((g) => (
+                <button
+                  key={g.id}
+                  type="button"
+                  className={`segmented-btn ${appearance.glassIntensity === g.id ? 'active' : ''}`}
+                  data-testid={`glass-intensity-${g.id}`}
+                  disabled={appearance.reducedTransparency}
+                  onClick={() => onUpdateAppearance({ glassIntensity: g.id })}
+                >
+                  {g.label}
                 </button>
               ))}
             </div>

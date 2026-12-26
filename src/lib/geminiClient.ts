@@ -482,6 +482,7 @@ export async function chatWithGeminiGrounded(params: {
   includeProfile: boolean;
   includeNotes: boolean;
   maxOutputTokens: number;
+  onChunk?: (accumulatedText: string) => void;
 }): Promise<{ replyText: string; citedTenderIds: string[]; retrievedCount: number; tokenEstimate: number }> {
   const retrieved = retrieveRelevantTenders(params.question, params.candidateTenders, 8);
   const contextBlock = serializeGroundedContext(
@@ -508,30 +509,151 @@ export async function chatWithGeminiGrounded(params: {
   }));
 
   const userTurnText = `${contextBlock}\n\nUSER QUESTION:\n${params.question}`;
+  const contents = [...recentTurns, { role: 'user' as const, parts: [{ text: userTurnText }] }];
 
-  const result = await callGeminiGenerateContent({
-    apiKey: params.apiKey,
-    model: params.model,
-    systemInstruction,
-    contents: [...recentTurns, { role: 'user', parts: [{ text: userTurnText }] }],
-    maxOutputTokens: params.maxOutputTokens,
-  });
+  let replyText = '';
+  let inputTokens = 0;
+  let outputTokens = 0;
+
+  if (params.onChunk) {
+    const key = params.apiKey.trim();
+    const settings = loadGeminiSettings();
+    const usage = loadGeminiUsage();
+    if (usage.requestsToday >= settings.dailyRequestBudget) {
+      throw new GeminiApiError(
+        `Local daily safety cap (${settings.dailyRequestBudget} requests/day) reached. Raise it in AI Settings or reset tomorrow.`,
+        429,
+        'BUDGET_EXCEEDED',
+      );
+    }
+
+    const bodyPayload = {
+      contents,
+      systemInstruction: { parts: [{ text: systemInstruction }] },
+      generationConfig: {
+        temperature: 0.2,
+        maxOutputTokens: Math.min(2048, Math.max(128, params.maxOutputTokens)),
+      },
+    };
+
+    let res: Response;
+    try {
+      res = await fetch(
+        `${GEMINI_API_BASE}/models/${encodeURIComponent(params.model)}:streamGenerateContent?alt=sse`,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': key,
+          },
+          body: JSON.stringify(bodyPayload),
+        },
+      );
+    } catch (err) {
+      throw new GeminiApiError(
+        `Network error contacting Gemini API: ${err instanceof Error ? err.message : String(err)}`,
+        0,
+        'NETWORK',
+      );
+    }
+
+    if (!res.ok) {
+      let errText = '';
+      try {
+        const errBody = (await res.json()) as { error?: { message?: string } };
+        errText = errBody.error?.message || res.statusText;
+      } catch {
+        errText = res.statusText;
+      }
+      throw mapHttpError(res.status, errText);
+    }
+
+    if (res.body && typeof res.body.getReader === 'function') {
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = '';
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split('\n');
+        buffer = lines.pop() ?? '';
+
+        for (const rawLine of lines) {
+          const line = rawLine.trim();
+          if (!line.startsWith('data:')) continue;
+          const jsonStr = line.slice(5).trim();
+          if (!jsonStr || jsonStr === '[DONE]') continue;
+          try {
+            const chunk = JSON.parse(jsonStr) as {
+              candidates?: { content?: { parts?: { text?: string }[] } }[];
+              usageMetadata?: { promptTokenCount?: number; candidatesTokenCount?: number };
+            };
+            const piece =
+              chunk.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+            if (piece) {
+              replyText += piece;
+              params.onChunk(replyText);
+            }
+            if (chunk.usageMetadata?.promptTokenCount) {
+              inputTokens = chunk.usageMetadata.promptTokenCount;
+            }
+            if (chunk.usageMetadata?.candidatesTokenCount) {
+              outputTokens = chunk.usageMetadata.candidatesTokenCount;
+            }
+          } catch {
+            // ignore partial SSE framing chunk
+          }
+        }
+      }
+      recordUsage({
+        requestsToday: 1,
+        estimatedInputTokens: inputTokens,
+        estimatedOutputTokens: outputTokens,
+        lastError: null,
+      });
+    } else {
+      const fallback = await callGeminiGenerateContent({
+        apiKey: params.apiKey,
+        model: params.model,
+        systemInstruction,
+        contents,
+        maxOutputTokens: params.maxOutputTokens,
+      });
+      replyText = fallback.text;
+      inputTokens = fallback.inputTokens;
+      outputTokens = fallback.outputTokens;
+      params.onChunk(replyText);
+    }
+  } else {
+    const result = await callGeminiGenerateContent({
+      apiKey: params.apiKey,
+      model: params.model,
+      systemInstruction,
+      contents,
+      maxOutputTokens: params.maxOutputTokens,
+    });
+    replyText = result.text;
+    inputTokens = result.inputTokens;
+    outputTokens = result.outputTokens;
+  }
 
   // Extract cited record IDs present in candidateTenders
   const validIds = new Set(params.candidateTenders.map((t) => t.id));
   const cited = new Set<string>();
-  for (const m of result.text.matchAll(/\[(?:ID:\s*)?([a-z0-9_-]+)\]/gi)) {
+  for (const m of replyText.matchAll(/\[(?:ID:\s*)?([a-z0-9_-]+)\]/gi)) {
     if (validIds.has(m[1])) cited.add(m[1]);
   }
   for (const r of retrieved) {
-    if (result.text.includes(r.id)) cited.add(r.id);
+    if (replyText.includes(r.id)) cited.add(r.id);
   }
 
   return {
-    replyText: result.text,
+    replyText,
     citedTenderIds: Array.from(cited),
     retrievedCount: retrieved.length,
-    tokenEstimate: result.inputTokens + result.outputTokens,
+    tokenEstimate: inputTokens + outputTokens,
   };
 }
 
