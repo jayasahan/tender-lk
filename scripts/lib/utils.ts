@@ -627,10 +627,11 @@ export function computeTenderStatus(
   closingAt: string | null,
   hintText: string,
   now: Date = new Date(),
+  publishedAt: string | null = null,
 ): TenderStatus {
   const lower = hintText.toLowerCase();
   if (/\bcancell?ed\b|\bwithdrawn\b/.test(lower)) return 'cancelled';
-  if (/\bcontract\s*award\b|\bawarded\b|\bpublication\s*of\s*contract\s*award\b/.test(lower)) {
+  if (/\bcontract\s*award\b|\bawarded\b|\bpublication\s*of\s*contract\s*award\b|\baward\s*notice\b/.test(lower)) {
     return 'awarded';
   }
   if (closingAt) {
@@ -642,8 +643,47 @@ export function computeTenderStatus(
       return 'active';
     }
   }
-  // If published recently (<45 days) with no explicit closing date, mark active rather than closed
-  return 'active';
+  // Never assume active solely because closingAt is missing!
+  if (publishedAt) {
+    const pubMs = Date.parse(publishedAt);
+    if (!Number.isNaN(pubMs)) {
+      const ageDays = (now.getTime() - pubMs) / (24 * 60 * 60 * 1000);
+      if (ageDays <= 30 && /\b(ifb|rfq|rfp|eoi|invitation\s+for\s+bid|quotation|supplier\s+registr|registration\s+of\s+supplier|registration\s+of\s+contractor|open\s+tender)\b/i.test(lower)) {
+        return 'active';
+      }
+      if (ageDays > 120) return 'closed';
+    }
+  }
+  if (/\b(registration\s+of\s+(?:suppliers?|contractors?)|year\s+202[67]\s+.*registr|2027\s+.*registr|open\s+for\s+2027|ongoing)\b/i.test(lower)) {
+    return 'active';
+  }
+  return 'unknown';
+}
+
+export function detectNoticeType(title: string, description: string = '', method: string | null = null): import('../../src/types/tender.ts').NoticeType {
+  const combined = `${title} ${method ?? ''} ${description.slice(0, 600)}`.toLowerCase();
+  if (/\bcancell?ed\b|\bwithdrawn\b/.test(combined)) return 'cancellation';
+  if (/\bcontract\s*award\b|\baward\s*notice\b|\bawarded\s+to\b/.test(combined)) return 'contract-award';
+  if (/\bcorrigendum\b|\baddendum\b|\bamendment\b|\bextension\s+of\s+(?:closing|deadline|bid)\b/.test(combined)) return 'amendment';
+  if (/\bmaster\s+procurement\s+plan\b|\bannual\s+procurement\s+plan\b|\bgeneral\s+procurement\s+notice\b|\bgpn\b/.test(combined)) return 'planned-procurement';
+  if (/\bsupplier\s+registr|\bregistration\s+of\s+(?:suppliers?|contractors?|vendors?|bidders?)\b|\benlistment\b/.test(combined)) return 'supplier-registration';
+  if (/\bauction\b|\bdisposal\b|\bscrap\b|\bdisused\b|\btoddy\s+tavern\b|\bsale\s+of\s+toll\b|\bleas(?:e|ing)\s+of\s+(?:canteen|car\s*park|land|building)\b/.test(combined)) return 'auction-disposal';
+  if (/\bpre[- ]?qualif/.test(combined)) return 'prequalification';
+  if (/\bframework\s+agreement\b/.test(combined)) return 'framework-agreement';
+  if (/\bexpression\s+of\s+interest\b|\breoi\b|\beoi\b/.test(combined)) return 'eoi';
+  if (/\brequest\s+for\s+proposals?\b|\brfp\b/.test(combined)) return 'rfp';
+  if (/\brequest\s+for\s+information\b|\brfi\b/.test(combined)) return 'rfi';
+  if (/\brequest\s+for\s+quotations?\b|\brfq\b|\bifq\b|\bnational\s+shopping\b|\bcalling\s+(?:for\s+)?quotations?\b|\bquotation\s+for\b/.test(combined)) return 'rfq';
+  if (/\binvitation\s+(?:for|to)\s+bids?\b|\bifb\b|\btender\b|\bbidding\b|\bncb\b|\bicb\b|\bsealed\s+bids?\b|\bprocurement\s+of\b/.test(combined)) return 'tender-ifb';
+  return 'general-notice';
+}
+
+export function detectLanguages(text: string): ('English' | 'Sinhala' | 'Tamil')[] {
+  const langs: ('English' | 'Sinhala' | 'Tamil')[] = [];
+  if (/[\u0D80-\u0DFF]/.test(text)) langs.push('Sinhala');
+  if (/[\u0B80-\u0BFF]/.test(text)) langs.push('Tamil');
+  if (/[A-Za-z]{4,}/.test(text)) langs.push('English');
+  return langs.length > 0 ? langs : ['English'];
 }
 
 export function computeContentHash(record: Omit<TenderRecord, 'contentHash' | 'firstSeenAt' | 'lastSeenAt' | 'lastVerifiedAt' | 'isNew' | 'isAmended' | 'amendments' | 'ai'>): string {

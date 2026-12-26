@@ -1,16 +1,21 @@
 import {
   AlertTriangle,
   ArrowRight,
+  Award,
   BookmarkCheck,
   Clock,
-  RefreshCw,
+  MapPin,
+  Radar,
   Sparkles,
   TrendingUp,
 } from 'lucide-react';
 import type {
   BusinessProfile,
+  ContractAward,
   DigestEntry,
+  PlannedProcurement,
   RelevanceEvaluation,
+  SourceCoverageSnapshot,
   SyncStatus,
   TenderRecord,
   UserTenderState,
@@ -19,9 +24,13 @@ import type { RecentViewEntry } from '../lib/storage';
 import { formatColomboDateTime, formatRelativeTime } from '../lib/format';
 import { useAnimatedNumber } from '../lib/motion';
 import { TenderCard } from '../components/TenderCard';
+import { UniversalRefreshMenu } from '../components/UniversalRefreshMenu';
 
 interface DashboardPageProps {
   tenders: TenderRecord[];
+  plannedItems: PlannedProcurement[];
+  awardItems: ContractAward[];
+  coverage: SourceCoverageSnapshot | null;
   syncStatus: SyncStatus | null;
   digests: DigestEntry[];
   userStates: Record<string, UserTenderState>;
@@ -38,10 +47,14 @@ interface DashboardPageProps {
   onToggleCompare: (id: string) => void;
   onShare: (tender: TenderRecord) => void;
   onAskGemini: (tenders: TenderRecord[]) => void;
+  onToast: (msg: string) => void;
 }
 
 export function DashboardPage({
   tenders,
+  plannedItems,
+  awardItems,
+  coverage,
   syncStatus,
   digests,
   userStates,
@@ -58,11 +71,13 @@ export function DashboardPage({
   onToggleCompare,
   onShare,
   onAskGemini,
+  onToast,
 }: DashboardPageProps) {
   const activeTenders = tenders.filter((t) => t.status === 'active' || t.status === 'closing-soon');
   const closingSoon = tenders.filter((t) => t.status === 'closing-soon');
   const newTenders = tenders.filter((t) => t.isNew);
   const amendedTenders = tenders.filter((t) => t.isAmended);
+  const supplierRegs = tenders.filter((t) => t.noticeType === 'supplier-registration');
   const savedTenders = tenders.filter((t) => userStates[t.id]?.saved);
   const relevantTenders = activeProfile
     ? activeTenders
@@ -90,10 +105,16 @@ export function DashboardPage({
     day: 'numeric',
   }).format(new Date());
 
+  const activeConnectorCount = coverage?.stateCounts.active ?? syncStatus?.activeConnectorCount ?? 0;
+  const registryCount = coverage?.totalRegistrySources ?? syncStatus?.registrySourceCount ?? 0;
+  const provincesLive = coverage?.provincesWithLiveData ?? syncStatus?.provincesWithLiveData ?? 0;
+
   const animActive = useAnimatedNumber(activeTenders.length);
   const animNew = useAnimatedNumber(newTenders.length);
   const animClosing = useAnimatedNumber(closingSoon.length);
-  const animRelevant = useAnimatedNumber(relevantTenders.length);
+  const animPlanned = useAnimatedNumber(plannedItems.length || syncStatus?.totals.planned || 0);
+  const animAwards = useAnimatedNumber(awardItems.length || syncStatus?.totals.awards || 0);
+  const animSupplier = useAnimatedNumber(supplierRegs.length || syncStatus?.totals.supplierRegistrations || 0);
   const animSaved = useAnimatedNumber(savedTenders.length);
   const animAmended = useAnimatedNumber(amendedTenders.length);
 
@@ -102,19 +123,18 @@ export function DashboardPage({
       <div className="page-header">
         <div>
           <div className="page-eyebrow">01 // {todayColombo} · Asia/Colombo</div>
-          <h1 className="page-title">Procurement Intelligence</h1>
+          <h1 className="page-title">Nationwide Procurement Intelligence</h1>
           <p className="page-subtitle">
-            Sri Lankan government procurement terminal · Automated cloud sync (08:00, 12:00, 18:00 LKT) + on-demand Sri Lanka PROMISe crawl
+            Cloud-first Sri Lankan procurement aggregator · <strong>{activeConnectorCount}</strong> verified active connectors across <strong>{provincesLive}/9 provinces</strong> ({registryCount} total registry sources)
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          <button
-            type="button"
-            className="btn btn-primary"
-            onClick={() => onNavigate('crawl')}
-          >
-            Crawl PROMISe Now
-          </button>
+          <UniversalRefreshMenu
+            refreshing={refreshing}
+            onRefreshDashboard={onRefreshData}
+            onOpenLocalCrawl={() => onNavigate('crawl')}
+            onToast={onToast}
+          />
           <button
             type="button"
             className="btn btn-ai"
@@ -124,22 +144,13 @@ export function DashboardPage({
             <Sparkles size={15} />
             Ask Gemini
           </button>
-          <button
-            type="button"
-            className="btn"
-            onClick={onRefreshData}
-            disabled={refreshing}
-          >
-            <RefreshCw size={15} className={refreshing ? 'spin' : ''} />
-            {refreshing ? 'Checking…' : 'Refresh'}
-          </button>
         </div>
       </div>
 
       {localUnsyncedCount > 0 && (
         <div className="banner banner-info">
           <span>
-            <strong>{localUnsyncedCount} local-only PROMISe tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
+            <strong>{localUnsyncedCount} local-only tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
           </span>
           <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('crawl')}>
             Review &amp; Sync
@@ -147,7 +158,7 @@ export function DashboardPage({
         </div>
       )}
 
-      {/* Compact Sync Freshness & Briefing Strip */}
+      {/* Compact Sync Freshness & Coverage Strip */}
       {syncStatus && (
         <div className="briefing-strip">
           <div className="briefing-strip-meta">
@@ -162,67 +173,111 @@ export function DashboardPage({
           <button
             type="button"
             className="btn btn-sm"
-            onClick={() => onNavigate('sync')}
+            onClick={() => onNavigate('coverage')}
           >
-            Source Health ({syncStatus.sources.filter((s) => s.status === 'ok').length}/{syncStatus.sources.length} live)
+            Source Coverage ({activeConnectorCount} active · {registryCount} cataloged)
           </button>
         </div>
       )}
 
-      {/* KPI Strip */}
+      {/* Nationwide KPI Strip */}
       <section className="kpi-grid" aria-label="Key Procurement Metrics">
-        <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore')}>
-          <span className="kpi-label">
-            Active Opportunities <TrendingUp size={15} />
-          </span>
+        <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore?status=open')}>
+          <span className="kpi-label">Active Opportunities <TrendingUp size={15} /></span>
           <span className="kpi-value">{animActive}</span>
-          <span className="kpi-meta">{tenders.length} total indexed notices</span>
+          <span className="kpi-meta">{tenders.length} recent notices indexed</span>
         </button>
 
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore')}>
-          <span className="kpi-label">
-            Newly Indexed (48h) <Sparkles size={15} />
-          </span>
+          <span className="kpi-label">Newly Indexed (48h) <Sparkles size={15} /></span>
           <span className="kpi-value">{animNew}</span>
           <span className="kpi-meta">Fresh official publications</span>
         </button>
 
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('calendar')}>
-          <span className="kpi-label">
-            Closing Within 7d <Clock size={15} />
-          </span>
+          <span className="kpi-label">Closing Within 7d <Clock size={15} /></span>
           <span className="kpi-value" style={{ color: closingSoon.length > 0 ? 'var(--status-danger)' : undefined }}>
             {animClosing}
           </span>
           <span className="kpi-meta">Priority deadline alerts</span>
         </button>
 
-        <button type="button" className="kpi-card clickable" onClick={() => onNavigate(activeProfile ? 'explore' : 'settings')}>
-          <span className="kpi-label">Relevant Fit</span>
-          <span className="kpi-value" style={{ color: 'var(--brand)' }}>
-            {activeProfile ? animRelevant : '—'}
-          </span>
-          <span className="kpi-meta">
-            {activeProfile ? `Profile: ${activeProfile.name}` : 'Configure business profile'}
-          </span>
+        <button type="button" className="kpi-card clickable" onClick={() => onNavigate('radar')}>
+          <span className="kpi-label">Procurement Radar <Radar size={15} /></span>
+          <span className="kpi-value" style={{ color: 'var(--brand)' }}>{animPlanned}</span>
+          <span className="kpi-meta">Upcoming master plans &amp; GPNs</span>
+        </button>
+
+        <button type="button" className="kpi-card clickable" onClick={() => onNavigate('awards')}>
+          <span className="kpi-label">Contract Awards <Award size={15} /></span>
+          <span className="kpi-value">{animAwards}</span>
+          <span className="kpi-meta">Disclosed public awards</span>
+        </button>
+
+        <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore?type=supplier-registration')}>
+          <span className="kpi-label">Supplier Regs</span>
+          <span className="kpi-value">{animSupplier}</span>
+          <span className="kpi-meta">2026–2027 enlistments</span>
         </button>
 
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('saved')}>
-          <span className="kpi-label">
-            Shortlisted <BookmarkCheck size={15} />
-          </span>
+          <span className="kpi-label">Shortlisted <BookmarkCheck size={15} /></span>
           <span className="kpi-value">{animSaved}</span>
-          <span className="kpi-meta">Stored privately on device</span>
+          <span className="kpi-meta">Private on this device</span>
         </button>
 
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('digests')}>
-          <span className="kpi-label">
-            Amended <AlertTriangle size={15} />
-          </span>
+          <span className="kpi-label">Amended <AlertTriangle size={15} /></span>
           <span className="kpi-value">{animAmended}</span>
-          <span className="kpi-meta">Detected addenda & edits</span>
+          <span className="kpi-meta">Detected addenda &amp; edits</span>
         </button>
       </section>
+
+      {/* Geographic Explorer (All 9 Provinces) */}
+      {coverage && (
+        <section className="surface surface-padded" style={{ marginTop: 18 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+            <div>
+              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <MapPin size={16} color="var(--brand)" /> Sri Lanka Regional Coverage (9 Provinces · 25 Districts)
+              </h2>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 2 }}>
+                Click any province to filter live tenders. Separates active verified records from cataloged backlog sources.
+              </div>
+            </div>
+            <button type="button" className="btn btn-sm" onClick={() => onNavigate('coverage')}>
+              Full Matrix <ArrowRight size={13} />
+            </button>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: 8 }}>
+            {coverage.provinces.map((p) => (
+              <button
+                key={p.province}
+                type="button"
+                onClick={() => onNavigate(`explore?province=${encodeURIComponent(p.province)}`)}
+                style={{
+                  textAlign: 'left',
+                  padding: '10px 12px',
+                  borderRadius: 'var(--radius-sm)',
+                  background: 'var(--bg-canvas)',
+                  border: p.priorityRegion ? '1px solid var(--brand)' : '1px solid var(--border-hairline)',
+                  cursor: 'pointer',
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <strong style={{ fontSize: 13 }}>{p.province}</strong>
+                  <span className={`badge ${p.liveTenderCount > 0 ? 'badge-ok' : 'badge-muted'}`} style={{ fontSize: 10.5 }}>
+                    {p.liveTenderCount} live
+                  </span>
+                </div>
+                <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 4 }}>
+                  {p.activeConnectorsCount} act · {p.registrySourcesCount} reg · {p.plannedCount} plans
+                </div>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Latest Digest Card */}
       {latestDigest && (
@@ -250,7 +305,7 @@ export function DashboardPage({
           <span className="section-index">02</span>
           {relevantTenders.length > 0
             ? `Top Matches for ${activeProfile?.name}`
-            : 'Latest Active Government Opportunities'}
+            : 'Latest Active Nationwide Opportunities'}
         </h2>
         <button type="button" className="btn btn-ghost btn-sm" onClick={() => onNavigate('explore')}>
           View all {tenders.length} <ArrowRight size={14} />

@@ -1,9 +1,9 @@
 {
   "name": "tender-lk",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "private": true,
   "type": "module",
-  "description": "Tender LK — Zero-Cost AI-Powered Sri Lankan Government Procurement Intelligence PWA & Android App",
+  "description": "Tender LK — Nationwide Zero-Cost AI-Powered Sri Lankan Government Procurement Intelligence PWA",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -16,6 +16,7 @@
     "ingest": "tsx scripts/ingest.ts",
     "ingest:dry": "tsx scripts/ingest.ts --dry-run",
     "crawl:local": "tsx scripts/local-crawl.ts",
+    "discover:source": "tsx scripts/discover-source.ts",
     "validate:data": "tsx scripts/validate-dataset.ts"
   },
   "dependencies": {

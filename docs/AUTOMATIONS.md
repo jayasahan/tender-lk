@@ -8,23 +8,25 @@ Tender LK executes unattended remote procurement synchronization **three times d
 
 | Colombo Slot (LKT) | UTC Cron | Trigger Label |
 | --- | --- | --- |
-| **08:00 AM LKT** (Morning Digest) | `30 2 * * *` | `scheduled-morning` |
-| **12:00 PM LKT** (Midday Digest) | `30 6 * * *` | `scheduled-midday` |
-| **06:00 PM LKT** (Evening Digest) | `30 12 * * *` | `scheduled-evening` |
+| **08:00 AM LKT** (Morning Digest) | `30 2 * * *` | `scheduled-morning` (`--slot=all`) |
+| **12:00 PM LKT** (Midday Digest) | `30 6 * * *` | `scheduled-midday` (`--slot=all`) |
+| **06:00 PM LKT** (Evening Digest) | `30 12 * * *` | `scheduled-evening` (`--slot=all`) |
+| **06:30 AM LKT Sun** (Weekly Deep Sweep) | `0 1 * * 0` | `scheduled-weekly` (`--slot=weekly`) |
 
 ### What Each Unattended Run Executes
-1. Checks out `jayasahan/tender-lk` (`main`) on a fresh remote Ubuntu runner.
-2. Runs deterministic `npx tsx scripts/ingest.ts --trigger=scheduled-<slot>`:
-   - Queries official sources (`promise-lk`, `treasury-lk` + PDF parsing, `worldbank-lk` REST API).
-   - Deduplicates, detects amendments/deadline shifts, updates grounded summaries only for new/changed `contentHash` records, and builds the Colombo digest.
-   - Preserves the previous dataset if any or all upstream sources are unreachable.
-3. Runs `npm run validate:data` (schema integrity, zero fixtures, zero secrets).
-4. Commits and pushes `public/data/` to `main` if changes occurred.
-5. Automatically chains `.github/workflows/deploy-pages.yml` (`workflow_call`) so `https://jayasahan.github.io/tender-lk/` reflects the updated dataset within ~60 seconds.
+1. Checks out `jayasahan/tender-lk` (`main`) on a fresh remote `ubuntu-latest` runner (`timeout-minutes: 15`).
+2. Installs open-source PDF & multilingual OCR tooling: `poppler-utils`, `tesseract-ocr`, `tesseract-ocr-eng`, `tesseract-ocr-sin`, `tesseract-ocr-tam`.
+3. Runs `npx tsx scripts/ingest.ts --slot=<tier> --trigger=<trigger> --budget-ms=480000`:
+   - Queries all eligible active verified HTTPS connectors in `config/sources.json` (currently 22 active out of 216 registry entries) with concurrency 4, `robots.txt` compliance, `ETag` caching, and per-source circuit breakers (`promise-lk` skipped during cooldown).
+   - Runs OCR fallback only when needed, deduplicates across sources with `sourceCitations` + `fieldConflicts`, partitions historical records to `archive-YYYY.json`, and builds `planned.json`, `awards.json`, `sources-coverage.json`, `search-index.json`, and the Colombo digest.
+4. Runs `npm run validate:data` (registry invariants, 9×25 matrix, schema integrity, zero fixtures, zero secrets).
+5. Commits and pushes `public/data/` to `main` only when changes occurred.
+6. Automatically chains `.github/workflows/deploy-pages.yml` (`workflow_call`) so `https://jayasahan.github.io/tender-lk/` reflects the updated dataset within ~60 seconds.
 
 ### Manual Trigger Anytime
-- Via GitHub Actions UI → **Scheduled Sri Lanka Procurement Sync** → **Run workflow**.
-- Via CLI: `gh workflow run scheduled-sync.yml -R jayasahan/tender-lk -f slot=scheduled-morning`
+- Inside the PWA via the **Universal Refresh Menu** using a session-only fine-grained GitHub PAT (`actions: write`).
+- Via GitHub Actions UI → **Scheduled Sri Lanka Procurement Sync** → **Run workflow** (`manual`, `scheduled-morning`, `scheduled-midday`, `scheduled-evening`, `scheduled-weekly`, `all`).
+- Via CLI: `gh workflow run scheduled-sync.yml -R jayasahan/tender-lk -f slot=manual`
 
 ## 2. Optional Antigravity Agent Cloud Automation (`/schedule`)
 

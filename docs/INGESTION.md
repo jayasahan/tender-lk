@@ -1,33 +1,33 @@
-# Procurement Ingestion Engine (`scripts/`)
+# Multi-Source Procurement Ingestion Engine (`scripts/`)
 
-## Pipeline Stages (`scripts/ingest.ts`)
+## Pipeline Stages (`scripts/ingest.ts` — v1.4.0)
 
 1. **Concurrency Lock:** Acquires `.ingest-lock` (with 15-minute stale-lock auto-recovery) to prevent overlapping writes.
-2. **State Load:** Reads previous `public/data/tenders.json`, `sync-status.json`, `digests.json`, `amendments.json`, and `ai-summaries.json`, plus cached PDF attachment text extracts so unchanged PDFs are never re-downloaded.
-3. **Parallel Isolated Connectors:**
-   - `scripts/connectors/promise.ts` — PROMISe e-GP (`promise.lk`, 8s timeout, 1 retry, CAPTCHA-respecting).
-   - `scripts/connectors/treasury.ts` — Ministry of Finance (`treasury.gov.lk`, pages 1–5, bounded PDF parsing up to 18 uncached PDFs/run, max 5 MB/PDF).
-   - `scripts/connectors/worldbank-lk.ts` — World Bank Sri Lanka API (latest 60 notices + 30 IFBs + 20 REOIs, strictly filtered to `Sri Lanka`).
-4. **Resilience & Rate Limiting (`scripts/lib/utils.ts`):**
-   - Strict HTTPS + hostname allowlist (`ALLOWED_INGEST_HOSTS`) preventing SSRF.
-   - Per-host rate throttling (`>= 350ms` between requests) and exponential backoff with jitter on 5xx/429/network errors.
-   - **Outage Preservation:** If any connector fails, existing records from that source remain untouched and are **never** marked cancelled. If all connectors fail, `tenders.json` is preserved intact and only `sync-status.json` records the failed attempt.
-5. **Incremental Deduplication & Amendment Detection:**
-   - Deterministic canonical `id` (`treasury-<id>`, `wb-<id>`, `promise-<slug>`).
-   - SHA-256 `contentHash` across verified source fields.
-   - Field-level diff (`detectAmendments`) records deadline extensions, bid opening changes, status updates, and newly attached addendum PDFs.
-6. **Grounded Summarization (`scripts/lib/summarizer.ts` & `scripts/apply-ai-summaries.ts`):**
-   - Only regenerates summaries when a tender is new or its `contentHash` changed.
-   - Emits `pendingAiEnrichmentIds` so Antigravity Cloud Automations can author deeper Gemini insights solely for delta tenders.
-7. **Integrity Gate (`scripts/validate-dataset.ts`):**
-   - Verifies unique IDs, valid HTTPS official URLs, `isFixture === false`, `Asia/Colombo` timezone, and scans all JSON outputs for secret patterns before commit/deploy.
+2. **Registry & Cache Load:** Reads `config/sources.json` (216 sources), existing `tenders.json`, `archive-YYYY.json`, `planned.json`, `awards.json`, `sources-coverage.json`, `source-http-cache.json`, `digests.json`, `amendments.json`, and `ai-summaries.json`.
+3. **Bounded Concurrent Adapters (concurrency = 4):**
+   - Selects only `enabled === true && state === "active"` entries matching the current `--slot` (`core`, `regional`, `weekly`, or `all`).
+   - Enforces per-source **circuit breakers** (`circuitBreaker.ts`: 12 h cooldown default, 24 h for `promise-lk`).
+   - Runs adapters under `scripts/adapters/`: `treasuryAdapter`, `worldbankAdapter` (notices + GPNs + awards), `epmsPlansAdapter`, `wpRestAdapter`, `htmlTableAdapter`, `htmlListAdapter` (with generic-label filtering), `gazetteAdapter`, `promiseCooldownAdapter`.
+4. **Resilience, SSRF & Compliance (`scripts/lib/httpClient.ts`):**
+   - Dynamic allowlist built from non-restricted HTTPS entries in `config/sources.json`.
+   - SSRF guard (`isPrivateOrUnsafeIp`) and per-hop manual redirect validation.
+   - `robots.txt` check & `Crawl-delay` honoring, conditional `ETag` / `If-Modified-Since` caching, and **8 MB** response ceiling.
+   - **Outage Preservation:** Failing sources never delete historical records or mark them cancelled.
+5. **Document Intelligence & OCR (`scripts/lib/documentIntelligence.ts`):**
+   - Three-stage fallback: `pdf-parse` → `pdftotext` → `pdftoppm` + `tesseract -l eng+sin+tam`.
+6. **Cross-Source Deduplication & Amendments (`scripts/lib/deduplicator.ts`):**
+   - Two-pass exact URL/ref + fuzzy Jaccard (`>= 0.72`) merge preserving `sourceCitations[]`, `fieldConflicts[]`, and borderline `potentialDuplicateIds[]`.
+   - Field-level diff logs deadline shifts and status changes in `amendments.json`.
+7. **Partitioned Output & Integrity Gate (`scripts/validate-dataset.ts`):**
+   - Splits closed historical notices into `archive-YYYY.json`, updates `search-index.json` and `sources-coverage.json`, and validates registry invariants, 9×25 matrix, zero fixtures, and zero secrets.
 
 ## CLI Commands
 
 ```bash
-npm run ingest                                  # Full live sync
-npm run ingest:dry                              # Dry-run without modifying public/data
-npx tsx scripts/ingest.ts --trigger=scheduled-morning
-npx tsx scripts/apply-ai-summaries.ts patch.json
+npm run ingest                                         # Full live sync (--slot=all)
+npm run ingest:dry                                     # Dry-run without modifying public/data
+npx tsx scripts/ingest.ts --slot=weekly --budget-ms=480000
+npx tsx scripts/ingest.ts --source=ep-gov-lk --dry-run
+npm run discover:source -- https://agency.gov.lk/tenders
 npm run validate:data
 ```

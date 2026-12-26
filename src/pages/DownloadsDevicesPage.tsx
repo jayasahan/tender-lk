@@ -109,8 +109,7 @@ export function DownloadsDevicesPage({
           <div className="page-eyebrow">01 // Cross-Platform Installation &amp; Releases</div>
           <h1 className="page-title">Downloads &amp; Devices</h1>
           <p className="page-subtitle">
-            Installers, portable builds, and mobile companions for Windows, macOS, iPhone, iPad, and Android — zero
-            developer tools, zero PowerShell commands, and $0 recurring costs.
+            The <strong>cloud-hosted Tender LK PWA</strong> is the primary nationwide experience (requires zero installation and runs while your computer is off). Optional local crawlers below remain available solely for direct Sri Lankan network access to <code>promise.lk</code>.
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>

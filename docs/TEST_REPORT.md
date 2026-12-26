@@ -1,26 +1,27 @@
-# Test & Verification Report — Tender LK v1.3.0
+# Test & Verification Report — Tender LK v1.4.0
 
 **Verification Date:** 26 December 2026  
-**Environment:** Remote Linux Sandbox (Node.js 22, Vitest 2.1, ESLint 9, TypeScript 5.7, Vite 6, Capacitor 8, Python Playwright Chromium) + GitHub Actions Free Public Matrix (`windows-latest`, `macos-latest`, `ubuntu-latest`)
+**Environment:** Remote Linux Sandbox (Node.js 22, Vitest 2.1.9, ESLint 9, TypeScript 5.7, Vite 6.4.6, Poppler `pdftotext` 24.02.0, Tesseract 5.3.4 `eng`/`sin`/`tam`) + GitHub Actions Free Public Matrix (`ubuntu-latest`)
 
-## 1. Static Analysis, Security & Build Verification
+## 1. Static Analysis, Dataset & Build Verification
 
 | Check | Command / Mechanism | Outcome |
 | --- | --- | --- |
 | Strict TypeScript Type Check | `npm run typecheck` (`tsc -b --noEmit`) | **PASS** (0 errors) |
 | ESLint Static Linting | `npm run lint` (`eslint src scripts tests`) | **PASS** (0 errors, 0 warnings) |
-| Live Dataset Integrity & Secret Guard | `npm run validate:data` | **PASS** (222 live records, 3 sources, 0 fixtures, 0 secrets) |
-| Apple Shortcut Plist Validation | `node scripts/build-apple-shortcut.mjs` + Python `plistlib` | **PASS** (10 valid actions, 0 credentials) |
-| Production PWA Bundle Build | `npm run build` | **PASS** (unified 6-theme + motion CSS: `10.12 kB` gzip; JS: `144.64 kB` gzip) |
+| Live Multi-Source Ingestion | `npx tsx scripts/ingest.ts --slot=all --trigger=manual` | **PASS** (`17.15s`; `21` of `22` active connectors `ok`, `boi-lk` degraded on generic-label filter, `promise-lk` skipped in cooldown) |
+| Dataset, Registry & Secret Guard | `npm run validate:data` | **PASS** (`216` registry sources, `346` live tenders, `188` archived, `60` planned, `101` awards, `9/9` provinces, `22/25` districts with live data, `0` fixtures, `0` secrets) |
+| Production PWA Bundle Build | `npm run build` | **PASS** (`index.html` `0.98 kB` gzip; CSS `66.26 kB` / `12.12 kB` gzip; JS `569.81 kB` / `161.08 kB` gzip; built in `4.50s`) |
 
 ## 2. Automated Unit, Security & UI Component Tests (`npm test`)
 
-**Total:** **52 / 52 tests passed** across 9 test files:
-- `tests/v13.test.ts` (**9/9 PASS**): Unmodified v1.2→v1.3 migration to Apple Liquid Glass Light Enhanced; preservation of intentionally chosen themes; `data-glass-intensity` (`subtle`/`balanced`/`enhanced`); pre-paint `theme-init.js` default; Electron Windows & macOS runtime detection; least-privilege Windows Task Scheduler XML & macOS LaunchAgent plist generation; credential-free Apple Shortcut plist verification; GitHub Release artifact classifier & semver; reduced-motion View Transition bypass.
-- `tests/v13-ui.test.tsx` (**2/2 PASS**): `AppearanceSettingsPage` Glass Intensity controls; `DownloadsDevicesPage` rendering all 4 platform sections with live GitHub Release artifact links.
-- `tests/v12.test.ts` (**12/12 PASS**) & `tests/v12-ui.test.tsx` (**3/3 PASS**)
-- `tests/v11.test.ts` (**8/8 PASS**) & `tests/v11-ui.test.tsx` (**3/3 PASS**)
-- `tests/ingestion.test.ts` (**7/7 PASS**), `tests/intelligence.test.ts` (**5/5 PASS**), `tests/ui.test.tsx` (**3/3 PASS**)
+**Total:** **82 / 82 tests passed** across **16 test files**:
+- `tests/sourceRegistry.test.ts` (**3/3 PASS**): ≥100 real sources, all 9 provinces & 25 districts, strict `enabled === active` + HTTPS invariant, honest classifications for `slpa-lk`, `ungm-lk`, `boc-lk`, `promise-lk`, `gazette-lk`, `airport-lk`, `nw-gov-lk`, `ceb-lk`, `doa-gov-lk`, `uda-gov-lk`, and 10 national newspapers.
+- `tests/adaptersAndStatus.test.ts` (**8/8 PASS**): `computeTenderStatus` (`unknown` when recent `closingAt` missing, `closed` when >1 yr old), `detectNoticeType`, `detectLanguages`, Sri Lankan geography inference, `parseStructuredTableHtml` (PRDA-SP & Eastern PC POST table), `parseHtmlListPage` generic-label & non-procurement filtering, Gazette Part I Sec IIB multilingual parser, SSRF IP blocker (`isPrivateOrUnsafeIp`), and `circuitBreaker.ts` transitions with 24h `promise-lk` cooldown.
+- `tests/deduplicator.test.ts` (**3/3 PASS**): Exact reference merge + citation preservation, fuzzy Jaccard ≥0.72 merge + `fieldConflicts` on deadline disagreement, and borderline 0.52–0.71 `potentialDuplicateIds` flagging without destructive merge.
+- `tests/documentIntelligence.test.ts` (**3/3 PASS**): OCR capability detection, PDF/PNG/JPEG magic bytes, and graceful empty/corrupted/HTML buffer handling.
+- `tests/v14Pages.test.tsx` (**5/5 PASS**): `ProcurementRadarPage`, `ContractAwardsPage` (incomplete-coverage disclosure), `SourceCoveragePage` (216 registry total & 9×25 matrix), `UniversalRefreshMenu`, and `DashboardPage` clickable 9-province Geographic Explorer.
+- Preserved v1.0–v1.3.1 suites: `tests/v13.test.ts` (9), `tests/v13-ui.test.tsx` (2), `tests/v131-windows-hotfix.test.ts` (4), `tests/calendar-ux.test.tsx` (4), `tests/v12.test.ts` (12), `tests/v12-ui.test.tsx` (3), `tests/v11.test.ts` (8), `tests/v11-ui.test.tsx` (3), `tests/ingestion.test.ts` (7), `tests/intelligence.test.ts` (5), `tests/ui.test.tsx` (3).
 
 ## 3. Visual QA (Enhanced Liquid Glass — Mobile, Tablet & Desktop)
 

@@ -205,3 +205,49 @@ export async function publishPublicTendersViaGitHubPr(params: {
     totalCount: merged.merged.length,
   };
 }
+
+/**
+ * Optionally triggers the unattended GitHub Actions cloud ingestion workflow
+ * using a user-supplied, session-only repository-scoped fine-grained PAT
+ * (`actions: write` permission). Never persists credentials or exposes tokens.
+ */
+export async function triggerCloudSyncWorkflow(params: {
+  token: string;
+  slot?: 'manual' | 'scheduled-morning' | 'scheduled-midday' | 'scheduled-evening' | 'scheduled-weekly';
+}): Promise<{ dispatched: true; actionsUrl: string }> {
+  const token = params.token.trim();
+  if (!token) {
+    throw new Error('Provide a session-only GitHub token with actions:write scope to trigger a remote cloud run.');
+  }
+  const slot = params.slot ?? 'manual';
+  const res = await fetch(
+    `${GITHUB_API}/repos/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/actions/workflows/scheduled-sync.yml/dispatches`,
+    {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        ref: 'main',
+        inputs: { slot },
+      }),
+    },
+  );
+  if (!res.ok) {
+    let msg = `GitHub Actions dispatch failed (HTTP ${res.status})`;
+    try {
+      const err = (await res.json()) as { message?: string };
+      if (err.message) msg = `${msg}: ${err.message}`;
+    } catch {
+      // ignore
+    }
+    throw new Error(msg);
+  }
+  return {
+    dispatched: true,
+    actionsUrl: `https://github.com/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/actions/workflows/scheduled-sync.yml`,
+  };
+}

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity,
+  Award,
   BookmarkCheck,
   Calendar,
   Compass,
@@ -13,6 +14,7 @@ import {
   Palette,
   PanelLeftClose,
   PanelLeftOpen,
+  Radar,
   Radio,
   RefreshCw,
   Search,
@@ -23,11 +25,16 @@ import {
 } from 'lucide-react';
 import type {
   AmendmentsFile,
+  AwardsDataset,
   BusinessProfile,
+  ContractAward,
   CrawlRunTelemetry,
   DigestEntry,
   GeminiChatMessage,
+  PlannedDataset,
+  PlannedProcurement,
   RelevanceEvaluation,
+  SourceCoverageSnapshot,
   SyncStatus,
   TenderRecord,
   TendersDataset,
@@ -76,17 +83,19 @@ import { DashboardPage } from './pages/DashboardPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { TenderDetailPage } from './pages/TenderDetailPage';
 import { CrawlPromisePage } from './pages/CrawlPromisePage';
-import { GeminiChatPage } from './pages/GeminiChatPage';
+import { GeminiChatPage, type GeminiChatScope } from './pages/GeminiChatPage';
 import { AiSettingsPage } from './pages/AiSettingsPage';
 import { AppearanceSettingsPage } from './pages/AppearanceSettingsPage';
 import { DownloadsDevicesPage } from './pages/DownloadsDevicesPage';
 import { CalendarPage } from './pages/CalendarPage';
+import { ProcurementRadarPage } from './pages/ProcurementRadarPage';
+import { ContractAwardsPage } from './pages/ContractAwardsPage';
+import { SourceCoveragePage } from './pages/SourceCoveragePage';
 import {
   ComparePage,
   DigestsPage,
   SavedPage,
   SettingsPage,
-  SyncHealthPage,
 } from './pages/WorkspacePages';
 import { GeminiModal } from './components/GeminiModal';
 import { ShareModal } from './components/ShareModal';
@@ -96,17 +105,25 @@ import { LiveSriLankaClock } from './components/LiveSriLankaClock';
 
 type RouteState =
   | { page: 'dashboard' }
-  | { page: 'explore' }
+  | {
+      page: 'explore';
+      province?: string;
+      district?: string;
+      status?: string;
+      noticeType?: string;
+    }
+  | { page: 'radar' }
+  | { page: 'awards' }
   | { page: 'crawl'; autoImportClipboard: boolean }
   | { page: 'downloads' }
-  | { page: 'gemini'; focusedTenderId: string | null }
+  | { page: 'gemini'; focusedTenderId: string | null; scope?: GeminiChatScope }
   | { page: 'ai-settings' }
   | { page: 'appearance' }
   | { page: 'digests' }
   | { page: 'saved' }
   | { page: 'calendar' }
   | { page: 'compare' }
-  | { page: 'sync' }
+  | { page: 'coverage' }
   | { page: 'settings' }
   | { page: 'tender'; id: string; publicShare: boolean };
 
@@ -116,13 +133,24 @@ function parseHashRoute(): RouteState {
   const params = new URLSearchParams(queryPart || '');
 
   if (!pathPart || pathPart === 'dashboard') return { page: 'dashboard' };
-  if (pathPart === 'explore' || pathPart === 'tenders') return { page: 'explore' };
+  if (pathPart === 'explore' || pathPart === 'tenders') {
+    return {
+      page: 'explore',
+      province: params.get('province') || undefined,
+      district: params.get('district') || undefined,
+      status: params.get('status') || undefined,
+      noticeType: params.get('type') || undefined,
+    };
+  }
+  if (pathPart === 'radar' || pathPart === 'plans') return { page: 'radar' };
+  if (pathPart === 'awards') return { page: 'awards' };
   if (pathPart === 'crawl') {
     return { page: 'crawl', autoImportClipboard: params.get('import') === 'clipboard' };
   }
   if (pathPart === 'downloads' || pathPart === 'devices') return { page: 'downloads' };
   if (pathPart === 'gemini') {
-    return { page: 'gemini', focusedTenderId: params.get('tender') };
+    const sc = params.get('scope') as GeminiChatScope | null;
+    return { page: 'gemini', focusedTenderId: params.get('tender'), scope: sc || undefined };
   }
   if (pathPart === 'ai-settings') return { page: 'ai-settings' };
   if (pathPart === 'appearance' || pathPart === 'themes') return { page: 'appearance' };
@@ -130,7 +158,7 @@ function parseHashRoute(): RouteState {
   if (pathPart === 'saved' || pathPart === 'shortlist') return { page: 'saved' };
   if (pathPart === 'calendar') return { page: 'calendar' };
   if (pathPart === 'compare') return { page: 'compare' };
-  if (pathPart === 'sync') return { page: 'sync' };
+  if (pathPart === 'coverage' || pathPart === 'sync') return { page: 'coverage' };
   if (pathPart === 'settings') return { page: 'settings' };
   if (pathPart.startsWith('tender/')) {
     return { page: 'tender', id: decodeURIComponent(pathPart.slice('tender/'.length)), publicShare: false };
@@ -149,6 +177,9 @@ interface BeforeInstallPromptEvent extends Event {
 export function App() {
   const [route, setRoute] = useState<RouteState>(parseHashRoute);
   const [publicTenders, setPublicTenders] = useState<TenderRecord[]>([]);
+  const [plannedItems, setPlannedItems] = useState<PlannedProcurement[]>([]);
+  const [awardItems, setAwardItems] = useState<ContractAward[]>([]);
+  const [coverage, setCoverage] = useState<SourceCoverageSnapshot | null>(null);
   const [manualImports, setManualImports] = useState<TenderRecord[]>([]);
   const [syncStatus, setSyncStatus] = useState<SyncStatus | null>(null);
   const [digests, setDigests] = useState<DigestEntry[]>([]);
@@ -171,6 +202,7 @@ export function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [geminiTarget, setGeminiTarget] = useState<TenderRecord[] | null>(null);
+  const [geminiSeedPrompt, setGeminiSeedPrompt] = useState<string | null>(null);
   const [shareTarget, setShareTarget] = useState<TenderRecord | null>(null);
   const [showImportModal, setShowImportModal] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
@@ -272,11 +304,14 @@ export function App() {
     const base = import.meta.env.BASE_URL || '/tender-lk/';
     const q = bustCache ? `?t=${Date.now()}` : '';
     try {
-      const [tRes, sRes, dRes, aRes] = await Promise.all([
+      const [tRes, sRes, dRes, aRes, cRes, pRes, awRes] = await Promise.all([
         fetch(`${base}data/tenders.json${q}`),
         fetch(`${base}data/sync-status.json${q}`),
         fetch(`${base}data/digests.json${q}`),
         fetch(`${base}data/amendments.json${q}`),
+        fetch(`${base}data/sources-coverage.json${q}`).catch(() => null),
+        fetch(`${base}data/planned.json${q}`).catch(() => null),
+        fetch(`${base}data/awards.json${q}`).catch(() => null),
       ]);
       if (tRes.ok) {
         const ds = (await tRes.json()) as TendersDataset;
@@ -285,6 +320,15 @@ export function App() {
       if (sRes.ok) setSyncStatus((await sRes.json()) as SyncStatus);
       if (dRes.ok) setDigests((await dRes.json()) as DigestEntry[]);
       if (aRes.ok) setAmendments((await aRes.json()) as AmendmentsFile);
+      if (cRes && cRes.ok) setCoverage((await cRes.json()) as SourceCoverageSnapshot);
+      if (pRes && pRes.ok) {
+        const pd = (await pRes.json()) as PlannedDataset;
+        setPlannedItems(pd.items ?? []);
+      }
+      if (awRes && awRes.ok) {
+        const ad = (await awRes.json()) as AwardsDataset;
+        setAwardItems(ad.items ?? []);
+      }
     } catch {
       // Offline fallback uses IndexedDB recentlyViewed + manualImports
     } finally {
@@ -531,13 +575,15 @@ export function App() {
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
     { id: 'explore', label: 'All Tenders', icon: Compass, badge: allTenders.length || null },
+    { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
+    { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
     { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
     { id: 'gemini', label: 'Gemini Chat', icon: Sparkles, badge: null },
     { id: 'digests', label: 'Digests & Changes', icon: FileText, badge: digests.length || null },
     { id: 'saved', label: 'Shortlist', icon: BookmarkCheck, badge: savedCount || null },
     { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
     { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length || null },
-    { id: 'sync', label: 'Source Health', icon: Activity, badge: null },
+    { id: 'coverage', label: 'Source Coverage', icon: Activity, badge: coverage?.stateCounts?.active || null },
     { id: 'downloads', label: 'Downloads & Devices', icon: Download, badge: null },
     { id: 'appearance', label: 'Appearance & Themes', icon: Palette, badge: null },
     { id: 'ai-settings', label: 'AI & API Key', icon: KeyRound, badge: null },
@@ -559,7 +605,7 @@ export function App() {
             <div className="brand-mark">T</div>
             <div className="brand-text-wrap">
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">v1.3.1 · Sri Lanka</div>
+              <div className="brand-subtitle">v1.4.0 · Sri Lanka</div>
             </div>
           </div>
 
@@ -721,6 +767,9 @@ export function App() {
               {route.page === 'dashboard' ? (
                 <DashboardPage
                   tenders={allTenders}
+                  plannedItems={plannedItems}
+                  awardItems={awardItems}
+                  coverage={coverage}
                   syncStatus={syncStatus}
                   digests={digests}
                   userStates={userStates}
@@ -737,6 +786,7 @@ export function App() {
                   onToggleCompare={handleToggleCompare}
                   onShare={setShareTarget}
                   onAskGemini={handleAskGeminiAction}
+                  onToast={showToast}
                 />
               ) : route.page === 'explore' ? (
                 <ExplorePage
@@ -745,6 +795,10 @@ export function App() {
                   onSearchChange={setSearchQuery}
                   viewMode={prefs.viewMode}
                   onViewModeChange={(m) => handleUpdatePrefs({ ...prefs, viewMode: m })}
+                  initialProvince={route.province}
+                  initialDistrict={route.district}
+                  initialStatus={route.status}
+                  initialNoticeType={route.noticeType}
                   userStates={userStates}
                   relevanceMap={relevanceMap}
                   activeProfile={activeProfile}
@@ -755,6 +809,29 @@ export function App() {
                   onShare={setShareTarget}
                   onAskGemini={handleAskGeminiAction}
                   onCrawlPromise={() => navigate('crawl')}
+                />
+              ) : route.page === 'radar' ? (
+                <ProcurementRadarPage
+                  items={plannedItems}
+                  loading={loading}
+                  onAskGeminiPlan={(plan) => {
+                    setGeminiSeedPrompt(
+                      `Analyze planned procurement "${plan.title}" (${plan.procuringEntity}, FY ${plan.fiscalYear ?? 'N/A'}, ID: ${plan.id}) and suggest early preparation steps before the formal tender notice is issued.`,
+                    );
+                    navigate('gemini?scope=plans');
+                  }}
+                  onToast={showToast}
+                />
+              ) : route.page === 'awards' ? (
+                <ContractAwardsPage
+                  items={awardItems}
+                  loading={loading}
+                  onAskGeminiAward={(award) => {
+                    setGeminiSeedPrompt(
+                      `Analyze contract award "${award.title}" (${award.procuringEntity}, supplier: ${award.awardedSupplier ?? 'not disclosed'}, ID: ${award.id}) and summarize any procurement insights while noting missing fields.`,
+                    );
+                    navigate('gemini?scope=awards');
+                  }}
                 />
               ) : route.page === 'crawl' ? (
                 <CrawlPromisePage
@@ -785,13 +862,18 @@ export function App() {
               ) : route.page === 'gemini' ? (
                 <GeminiChatPage
                   tenders={allTenders}
+                  plannedItems={plannedItems}
+                  awardItems={awardItems}
                   userStates={userStates}
                   activeProfile={activeProfile}
                   chatHistory={chatHistory}
+                  initialScope={route.scope}
+                  initialPrompt={geminiSeedPrompt}
                   focusedTenderId={route.focusedTenderId}
                   onAddChatMessage={handleAddChatMessage}
                   onClearChat={handleClearChat}
                   onOpenTender={handleOpenTender}
+                  onNavigate={navigate}
                   onOpenAiSettings={() => navigate('ai-settings')}
                   onOpenWebHandoff={setGeminiTarget}
                 />
@@ -843,9 +925,10 @@ export function App() {
                   onOpenTender={handleOpenTender}
                   onAskGemini={handleAskGeminiAction}
                 />
-              ) : route.page === 'sync' ? (
-                <SyncHealthPage
+              ) : route.page === 'coverage' ? (
+                <SourceCoveragePage
                   syncStatus={syncStatus}
+                  coverage={coverage}
                   localImportCount={manualImports.length}
                   localUnsyncedCount={localUnsyncedCount}
                   crawlHistory={crawlHistory}
@@ -853,6 +936,13 @@ export function App() {
                   onRefreshData={handleRefreshData}
                   onOpenImportModal={() => setShowImportModal(true)}
                   onCrawlPromise={() => navigate('crawl')}
+                  onExploreProvince={(prov, dist) => {
+                    const qs = new URLSearchParams();
+                    if (prov) qs.set('province', prov);
+                    if (dist) qs.set('district', dist);
+                    navigate(`explore?${qs.toString()}`);
+                  }}
+                  onToast={showToast}
                 />
               ) : route.page === 'settings' ? (
                 <SettingsPage

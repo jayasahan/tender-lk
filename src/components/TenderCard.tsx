@@ -39,7 +39,7 @@ export function statusBadgeClass(status: TenderRecord['status']): string {
   }
 }
 
-export function sourceShortLabel(sourceSystem: TenderRecord['sourceSystem']): string {
+export function sourceShortLabel(sourceSystem: TenderRecord['sourceSystem'], fallbackLabel?: string): string {
   switch (sourceSystem) {
     case 'promise-lk':
       return 'PROMISe';
@@ -47,8 +47,41 @@ export function sourceShortLabel(sourceSystem: TenderRecord['sourceSystem']): st
       return 'Treasury LK';
     case 'worldbank-lk':
       return 'World Bank LK';
-    default:
+    case 'epms-nprocom-plans':
+      return 'ePMS Plans';
+    case 'gazette-lk':
+      return 'Gov Gazette';
+    case 'health-gov-lk':
+      return 'Health Min';
+    case 'manual-import':
       return 'Imported';
+    default:
+      return fallbackLabel || sourceSystem;
+  }
+}
+
+export function noticeTypeLabel(noticeType?: TenderRecord['noticeType']): string | null {
+  switch (noticeType) {
+    case 'supplier-registration':
+      return 'Supplier Reg';
+    case 'auction-disposal':
+      return 'Auction / Disposal';
+    case 'rfq':
+      return 'RFQ';
+    case 'rfp':
+      return 'RFP';
+    case 'eoi':
+      return 'EOI';
+    case 'prequalification':
+      return 'Prequalification';
+    case 'amendment':
+      return 'Corrigendum';
+    case 'cancellation':
+      return 'Cancelled';
+    case 'framework-agreement':
+      return 'Framework';
+    default:
+      return null;
   }
 }
 
@@ -64,6 +97,8 @@ export function TenderCard({
   onAskGemini,
 }: TenderCardProps) {
   const countdown = formatCountdown(tender.closingAt, tender.status);
+  const ntLabel = noticeTypeLabel(tender.noticeType);
+  const citationCount = tender.sourceCitations?.length ?? 0;
 
   return (
     <article className="tender-card" aria-label={tender.title}>
@@ -74,7 +109,13 @@ export function TenderCard({
               ? 'Closing Soon'
               : tender.status.charAt(0).toUpperCase() + tender.status.slice(1)}
           </span>
-          <span className="badge badge-muted">{sourceShortLabel(tender.sourceSystem)}</span>
+          <span className="badge badge-muted">{sourceShortLabel(tender.sourceSystem, tender.sourceLabel)}</span>
+          {ntLabel && <span className="badge badge-brand">{ntLabel}</span>}
+          {citationCount > 1 && (
+            <span className="badge badge-ok" title={`Corroborated across ${citationCount} official sources`}>
+              {citationCount} sources
+            </span>
+          )}
           {tender.syncState === 'local-only' && (
             <span className="badge badge-ai" title="Collected locally on this device — not yet published to GitHub">
               Local Only
@@ -135,10 +176,14 @@ export function TenderCard({
             {tender.referenceNumber}
           </span>
         )}
-        {tender.district && (
+        {(tender.district || tender.province) && (
           <span className="tender-fact">
             <MapPin size={13} />
-            {tender.district}
+            {tender.district
+              ? tender.province && tender.province !== 'National / All Island'
+                ? `${tender.district}, ${tender.province}`
+                : tender.district
+              : tender.province}
           </span>
         )}
         {tender.attachments.length > 0 && (

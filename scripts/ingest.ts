@@ -2,22 +2,49 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type {
   AmendmentsFile,
+  AwardsDataset,
+  ContractAward,
   DigestEntry,
+  DistrictCoverageRow,
+  PlannedDataset,
+  PlannedProcurement,
+  ProvinceCoverageRow,
+  SearchIndexItem,
+  SourceCoverageSnapshot,
   SourceHealth,
+  SourceLifecycleState,
+  SourceRegistryEntry,
+  SourceRuntimeMetrics,
   SyncRunEntry,
   SyncStatus,
   TenderAiInsight,
   TenderRecord,
   TendersDataset,
 } from '../src/types/tender.ts';
-import { fetchPromiseTenders } from './connectors/promise.ts';
-import { fetchTreasuryTenders } from './connectors/treasury.ts';
-import { fetchWorldBankSriLankaTenders } from './connectors/worldbank-lk.ts';
-import { buildGroundedSummary } from './lib/summarizer.ts';
+import {
+  DISTRICT_TO_PROVINCE,
+  SRI_LANKA_PROVINCES,
+} from '../src/lib/sriLankaGeography.ts';
+import {
+  loadSourceRegistry,
+  resolveAdapter,
+  runWithConcurrency,
+  shouldRunSourceForSlot,
+} from './adapters/registry.ts';
+import type { AdapterOutput } from './adapters/types.ts';
+import {
+  shouldSkipSourceDueToCircuit,
+  updateCircuitOnFailure,
+  updateCircuitOnSuccess,
+} from './lib/circuitBreaker.ts';
+import { deduplicateAcrossSources } from './lib/deduplicator.ts';
+import { detectOcrCapabilities } from './lib/documentIntelligence.ts';
 import { maybeEnrichWithCloudGemini } from './lib/geminiCloudSummarizer.ts';
+import { buildAllowedHostSet, type HttpCacheEntry } from './lib/httpClient.ts';
+import { buildGroundedSummary } from './lib/summarizer.ts';
 import {
   computeTenderStatus,
-  detectAmendments,
+  detectNoticeType,
   getColomboParts,
   getCurrentColomboSlot,
   getNextScheduledColomboIso,
@@ -28,6 +55,11 @@ const DATA_DIR = path.join(ROOT_DIR, 'public', 'data');
 const LOCK_FILE = path.join(ROOT_DIR, '.ingest-lock');
 
 const TENDERS_PATH = path.join(DATA_DIR, 'tenders.json');
+const PLANNED_PATH = path.join(DATA_DIR, 'planned.json');
+const AWARDS_PATH = path.join(DATA_DIR, 'awards.json');
+const COVERAGE_PATH = path.join(DATA_DIR, 'sources-coverage.json');
+const SEARCH_INDEX_PATH = path.join(DATA_DIR, 'search-index.json');
+const HTTP_CACHE_PATH = path.join(DATA_DIR, 'source-http-cache.json');
 const SYNC_STATUS_PATH = path.join(DATA_DIR, 'sync-status.json');
 const DIGESTS_PATH = path.join(DATA_DIR, 'digests.json');
 const AMENDMENTS_PATH = path.join(DATA_DIR, 'amendments.json');
@@ -65,10 +97,187 @@ function releaseLock(): void {
 function parseTriggerArg(): SyncRunEntry['trigger'] {
   const arg = process.argv.find((a) => a.startsWith('--trigger='));
   const val = arg?.split('=')[1];
-  if (val === 'scheduled-morning' || val === 'scheduled-midday' || val === 'scheduled-evening' || val === 'manual') {
+  if (
+    val === 'scheduled-morning' ||
+    val === 'scheduled-midday' ||
+    val === 'scheduled-evening' ||
+    val === 'scheduled-weekly' ||
+    val === 'manual'
+  ) {
     return val;
   }
   return 'manual';
+}
+
+function parseSlotArg(trigger: SyncRunEntry['trigger']): 'core' | 'weekly' | 'all' {
+  const arg = process.argv.find((a) => a.startsWith('--slot='));
+  const val = arg?.split('=')[1];
+  if (val === 'core' || val === 'weekly' || val === 'all') return val;
+  return trigger === 'scheduled-weekly' ? 'weekly' : 'all';
+}
+
+function parseSourceArg(): string | undefined {
+  const arg = process.argv.find((a) => a.startsWith('--source='));
+  return arg?.split('=')[1];
+}
+
+function parseBudgetMs(): number {
+  const arg = process.argv.find((a) => a.startsWith('--budget-ms='));
+  const n = Number(arg?.split('=')[1]);
+  return Number.isFinite(n) && n > 10000 ? n : 420000;
+}
+
+function loadArchivedTenders(): TenderRecord[] {
+  const archived: TenderRecord[] = [];
+  if (!fs.existsSync(DATA_DIR)) return archived;
+  for (const name of fs.readdirSync(DATA_DIR)) {
+    if (!/^archive-\w+\.json$/.test(name)) continue;
+    const ds = readJsonSafe<TendersDataset>(path.join(DATA_DIR, name), {
+      schemaVersion: '1.4.0',
+      generatedAt: '',
+      sourceNotice: '',
+      count: 0,
+      tenders: [],
+    });
+    for (const t of ds.tenders ?? []) {
+      if (!t.isFixture) archived.push(t);
+    }
+  }
+  return archived;
+}
+
+function buildCoverageSnapshot(params: {
+  registry: SourceRegistryEntry[];
+  runtimeMap: Map<string, SourceRuntimeMetrics>;
+  allTenders: TenderRecord[];
+  allPlanned: PlannedProcurement[];
+  allAwards: ContractAward[];
+  nowIso: string;
+}): SourceCoverageSnapshot {
+  const stateCounts: Record<SourceLifecycleState, number> = {
+    discovered: 0,
+    'under-verification': 0,
+    active: 0,
+    'temporarily-unavailable': 0,
+    stale: 0,
+    restricted: 0,
+    'manual-import-only': 0,
+    deprecated: 0,
+  };
+
+  for (const entry of params.registry) {
+    stateCounts[entry.state] = (stateCounts[entry.state] ?? 0) + 1;
+  }
+
+  const sourcesList: SourceRuntimeMetrics[] = params.registry.map((entry) => {
+    const rt = params.runtimeMap.get(entry.id);
+    const matchingTenders = params.allTenders.filter((t) => t.sourceSystem === entry.id);
+    const matchingActive = matchingTenders.filter(
+      (t) => t.status === 'active' || t.status === 'closing-soon',
+    ).length;
+    const matchingPlanned = params.allPlanned.filter((p) => p.sourceSystem === entry.id).length;
+    const matchingAwards = params.allAwards.filter((a) => a.sourceSystem === entry.id).length;
+
+    return {
+      id: entry.id,
+      name: entry.name,
+      shortLabel: entry.shortLabel,
+      category: entry.category,
+      officialWebsite: entry.officialWebsite,
+      listingUrl: entry.listingUrl,
+      province: entry.province,
+      district: entry.district,
+      state: entry.state,
+      enabled: entry.enabled,
+      scheduleTier: entry.scheduleTier,
+      connectorType: entry.connectorType,
+      priority: entry.priority,
+      languages: entry.languages,
+      accessPolicy: entry.accessPolicy,
+      knownLimitations: entry.knownLimitations,
+      lastAttemptedAt: rt?.lastAttemptedAt ?? null,
+      lastSucceededAt: rt?.lastSucceededAt ?? null,
+      consecutiveFailures: rt?.consecutiveFailures ?? 0,
+      circuitState: rt?.circuitState ?? 'closed',
+      cooldownUntil: rt?.cooldownUntil ?? null,
+      recordsActive: matchingActive,
+      recordsTotal: matchingTenders.length,
+      recordsPlanned: matchingPlanned,
+      recordsAwarded: matchingAwards,
+      httpStatus: rt?.httpStatus ?? null,
+      failureKind: rt?.failureKind ?? 'none',
+      diagnostic: rt?.diagnostic ?? null,
+    };
+  });
+
+  // Build 9-province x 25-district matrix separating registry vs active vs live data
+  const provinces: ProvinceCoverageRow[] = SRI_LANKA_PROVINCES.map((pm) => {
+    const districts: DistrictCoverageRow[] = pm.districts.map((dist) => {
+      const regDist = params.registry.filter((s) => s.district === dist);
+      const actDist = regDist.filter((s) => s.state === 'active' && s.enabled);
+      const liveTenderCount = params.allTenders.filter((t) => t.district === dist).length;
+      const plannedCount = params.allPlanned.filter((p) => p.district === dist).length;
+      const awardCount = params.allAwards.filter((a) => a.district === dist).length;
+      return {
+        district: dist,
+        province: pm.name,
+        registrySourcesCount: regDist.length,
+        activeConnectorsCount: actDist.length,
+        liveTenderCount,
+        plannedCount,
+        awardCount,
+      };
+    });
+
+    const regProv = params.registry.filter((s) => s.province === pm.name);
+    const actProv = regProv.filter((s) => s.state === 'active' && s.enabled);
+    const liveTenderProv = params.allTenders.filter(
+      (t) =>
+        t.province === pm.name ||
+        (t.district && DISTRICT_TO_PROVINCE[t.district] === pm.name),
+    ).length;
+    const plannedProv = params.allPlanned.filter(
+      (p) =>
+        p.province === pm.name ||
+        (p.district && DISTRICT_TO_PROVINCE[p.district] === pm.name),
+    ).length;
+    const awardProv = params.allAwards.filter(
+      (a) =>
+        a.province === pm.name ||
+        (a.district && DISTRICT_TO_PROVINCE[a.district] === pm.name),
+    ).length;
+
+    return {
+      province: pm.name,
+      code: pm.code,
+      priorityRegion: Boolean(pm.priorityRegion),
+      registrySourcesCount: regProv.length,
+      activeConnectorsCount: actProv.length,
+      liveTenderCount: liveTenderProv,
+      plannedCount: plannedProv,
+      awardCount: awardProv,
+      districts,
+    };
+  });
+
+  const provincesWithLiveData = provinces.filter(
+    (p) => p.liveTenderCount + p.plannedCount + p.awardCount > 0,
+  ).length;
+  const districtsWithLiveData = provinces
+    .flatMap((p) => p.districts)
+    .filter((d) => d.liveTenderCount + d.plannedCount + d.awardCount > 0).length;
+
+  return {
+    schemaVersion: '1.4.0',
+    generatedAt: params.nowIso,
+    totalRegistrySources: params.registry.length,
+    stateCounts,
+    provincesWithLiveData,
+    districtsWithLiveData,
+    sources: sourcesList,
+    provinces,
+    ocrCapabilities: detectOcrCapabilities(),
+  };
 }
 
 async function main(): Promise<void> {
@@ -77,21 +286,47 @@ async function main(): Promise<void> {
   const nowIso = now.toISOString();
   const dryRun = process.argv.includes('--dry-run');
   const skipPdf = process.argv.includes('--skip-pdf');
+  const skipOcr = process.argv.includes('--skip-ocr');
   const trigger = parseTriggerArg();
+  const slot = parseSlotArg(trigger);
+  const onlySourceId = parseSourceArg();
+  const budgetMs = parseBudgetMs();
 
   fs.mkdirSync(DATA_DIR, { recursive: true });
   acquireLock();
 
   try {
-    console.log(`[Tender LK] Starting procurement ingestion (${trigger}, dryRun=${dryRun}) at ${nowIso}`);
+    console.log(
+      `[Tender LK v1.4] Starting multi-source ingestion (trigger=${trigger}, slot=${slot}, dryRun=${dryRun}, budgetMs=${budgetMs})`,
+    );
+
+    const registry = loadSourceRegistry(ROOT_DIR);
+    const allowedHosts = buildAllowedHostSet(registry);
 
     const previousDataset = readJsonSafe<TendersDataset>(TENDERS_PATH, {
-      schemaVersion: '1.0.0',
+      schemaVersion: '1.4.0',
       generatedAt: nowIso,
       sourceNotice: 'Public Sri Lankan Government Procurement Records',
       count: 0,
       tenders: [],
     });
+    const previousArchived = loadArchivedTenders();
+    const previousPlanned = readJsonSafe<PlannedDataset>(PLANNED_PATH, {
+      schemaVersion: '1.4.0',
+      generatedAt: nowIso,
+      sourceNotice: 'Official Master/Annual Procurement Plans & GPNs',
+      count: 0,
+      items: [],
+    });
+    const previousAwards = readJsonSafe<AwardsDataset>(AWARDS_PATH, {
+      schemaVersion: '1.4.0',
+      generatedAt: nowIso,
+      coverageNotice: 'Publicly disclosed contract awards only — not exhaustive.',
+      count: 0,
+      items: [],
+    });
+    const previousCoverage = readJsonSafe<SourceCoverageSnapshot | null>(COVERAGE_PATH, null);
+    const httpCache = readJsonSafe<Record<string, HttpCacheEntry>>(HTTP_CACHE_PATH, {});
     const previousSync = readJsonSafe<SyncStatus | null>(SYNC_STATUS_PATH, null);
     const previousDigests = readJsonSafe<DigestEntry[]>(DIGESTS_PATH, []);
     const previousAmendments = readJsonSafe<AmendmentsFile>(AMENDMENTS_PATH, {
@@ -101,32 +336,193 @@ async function main(): Promise<void> {
     const aiSummariesCache = readJsonSafe<Record<string, TenderAiInsight>>(AI_SUMMARIES_PATH, {});
 
     const existingMap = new Map<string, TenderRecord>();
-    const cachedAttachmentExcerpts = new Map<string, string | null>();
-    for (const t of previousDataset.tenders) {
+    const cachedAttachments = new Map<string, string | null>();
+    for (const t of [...previousDataset.tenders, ...previousArchived]) {
       if (t.isFixture) continue;
       existingMap.set(t.id, t);
       for (const att of t.attachments) {
-        if (att.extractedExcerpt !== null) {
-          cachedAttachmentExcerpts.set(att.url, att.extractedExcerpt);
-        }
+        if (att.extractedExcerpt !== null) cachedAttachments.set(att.url, att.extractedExcerpt);
       }
     }
 
-    // Run official connectors independently so partial failures never corrupt existing records
-    const [promiseResult, treasuryResult, wbResult] = await Promise.all([
-      fetchPromiseTenders(nowIso),
-      fetchTreasuryTenders(nowIso, {
-        maxPages: 5,
-        maxPdfParses: skipPdf ? 0 : 18,
-        cachedAttachments: cachedAttachmentExcerpts,
-      }),
-      fetchWorldBankSriLankaTenders(nowIso, { rows: 80 }),
-    ]);
+    const runtimeMap = new Map<string, SourceRuntimeMetrics>();
+    for (const prevRt of previousCoverage?.sources ?? []) {
+      runtimeMap.set(prevRt.id, prevRt);
+    }
 
-    const connectorResults = [promiseResult, treasuryResult, wbResult];
+    const selectedEntries = registry.filter((entry) =>
+      shouldRunSourceForSlot(entry, slot, onlySourceId),
+    );
+    console.log(`[Tender LK v1.4] Selected ${selectedEntries.length} active source adapter(s) out of ${registry.length} registry entries.`);
+
+    const adapterCtx = {
+      now,
+      nowIso,
+      skipPdf,
+      enableOcr: !skipOcr,
+      maxOcrDocsRemaining: { count: 4 },
+      allowedHosts,
+      httpCache,
+      cachedAttachments,
+    };
+
     const sourceHealthList: SourceHealth[] = [];
-    const mergedMap = new Map<string, TenderRecord>(existingMap);
+    const incomingTendersAll: TenderRecord[] = [];
+    const plannedMap = new Map<string, PlannedProcurement>(
+      previousPlanned.items.map((p) => [p.id, p]),
+    );
+    const awardsMap = new Map<string, ContractAward>(
+      previousAwards.items.map((a) => [a.id, a]),
+    );
 
+    const results = await runWithConcurrency(selectedEntries, 4, async (entry) => {
+      if (Date.now() - startedMs > budgetMs) {
+        return {
+          entry,
+          skippedReason: `Run time budget (${budgetMs}ms) reached; deferred to next slot.`,
+          output: null as AdapterOutput | null,
+        };
+      }
+
+      const prevRt = runtimeMap.get(entry.id);
+      const circuit = shouldSkipSourceDueToCircuit(prevRt, now);
+      if (circuit.skip && !onlySourceId) {
+        return {
+          entry,
+          skippedReason: circuit.reason || 'Circuit breaker open.',
+          output: null as AdapterOutput | null,
+        };
+      }
+
+      const adapter = resolveAdapter(entry.connectorType);
+      if (!adapter) {
+        return {
+          entry,
+          skippedReason: `No adapter registered for connectorType=${entry.connectorType}`,
+          output: null as AdapterOutput | null,
+        };
+      }
+
+      try {
+        const output = await adapter(entry, adapterCtx);
+        return { entry, skippedReason: null as string | null, output };
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        const failOutput: AdapterOutput = {
+          tenders: [],
+          planned: [],
+          awards: [],
+          health: {
+            sourceSystem: entry.id,
+            label: entry.name,
+            officialUrl: entry.listingUrl,
+            status: 'unreachable',
+            lastAttemptedAt: nowIso,
+            lastSucceededAt: null,
+            fetchedCount: 0,
+            newCount: 0,
+            updatedCount: 0,
+            errorMessage: msg,
+            notes: 'Adapter threw an unhandled error; isolated from other sources.',
+          },
+          httpStatus: 0,
+          failureKind: 'parse-error',
+          diagnostic: msg,
+        };
+        return { entry, skippedReason: null, output: failOutput };
+      }
+    });
+
+    for (const item of results) {
+      const { entry, skippedReason, output } = item;
+      const prevRt = runtimeMap.get(entry.id);
+
+      if (skippedReason || !output) {
+        sourceHealthList.push({
+          sourceSystem: entry.id,
+          label: entry.name,
+          officialUrl: entry.listingUrl,
+          status: 'skipped',
+          lastAttemptedAt: nowIso,
+          lastSucceededAt: prevRt?.lastSucceededAt ?? null,
+          fetchedCount: 0,
+          newCount: 0,
+          updatedCount: 0,
+          errorMessage: skippedReason,
+          notes: skippedReason || 'Skipped',
+        });
+        continue;
+      }
+
+      const isHealthy = output.health.status === 'ok' || output.health.status === 'degraded';
+      const circuitUpdate = isHealthy
+        ? updateCircuitOnSuccess()
+        : updateCircuitOnFailure(entry.id, prevRt?.consecutiveFailures ?? 0, entry.failureThreshold, now);
+
+      runtimeMap.set(entry.id, {
+        ...(prevRt ?? ({} as SourceRuntimeMetrics)),
+        id: entry.id,
+        name: entry.name,
+        shortLabel: entry.shortLabel,
+        category: entry.category,
+        officialWebsite: entry.officialWebsite,
+        listingUrl: entry.listingUrl,
+        province: entry.province,
+        district: entry.district,
+        state: entry.state,
+        enabled: entry.enabled,
+        scheduleTier: entry.scheduleTier,
+        connectorType: entry.connectorType,
+        priority: entry.priority,
+        languages: entry.languages,
+        accessPolicy: entry.accessPolicy,
+        knownLimitations: entry.knownLimitations,
+        lastAttemptedAt: nowIso,
+        lastSucceededAt:
+          output.health.status === 'ok' ? nowIso : prevRt?.lastSucceededAt ?? null,
+        consecutiveFailures: circuitUpdate.consecutiveFailures,
+        circuitState: circuitUpdate.circuitState,
+        cooldownUntil: circuitUpdate.cooldownUntil,
+        recordsActive: 0,
+        recordsTotal: 0,
+        recordsPlanned: 0,
+        recordsAwarded: 0,
+        httpStatus: output.httpStatus,
+        failureKind: output.failureKind,
+        diagnostic: output.diagnostic ?? output.health.errorMessage,
+      });
+
+      sourceHealthList.push({
+        ...output.health,
+        lastSucceededAt:
+          output.health.lastSucceededAt ?? prevRt?.lastSucceededAt ?? null,
+      });
+
+      incomingTendersAll.push(...output.tenders);
+      for (const p of output.planned) plannedMap.set(p.id, p);
+      for (const a of output.awards) awardsMap.set(a.id, a);
+    }
+
+    // Track PROMISe cloud status transparently in health list (without stalling)
+    const promiseEntry = registry.find((r) => r.id === 'promise-lk');
+    if (promiseEntry && !sourceHealthList.some((s) => s.sourceSystem === 'promise-lk')) {
+      sourceHealthList.push({
+        sourceSystem: 'promise-lk',
+        label: promiseEntry.name,
+        officialUrl: promiseEntry.officialWebsite,
+        status: 'skipped',
+        lastAttemptedAt: nowIso,
+        lastSucceededAt: runtimeMap.get('promise-lk')?.lastSucceededAt ?? null,
+        fetchedCount: 0,
+        newCount: 0,
+        updatedCount: 0,
+        errorMessage: 'Cooldown mode in overseas cloud runner (TCP timeout on 124.43.177.184).',
+        notes: 'Use optional local Sri Lanka Android APK, iOS Shortcut, or Desktop app for PROMISe crawling.',
+      });
+    }
+
+    // Merge incoming tenders into existing map preserving history
+    const mergedMap = new Map<string, TenderRecord>(existingMap);
     let totalNew = 0;
     let totalUpdated = 0;
     let totalAmended = 0;
@@ -136,130 +532,117 @@ async function main(): Promise<void> {
     const newAmendmentLogEntries: AmendmentsFile['items'] = [];
     const pendingAiEnrichmentIds: string[] = [];
 
-    for (const res of connectorResults) {
-      const prevSourceHealth = previousSync?.sources.find(
-        (s) => s.sourceSystem === res.health.sourceSystem,
-      );
-      let sourceNew = 0;
-      let sourceUpdated = 0;
-
-      for (const incoming of res.records) {
-        const existing = mergedMap.get(incoming.id);
-        if (!existing) {
-          // Brand new tender discovered
-          sourceNew++;
-          totalNew++;
-          newlyDiscoveredIds.push(incoming.id);
-
-          const cachedAi = aiSummariesCache[incoming.id];
-          const ai =
-            cachedAi && cachedAi.sourceContentHash === incoming.contentHash
-              ? cachedAi
-              : buildGroundedSummary(incoming, nowIso);
-          if (!cachedAi || cachedAi.sourceContentHash !== incoming.contentHash) {
-            aiSummarizedCount++;
-            pendingAiEnrichmentIds.push(incoming.id);
-            aiSummariesCache[incoming.id] = ai;
-          }
-
-          mergedMap.set(incoming.id, {
-            ...incoming,
-            firstSeenAt: nowIso,
-            lastSeenAt: nowIso,
-            lastVerifiedAt: nowIso,
-            isNew: true,
-            isAmended: false,
-            amendments: [],
-            ai,
-          });
-        } else {
-          // Existing tender: preserve firstSeenAt, detect amendments, avoid marking cancelled on missing fields
-          const amendmentsDetected = detectAmendments(existing, incoming, nowIso);
-          const allAmendments = [...existing.amendments, ...amendmentsDetected];
-          const contentChanged = existing.contentHash !== incoming.contentHash;
-
-          if (contentChanged) {
-            sourceUpdated++;
-            totalUpdated++;
-          }
-          if (amendmentsDetected.length > 0) {
-            totalAmended++;
-            amendedIds.push(incoming.id);
-            for (const am of amendmentsDetected) {
-              newAmendmentLogEntries.push({
-                ...am,
-                tenderId: incoming.id,
-                tenderTitle: incoming.title,
-                procuringEntity: incoming.procuringEntity,
-                referenceNumber: incoming.referenceNumber,
-              });
-            }
-          }
-
-          // Preserve richer existing PDF excerpts / closing dates if incoming omitted them transiently
-          const mergedClosingAt = incoming.closingAt ?? existing.closingAt;
-          const mergedStatus = computeTenderStatus(
-            mergedClosingAt,
-            `${incoming.status} ${incoming.procurementMethod ?? ''} ${incoming.title}`,
-            now,
-          );
-
-          const cachedAi = aiSummariesCache[incoming.id] ?? existing.ai;
-          const needsAiRefresh = !cachedAi || cachedAi.sourceContentHash !== incoming.contentHash;
-          const ai = needsAiRefresh
-            ? buildGroundedSummary(incoming, nowIso)
-            : cachedAi;
-          if (needsAiRefresh) {
-            aiSummarizedCount++;
-            pendingAiEnrichmentIds.push(incoming.id);
-            aiSummariesCache[incoming.id] = ai;
-          }
-
-          const firstSeenMs = Date.parse(existing.firstSeenAt);
-          const isRecent = !Number.isNaN(firstSeenMs) && now.getTime() - firstSeenMs <= 48 * 60 * 60 * 1000;
-
-          mergedMap.set(incoming.id, {
-            ...incoming,
-            closingAt: mergedClosingAt,
-            status: mergedStatus,
-            firstSeenAt: existing.firstSeenAt,
-            lastSeenAt: nowIso,
-            lastVerifiedAt: nowIso,
-            isNew: isRecent,
-            isAmended: allAmendments.length > 0,
-            amendments: allAmendments.slice(-25),
-            ai,
-          });
+    for (const incoming of incomingTendersAll) {
+      const existing = mergedMap.get(incoming.id);
+      if (!existing) {
+        totalNew++;
+        newlyDiscoveredIds.push(incoming.id);
+        const cachedAi = aiSummariesCache[incoming.id];
+        const ai =
+          cachedAi && cachedAi.sourceContentHash === incoming.contentHash
+            ? cachedAi
+            : buildGroundedSummary(incoming, nowIso);
+        if (!cachedAi || cachedAi.sourceContentHash !== incoming.contentHash) {
+          aiSummarizedCount++;
+          pendingAiEnrichmentIds.push(incoming.id);
+          aiSummariesCache[incoming.id] = ai;
         }
-      }
+        mergedMap.set(incoming.id, {
+          ...incoming,
+          noticeType: incoming.noticeType ?? detectNoticeType(incoming.title, incoming.description, incoming.procurementMethod),
+          firstSeenAt: nowIso,
+          lastSeenAt: nowIso,
+          lastVerifiedAt: nowIso,
+          isNew: true,
+          isAmended: false,
+          amendments: [],
+          ai,
+        });
+      } else {
+        const contentChanged = existing.contentHash !== incoming.contentHash;
+        const amendmentsDetected = contentChanged
+          ? (await import('./lib/utils.ts')).detectAmendments(existing, incoming, nowIso)
+          : [];
+        const allAmendments = [...existing.amendments, ...amendmentsDetected];
+        if (contentChanged) totalUpdated++;
+        if (amendmentsDetected.length > 0) {
+          totalAmended++;
+          amendedIds.push(incoming.id);
+          for (const am of amendmentsDetected) {
+            newAmendmentLogEntries.push({
+              ...am,
+              tenderId: incoming.id,
+              tenderTitle: incoming.title,
+              procuringEntity: incoming.procuringEntity,
+              referenceNumber: incoming.referenceNumber,
+            });
+          }
+        }
+        const mergedClosingAt = incoming.closingAt ?? existing.closingAt;
+        const mergedPublishedAt = incoming.publishedAt ?? existing.publishedAt;
+        const mergedStatus = computeTenderStatus(
+          mergedClosingAt,
+          `${incoming.status} ${incoming.procurementMethod ?? ''} ${incoming.title}`,
+          now,
+          mergedPublishedAt,
+        );
+        const cachedAi = aiSummariesCache[incoming.id] ?? existing.ai;
+        const needsAiRefresh = !cachedAi || cachedAi.sourceContentHash !== incoming.contentHash;
+        const ai = needsAiRefresh ? buildGroundedSummary(incoming, nowIso) : cachedAi;
+        if (needsAiRefresh) {
+          aiSummarizedCount++;
+          pendingAiEnrichmentIds.push(incoming.id);
+          aiSummariesCache[incoming.id] = ai;
+        }
+        const firstSeenMs = Date.parse(existing.firstSeenAt);
+        const isRecent = !Number.isNaN(firstSeenMs) && now.getTime() - firstSeenMs <= 48 * 60 * 60 * 1000;
 
-      sourceHealthList.push({
-        ...res.health,
-        lastSucceededAt: res.health.lastSucceededAt ?? prevSourceHealth?.lastSucceededAt ?? null,
-        newCount: sourceNew,
-        updatedCount: sourceUpdated,
-      });
+        mergedMap.set(incoming.id, {
+          ...existing,
+          ...incoming,
+          closingAt: mergedClosingAt,
+          publishedAt: mergedPublishedAt,
+          status: mergedStatus,
+          noticeType: incoming.noticeType ?? existing.noticeType ?? detectNoticeType(incoming.title, incoming.description, incoming.procurementMethod),
+          firstSeenAt: existing.firstSeenAt,
+          lastSeenAt: nowIso,
+          lastVerifiedAt: nowIso,
+          isNew: isRecent,
+          isAmended: allAmendments.length > 0,
+          amendments: allAmendments.slice(-25),
+          ai,
+        });
+      }
     }
 
-    // Refresh time-sensitive statuses (active -> closing-soon -> closed) on untouched preserved records
-    const allTenders: TenderRecord[] = [];
+    // Refresh time-sensitive statuses on preserved records
+    const refreshedAll: TenderRecord[] = [];
     for (const record of mergedMap.values()) {
       const refreshedStatus =
         record.status === 'awarded' || record.status === 'cancelled'
           ? record.status
-          : computeTenderStatus(record.closingAt, `${record.procurementMethod ?? ''} ${record.title}`, now);
+          : computeTenderStatus(
+              record.closingAt,
+              `${record.procurementMethod ?? ''} ${record.title}`,
+              now,
+              record.publishedAt,
+            );
       const firstSeenMs = Date.parse(record.firstSeenAt);
       const isNew = !Number.isNaN(firstSeenMs) && now.getTime() - firstSeenMs <= 48 * 60 * 60 * 1000;
-      const ai = record.ai ?? buildGroundedSummary(record, nowIso);
-      allTenders.push({
+      refreshedAll.push({
         ...record,
         status: refreshedStatus,
         isNew,
-        ai,
+        noticeType: record.noticeType ?? detectNoticeType(record.title, record.description, record.procurementMethod),
+        ai: record.ai ?? buildGroundedSummary(record, nowIso),
       });
     }
 
-    // Optional GitHub Actions GEMINI_API_KEY enrichment (delta-only; safely no-ops if secret absent)
+    // Cross-source & multilingual deduplication
+    const dedupResult = deduplicateAcrossSources(refreshedAll, nowIso);
+    const allTenders = dedupResult.deduplicated;
+
+    // Optional delta-only Cloud Gemini enrichment
     if (!dryRun && pendingAiEnrichmentIds.length > 0 && process.env.GEMINI_API_KEY) {
       const cloudAi = await maybeEnrichWithCloudGemini(
         allTenders,
@@ -269,21 +652,54 @@ async function main(): Promise<void> {
       );
       if (cloudAi.enrichedCount > 0) {
         aiSummarizedCount += cloudAi.enrichedCount;
-        console.log(`[Tender LK] Cloud Gemini summarized ${cloudAi.enrichedCount} new/changed tender(s).`);
-      }
-      if (cloudAi.stoppedReason) {
-        console.warn(`[Tender LK] Cloud Gemini stopped gracefully: ${cloudAi.stoppedReason}`);
+        console.log(`[Tender LK v1.4] Cloud Gemini enriched ${cloudAi.enrichedCount} new/changed tender(s).`);
       }
     }
 
-    // Sort newest published first, then closing soonest
     allTenders.sort((a, b) => {
       const aTime = Date.parse(a.publishedAt || a.firstSeenAt) || 0;
       const bTime = Date.parse(b.publishedAt || b.firstSeenAt) || 0;
       return bTime - aTime;
     });
 
-    // Compute aggregate statistics
+    // Partition active/recent (<=120 days or open/closing-soon/unknown) vs archived closed older notices
+    const archiveCutoffMs = now.getTime() - 120 * 24 * 60 * 60 * 1000;
+    const primaryTenders: TenderRecord[] = [];
+    const archiveBuckets = new Map<string, TenderRecord[]>();
+
+    for (const t of allTenders) {
+      const isHistoricalClosed =
+        t.status === 'closed' &&
+        (Date.parse(t.closingAt || t.publishedAt || t.firstSeenAt) || 0) < archiveCutoffMs;
+      if (isHistoricalClosed) {
+        const yearMatch = (t.closingAt || t.publishedAt || '').slice(0, 4);
+        const bucketKey = /^202\d$/.test(yearMatch) ? yearMatch : 'legacy';
+        const list = archiveBuckets.get(bucketKey) ?? [];
+        list.push(t);
+        archiveBuckets.set(bucketKey, list);
+      } else {
+        primaryTenders.push(t);
+      }
+    }
+
+    const allPlanned = Array.from(plannedMap.values()).sort((a, b) =>
+      (b.fiscalYear || '').localeCompare(a.fiscalYear || '') ||
+      (Date.parse(b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.publishedAt || a.firstSeenAt) || 0),
+    );
+    const allAwards = Array.from(awardsMap.values()).sort(
+      (a, b) => (Date.parse(b.awardDate || b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.awardDate || a.publishedAt || a.firstSeenAt) || 0),
+    );
+
+    const coverageSnapshot = buildCoverageSnapshot({
+      registry,
+      runtimeMap,
+      allTenders,
+      allPlanned,
+      allAwards,
+      nowIso,
+    });
+
+    // Aggregate metrics
     const categories: Record<string, number> = {};
     let activeCount = 0;
     let closingSoonCount = 0;
@@ -291,8 +707,9 @@ async function main(): Promise<void> {
     let amendedCount = 0;
     let awardedCount = 0;
     let closedCount = 0;
+    let supplierRegCount = 0;
 
-    for (const t of allTenders) {
+    for (const t of primaryTenders) {
       categories[t.category] = (categories[t.category] ?? 0) + 1;
       if (t.status === 'active' || t.status === 'closing-soon') activeCount++;
       if (t.status === 'closing-soon') closingSoonCount++;
@@ -300,24 +717,43 @@ async function main(): Promise<void> {
       if (t.isAmended) amendedCount++;
       if (t.status === 'awarded') awardedCount++;
       if (t.status === 'closed') closedCount++;
+      if (t.noticeType === 'supplier-registration') supplierRegCount++;
     }
+
+    const searchIndex: SearchIndexItem[] = allTenders.map((t) => ({
+      id: t.id,
+      t: t.title.slice(0, 140),
+      e: t.procuringEntity.slice(0, 90),
+      c: t.category,
+      p: t.province ?? null,
+      d: t.district ?? null,
+      s: t.status,
+      nt: t.noticeType ?? 'tender-ifb',
+      src: t.sourceSystem,
+      ref: t.referenceNumber,
+      cl: t.closingAt,
+      pub: t.publishedAt,
+      docs: t.attachments.length,
+    }));
 
     const okSources = sourceHealthList.filter((s) => s.status === 'ok' || s.status === 'degraded');
     const runStatus: SyncRunEntry['status'] =
-      okSources.length === sourceHealthList.length
+      okSources.length === selectedEntries.length && selectedEntries.length > 0
         ? 'success'
         : okSources.length > 0
           ? 'partial'
           : 'failed';
 
     const durationMs = Date.now() - startedMs;
+    const activeConnectorCount = registry.filter((r) => r.state === 'active' && r.enabled).length;
+
     const runEntry: SyncRunEntry = {
       runId: `sync-${now.getTime()}`,
       startedAt: nowIso,
       completedAt: new Date().toISOString(),
       trigger,
       status: runStatus,
-      totalTenders: allTenders.length,
+      totalTenders: primaryTenders.length,
       newTenders: totalNew,
       updatedTenders: totalUpdated,
       amendedTenders: totalAmended,
@@ -332,7 +768,7 @@ async function main(): Promise<void> {
     };
 
     const nextSyncStatus: SyncStatus = {
-      schemaVersion: '1.0.0',
+      schemaVersion: '1.4.0',
       timezone: 'Asia/Colombo',
       lastAttemptedAt: nowIso,
       lastSuccessfulAt:
@@ -340,44 +776,40 @@ async function main(): Promise<void> {
       nextScheduledColombo: getNextScheduledColomboIso(now),
       scheduleSlotsColombo: ['08:00', '12:00', '18:00'],
       totals: {
-        all: allTenders.length,
+        all: primaryTenders.length,
         active: activeCount,
         closingSoon: closingSoonCount,
         newRecent: newRecentCount,
         amended: amendedCount,
         awarded: awardedCount,
         closed: closedCount,
+        planned: allPlanned.length,
+        awards: allAwards.length,
+        supplierRegistrations: supplierRegCount,
+        archived: allTenders.length - primaryTenders.length,
       },
+      registrySourceCount: registry.length,
+      activeConnectorCount,
+      provincesWithLiveData: coverageSnapshot.provincesWithLiveData,
+      districtsWithLiveData: coverageSnapshot.districtsWithLiveData,
       categories,
       sources: sourceHealthList,
       recentRuns: [runEntry, ...(previousSync?.recentRuns ?? [])].slice(0, 30),
     };
 
-    // Update Morning / Midday / Evening digest in Asia/Colombo
     const { dateStr } = getColomboParts(now);
-    const { slot, slotLabel } = getCurrentColomboSlot(now);
-    const digestId = `${dateStr}-${slot}`;
-    const closingSoonIds = allTenders
-      .filter((t) => t.status === 'closing-soon')
-      .slice(0, 15)
-      .map((t) => t.id);
-
+    const { slot: digestSlot, slotLabel } = getCurrentColomboSlot(now);
+    const digestId = `${dateStr}-${digestSlot}`;
     const digestEntry: DigestEntry = {
       id: digestId,
-      slot,
+      slot: digestSlot,
       slotLabel,
       dateColombo: dateStr,
       generatedAt: nowIso,
-      summary: `Indexed ${allTenders.length} official Sri Lankan procurement records (${activeCount} active, ${closingSoonCount} closing within 7 days, ${totalNew} newly discovered in this run, ${totalAmended} amended).`,
-      newTenderIds: (newlyDiscoveredIds.length > 0
-        ? newlyDiscoveredIds
-        : allTenders.filter((t) => t.isNew).map((t) => t.id)
-      ).slice(0, 20),
-      closingSoonIds,
-      amendedTenderIds: (amendedIds.length > 0
-        ? amendedIds
-        : allTenders.filter((t) => t.isAmended).map((t) => t.id)
-      ).slice(0, 20),
+      summary: `Aggregated ${primaryTenders.length} recent/active notices across ${coverageSnapshot.provincesWithLiveData}/9 provinces & ${activeConnectorCount} active connectors (${activeCount} open, ${closingSoonCount} closing ≤7d, ${allPlanned.length} Radar plans, ${allAwards.length} contract awards, ${totalNew} newly discovered).`,
+      newTenderIds: (newlyDiscoveredIds.length > 0 ? newlyDiscoveredIds : primaryTenders.filter((t) => t.isNew).map((t) => t.id)).slice(0, 20),
+      closingSoonIds: primaryTenders.filter((t) => t.status === 'closing-soon').slice(0, 15).map((t) => t.id),
+      amendedTenderIds: (amendedIds.length > 0 ? amendedIds : primaryTenders.filter((t) => t.isAmended).map((t) => t.id)).slice(0, 20),
       stats: {
         totalActive: activeCount,
         newCount: totalNew || newRecentCount,
@@ -386,32 +818,61 @@ async function main(): Promise<void> {
       },
     };
 
-    const nextDigests = [
-      digestEntry,
-      ...previousDigests.filter((d) => d.id !== digestId),
-    ].slice(0, 21);
-
+    const nextDigests = [digestEntry, ...previousDigests.filter((d) => d.id !== digestId)].slice(0, 21);
     const nextAmendments: AmendmentsFile = {
       updatedAt: nowIso,
       items: [...newAmendmentLogEntries, ...previousAmendments.items].slice(0, 200),
     };
 
     const nextDataset: TendersDataset = {
-      schemaVersion: '1.0.0',
+      schemaVersion: '1.4.0',
       generatedAt: nowIso,
       sourceNotice:
-        'Public Sri Lankan Government Procurement Notices aggregated from official public portals (PROMISe, Ministry of Finance Treasury, World Bank Sri Lanka API). Official source notices remain authoritative.',
-      count: allTenders.length,
-      tenders: allTenders,
+        'Aggregated nationwide from verified public Sri Lankan government, provincial, university, SOE, and multilateral procurement sources. Official source notices remain authoritative.',
+      count: primaryTenders.length,
+      tenders: primaryTenders,
+    };
+
+    const nextPlanned: PlannedDataset = {
+      schemaVersion: '1.4.0',
+      generatedAt: nowIso,
+      sourceNotice:
+        'Official upcoming/planned procurements (ePMS Master Procurement Plans & World Bank GPNs). Kept strictly separate from live tender invitations.',
+      count: allPlanned.length,
+      items: allPlanned,
+    };
+
+    const nextAwards: AwardsDataset = {
+      schemaVersion: '1.4.0',
+      generatedAt: nowIso,
+      coverageNotice:
+        'Publicly disclosed contract awards from active verified sources only. This is NOT an exhaustive registry of all Sri Lankan public contracts.',
+      count: allAwards.length,
+      items: allAwards,
     };
 
     if (!dryRun) {
-      // Preserve last successful dataset if ALL sources failed and previous dataset had records
       if (runStatus === 'failed' && previousDataset.tenders.length > 0) {
         fs.writeFileSync(SYNC_STATUS_PATH, JSON.stringify(nextSyncStatus, null, 2) + '\n');
-        console.warn('[Tender LK] All sources failed; preserved previous tenders.json untouched.');
+        fs.writeFileSync(COVERAGE_PATH, JSON.stringify(coverageSnapshot, null, 2) + '\n');
+        console.warn('[Tender LK v1.4] All active sources failed; preserved previous datasets untouched.');
       } else {
         fs.writeFileSync(TENDERS_PATH, JSON.stringify(nextDataset, null, 2) + '\n');
+        for (const [bucket, items] of archiveBuckets.entries()) {
+          const archDs: TendersDataset = {
+            schemaVersion: '1.4.0',
+            generatedAt: nowIso,
+            sourceNotice: `Archived historical Sri Lankan procurement notices (${bucket}).`,
+            count: items.length,
+            tenders: items,
+          };
+          fs.writeFileSync(path.join(DATA_DIR, `archive-${bucket}.json`), JSON.stringify(archDs, null, 2) + '\n');
+        }
+        fs.writeFileSync(PLANNED_PATH, JSON.stringify(nextPlanned, null, 2) + '\n');
+        fs.writeFileSync(AWARDS_PATH, JSON.stringify(nextAwards, null, 2) + '\n');
+        fs.writeFileSync(COVERAGE_PATH, JSON.stringify(coverageSnapshot, null, 2) + '\n');
+        fs.writeFileSync(SEARCH_INDEX_PATH, JSON.stringify(searchIndex) + '\n');
+        fs.writeFileSync(HTTP_CACHE_PATH, JSON.stringify(httpCache, null, 2) + '\n');
         fs.writeFileSync(SYNC_STATUS_PATH, JSON.stringify(nextSyncStatus, null, 2) + '\n');
         fs.writeFileSync(DIGESTS_PATH, JSON.stringify(nextDigests, null, 2) + '\n');
         fs.writeFileSync(AMENDMENTS_PATH, JSON.stringify(nextAmendments, null, 2) + '\n');
@@ -423,22 +884,21 @@ async function main(): Promise<void> {
       JSON.stringify(
         {
           status: runStatus,
-          totalTenders: allTenders.length,
-          activeCount,
-          closingSoonCount,
-          awardedCount,
-          closedCount,
-          newTenders: totalNew,
-          updatedTenders: totalUpdated,
-          amendedTenders: totalAmended,
-          pendingAiEnrichmentIds: pendingAiEnrichmentIds.slice(0, 15),
           durationMs,
-          sources: sourceHealthList.map((s) => ({
-            source: s.sourceSystem,
+          registrySources: registry.length,
+          activeConnectors: activeConnectorCount,
+          primaryTenders: primaryTenders.length,
+          archivedTenders: allTenders.length - primaryTenders.length,
+          plannedItems: allPlanned.length,
+          awardItems: allAwards.length,
+          provincesWithLiveData: coverageSnapshot.provincesWithLiveData,
+          districtsWithLiveData: coverageSnapshot.districtsWithLiveData,
+          dedup: dedupResult.stats,
+          sourceResults: sourceHealthList.map((s) => ({
+            id: s.sourceSystem,
             status: s.status,
             fetched: s.fetchedCount,
-            new: s.newCount,
-            error: s.errorMessage,
+            err: s.errorMessage,
           })),
         },
         null,
@@ -451,6 +911,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((err) => {
-  console.error('[Tender LK] Fatal ingestion error:', err);
+  console.error('[Tender LK v1.4] Fatal ingestion error:', err);
   process.exit(1);
 });

@@ -1,0 +1,1283 @@
+{
+  "schemaVersion": "1.4.0",
+  "generatedAt": "2026-12-26T15:36:18.208Z",
+  "sourceNotice": "Archived historical Sri Lankan procurement notices (2023).",
+  "count": 11,
+  "tenders": [
+    {
+      "id": "treasury-83",
+      "sourceId": "83",
+      "sourceSystem": "treasury-lk",
+      "sourceLabel": "Ministry of Finance Sri Lanka",
+      "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "referenceNumber": null,
+      "title": "Tender for supply and delivery of 05 Baggage Tractors for use within Bandaranaike International Airport - GSE-ICB-06-2023",
+      "procuringEntity": "Procurement Notice",
+      "description": "Tender for supply and delivery of 05 Baggage Tractors for use within Bandaranaike International Airport - GSE-ICB-06-2023 \n\n Tender for supply and delivery of 02 Towable Air Conditioning Unit (ACU) for use within Bandaranaike International Airport-GSE-ICB-07-2023",
+      "publishedAt": "2023-11-18T18:17:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": "International Competitive Bidding (ICB)",
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Transport, Aviation & Fleet",
+      "cpvCodes": [],
+      "location": "Gampaha, Sri Lanka",
+      "district": "Gampaha",
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Procurement Notice",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "treasury-att-124",
+          "title": "Notice",
+          "url": "https://www.treasury.gov.lk/api/file/130a00fc-17d1-4fbf-a1e2-6cd0d998bf04",
+          "mimeType": null,
+          "language": null,
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "5f79afd8be141ec0",
+      "firstSeenAt": "2026-12-26T08:27:58.310Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": true,
+      "amendments": [
+        {
+          "detectedAt": "2026-12-26T15:25:34.003Z",
+          "field": "status",
+          "previousValue": "active",
+          "newValue": "unknown",
+          "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        }
+      ],
+      "ai": {
+        "plainEnglishSummary": "Procurement Notice invites bids for \"Tender for supply and delivery of 05 Baggage Tractors for use within Bandaranaike International Airport - GSE-ICB-06-2023\" (ID: 83) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Procurement Notice (Transport, Aviation & Fleet, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Gampaha, Sri Lanka. Official Documents Available: Notice.",
+        "keyCommercialRequirements": [
+          "Procurement Method: International Competitive Bidding (ICB)",
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "Ministry of Finance Sri Lanka — ID: 83 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Official Attachment: Notice (https://www.treasury.gov.lk/api/file/130a00fc-17d1-4fbf-a1e2-6cd0d998bf04)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "5f79afd8be141ec0"
+      },
+      "noticeType": "tender-ifb",
+      "province": "Western",
+      "projectLocation": "Gampaha, Western",
+      "officeLocation": "Colombo, Western",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "treasury-lk",
+          "sourceLabel": "Treasury LK",
+          "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ]
+    },
+    {
+      "id": "sjp-ac-lk-f7b90c2517",
+      "sourceId": "f7b90c2517",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Paper Add English",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Paper Add English — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "publishedAt": "2023-11-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "Office Supplies, Uniforms & Furniture",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/11/Paper-Add-English.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-21-f7b90c2517",
+          "title": "Paper Add English",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2023/11/Paper-Add-English.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "c7e2db5791b7afc5",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Paper Add English\" (ID: f7b90c2517). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (Office Supplies, Uniforms & Furniture, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Paper Add English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: f7b90c2517 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Paper Add English (https://www.sjp.ac.lk/wp-content/uploads/2023/11/Paper-Add-English.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "c7e2db5791b7afc5"
+      }
+    },
+    {
+      "id": "treasury-82",
+      "sourceId": "82",
+      "sourceSystem": "treasury-lk",
+      "sourceLabel": "Ministry of Finance Sri Lanka",
+      "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "referenceNumber": null,
+      "title": "Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023",
+      "procuringEntity": "Sri Lankan Airlines Ltd",
+      "description": "Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023 \n\n Tender for supply and delivery of 03 Self Propelled Conveyor Belt Loaders with canopy&ndash; GSE-ICB-05-2023",
+      "publishedAt": "2023-10-31T08:28:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": "International Competitive Bidding (ICB)",
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Sri Lanka",
+      "district": "Colombo",
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Sri Lankan Airlines Ltd",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "treasury-att-122",
+          "title": "Procurement Notice",
+          "url": "https://www.treasury.gov.lk/api/file/f87fe68c-4316-4a98-a9ab-b9a431ef35c7",
+          "mimeType": null,
+          "language": null,
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "f041112c62727e91",
+      "firstSeenAt": "2026-12-26T08:27:58.310Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": true,
+      "amendments": [
+        {
+          "detectedAt": "2026-12-26T15:25:34.003Z",
+          "field": "status",
+          "previousValue": "active",
+          "newValue": "unknown",
+          "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        }
+      ],
+      "ai": {
+        "plainEnglishSummary": "Sri Lankan Airlines Ltd invites bids for \"Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023\" (ID: 82) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Procurement Notice.",
+        "keyCommercialRequirements": [
+          "Procurement Method: International Competitive Bidding (ICB)",
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "Ministry of Finance Sri Lanka — ID: 82 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/f87fe68c-4316-4a98-a9ab-b9a431ef35c7)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "f041112c62727e91"
+      },
+      "noticeType": "tender-ifb",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "treasury-lk",
+          "sourceLabel": "Treasury LK",
+          "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ]
+    },
+    {
+      "id": "treasury-80",
+      "sourceId": "80",
+      "sourceSystem": "treasury-lk",
+      "sourceLabel": "Ministry of Finance Sri Lanka",
+      "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "referenceNumber": null,
+      "title": "Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023",
+      "procuringEntity": "Sri Lankan Airlines Ltd",
+      "description": "Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023 \n\n Tender for supply and delivery of 50 Covered Baggage Trollies - GSE-ICB-03-2023",
+      "publishedAt": "2023-10-17T04:22:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": "International Competitive Bidding (ICB)",
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Transport, Aviation & Fleet",
+      "cpvCodes": [],
+      "location": "Sri Lanka",
+      "district": "Colombo",
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Sri Lankan Airlines Ltd",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "treasury-att-119",
+          "title": "Procurement Notice",
+          "url": "https://www.treasury.gov.lk/api/file/bf425c8c-57b2-493b-a5be-b091f462229f",
+          "mimeType": null,
+          "language": null,
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "8f6cde52be5c2f43",
+      "firstSeenAt": "2026-12-26T08:27:58.310Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": true,
+      "amendments": [
+        {
+          "detectedAt": "2026-12-26T15:25:34.003Z",
+          "field": "status",
+          "previousValue": "active",
+          "newValue": "unknown",
+          "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        }
+      ],
+      "ai": {
+        "plainEnglishSummary": "Sri Lankan Airlines Ltd invites bids for \"Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023\" (ID: 80) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (Transport, Aviation & Fleet, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Procurement Notice.",
+        "keyCommercialRequirements": [
+          "Procurement Method: International Competitive Bidding (ICB)",
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "Ministry of Finance Sri Lanka — ID: 80 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/bf425c8c-57b2-493b-a5be-b091f462229f)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "8f6cde52be5c2f43"
+      },
+      "noticeType": "tender-ifb",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "treasury-lk",
+          "sourceLabel": "Treasury LK",
+          "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ]
+    },
+    {
+      "id": "sjp-ac-lk-178bfb4b70",
+      "sourceId": "178bfb4b70",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Advertisement – Sinhala",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Download Advertisement – Sinhala",
+      "publishedAt": "2023-10-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/download-advertisement-sinhala.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-22-178bfb4b70",
+          "title": "Advertisement – Sinhala",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/download-advertisement-sinhala.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "e4d3c98f309f0de9",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Advertisement – Sinhala\" (ID: 178bfb4b70). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Advertisement – Sinhala.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: 178bfb4b70 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Advertisement – Sinhala (https://www.sjp.ac.lk/wp-content/uploads/2023/10/download-advertisement-sinhala.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "e4d3c98f309f0de9"
+      }
+    },
+    {
+      "id": "sjp-ac-lk-898a5f84c7",
+      "sourceId": "898a5f84c7",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Advertisement – English",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Download Advertisement – English",
+      "publishedAt": "2023-10-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Advertisement-%E2%80%93-English.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-23-898a5f84c7",
+          "title": "Advertisement – English",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Advertisement-%E2%80%93-English.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "10f09a42833b2b59",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Advertisement – English\" (ID: 898a5f84c7). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Advertisement – English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: 898a5f84c7 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Advertisement – English (https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Advertisement-%E2%80%93-English.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "10f09a42833b2b59"
+      }
+    },
+    {
+      "id": "sjp-ac-lk-2c1979edd4",
+      "sourceId": "2c1979edd4",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Download Application (English)",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Download Application (English)",
+      "publishedAt": "2023-10-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Application-English.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-26-2c1979edd4",
+          "title": "Download Application (English)",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Application-English.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "51ca281ca7837da7",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Download Application (English)\" (ID: 2c1979edd4). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Download Application (English).",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: 2c1979edd4 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Download Application (English) (https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Application-English.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "51ca281ca7837da7"
+      }
+    },
+    {
+      "id": "treasury-79",
+      "sourceId": "79",
+      "sourceSystem": "treasury-lk",
+      "sourceLabel": "Ministry of Finance Sri Lanka",
+      "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "referenceNumber": null,
+      "title": "Request for Expressions of Interest",
+      "procuringEntity": "Ministry of Finance, Economic Stabilization and National Policies",
+      "description": "Request for Expressions of Interest \nSelection and Employment of an Independent Assurer (IA) for Functional and Non-Functional Testing of\nElectronic Government Procurement (e-GP) System",
+      "publishedAt": "2023-09-27T11:31:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": "Public Financial Management Strengthening (PFMS) Project, Department of Public Finance",
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "ICT & Digital Systems",
+      "cpvCodes": [],
+      "location": "Sri Lanka",
+      "district": "Colombo",
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Ministry of Finance, Economic Stabilization and National Policies",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "treasury-att-117",
+          "title": "Notice",
+          "url": "https://www.treasury.gov.lk/api/file/5f8efab5-7680-44bd-9c01-391ff022c0f6",
+          "mimeType": null,
+          "language": null,
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "e7820752e6a7701e",
+      "firstSeenAt": "2026-12-26T08:27:58.310Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": true,
+      "amendments": [
+        {
+          "detectedAt": "2026-12-26T15:25:34.003Z",
+          "field": "status",
+          "previousValue": "active",
+          "newValue": "unknown",
+          "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        }
+      ],
+      "ai": {
+        "plainEnglishSummary": "Ministry of Finance, Economic Stabilization and National Policies invites bids for \"Request for Expressions of Interest\" (ID: 79) via Public Financial Management Strengthening (PFMS) Project, Department of Public Finance. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Ministry of Finance, Economic Stabilization and National Policies (ICT & Digital Systems, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Notice.",
+        "keyCommercialRequirements": [
+          "Procurement Method: Public Financial Management Strengthening (PFMS) Project, Department of Public Finance",
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "Ministry of Finance Sri Lanka — ID: 79 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Official Attachment: Notice (https://www.treasury.gov.lk/api/file/5f8efab5-7680-44bd-9c01-391ff022c0f6)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "e7820752e6a7701e"
+      },
+      "noticeType": "general-notice",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "treasury-lk",
+          "sourceLabel": "Treasury LK",
+          "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ]
+    },
+    {
+      "id": "treasury-78",
+      "sourceId": "78",
+      "sourceSystem": "treasury-lk",
+      "sourceLabel": "Ministry of Finance Sri Lanka",
+      "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "referenceNumber": "LMS/MKT/TDR/23/02",
+      "title": "PFD Ref. ProcuNotice20230425001",
+      "procuringEntity": "Ministry of Industries",
+      "description": "PFD Ref. ProcuNotice20230425001 \n\n Sale of Heavy Mineral Sands \n\n International Competitive Bidding \n\n Tender Reference No: LMS/MKT/TDR/23/02 \n\n \n\n \n\n Bid Submission Deadline: 03/05/2023 at 10.00 am​",
+      "publishedAt": "2023-04-25T01:29:00.000Z",
+      "openingAt": null,
+      "closingAt": "2023-05-03T08:30:00.000Z",
+      "procurementMethod": "International Competitive Bidding (ICB)",
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Sri Lanka",
+      "district": "Colombo",
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Ministry of Industries",
+        "email": null,
+        "phone": "0230425001",
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "treasury-att-115",
+          "title": "Notice",
+          "url": "https://www.treasury.gov.lk/api/file/00e4cb95-2323-4e6e-a65c-cf76b8d47ae8",
+          "mimeType": null,
+          "language": null,
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "ce859c7bff854e2f",
+      "firstSeenAt": "2026-12-26T08:27:58.310Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Ministry of Industries invites bids for \"PFD Ref. ProcuNotice20230425001\" (Ref: LMS/MKT/TDR/23/02) via International Competitive Bidding (ICB). Submissions close on 03 May 2023, 02:00 pm LKT.",
+        "executiveSummary": "Procuring Entity: Ministry of Industries (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Submissions close on 03 May 2023, 02:00 pm LKT. Official Documents Available: Notice.",
+        "keyCommercialRequirements": [
+          "Procurement Method: International Competitive Bidding (ICB)",
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?"
+        ],
+        "citations": [
+          "Ministry of Finance Sri Lanka — Ref: LMS/MKT/TDR/23/02 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Official Attachment: Notice (https://www.treasury.gov.lk/api/file/00e4cb95-2323-4e6e-a65c-cf76b8d47ae8)"
+        ],
+        "generatedAt": "2026-12-26T08:27:58.310Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "ce859c7bff854e2f"
+      },
+      "noticeType": "tender-ifb",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "high",
+      "sourceCitations": [
+        {
+          "sourceId": "treasury-lk",
+          "sourceLabel": "Treasury LK",
+          "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ]
+    },
+    {
+      "id": "health-nw-lk-67fc02b3ff",
+      "sourceId": "67fc02b3ff",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2023",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2023 — Published by PDHS North Western Province.",
+      "publishedAt": "2023-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-5.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Pro_Not_MEI_2023_01-16.jpeg",
+          "mimeType": null,
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-5.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-5.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Pro_Not_MEI_2023_01-16.jpeg",
+          "mimeType": null,
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "1f957d2dfe88acc6",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2023\" (ID: 67fc02b3ff). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: 67fc02b3ff (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Pro_Not_MEI_2023_01-16.jpeg)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Pro_Not_MEI_2023_01-16.jpeg)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "1f957d2dfe88acc6"
+      }
+    },
+    {
+      "id": "health-nw-lk-2fdc75ccfa",
+      "sourceId": "2fdc75ccfa",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": "tice of Hospital Canteens and Car Parks - 2023",
+      "title": "Procurement Notice of Hospital Canteens and Car Parks - 2023 : Base Hospitals Dambadeniya, Galgamuwa, Nikaveratiya and Marawila",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Procurement Notice of Hospital Canteens and Car Parks - 2023 : Base Hospitals Dambadeniya, Galgamuwa, Nikaveratiya and Marawila — Published by PDHS North Western Province.",
+      "publishedAt": "2023-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Kurunegala, North Western",
+      "district": "Kurunegala",
+      "province": "North Western",
+      "projectLocation": "Kurunegala, North Western",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-6.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Car_Park_2023.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-6.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-6.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Car_Park_2023.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "1e1f67d8918b0d7f",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Procurement Notice of Hospital Canteens and Car Parks - 2023 : Base Hospitals Dambadeniya, Galgamuwa, Nikaveratiya and Marawila\" (Ref: tice of Hospital Canteens and Car Parks - 2023). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — Ref: tice of Hospital Canteens and Car Parks - 2023 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Car_Park_2023.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Car_Park_2023.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "1e1f67d8918b0d7f"
+      }
+    }
+  ]
+}

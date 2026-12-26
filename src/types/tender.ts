@@ -1,4 +1,65 @@
-export type SourceSystem = 'promise-lk' | 'treasury-lk' | 'worldbank-lk' | 'manual-import';
+export type KnownSourceSystem =
+  | 'promise-lk'
+  | 'treasury-lk'
+  | 'worldbank-lk'
+  | 'worldbank-lk-awards'
+  | 'epms-nprocom-plans'
+  | 'gazette-lk'
+  | 'health-gov-lk'
+  | 'manual-import';
+
+export type SourceSystem = KnownSourceSystem | (string & {});
+
+export type NoticeType =
+  | 'tender-ifb'
+  | 'rfq'
+  | 'rfp'
+  | 'rfi'
+  | 'eoi'
+  | 'prequalification'
+  | 'supplier-registration'
+  | 'framework-agreement'
+  | 'auction-disposal'
+  | 'amendment'
+  | 'cancellation'
+  | 'contract-award'
+  | 'planned-procurement'
+  | 'general-notice';
+
+export type SourceLifecycleState =
+  | 'discovered'
+  | 'under-verification'
+  | 'active'
+  | 'temporarily-unavailable'
+  | 'stale'
+  | 'restricted'
+  | 'manual-import-only'
+  | 'deprecated';
+
+export type SourceCategory =
+  | 'national-portal'
+  | 'ministry'
+  | 'department'
+  | 'soe-statutory'
+  | 'provincial-council'
+  | 'district-secretariat'
+  | 'local-authority'
+  | 'university'
+  | 'hospital-health'
+  | 'bank-financial'
+  | 'multilateral'
+  | 'gazette'
+  | 'newspaper'
+  | 'corporate';
+
+export type ExtractionMethod =
+  | 'api-json'
+  | 'rss-feed'
+  | 'html-structured'
+  | 'wp-rest-api'
+  | 'pdf-text'
+  | 'ocr-tesseract'
+  | 'manual-import';
 
 export type ProcurementGroup =
   | 'Goods'
@@ -37,6 +98,8 @@ export interface TenderAttachment {
   mimeType: string | null;
   language: string | null;
   extractedExcerpt: string | null;
+  ocrUsed?: boolean;
+  extractionMethod?: ExtractionMethod;
 }
 
 export interface TenderAmendment {
@@ -45,6 +108,20 @@ export interface TenderAmendment {
   previousValue: string | null;
   newValue: string | null;
   summary: string;
+}
+
+export interface SourceCitation {
+  sourceId: string;
+  sourceLabel: string;
+  sourceUrl: string;
+  language?: string | null;
+  seenAt: string;
+}
+
+export interface FieldConflict {
+  field: string;
+  values: { sourceId: string; value: string }[];
+  detectedAt: string;
 }
 
 export interface TenderAiInsight {
@@ -80,6 +157,20 @@ export interface TenderRecord {
   cpvCodes: string[];
   location: string | null;
   district: string | null;
+  /** v1.4 nationwide enrichment fields (optional for backwards compatibility) */
+  noticeType?: NoticeType;
+  province?: string | null;
+  projectLocation?: string | null;
+  officeLocation?: string | null;
+  languages?: ('English' | 'Sinhala' | 'Tamil')[];
+  extractionMethod?: ExtractionMethod;
+  extractionConfidence?: 'high' | 'medium' | 'low';
+  ocrUsed?: boolean;
+  sourceCitations?: SourceCitation[];
+  fieldConflicts?: FieldConflict[];
+  potentialDuplicateIds?: string[];
+  linkedPlanId?: string | null;
+  linkedAwardId?: string | null;
   fundingSource: string | null;
   estimatedValue: EstimatedValue;
   bidSecurity: string | null;
@@ -104,6 +195,214 @@ export interface TenderRecord {
   /** IDs of related tenders from other sources referring to the same procurement */
   crossSourceMatchIds?: string[];
   ai: TenderAiInsight | null;
+}
+
+export interface PlannedProcurement {
+  id: string;
+  sourceId: string;
+  sourceSystem: SourceSystem;
+  sourceLabel: string;
+  sourceUrl: string;
+  procuringEntity: string;
+  title: string;
+  fiscalYear: string | null;
+  planType: 'Master Procurement Plan' | 'Annual Procurement Plan' | 'General Procurement Notice' | 'Project Pipeline';
+  category: string;
+  province: string | null;
+  district: string | null;
+  estimatedBudget: EstimatedValue;
+  expectedTimeline: string | null;
+  documentUrl: string | null;
+  summary: string;
+  linkedTenderIds: string[];
+  publishedAt: string | null;
+  firstSeenAt: string;
+  lastVerifiedAt: string;
+  extractionMethod: ExtractionMethod;
+  isFixture: boolean;
+}
+
+export interface ContractAward {
+  id: string;
+  sourceId: string;
+  sourceSystem: SourceSystem;
+  sourceLabel: string;
+  sourceUrl: string;
+  referenceNumber: string | null;
+  title: string;
+  procuringEntity: string;
+  awardedSupplier: string | null;
+  supplierCountry: string | null;
+  awardValue: EstimatedValue;
+  awardDate: string | null;
+  publishedAt: string | null;
+  procurementMethod: string | null;
+  category: string;
+  province: string | null;
+  district: string | null;
+  fundingSource: string | null;
+  summary: string;
+  linkedTenderId: string | null;
+  firstSeenAt: string;
+  lastVerifiedAt: string;
+  isFixture: boolean;
+}
+
+export type ScheduleTier = 'core' | 'regional' | 'weekly' | 'cooldown' | 'disabled';
+
+export interface SourceRegistryEntry {
+  id: string;
+  name: string;
+  shortLabel: string;
+  category: SourceCategory;
+  officialWebsite: string;
+  listingUrl: string;
+  documentUrlPatterns: string[];
+  province: string; // e.g. 'National / All Island' or one of the 9 provinces
+  district: string | null;
+  geographicCoverage: string;
+  languages: ('English' | 'Sinhala' | 'Tamil')[];
+  dataFormat: 'json-api' | 'rss' | 'html-table' | 'html-list' | 'wp-json' | 'pdf-index' | 'pdf-document' | 'spa' | 'mixed' | 'epaper';
+  accessPolicy: string;
+  robotsCheckedAt: string | null;
+  crawlDelaySec: number;
+  connectorType:
+    | 'treasury-nextjs'
+    | 'worldbank-notices'
+    | 'worldbank-awards'
+    | 'epms-plans'
+    | 'gazette-pdf'
+    | 'wp-rest-api'
+    | 'html-table'
+    | 'html-list'
+    | 'ep-post-table'
+    | 'promise-cooldown'
+    | 'manual-import'
+    | 'backlog';
+  connectorConfig?: Record<string, unknown>;
+  priority: 'critical' | 'high' | 'medium' | 'low';
+  scheduleTier: ScheduleTier;
+  expectedFrequency: string;
+  crawlIntervalHours: number;
+  state: SourceLifecycleState;
+  enabled: boolean;
+  failureThreshold: number;
+  provenanceNotes: string;
+  knownLimitations: string | null;
+}
+
+export interface SourceRuntimeMetrics {
+  id: string;
+  name: string;
+  shortLabel: string;
+  category: SourceCategory;
+  officialWebsite: string;
+  listingUrl: string;
+  province: string;
+  district: string | null;
+  state: SourceLifecycleState;
+  enabled: boolean;
+  scheduleTier: ScheduleTier;
+  connectorType: SourceRegistryEntry['connectorType'];
+  priority: SourceRegistryEntry['priority'];
+  languages: ('English' | 'Sinhala' | 'Tamil')[];
+  accessPolicy: string;
+  knownLimitations: string | null;
+  lastAttemptedAt: string | null;
+  lastSucceededAt: string | null;
+  consecutiveFailures: number;
+  circuitState: 'closed' | 'open' | 'half-open';
+  cooldownUntil: string | null;
+  recordsActive: number;
+  recordsTotal: number;
+  recordsPlanned: number;
+  recordsAwarded: number;
+  httpStatus: number | null;
+  failureKind:
+    | 'none'
+    | 'dns'
+    | 'tcp-timeout'
+    | 'tls-error'
+    | 'http-4xx'
+    | 'http-5xx'
+    | 'rate-limited'
+    | 'parse-error'
+    | 'robots-disallowed'
+    | 'cooldown'
+    | 'empty-result';
+  diagnostic: string | null;
+}
+
+export interface DistrictCoverageRow {
+  district: string;
+  province: string;
+  registrySourcesCount: number;
+  activeConnectorsCount: number;
+  liveTenderCount: number;
+  plannedCount: number;
+  awardCount: number;
+}
+
+export interface ProvinceCoverageRow {
+  province: string;
+  code: string;
+  priorityRegion: boolean;
+  registrySourcesCount: number;
+  activeConnectorsCount: number;
+  liveTenderCount: number;
+  plannedCount: number;
+  awardCount: number;
+  districts: DistrictCoverageRow[];
+}
+
+export interface SourceCoverageSnapshot {
+  schemaVersion: string;
+  generatedAt: string;
+  totalRegistrySources: number;
+  stateCounts: Record<SourceLifecycleState, number>;
+  provincesWithLiveData: number;
+  districtsWithLiveData: number;
+  sources: SourceRuntimeMetrics[];
+  provinces: ProvinceCoverageRow[];
+  ocrCapabilities: {
+    pdfParseAvailable: boolean;
+    pdftotextAvailable: boolean;
+    pdftoppmAvailable: boolean;
+    tesseractAvailable: boolean;
+    languages: string[];
+  };
+}
+
+export interface SearchIndexItem {
+  id: string;
+  t: string; // title
+  e: string; // procuringEntity
+  c: string; // category
+  p: string | null; // province
+  d: string | null; // district
+  s: TenderStatus;
+  nt: NoticeType;
+  src: string; // sourceSystem
+  ref: string | null;
+  cl: string | null; // closingAt
+  pub: string | null; // publishedAt
+  docs: number;
+}
+
+export interface PlannedDataset {
+  schemaVersion: string;
+  generatedAt: string;
+  sourceNotice: string;
+  count: number;
+  items: PlannedProcurement[];
+}
+
+export interface AwardsDataset {
+  schemaVersion: string;
+  generatedAt: string;
+  coverageNotice: string;
+  count: number;
+  items: ContractAward[];
 }
 
 export type CrawlExecutionMethod =
@@ -190,7 +489,7 @@ export interface SyncRunEntry {
   runId: string;
   startedAt: string;
   completedAt: string;
-  trigger: 'scheduled-morning' | 'scheduled-midday' | 'scheduled-evening' | 'manual';
+  trigger: 'scheduled-morning' | 'scheduled-midday' | 'scheduled-evening' | 'scheduled-weekly' | 'manual';
   status: 'success' | 'partial' | 'failed';
   totalTenders: number;
   newTenders: number;
@@ -221,7 +520,15 @@ export interface SyncStatus {
     amended: number;
     awarded: number;
     closed: number;
+    planned?: number;
+    awards?: number;
+    supplierRegistrations?: number;
+    archived?: number;
   };
+  registrySourceCount?: number;
+  activeConnectorCount?: number;
+  provincesWithLiveData?: number;
+  districtsWithLiveData?: number;
   categories: Record<string, number>;
   sources: SourceHealth[];
   recentRuns: SyncRunEntry[];

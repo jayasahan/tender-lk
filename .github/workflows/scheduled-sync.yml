@@ -1,4 +1,4 @@
-name: Scheduled Sri Lanka Procurement Sync (08:00, 12:00, 18:00 LKT)
+name: Scheduled Sri Lanka Procurement Sync (08:00, 12:00, 18:00 LKT + Weekly)
 
 on:
   schedule:
@@ -6,10 +6,12 @@ on:
     - cron: '30 2 * * *'
     - cron: '30 6 * * *'
     - cron: '30 12 * * *'
+    # Weekly deep sweep on Sundays 06:30 Asia/Colombo (01:00 UTC)
+    - cron: '0 1 * * 0'
   workflow_dispatch:
     inputs:
       slot:
-        description: 'Digest slot label'
+        description: 'Ingestion slot to execute'
         required: false
         default: 'manual'
         type: choice
@@ -18,6 +20,8 @@ on:
           - scheduled-morning
           - scheduled-midday
           - scheduled-evening
+          - scheduled-weekly
+          - all
 
 permissions:
   contents: write
@@ -31,6 +35,7 @@ concurrency:
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -48,32 +53,58 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Determine Colombo trigger slot
+      - name: Install OCR & PDF tools (Poppler + Tesseract English/Sinhala/Tamil)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends \
+            poppler-utils \
+            tesseract-ocr \
+            tesseract-ocr-eng \
+            tesseract-ocr-sin \
+            tesseract-ocr-tam
+
+      - name: Determine Colombo trigger and schedule tier
         id: slot
         run: |
-          if [ -n "${{ inputs.slot }}" ] && [ "${{ inputs.slot }}" != "manual" ]; then
-            echo "trigger=${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
+          INPUT_SLOT="${{ inputs.slot }}"
+          if [ "$INPUT_SLOT" = "all" ]; then
+            echo "trigger=manual" >> "$GITHUB_OUTPUT"
+            echo "tier=all" >> "$GITHUB_OUTPUT"
+          elif [ "$INPUT_SLOT" = "scheduled-weekly" ]; then
+            echo "trigger=scheduled-weekly" >> "$GITHUB_OUTPUT"
+            echo "tier=weekly" >> "$GITHUB_OUTPUT"
+          elif [ -n "$INPUT_SLOT" ] && [ "$INPUT_SLOT" != "manual" ]; then
+            echo "trigger=$INPUT_SLOT" >> "$GITHUB_OUTPUT"
+            echo "tier=all" >> "$GITHUB_OUTPUT"
           else
+            DOW_UTC=$(date -u +%u)
             HOUR_UTC=$(date -u +%H)
-            if [ "$HOUR_UTC" = "02" ]; then
+            if [ "$DOW_UTC" = "7" ] && [ "$HOUR_UTC" = "01" ]; then
+              echo "trigger=scheduled-weekly" >> "$GITHUB_OUTPUT"
+              echo "tier=weekly" >> "$GITHUB_OUTPUT"
+            elif [ "$HOUR_UTC" = "02" ]; then
               echo "trigger=scheduled-morning" >> "$GITHUB_OUTPUT"
+              echo "tier=all" >> "$GITHUB_OUTPUT"
             elif [ "$HOUR_UTC" = "06" ]; then
               echo "trigger=scheduled-midday" >> "$GITHUB_OUTPUT"
+              echo "tier=all" >> "$GITHUB_OUTPUT"
             elif [ "$HOUR_UTC" = "12" ]; then
               echo "trigger=scheduled-evening" >> "$GITHUB_OUTPUT"
+              echo "tier=all" >> "$GITHUB_OUTPUT"
             else
               echo "trigger=manual" >> "$GITHUB_OUTPUT"
+              echo "tier=all" >> "$GITHUB_OUTPUT"
             fi
           fi
 
-      - name: Run deterministic procurement ingestion (with optional GEMINI_API_KEY summaries)
+      - name: Run multi-source procurement ingestion (with optional GEMINI_API_KEY summaries)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: 'gemini-3.5-flash-lite'
           GEMINI_MAX_TENDERS_PER_RUN: '8'
-        run: npx tsx scripts/ingest.ts --trigger=${{ steps.slot.outputs.trigger }}
+        run: npx tsx scripts/ingest.ts --slot=${{ steps.slot.outputs.tier }} --trigger=${{ steps.slot.outputs.trigger }} --budget-ms=480000
 
-      - name: Validate updated public dataset (schema, zero fixtures, zero secrets)
+      - name: Validate updated public dataset (schema, registry, zero fixtures, zero secrets)
         run: npm run validate:data
 
       - name: Commit and push updated public dataset

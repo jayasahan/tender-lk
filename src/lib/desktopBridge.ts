@@ -70,7 +70,7 @@ declare global {
   }
 }
 
-export const CURRENT_APP_VERSION = '1.3.1';
+export const CURRENT_APP_VERSION = '1.4.0';
 export const GITHUB_REPO_SLUG = 'jayasahan/tender-lk';
 export const GITHUB_RELEASES_API_URL = `https://api.github.com/repos/${GITHUB_REPO_SLUG}/releases/latest`;
 export const GITHUB_RELEASES_WEB_URL = `https://github.com/${GITHUB_REPO_SLUG}/releases/latest`;
@@ -135,7 +135,23 @@ export async function fetchLatestGitHubRelease(): Promise<GitHubReleaseInfo | nu
       headers: { Accept: 'application/vnd.github+json' },
     });
     if (!res.ok) return null;
-    return (await res.json()) as GitHubReleaseInfo;
+    const data = (await res.json()) as GitHubReleaseInfo;
+    if (data.assets && data.assets.length > 0) return data;
+    try {
+      const fbRes = await fetch(
+        `https://api.github.com/repos/${GITHUB_REPO_SLUG}/releases/tags/v1.3.1`,
+        { headers: { Accept: 'application/vnd.github+json' } },
+      );
+      if (fbRes.ok) {
+        const fallback = (await fbRes.json()) as GitHubReleaseInfo;
+        if (fallback.assets && fallback.assets.length > 0) {
+          return { ...data, assets: fallback.assets };
+        }
+      }
+    } catch {
+      // ignore fallback network failure; return latest metadata as-is
+    }
+    return data;
   } catch {
     return null;
   }

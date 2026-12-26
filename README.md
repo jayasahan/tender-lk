@@ -1,66 +1,71 @@
-# Tender LK — Sri Lankan Government Procurement Intelligence Platform
+# Tender LK — Nationwide Sri Lankan Government Procurement Intelligence Platform
 
-**Tender LK** is a zero-cost, installable Progressive Web App (PWA) and automated procurement intelligence pipeline that monitors Sri Lankan government tender opportunities, summarizes new notices with Antigravity Gemini, ranks opportunities against your local business profile, and runs unattended in the cloud without requiring your computer to remain powered on.
+**Tender LK v1.4.0** is a zero-cost, cloud-first Progressive Web App (PWA) and multi-source procurement intelligence pipeline that aggregates real Sri Lankan government tenders, planned procurements (**Procurement Radar**), and disclosed **Contract Awards** across national ministries, SOEs, universities, provincial councils, and international donor APIs — running unattended in the cloud without requiring your computer to remain powered on.
 
 - **Live HTTPS PWA:** `https://jayasahan.github.io/tender-lk/`
 - **Source Repository:** `https://github.com/jayasahan/tender-lk`
-- **Recurring Additional Cost:** **$0.00 / month** (uses GitHub Free, GitHub Pages, IndexedDB, and your existing Google AI Pro Antigravity Cloud Automations)
+- **Recurring Additional Cost:** **$0.00 / month** (GitHub Free, GitHub Pages, free public GitHub Actions runners, IndexedDB, and optional BYOK Google AI Studio / Google AI Pro)
 
-## Key Highlights
+## Key Highlights (v1.4.0)
 
-- **Enhanced Apple Liquid Glass Light Default & 6 Design Systems (v1.3):** Pearl-frosted Liquid Glass Light (with configurable **Subtle / Balanced / Enhanced** Glass Intensity) is now the default across PWA, Android, Windows, and macOS — alongside Swiss Brutalism, Material 3 Expressive, Minimal / Linear, Microsoft Fluent 2, and Editorial Newspaper (`#/appearance`).
-- **One-Click Cross-Platform Downloads (`#/downloads`):** Single-file Windows installer (`TenderLK-Setup.exe`), macOS Apple Silicon & Intel DMGs (`TenderLK-macOS-arm64.dmg`, `x64.dmg`), Apple Shortcut (`Tender LK — Crawl PROMISe`), and Capacitor Android APK (`TenderLK-android.apk`) — with zero manual Git/Node/PowerShell setup and published `SHA256SUMS.txt`.
-- **Fluid Native-Like UX & Live Streaming Gemini:** View Transitions API navigation, spring micro-interactions, collapsible desktop sidebar, skeleton loaders, animated KPI counters, crawler progress bar, and token-by-token **SSE streaming Gemini Chat** (`#/gemini`).
-- **Zero Billable Infrastructure:** No Google Cloud project, no Cloud Run, no Firebase/Firestore, no billing account, no paid signing certificates, no always-on PC.
-- **Unattended 3× Daily Cloud Sync:** Persistent GitHub Actions scheduler runs at **08:00, 12:00, and 18:00 `Asia/Colombo`** (LKT), ingesting updates from Ministry of Finance Treasury & World Bank Sri Lanka and publishing updated public JSON to GitHub Pages.
-- **Privacy-First Local Storage:** All bookmarks, notes, tasks, and business profiles stay strictly on your device (IndexedDB + OS DPAPI/Keychain encryption on desktop) — never uploaded to GitHub.
+- **Nationwide Multi-Source Registry (`config/sources.json`):** **216** distinct real Sri Lankan procurement sources catalogued across **9/9 provinces and 25/25 districts**, with **22 verified HTTPS active connectors** (**9/9 provinces** and **22/25 districts** with live data), **346 primary tenders**, **188 archived tenders**, **60 planned procurements**, and **101 contract awards**.
+- **Procurement Radar (`#/radar`) & Contract Awards (`#/awards`):** Track upcoming Master Procurement Plans (ePMS) and World Bank General Procurement Notices before formal bidding opens, and explore disclosed awards with honest incomplete-coverage disclosures.
+- **Source Coverage Matrix (`#/coverage`):** Live 9-province × 25-district coverage explorer (highlighting Southern Province priority), lifecycle filters, OCR capability badges, and **Universal Refresh Menu** (dashboard reload, local PROMISe crawl, optional session-only PAT cloud dispatch).
+- **Multilingual PDF & OCR Pipeline (`scripts/lib/documentIntelligence.ts`):** Zero-cost `pdf-parse` → `pdftotext` → `tesseract` (`eng+sin+tam`) extraction installed on `ubuntu-latest` CI runners with 8 MB caps and safe fallbacks.
+- **Enhanced Apple Liquid Glass Light Default & 6 Design Systems:** Pearl-frosted Liquid Glass Light (with **Subtle / Balanced / Enhanced** Glass Intensity), flicker-free UX, live top-right `Asia/Colombo` clock, and expandable grid deadline calendar (`#/calendar`).
+- **Gemini Intelligence (`#/gemini`):** Grounded SSE streaming chat + Web Handoff now covering **Active Tenders**, **Procurement Radar**, and **Contract Awards** with prompt-injection fencing and clickable record citations.
+- **Unattended Cloud Sync (`Asia/Colombo`):** Free GitHub Actions scheduler runs **08:00, 12:00, 18:00 LKT daily** plus a **weekly Sunday 06:30 LKT sweep**. Optional `v1.3.1` Windows/macOS/Android/iOS local crawlers remain linked on `#/downloads` solely for direct Sri Lankan network access to `promise.lk`.
 
 ## Quick Start (Local Development)
 
 ```bash
 npm install
-npm run ingest          # Run live deterministic procurement ingestion
-npm run validate:data   # Verify dataset schema, zero fixtures, zero secrets
-npm run dev             # Start Vite dev server
-npm run test            # Run Vitest unit, security & UI tests (52 tests)
-npm run build           # Build production PWA bundle
+npm run ingest              # Run live multi-source procurement ingestion
+npm run discover:source -- <url>  # Safely probe a candidate source
+npm run validate:data       # Validate registry, datasets, zero fixtures, zero secrets
+npm run dev                 # Start Vite dev server
+npm run test                # Run Vitest unit, security & UI tests
+npm run build               # Build production PWA bundle
 ```
 
 ## Documentation Kit
 
 | Document | Purpose |
 | --- | --- |
-| [DOWNLOADS_AND_DEVICES.md](docs/DOWNLOADS_AND_DEVICES.md) | 1-click setup guide for Windows, macOS, iPhone, iPad & Android |
-| [WINDOWS_INSTALLER.md](docs/WINDOWS_INSTALLER.md) | `TenderLK-Setup.exe` installation, graphical scheduling & signing disclosure |
-| [MACOS_INSTALLER.md](docs/MACOS_INSTALLER.md) | Apple Silicon & Intel `.dmg`, LaunchAgents & Apple Shortcut alternative |
-| [APPLE_SHORTCUT.md](docs/APPLE_SHORTCUT.md) | `Tender LK — Crawl PROMISe` direct fetch, Safari Share Sheet & Apple signing rules |
-| [LIQUID_GLASS.md](docs/LIQUID_GLASS.md) | Enhanced Liquid Glass Light default, Glass Intensity & v1.2 migration |
-| [UX_MOTION.md](docs/UX_MOTION.md) | View Transitions API, spring motion, skeletons & streaming Gemini |
-| [RELEASE_PACKAGING.md](docs/RELEASE_PACKAGING.md) | Multi-platform GitHub Actions release matrix & reproducible builds |
-| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular CSS architecture, semantic tokens & adding themes |
-| [THEMES.md](docs/THEMES.md) | All 6 design systems, light/dark palettes & web-compatibility disclosures |
-| [APPEARANCE_SETTINGS.md](docs/APPEARANCE_SETTINGS.md) | Live theme switcher, zero-FOUC loader, accent seeds & privacy isolation |
-| [CRAWLER_DIAGNOSTICS.md](docs/CRAWLER_DIAGNOSTICS.md) | 13-state crawler telemetry, compatibility cache & platform recovery matrix |
-| [ACCESSIBILITY.md](docs/ACCESSIBILITY.md) | WCAG 2.2 AA contrast, `/` keyboard search, reduced motion/transparency |
-| [PRODUCT.md](docs/PRODUCT.md) | Product vision, workflows, and user personas |
-| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Zero-cost system architecture & data flow diagrams |
-| [FEATURES.md](docs/FEATURES.md) | Complete feature matrix & UI capabilities |
-| [DATA_SOURCES.md](docs/DATA_SOURCES.md) | Phase 1 PROMISe research, live sources, access constraints & fallback import |
-| [DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) | Public JSON dataset schemas & private IndexedDB stores |
-| [INGESTION.md](docs/INGESTION.md) | Deterministic ingestion, PDF extraction, deduplication & amendment tracking |
-| [AUTOMATIONS.md](docs/AUTOMATIONS.md) | Scheduled cloud ingestion (`08:00`, `12:00`, `18:00 Asia/Colombo`) & verification |
-| [GEMINI_INTEGRATION.md](docs/GEMINI_INTEGRATION.md) | BYOK streaming Gemini chat, optional CI summaries & Gemini AI Pro handoff |
-| [SECURITY.md](docs/SECURITY.md) | SSRF guards, prompt-injection fencing, public/private isolation & secret scanning |
-| [DEPLOYMENT.md](docs/DEPLOYMENT.md) | GitHub Pages CI/CD deployment & recovery instructions |
-| [USER_GUIDE.md](docs/USER_GUIDE.md) | Installing on iOS/Android/macOS/Windows, profiles, offline & sharing |
-| [TEST_REPORT.md](docs/TEST_REPORT.md) | Actual automated, visual QA, Windows install & live HTTPS results |
-| [COST_AND_QUOTAS.md](docs/COST_AND_QUOTAS.md) | Zero-cost breakdown & GitHub/Gemini free-tier quota management |
-| [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Diagnostics for PROMISe reachability, Pages deploys & offline cache |
-| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (v1.0.0 – v1.3.0) |
-| [ROADMAP.md](docs/ROADMAP.md) | Planned enhancements & 2027 PROMISe v2 OCDS readiness |
-| [MOBILE_CRAWLER.md](docs/MOBILE_CRAWLER.md) | Universal crawler architecture, CORS analysis & platform compatibility matrix |
-| [ANDROID_SETUP.md](docs/ANDROID_SETUP.md) | Free Tender LK Capacitor Android APK install & 1-tap PROMISe crawl guide |
-| [IOS_SETUP.md](docs/IOS_SETUP.md) | Free iPhone/iPad Apple Shortcut + Safari PWA crawl setup |
-| [WINDOWS_CRAWLER.md](docs/WINDOWS_CRAWLER.md) | Legacy Windows PowerShell scripts (superseded by `TenderLK-Setup.exe`) |
-| [MOBILE_SYNC.md](docs/MOBILE_SYNC.md) | Cross-device public GitHub PR synchronization & fine-grained token security |
-| [BYOK_SECURITY.md](docs/BYOK_SECURITY.md) | Google AI Studio BYOK key setup, free-tier models, CSP & privacy terms |
+| [SOURCE_REGISTRY.md](docs/SOURCE_REGISTRY.md) | `config/sources.json` schema, 216 entries & lifecycle breakdown |
+| [NATIONAL_COVERAGE.md](docs/NATIONAL_COVERAGE.md) | Live vs registry coverage across all 9 provinces & 25 districts |
+| [REGIONAL_SOURCES.md](docs/REGIONAL_SOURCES.md) | Provincial/district connectors & Southern Province focus |
+| [CONNECTOR_DEVELOPMENT.md](docs/CONNECTOR_DEVELOPMENT.md) | Generic adapter catalog & `discover:source` onboarding checklist |
+| [NEWSPAPER_INGESTION.md](docs/NEWSPAPER_INGESTION.md) | National newspaper compliance & manual import workflow |
+| [GAZETTE_INGESTION.md](docs/GAZETTE_INGESTION.md) | `documents.gov.lk` `/auth` limit & Part I Sec IIB multilingual parser |
+| [OCR_PIPELINE.md](docs/OCR_PIPELINE.md) | `pdf-parse` → `pdftotext` → Tesseract (`eng+sin+tam`) pipeline |
+| [PROCUREMENT_RADAR.md](docs/PROCUREMENT_RADAR.md) | ePMS Master Plans, WB GPNs & local watchlist |
+| [CONTRACT_AWARDS.md](docs/CONTRACT_AWARDS.md) | Disclosed awards dataset & incomplete-coverage banner |
+| [DEDUPLICATION.md](docs/DEDUPLICATION.md) | Two-pass exact/fuzzy dedup, `fieldConflicts` & borderline flags |
+| [DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) | Source citations, non-fabrication guarantees & project vs office location |
+| [SOURCE_COMPLIANCE.md](docs/SOURCE_COMPLIANCE.md) | `robots.txt`, SSRF protection & restricted/demoted source table |
+| [SOURCE_SCHEDULING.md](docs/SOURCE_SCHEDULING.md) | Daily + weekly LKT cron tiers, HTTP caching & runtime budgets |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Zero-cost cloud-first multi-source architecture |
+| [DATA_SOURCES.md](docs/DATA_SOURCES.md) | Primary source research, PROMISe status & live portals |
+| [DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) | Partitioned public JSON datasets & private IndexedDB stores |
+| [INGESTION.md](docs/INGESTION.md) | Multi-source orchestrator, circuit breakers & integrity gate |
+| [AUTOMATIONS.md](docs/AUTOMATIONS.md) | Unattended GitHub Actions schedules & OCR toolchain |
+| [TEST_REPORT.md](docs/TEST_REPORT.md) | Automated tests, dataset verification & live visual QA |
+| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (`v1.0.0` – `v1.4.0`) |
+| [ROADMAP.md](docs/ROADMAP.md) | Next milestones & 2027 PROMISe v2 OCDS readiness |
+| [DOWNLOADS_AND_DEVICES.md](docs/DOWNLOADS_AND_DEVICES.md) | Optional `v1.3.1` local crawlers for `promise.lk` |
+| [WINDOWS_INSTALLER.md](docs/WINDOWS_INSTALLER.md) | `v1.3.1` Windows installer & signing disclosures |
+| [WINDOWS_SIGNING_REPORT.md](docs/WINDOWS_SIGNING_REPORT.md) | Smart App Control & zero-cost Authenticode report |
+| [MACOS_INSTALLER.md](docs/MACOS_INSTALLER.md) | Apple Silicon & Intel `.dmg`, LaunchAgents & Shortcut |
+| [APPLE_SHORTCUT.md](docs/APPLE_SHORTCUT.md) | `Tender LK — Crawl PROMISe` iOS/iPadOS Shortcut guide |
+| [ANDROID_SETUP.md](docs/ANDROID_SETUP.md) | Capacitor Android APK setup for local `promise.lk` access |
+| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular 6-theme CSS architecture & semantic tokens |
+| [THEMES.md](docs/THEMES.md) | All 6 design systems, light/dark palettes |
+| [LIQUID_GLASS.md](docs/LIQUID_GLASS.md) | Enhanced Liquid Glass Light default & Glass Intensity |
+| [GEMINI_INTEGRATION.md](docs/GEMINI_INTEGRATION.md) | BYOK streaming Gemini chat & Web Handoff |
+| [BYOK_SECURITY.md](docs/BYOK_SECURITY.md) | API key storage, CSP & privacy terms |
+| [SECURITY.md](docs/SECURITY.md) | SSRF, prompt-injection fencing & secret scanning |
+| [DEPLOYMENT.md](docs/DEPLOYMENT.md) | GitHub Pages CI/CD deployment |
+| [USER_GUIDE.md](docs/USER_GUIDE.md) | End-user guide across all workflows |
+| [COST_AND_QUOTAS.md](docs/COST_AND_QUOTAS.md) | Zero-cost architecture & free-tier quotas |
+| [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Diagnostics & recovery guide |

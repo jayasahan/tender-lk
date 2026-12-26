@@ -1,0 +1,736 @@
+{
+  "schemaVersion": "1.4.0",
+  "generatedAt": "2026-12-26T15:36:18.208Z",
+  "sourceNotice": "Archived historical Sri Lankan procurement notices (2022).",
+  "count": 6,
+  "tenders": [
+    {
+      "id": "sjp-ac-lk-3b55106e05",
+      "sourceId": "3b55106e05",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Category List- Sinhala",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Category List- Sinhala",
+      "publishedAt": "2022-12-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/4.-Catagories-List-Sinhala.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-24-3b55106e05",
+          "title": "Category List- Sinhala",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/4.-Catagories-List-Sinhala.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "a51f8f58174217b1",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Category List- Sinhala\" (ID: 3b55106e05). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Category List- Sinhala.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: 3b55106e05 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Category List- Sinhala (https://www.sjp.ac.lk/wp-content/uploads/2022/12/4.-Catagories-List-Sinhala.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "a51f8f58174217b1"
+      }
+    },
+    {
+      "id": "sjp-ac-lk-eaa1b9cfa8",
+      "sourceId": "eaa1b9cfa8",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Category List- English",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Category List- English",
+      "publishedAt": "2022-12-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Sri Lanka",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/3.-Catagories-List-English.-1.pdf",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-25-eaa1b9cfa8",
+          "title": "Category List- English",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/3.-Catagories-List-English.-1.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "25f5380af2be0f8e",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Category List- English\" (ID: eaa1b9cfa8). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Category List- English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: eaa1b9cfa8 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Category List- English (https://www.sjp.ac.lk/wp-content/uploads/2022/12/3.-Catagories-List-English.-1.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "25f5380af2be0f8e"
+      }
+    },
+    {
+      "id": "health-nw-lk-a2a8079e6e",
+      "sourceId": "a2a8079e6e",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2022/2033",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2022/2033 — Published by PDHS North Western Province.",
+      "publishedAt": "2022-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-7.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-7.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf",
+          "mimeType": "application/pdf",
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-7.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "1bc8c70f2df1999c",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Procurement of Supply and Installation of Medical Equipment under the PSSP project for the year 2022/2033\" (ID: a2a8079e6e). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: a2a8079e6e (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Procurement_Notice_PSSP.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "1bc8c70f2df1999c"
+      }
+    },
+    {
+      "id": "health-nw-lk-99d0798533",
+      "sourceId": "99d0798533",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "PSSP 2022 - Supply and Installation of Medical Equipment",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "PSSP 2022 - Supply and Installation of Medical Equipment — Published by PDHS North Western Province.",
+      "publishedAt": "2022-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-8.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-8.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf",
+          "mimeType": "application/pdf",
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-8.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "e4772b2b37d44e0d",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"PSSP 2022 - Supply and Installation of Medical Equipment\" (ID: 99d0798533). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: 99d0798533 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/PSSP%202022%20Med%20Equip.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "e4772b2b37d44e0d"
+      }
+    },
+    {
+      "id": "health-nw-lk-61f2cb35f6",
+      "sourceId": "61f2cb35f6",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Canteen and Vehicle Parks Leasing 2022,2023",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Canteen and Vehicle Parks Leasing 2022,2023 — Published by PDHS North Western Province.",
+      "publishedAt": "2022-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Transport, Aviation & Fleet",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-9.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-9.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf",
+          "mimeType": "application/pdf",
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-9.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "9ee2261a27928619",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Canteen and Vehicle Parks Leasing 2022,2023\" (ID: 61f2cb35f6). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Transport, Aviation & Fleet, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: 61f2cb35f6 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Canteen%20and%20Parking%20Lending.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "9ee2261a27928619"
+      }
+    },
+    {
+      "id": "health-nw-lk-2e885ad1e6",
+      "sourceId": "2e885ad1e6",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Inviting bids for an fully insurance cover of Passenger , Ambulance and Other Vehicles Department of Health Services North Western Province from 01.01.2022 to 31.12.2022 No of Vehicles 250",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Inviting bids for an fully insurance cover of Passenger , Ambulance and Other Vehicles Department of Health Services North Western Province from 01.01.2022 to 31.12.2022 No of Vehicles 250 — Published by PDHS North Western Province.",
+      "publishedAt": "2022-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-10.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Inviting%20bids%20for%20an%20insurance%20cover%20.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-10.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-10.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Inviting%20bids%20for%20an%20insurance%20cover%20.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "fba6a98704a192fe",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Inviting bids for an fully insurance cover of Passenger , Ambulance and Other Vehicles Department of Health Services North Western Province from 01.01.2022 to 31.12.2022 No of Vehicles 250\" (ID: 2e885ad1e6). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: 2e885ad1e6 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Inviting%20bids%20for%20an%20insurance%20cover%20.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Inviting%20bids%20for%20an%20insurance%20cover%20.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "fba6a98704a192fe"
+      }
+    }
+  ]
+}

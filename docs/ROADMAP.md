@@ -1,10 +1,13 @@
 # Roadmap
 
-## Near-Term
-- **PROMISe v2 / 2027 OCDS API Integration:** When the Ministry of Finance launches the next-phase e-GP portal with official OCDS/REST APIs (slated for 2027), add an official OCDS connector directly alongside `promise.ts`.
-- **Additional Sri Lankan Ministry & SOE Connectors:** Expand deterministic connectors for additional accessible official `.gov.lk` / SOE procurement portals (e.g., Ceylon Electricity Board, National Water Supply & Drainage Board, Road Development Authority, Sri Lanka Ports Authority) subject to `robots.txt` and public access checks.
-- **Enhanced Sinhala & Tamil PDF Parsing:** Add Unicode Sinhala/Tamil deadline extraction and translation hints during scheduled Antigravity summarization runs.
+## Completed in v1.4.0
+- Centralized 216-source nationwide registry (`config/sources.json`) covering all 9 provinces and 25 districts.
+- 22 active verified HTTPS connectors across national ministries, SOEs, universities, provincial councils, municipal councils, World Bank API, and ePMS Master Procurement Plans.
+- Zero-cost multilingual OCR pipeline (`pdf-parse` → `pdftotext` → Tesseract `eng+sin+tam`).
+- Procurement Radar (`#/radar`), Contract Awards (`#/awards`), Source Coverage 9×25 matrix (`#/coverage`), cross-source deduplication with conflict tracking, and expanded Gemini Chat scopes.
 
-## Medium-Term
-- **Encrypted Passphrase Sync Export:** Optional WebCrypto AES-GCM passphrase encryption for exported private workspace JSON backups.
-- **Browser Local Notifications:** Optional client-side deadline reminder alerts when the installed PWA is opened within 48 hours of a shortlisted closing date.
+## Next Milestones (v1.5+)
+- **PROMISe v2 / 2027 OCDS API Integration:** Plug in official OCDS/REST endpoints once launched by the Ministry of Finance e-GP modernization program.
+- **Promote Backlog & Under-Verification Connectors:** Review and promote `discovered` (149) and `under-verification` (13) sources including **EDL** / **NSO** (CEB successor entities), Google Drive OCR title extraction for `doa-gov-lk`, and additional provincial/district councils.
+- **Government Gazette Automated Index:** Re-evaluate `documents.gov.lk` if an unauthenticated public index feed becomes available (without bypassing `/auth`).
+- **Local Deadline Notifications & Encrypted Backups:** Optional WebCrypto AES-GCM backup encryption and in-app 48-hour closing reminders for shortlisted tenders.

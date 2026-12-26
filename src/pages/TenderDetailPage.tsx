@@ -157,9 +157,17 @@ export function TenderDetailPage({
           <span className={statusBadgeClass(tender.status)}>{tender.status}</span>
           <span className="badge badge-muted">{tender.sourceLabel}</span>
           <span className="badge badge-brand">{tender.category}</span>
+          {tender.noticeType && (
+            <span className="badge badge-muted">{tender.noticeType}</span>
+          )}
           {tender.referenceNumber && (
             <span className="badge badge-muted" style={{ fontFamily: 'var(--font-mono)' }}>
               {tender.referenceNumber}
+            </span>
+          )}
+          {tender.extractionMethod && (
+            <span className="badge badge-muted">
+              {tender.ocrUsed ? 'OCR (Tesseract)' : tender.extractionMethod}
             </span>
           )}
           {tender.isAmended && <span className="badge badge-warn">Amended</span>}
@@ -170,7 +178,36 @@ export function TenderDetailPage({
         </h1>
         <p className="page-subtitle" style={{ fontSize: 15, marginTop: 6 }}>
           {tender.procuringEntity}
+          {(tender.projectLocation || tender.district || tender.province) && (
+            <> · Location: <strong>{tender.projectLocation || tender.district || tender.province}</strong></>
+          )}
+          {tender.officeLocation && tender.projectLocation && tender.officeLocation !== tender.projectLocation && (
+            <> (Office HQ: {tender.officeLocation})</>
+          )}
         </p>
+
+        {tender.fieldConflicts && tender.fieldConflicts.length > 0 && (
+          <div className="banner banner-warn" style={{ marginTop: 14, marginBottom: 0 }}>
+            <div style={{ fontSize: 12.5 }}>
+              <strong>Cross-Source Conflict Detected:</strong>{' '}
+              {tender.fieldConflicts.map((c) => `${c.field}: ${c.values.map((v) => `${v.sourceId}="${v.value}"`).join(' vs ')}`).join(' · ')}. Verify in the official notice.
+            </div>
+          </div>
+        )}
+
+        {tender.sourceCitations && tender.sourceCitations.length > 1 && (
+          <div className="banner banner-ok" style={{ marginTop: 12, marginBottom: 0 }}>
+            <div style={{ fontSize: 12.5 }}>
+              <strong>Corroborated across {tender.sourceCitations.length} official sources:</strong>{' '}
+              {tender.sourceCitations.map((c, idx) => (
+                <span key={`${c.sourceId}-${idx}`}>
+                  {idx > 0 ? ' · ' : ''}
+                  <a href={c.sourceUrl} target="_blank" rel="noopener noreferrer">{c.sourceLabel}</a>
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
 
         <div className="fact-grid" style={{ marginTop: 18 }}>
           <div className="fact-box">

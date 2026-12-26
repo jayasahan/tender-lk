@@ -24,5 +24,16 @@
 ## 3. Live Official Source: World Bank Official Procurement Notices API — Sri Lanka
 
 - **Endpoint:** `https://search.worldbank.org/api/v2/procnotices?format=json&project_ctry_name=Sri%20Lanka`
-- **Access & Compliance:** Official public REST JSON API (zero HTML scraping). Covers Sri Lankan government procurements financed by IBRD/IDA (Ministry of Health, Ministry of Irrigation, Road Development Authority, Disaster Management Centre, etc.) including Invitations for Bids (IFBs), RFPs, REOIs, and Contract Awards.
+- **Access & Compliance:** Official public REST JSON API (zero HTML scraping). Covers Sri Lankan government procurements financed by IBRD/IDA (Ministry of Health, Ministry of Irrigation, Road Development Authority, Disaster Management Centre, etc.) including Invitations for Bids (IFBs), RFPs, General Procurement Notices (GPNs → Procurement Radar), and Contract Awards (`worldbank-lk-awards`).
 - **Provenance Filter:** Every record is strictly verified to match `project_ctry_name: "Sri Lanka"` and links directly to `https://projects.worldbank.org/en/projects-operations/procurement-detail/<id>`.
+
+## 4. Expanded v1.4.0 Verified Active Connectors (22 Active / 216 Registry Sources)
+
+See [SOURCE_REGISTRY.md](SOURCE_REGISTRY.md), [NATIONAL_COVERAGE.md](NATIONAL_COVERAGE.md), and [SOURCE_COMPLIANCE.md](SOURCE_COMPLIANCE.md) for the complete matrix. Active verified HTTPS connectors span:
+
+- **National Ministries & Agencies:** `treasury-lk`, `worldbank-lk`, `worldbank-lk-awards`, `epms-nprocom-plans`, `health-gov-lk`, `irrigation-gov-lk`, `sltda-gov-lk`, `boi-lk` *(degraded on generic link filter in latest run)*.
+- **SOEs & Statutory Bodies:** `waterboard-lk`, `cecb-lk`, `spc-lk`.
+- **Public Universities:** `uom-lk`, `cmb-ac-lk`, `sjp-ac-lk`, `ou-ac-lk`, `jfn-ac-lk`.
+- **Provincial & Municipal Authorities:** `cmc-lk` (Colombo MC), `prda-sp-lk` (Southern Province PRDA), `np-gov-lk` (Northern PC), `ep-gov-lk` (Eastern PC POST table), `health-nw-lk` (PDHS North Western), `health-nc-lk` (PDHS North Central).
+
+Non-active notable sources honestly classified rather than bypassed: `promise-lk` (cooldown, TCP timeout on overseas runners), `gazette-lk` (`manual-import-only`, public index redirects to `/auth`), `slpa-lk` (`restricted`, `robots.txt` `Disallow: /`), `ungm-lk` & `boc-lk` (`restricted`, HTTP 403), `airport-lk` & `nw-gov-lk` (`temporarily-unavailable`, TLS errors), `ceb-lk` (`under-verification`, 32 MB HTML + `Crawl-delay: 30`; successors `edl-lk` & `nso-lk` tracked), `ceypetco-lk` (`under-verification`, HTTP 401 API), `doa-gov-lk` (`under-verification`, generic Drive links), `uda-gov-lk` (`under-verification`, broken attachment hrefs), and 10 major newspapers (`manual-import-only` / `restricted`).

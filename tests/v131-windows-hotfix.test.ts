@@ -22,7 +22,7 @@ describe('Tender LK v1.3.1 — Windows 11 Installation Hotfix, Recovery & Diagno
     };
 
     expect(pkg.version).toBe('1.3.1');
-    expect(CURRENT_APP_VERSION).toBe('1.3.1');
+    expect(CURRENT_APP_VERSION).toBe('1.4.0');
     expect(pkg.description.length).toBeLessThan(80);
     expect(pkg.devDependencies['electron-builder']).toMatch(/^\^?26\./);
     expect(pkg.build.appId).toBe('lk.tender.desktop');
@@ -76,7 +76,7 @@ describe('Tender LK v1.3.1 — Windows 11 Installation Hotfix, Recovery & Diagno
   it('exports secret-free diagnostics including Windows Code Integrity Event ID 3077 guidance', async () => {
     const report = await buildSafeDiagnosticsExport({ platformLabel: 'Windows 11 Desktop' });
     const serialized = JSON.stringify(report);
-    expect(report.appVersion).toBe('1.3.1');
+    expect(report.appVersion).toBe('1.4.0');
     expect(serialized).toContain('CodeIntegrity');
     expect(serialized).toContain('3077');
     expect(serialized).not.toMatch(/AIza[0-9A-Za-z_-]{10,}|github_pat_|ghp_/);

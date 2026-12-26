@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   ExternalLink,
   KeyRound,
@@ -9,7 +9,9 @@ import {
 } from 'lucide-react';
 import type {
   BusinessProfile,
+  ContractAward,
   GeminiChatMessage,
+  PlannedProcurement,
   TenderRecord,
   UserTenderState,
 } from '../types/tender';
@@ -21,49 +23,72 @@ import {
   saveGeminiSettings,
 } from '../lib/geminiClient';
 
+export type GeminiChatScope = 'all' | 'local-promise' | 'saved' | 'single' | 'plans' | 'awards';
+
 interface GeminiChatPageProps {
   tenders: TenderRecord[];
+  plannedItems?: PlannedProcurement[];
+  awardItems?: ContractAward[];
   userStates: Record<string, UserTenderState>;
   activeProfile: BusinessProfile | null;
   chatHistory: GeminiChatMessage[];
-  initialScope?: 'all' | 'local-promise' | 'saved' | 'single';
+  initialScope?: GeminiChatScope;
+  initialPrompt?: string | null;
   focusedTenderId?: string | null;
   onAddChatMessage: (msg: GeminiChatMessage) => Promise<void>;
   onClearChat: () => Promise<void>;
   onOpenTender: (id: string) => void;
+  onNavigate?: (route: string) => void;
   onOpenAiSettings: () => void;
   onOpenWebHandoff: (tenders: TenderRecord[]) => void;
 }
 
 const STARTER_PROMPTS = [
   'Which active tenders fit ICT, cybersecurity, or consultancy firms, and what deadlines are closest?',
-  'Summarize all newly crawled local PROMISe tenders and highlight missing eligibility facts.',
+  'Summarize upcoming planned procurements in Procurement Radar and suggest early bid preparation steps.',
   'Compare my top 3 active opportunities and give a Bid / No-Bid risk breakdown.',
-  'Draft a document preparation checklist and pre-bid clarification questions for the top Ministry of Finance tender.',
+  'Review recent contract awards to highlight active procuring agencies and disclosed supplier trends.',
 ];
 
 export function GeminiChatPage({
   tenders,
+  plannedItems = [],
+  awardItems = [],
   userStates,
   activeProfile,
   chatHistory,
   initialScope = 'all',
+  initialPrompt = null,
   focusedTenderId = null,
   onAddChatMessage,
   onClearChat,
   onOpenTender,
+  onNavigate,
   onOpenAiSettings,
   onOpenWebHandoff,
 }: GeminiChatPageProps) {
-  const [scope, setScope] = useState<'all' | 'local-promise' | 'saved' | 'single'>(
+  const [scope, setScope] = useState<GeminiChatScope>(
     focusedTenderId ? 'single' : initialScope,
   );
   const [selectedTenderId, setSelectedTenderId] = useState<string>(focusedTenderId || tenders[0]?.id || '');
-  const [input, setInput] = useState('');
+  const [input, setInput] = useState(initialPrompt || '');
   const [sending, setSending] = useState(false);
   const [streamingText, setStreamingText] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [settings, setSettings] = useState(loadGeminiSettings);
+
+  useEffect(() => {
+    if (focusedTenderId) {
+      setScope('single');
+      setSelectedTenderId(focusedTenderId);
+    } else if (initialScope) {
+      setScope(initialScope);
+    }
+  }, [focusedTenderId, initialScope]);
+
+  useEffect(() => {
+    if (initialPrompt) setInput(initialPrompt);
+  }, [initialPrompt]);
 
   const apiKey = getStoredGeminiApiKey();
   const hasKey = apiKey.trim().length > 0;
@@ -83,6 +108,14 @@ export function GeminiChatPage({
   }, [scope, selectedTenderId, tenders, userStates]);
 
   const tenderById = useMemo(() => new Map(tenders.map((t) => [t.id, t])), [tenders]);
+  const planById = useMemo(() => new Map(plannedItems.map((p) => [p.id, p])), [plannedItems]);
+  const awardById = useMemo(() => new Map(awardItems.map((a) => [a.id, a])), [awardItems]);
+
+  const scopeCountLabel = useMemo(() => {
+    if (scope === 'plans') return `${plannedItems.length} planned items`;
+    if (scope === 'awards') return `${awardItems.length} contract awards`;
+    return `${candidateTenders.length} notices`;
+  }, [scope, plannedItems.length, awardItems.length, candidateTenders.length]);
 
   const handleSend = async (promptOverride?: string) => {
     const q = (promptOverride ?? input).trim();
@@ -112,6 +145,9 @@ export function GeminiChatPage({
         question: q,
         history: [...chatHistory, userMsg],
         candidateTenders: candidateTenders.length > 0 ? candidateTenders : tenders,
+        plannedItems,
+        awardItems,
+        scope,
         activeProfile,
         userStates,
         includeProfile: settings.includeProfileConsent,
@@ -149,7 +185,7 @@ export function GeminiChatPage({
               {hasKey ? `API Connected · ${settings.model}` : 'BYOK Not Configured (Web Handoff Ready)'}
             </span>
             <span className="badge badge-muted">
-              Max Output: {settings.maxOutputTokens} tokens · Scope: {candidateTenders.length} notices
+              Max Output: {settings.maxOutputTokens} tokens · Scope: {scopeCountLabel}
             </span>
           </div>
         </div>
@@ -190,9 +226,11 @@ export function GeminiChatPage({
             className="field-select"
             aria-label="Chat knowledge scope"
             value={scope}
-            onChange={(e) => setScope(e.target.value as typeof scope)}
+            onChange={(e) => setScope(e.target.value as GeminiChatScope)}
           >
-            <option value="all">All Indexed Tenders ({tenders.length})</option>
+            <option value="all">All Indexed Notices + Radar + Awards ({tenders.length})</option>
+            <option value="plans">Procurement Radar — Planned ({plannedItems.length})</option>
+            <option value="awards">Contract Awards ({awardItems.length})</option>
             <option value="local-promise">
               Newly Crawled / Local PROMISe ({tenders.filter((t) => t.sourceSystem === 'promise-lk' || t.syncState === 'local-only').length})
             </option>
@@ -263,7 +301,7 @@ export function GeminiChatPage({
               <strong style={{ fontSize: 15 }}>Ask anything about Sri Lankan government tenders</strong>
             </div>
             <p style={{ margin: '0 0 14px', fontSize: 13.5, color: 'var(--text-secondary)' }}>
-              Gemini retrieves only the top matching notices (including newly crawled local PROMISe tenders), fences external text against prompt injection, and cites verified source records.
+              Gemini retrieves only the top matching notices, planned procurements, and contract awards, fences external text against prompt injection, and cites verified source records.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 8 }}>
               {STARTER_PROMPTS.map((sp) => (
@@ -302,14 +340,27 @@ export function GeminiChatPage({
                     </span>
                     {m.citedTenderIds.map((cid) => {
                       const t = tenderById.get(cid);
+                      const p = !t ? planById.get(cid) : undefined;
+                      const a = !t && !p ? awardById.get(cid) : undefined;
                       return (
                         <button
                           key={cid}
                           type="button"
                           className="btn btn-sm"
-                          onClick={() => onOpenTender(cid)}
+                          onClick={() => {
+                            if (t) onOpenTender(cid);
+                            else if (p && onNavigate) onNavigate('radar');
+                            else if (a && onNavigate) onNavigate('awards');
+                            else onOpenTender(cid);
+                          }}
                         >
-                          {t ? `${t.referenceNumber || cid} — ${t.title.slice(0, 28)}…` : cid}
+                          {t
+                            ? `${t.referenceNumber || cid} — ${t.title.slice(0, 28)}…`
+                            : p
+                              ? `Plan: ${p.title.slice(0, 28)}…`
+                              : a
+                                ? `Award: ${a.title.slice(0, 28)}…`
+                                : cid}
                         </button>
                       );
                     })}

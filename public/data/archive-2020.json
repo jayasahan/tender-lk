@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.4.0",
+  "generatedAt": "2026-12-26T15:36:18.208Z",
+  "sourceNotice": "Archived historical Sri Lankan procurement notices (2020).",
+  "count": 1,
+  "tenders": [
+    {
+      "id": "health-nw-lk-4a4d17037d",
+      "sourceId": "4a4d17037d",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Supply and installation of medical equipment under the Primary Healthcare System Strengthening Project 2020. Tender Closed on 25th August 2020 at 10.00 a.m.",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Supply and installation of medical equipment under the Primary Healthcare System Strengthening Project 2020. Tender Closed on 25th August 2020 at 10.00 a.m. — Published by PDHS North Western Province.",
+      "publishedAt": "2020-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": "Kurunegala",
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-26T15:36:18.208Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-20.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z",
+          "mimeType": null,
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-20.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-20.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z",
+          "mimeType": null,
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "a4fcf2c234eb19d5",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastVerifiedAt": "2026-12-26T15:36:18.208Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Supply and installation of medical equipment under the Primary Healthcare System Strengthening Project 2020. Tender Closed on 25th August 2020 at 10.00 a.m.\" (ID: 4a4d17037d). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: 4a4d17037d (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/All_Bio_Med_Eqip_2020_Tender_Docs.7z)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "a4fcf2c234eb19d5"
+      }
+    }
+  ]
+}
