@@ -22,6 +22,7 @@ body {
   font-family: var(--font-sans);
   font-size: var(--font-size-base);
   line-height: 1.5;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -102,9 +103,21 @@ code,
 pre,
 .mono {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
-.tabular-nums {
+body,
+.kpi-value,
+.badge,
+.data-table,
+time,
+.mono,
+.tabular-nums,
+.nav-badge,
+.sliding-tab-badge,
+.cal-filter-count,
+.crawler-stat-cell strong,
+[data-numeric='true'] {
   font-variant-numeric: tabular-nums;
 }
 

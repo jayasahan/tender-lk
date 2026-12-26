@@ -27,6 +27,7 @@
 
   --border-hairline: #111111;
   --border-strong: #111111;
+  --border-hover: color-mix(in srgb, var(--border-strong) 75%, transparent);
   --border-width: 1.5px;
   --border-card-width: 1.5px;
 
@@ -47,6 +48,8 @@
   --status-warn-bg: rgba(154, 74, 0, 0.12);
   --status-danger: #C81E1E;
   --status-danger-bg: rgba(200, 30, 30, 0.12);
+  --status-info: #0284C7;
+  --status-info-bg: rgba(2, 132, 199, 0.12);
   --status-muted: #525252;
   --status-muted-bg: rgba(82, 82, 82, 0.12);
 
@@ -61,6 +64,7 @@
   --shadow-sm: none;
   --shadow-md: 4px 4px 0 var(--border-strong);
   --shadow-lg: 8px 8px 0 var(--border-strong);
+  --shadow-pop: 0 22px 54px -18px rgba(15, 23, 42, 0.28), 0 2px 6px rgba(15, 23, 42, 0.08);
 
   /* Material / Blur (enabled selectively by Glass & Fluent themes) */
   --chrome-blur: none;
@@ -79,10 +83,19 @@
   --duration-fast: 120ms;
   --duration-med: 180ms;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-fluid: cubic-bezier(0.2, 0.8, 0.2, 1);
 
   /* M3 Tonal defaults */
   --m3-primary-container: var(--brand-soft);
   --m3-on-primary-container: var(--brand-text);
+}
+
+/* Dark Mode Semantic Fallbacks (shared across all 6 design systems) */
+[data-theme='dark'] {
+  --status-info: #38BDF8;
+  --status-info-bg: rgba(56, 189, 248, 0.18);
+  --shadow-pop: 0 26px 64px -16px rgba(0, 0, 0, 0.72), 0 4px 12px rgba(0, 0, 0, 0.36);
+  --border-hover: color-mix(in srgb, var(--border-strong) 78%, transparent);
 }
 
 /* Density Modes */
@@ -154,6 +167,7 @@
   --text-tertiary: #2E2E2E;
   --border-hairline: #000000;
   --border-strong: #000000;
+  --border-hover: #000000;
 }
 
 [data-high-contrast='true'][data-theme='dark'] {
@@ -165,4 +179,5 @@
   --text-tertiary: #CCCCCC;
   --border-hairline: #FFFFFF;
   --border-strong: #FFFFFF;
+  --border-hover: #FFFFFF;
 }

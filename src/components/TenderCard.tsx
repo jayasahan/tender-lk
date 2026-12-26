@@ -141,11 +141,30 @@ export function TenderCard({
       </div>
 
       <div>
-        <h3 className="tender-title" onClick={() => onOpen(tender.id)}>
-          {tender.title}
+        <h3 className="tender-title">
+          <button
+            type="button"
+            className="tender-title-btn"
+            onClick={() => onOpen(tender.id)}
+            style={{
+              border: 'none',
+              background: 'transparent',
+              padding: 0,
+              margin: 0,
+              textAlign: 'left',
+              width: '100%',
+              color: 'inherit',
+              font: 'inherit',
+              letterSpacing: 'inherit',
+              lineHeight: 'inherit',
+              borderRadius: 'var(--radius-xs)',
+            }}
+          >
+            {tender.title}
+          </button>
         </h3>
-        <div className="tender-entity" style={{ marginTop: 4 }}>
-          <Building2 size={14} />
+        <div className="tender-entity" style={{ marginTop: 5 }}>
+          <Building2 size={14} aria-hidden="true" />
           <span>{tender.procuringEntity}</span>
         </div>
       </div>
@@ -156,7 +175,7 @@ export function TenderCard({
 
       <div className="tender-facts-strip">
         <span className="tender-fact">
-          <Calendar size={13} />
+          <Calendar size={13} aria-hidden="true" />
           <strong
             style={{
               color:
@@ -178,7 +197,7 @@ export function TenderCard({
         )}
         {(tender.district || tender.province) && (
           <span className="tender-fact">
-            <MapPin size={13} />
+            <MapPin size={13} aria-hidden="true" />
             {tender.district
               ? tender.province && tender.province !== 'National / All Island'
                 ? `${tender.district}, ${tender.province}`
@@ -188,7 +207,7 @@ export function TenderCard({
         )}
         {tender.attachments.length > 0 && (
           <span className="tender-fact">
-            <FileText size={13} />
+            <FileText size={13} aria-hidden="true" />
             {tender.attachments.length} doc{tender.attachments.length > 1 ? 's' : ''}
           </span>
         )}
@@ -203,6 +222,7 @@ export function TenderCard({
             type="button"
             className={`btn btn-icon ${saved ? 'btn-primary' : ''}`}
             aria-label={saved ? 'Remove bookmark' : 'Save tender'}
+            aria-pressed={saved}
             title={saved ? 'Saved in shortlist' : 'Save tender'}
             onClick={() => onToggleSave(tender.id)}
           >
@@ -212,6 +232,7 @@ export function TenderCard({
             type="button"
             className={`btn btn-icon ${comparing ? 'btn-primary' : ''}`}
             aria-label={comparing ? 'Remove from comparison' : 'Add to comparison'}
+            aria-pressed={comparing}
             title={comparing ? 'Selected for comparison' : 'Compare tender'}
             onClick={() => onToggleCompare(tender.id)}
           >

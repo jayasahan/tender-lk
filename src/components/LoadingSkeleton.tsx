@@ -7,8 +7,16 @@ export function LoadingSkeleton() {
         <div className="skeleton-shimmer" style={{ width: 460, maxWidth: '95%', height: 14 }} />
       </div>
 
-      <div className="kpi-grid" style={{ marginBottom: 18 }}>
-        {Array.from({ length: 6 }).map((_, idx) => (
+      <div className="briefing-strip" style={{ marginBottom: 16 }}>
+        <div className="skeleton-shimmer" style={{ width: 340, maxWidth: '75%', height: 14 }} />
+        <div style={{ display: 'flex', gap: 6 }}>
+          <div className="skeleton-shimmer" style={{ width: 112, height: 28 }} />
+          <div className="skeleton-shimmer" style={{ width: 140, height: 28 }} />
+        </div>
+      </div>
+
+      <div className="kpi-grid-4" style={{ marginBottom: 18 }}>
+        {Array.from({ length: 8 }).map((_, idx) => (
           <div key={idx} className="kpi-card">
             <div className="skeleton-shimmer" style={{ width: '68%', height: 12, marginBottom: 8 }} />
             <div className="skeleton-shimmer" style={{ width: '42%', height: 28, marginBottom: 8 }} />
@@ -18,7 +26,7 @@ export function LoadingSkeleton() {
       </div>
 
       <div className="tender-grid">
-        {Array.from({ length: 4 }).map((_, idx) => (
+        {Array.from({ length: 6 }).map((_, idx) => (
           <div key={idx} className="tender-card">
             <div style={{ display: 'flex', gap: 6 }}>
               <div className="skeleton-shimmer" style={{ width: 62, height: 20 }} />

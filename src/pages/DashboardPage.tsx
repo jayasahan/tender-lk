@@ -108,6 +108,9 @@ export function DashboardPage({
   const activeConnectorCount = coverage?.stateCounts.active ?? syncStatus?.activeConnectorCount ?? 0;
   const registryCount = coverage?.totalRegistrySources ?? syncStatus?.registrySourceCount ?? 0;
   const provincesLive = coverage?.provincesWithLiveData ?? syncStatus?.provincesWithLiveData ?? 0;
+  const syncHealthy = Boolean(
+    syncStatus?.lastSuccessfulAt && syncStatus.recentRuns[0]?.status !== 'failed',
+  );
 
   const animActive = useAnimatedNumber(activeTenders.length);
   const animNew = useAnimatedNumber(newTenders.length);
@@ -125,7 +128,7 @@ export function DashboardPage({
           <div className="page-eyebrow">01 // {todayColombo} · Asia/Colombo</div>
           <h1 className="page-title">Nationwide Procurement Intelligence</h1>
           <p className="page-subtitle">
-            Cloud-first Sri Lankan procurement aggregator · <strong>{activeConnectorCount}</strong> verified active connectors across <strong>{provincesLive}/9 provinces</strong> ({registryCount} total registry sources)
+            Cloud-first Sri Lankan procurement aggregator · <strong className="tabular-nums">{activeConnectorCount}</strong> verified active connectors across <strong className="tabular-nums">{provincesLive}/9 provinces</strong> (<span className="tabular-nums">{registryCount}</span> total registry sources)
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -150,7 +153,7 @@ export function DashboardPage({
       {localUnsyncedCount > 0 && (
         <div className="banner banner-info">
           <span>
-            <strong>{localUnsyncedCount} local-only tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
+            <strong className="tabular-nums">{localUnsyncedCount} local-only tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
           </span>
           <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('crawl')}>
             Review &amp; Sync
@@ -162,11 +165,19 @@ export function DashboardPage({
       {syncStatus && (
         <div className="briefing-strip">
           <div className="briefing-strip-meta" style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 16px' }}>
-            <span>
-              <strong>Last Cloud Sync:</strong> {formatColomboDateTime(syncStatus.lastSuccessfulAt)} ({formatRelativeTime(syncStatus.lastSuccessfulAt)})
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+              {syncHealthy && (
+                <span className="live-dot" aria-hidden="true" title="Cloud sync healthy" />
+              )}
+              <span>
+                <strong>Last Cloud Sync:</strong>{' '}
+                <span className="tabular-nums">{formatColomboDateTime(syncStatus.lastSuccessfulAt)}</span>{' '}
+                ({formatRelativeTime(syncStatus.lastSuccessfulAt)})
+              </span>
             </span>
             <span>
-              <strong>Next Run:</strong> {formatColomboDateTime(syncStatus.nextScheduledColombo)}
+              <strong>Next Run:</strong>{' '}
+              <span className="tabular-nums">{formatColomboDateTime(syncStatus.nextScheduledColombo)}</span>
             </span>
           </div>
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
@@ -192,15 +203,15 @@ export function DashboardPage({
       >
         <div style={{ fontSize: 13, lineHeight: 1.5 }}>
           <strong style={{ fontFamily: 'var(--font-display)' }}>Daily Briefing (Local):</strong>{' '}
-          <span><strong>{newTenders.length}</strong> new in 48h</span>
+          <span><strong className="tabular-nums">{newTenders.length}</strong> new in 48h</span>
           {' · '}
-          <span><strong>{closingSoon.length}</strong> closing ≤7d</span>
+          <span><strong className="tabular-nums">{closingSoon.length}</strong> closing ≤7d</span>
           {' · '}
-          <span><strong>{amendedTenders.length}</strong> amended</span>
+          <span><strong className="tabular-nums">{amendedTenders.length}</strong> amended</span>
           {activeProfile && (
             <>
               {' · '}
-              <span><strong>{relevantTenders.length}</strong> fit <em>{activeProfile.name}</em></span>
+              <span><strong className="tabular-nums">{relevantTenders.length}</strong> fit <em>{activeProfile.name}</em></span>
             </>
           )}
         </div>
@@ -214,12 +225,12 @@ export function DashboardPage({
         </div>
       </section>
 
-      {/* Nationwide KPI Strip */}
-      <section className="kpi-grid" aria-label="Key Procurement Metrics">
+      {/* Nationwide KPI Strip — balanced 4×2 desktop / 2×4 mobile grid */}
+      <section className="kpi-grid-4" aria-label="Key Procurement Metrics">
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore?status=open')}>
           <span className="kpi-label">Active Opportunities <TrendingUp size={15} /></span>
           <span className="kpi-value">{animActive}</span>
-          <span className="kpi-meta">{tenders.length} recent notices indexed</span>
+          <span className="kpi-meta tabular-nums">{tenders.length} recent notices indexed</span>
         </button>
 
         <button type="button" className="kpi-card clickable" onClick={() => onNavigate('explore')}>
@@ -288,23 +299,18 @@ export function DashboardPage({
               <button
                 key={p.province}
                 type="button"
+                className="region-tile"
+                data-priority={p.priorityRegion ? 'true' : undefined}
+                style={p.priorityRegion ? { borderColor: 'var(--brand)' } : undefined}
                 onClick={() => onNavigate(`explore?province=${encodeURIComponent(p.province)}`)}
-                style={{
-                  textAlign: 'left',
-                  padding: '10px 12px',
-                  borderRadius: 'var(--radius-sm)',
-                  background: 'var(--bg-canvas)',
-                  border: p.priorityRegion ? '1px solid var(--brand)' : '1px solid var(--border-hairline)',
-                  cursor: 'pointer',
-                }}
               >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, width: '100%' }}>
                   <strong style={{ fontSize: 13 }}>{p.province}</strong>
                   <span className={`badge ${p.liveTenderCount > 0 ? 'badge-ok' : 'badge-muted'}`} style={{ fontSize: 10.5 }}>
                     {p.liveTenderCount} live
                   </span>
                 </div>
-                <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 4 }}>
+                <div className="tabular-nums" style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 2 }}>
                   {p.activeConnectorsCount} act · {p.registrySourcesCount} reg · {p.plannedCount} plans
                 </div>
               </button>
@@ -381,7 +387,7 @@ export function DashboardPage({
               <div key={cat} className="category-bar-row">
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
                   <span>{cat}</span>
-                  <strong style={{ fontVariantNumeric: 'tabular-nums' }}>{count}</strong>
+                  <strong className="tabular-nums">{count}</strong>
                 </div>
                 <div className="category-bar-track">
                   <div
@@ -403,24 +409,21 @@ export function DashboardPage({
               Tenders you open are saved automatically in local IndexedDB so you can review them even when offline.
             </p>
           ) : (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
               {recentViews.slice(0, 6).map((rv) => (
                 <button
                   key={rv.tenderId}
                   type="button"
+                  className="interactive-row"
                   onClick={() => onOpenTender(rv.tenderId)}
-                  style={{
-                    textAlign: 'left',
-                    border: '1px solid var(--border-hairline)',
-                    background: 'var(--bg-canvas)',
-                    borderRadius: 'var(--radius-sm)',
-                    padding: '10px 12px',
-                  }}
                 >
-                  <div style={{ fontSize: 13.5, fontWeight: 600 }}>{rv.snapshot.title}</div>
-                  <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 2 }}>
-                    {rv.snapshot.procuringEntity} · Viewed {formatRelativeTime(rv.viewedAt)}
+                  <div style={{ minWidth: 0, flex: 1 }}>
+                    <div style={{ fontSize: 13.5, fontWeight: 600 }}>{rv.snapshot.title}</div>
+                    <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 2 }}>
+                      {rv.snapshot.procuringEntity} · Viewed {formatRelativeTime(rv.viewedAt)}
+                    </div>
                   </div>
+                  <ArrowRight size={14} aria-hidden="true" style={{ flexShrink: 0, color: 'var(--text-tertiary)' }} />
                 </button>
               ))}
             </div>

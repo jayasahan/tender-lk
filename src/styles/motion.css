@@ -16,15 +16,15 @@ a,
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Subtle, zero-flash page entrance (starts at 0.94 opacity, never blank 0) */
+/* Subtle, zero-flash page entrance (starts at 0.92 opacity, never blank 0, no scale on glass) */
 .page-transition-stage {
-  animation: page-settle 140ms var(--ease-snappy) both;
+  animation: page-settle 220ms var(--ease-fluid) both;
 }
 
 @keyframes page-settle {
   from {
-    opacity: 0.94;
-    transform: translateY(3px);
+    opacity: 0.92;
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -32,16 +32,102 @@ a,
   }
 }
 
+/* Spinner (used by UniversalRefreshMenu & DownloadsDevicesPage) */
+@keyframes lk-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: lk-spin 0.9s linear infinite;
+}
+
+/* Breathing Live Telemetry Halo Dot */
+@keyframes lk-breathe {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 42%, transparent);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 0%, transparent);
+    opacity: 0.86;
+  }
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background: currentColor;
+  color: var(--status-ok);
+  flex-shrink: 0;
+  animation: lk-breathe 2.6s var(--ease-fluid) infinite;
+}
+
+.live-dot-danger {
+  color: var(--status-danger);
+}
+
+.live-dot-warn {
+  color: var(--status-warn);
+}
+
+.live-dot-info {
+  color: var(--status-info);
+}
+
+.live-dot-brand {
+  color: var(--brand);
+}
+
+/* Floating Popover / Menu Entrance */
+@keyframes lk-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popover-in {
+  animation: lk-popover-in 200ms var(--ease-fluid) both;
+}
+
+/* Subtle Data Refresh / Count Update Flash */
+@keyframes lk-flash {
+  0% {
+    background-color: var(--brand-soft);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 28%, transparent);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.is-flash {
+  animation: lk-flash 650ms var(--ease-fluid) both;
+}
+
 /* Fluid Collapsible Desktop Sidebar */
 .desktop-sidebar {
-  transition: width 220ms var(--ease-spring),
-    background-color var(--duration-med) var(--ease-standard),
-    border-color var(--duration-med) var(--ease-standard);
+  transition: width 220ms var(--ease-fluid),
+    background-color var(--duration-med) var(--ease-fluid),
+    border-color var(--duration-med) var(--ease-fluid);
   will-change: width;
 }
 
 .main-stage {
-  transition: margin-left 220ms var(--ease-spring);
+  transition: margin-left 220ms var(--ease-fluid);
 }
 
 .app-shell.sidebar-collapsed .desktop-sidebar {
@@ -76,7 +162,7 @@ a,
 
 /* Search Bar Subtle Expansion on Focus */
 .topbar-search {
-  transition: max-width 200ms var(--ease-spring);
+  transition: max-width 220ms var(--ease-fluid);
 }
 
 .topbar-search:focus-within {
@@ -87,10 +173,10 @@ a,
    Avoid transform:scale() on backdrop-filtered surfaces which causes
    compositor layer flashing in Chrome/Safari on every click. */
 .btn {
-  transition: background-color 120ms var(--ease-standard),
-    border-color 120ms var(--ease-standard),
-    color 120ms var(--ease-standard),
-    box-shadow 140ms var(--ease-standard);
+  transition: background-color 140ms var(--ease-fluid),
+    border-color 140ms var(--ease-fluid),
+    color 140ms var(--ease-fluid),
+    box-shadow 160ms var(--ease-fluid);
 }
 
 .btn:active:not(:disabled) {
@@ -98,9 +184,9 @@ a,
 }
 
 .segmented-btn {
-  transition: background-color 140ms var(--ease-standard),
-    color 120ms var(--ease-standard),
-    box-shadow 140ms var(--ease-standard);
+  transition: background-color 160ms var(--ease-fluid),
+    color 160ms var(--ease-fluid),
+    box-shadow 160ms var(--ease-fluid);
 }
 
 .segmented-btn:active {
@@ -109,11 +195,11 @@ a,
 
 /* Dialog & Mobile Bottom Sheet Entrance */
 .modal-backdrop {
-  animation: backdrop-fade 140ms var(--ease-standard) both;
+  animation: backdrop-fade 150ms var(--ease-fluid) both;
 }
 
 .modal-card {
-  animation: modal-pop 180ms var(--ease-spring) both;
+  animation: modal-pop 200ms var(--ease-fluid) both;
 }
 
 @keyframes backdrop-fade {
@@ -123,12 +209,12 @@ a,
 
 @keyframes modal-pop {
   from {
-    opacity: 0.7;
-    transform: translateY(10px) scale(0.985);
+    opacity: 0.72;
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateY(0);
   }
 }
 
@@ -143,7 +229,7 @@ a,
     border-bottom-right-radius: 0;
     max-height: 88dvh;
     padding-bottom: max(20px, env(safe-area-inset-bottom));
-    animation: sheet-slide-up 220ms var(--ease-spring) both;
+    animation: sheet-slide-up 240ms var(--ease-fluid) both;
   }
 
   @keyframes sheet-slide-up {
@@ -160,7 +246,7 @@ a,
 
 /* Toast Notification Entrance */
 .toast {
-  animation: toast-pop 180ms var(--ease-spring) both;
+  animation: toast-pop 200ms var(--ease-fluid) both;
 }
 
 @keyframes toast-pop {
@@ -174,12 +260,13 @@ a,
   }
 }
 
-/* Smooth Collapsible Accordion / Calendar Day Expand */
+/* Smooth Collapsible Accordion / Filter Bar / Calendar Day Expand */
 .smooth-expand {
   display: grid;
   grid-template-rows: 0fr;
   opacity: 0;
-  transition: grid-template-rows 220ms var(--ease-spring), opacity 180ms var(--ease-standard);
+  transition: grid-template-rows 260ms var(--ease-fluid),
+    opacity 220ms var(--ease-fluid);
 }
 
 .smooth-expand.is-open {
@@ -242,12 +329,12 @@ a,
   height: 100%;
   border-radius: var(--radius-pill);
   background: var(--brand);
-  transition: width 260ms var(--ease-spring);
+  transition: width 260ms var(--ease-fluid);
 }
 
 .crawl-progress-fill.indeterminate {
   width: 38%;
-  animation: progress-indeterminate 1.2s var(--ease-spring) infinite;
+  animation: progress-indeterminate 1.2s var(--ease-fluid) infinite;
 }
 
 @keyframes progress-indeterminate {
@@ -271,8 +358,16 @@ a,
   to { opacity: 0; }
 }
 
-/* Reduced Motion Guard */
+/* Reduced Motion Guards (explicit attribute + OS preference) */
 [data-reduced-motion='true'] .page-transition-stage,
+[data-reduced-motion='true'] .live-dot,
+[data-reduced-motion='true'] .lk-live-dot,
+[data-reduced-motion='true'] .popover-in,
+[data-reduced-motion='true'] .surface-elevated,
+[data-reduced-motion='true'] .is-flash,
+[data-reduced-motion='true'] .sliding-tabs-pill,
+[data-reduced-motion='true'] .cmd-palette-backdrop,
+[data-reduced-motion='true'] .cmd-palette,
 [data-reduced-motion='true'] .modal-backdrop,
 [data-reduced-motion='true'] .modal-card,
 [data-reduced-motion='true'] .toast,
@@ -282,4 +377,34 @@ a,
 [data-reduced-motion='true'] .smooth-expand {
   animation: none !important;
   transition: none !important;
+}
+
+[data-reduced-motion='true'] .spin {
+  animation: lk-spin 2.4s steps(8, end) infinite !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition-stage,
+  .live-dot,
+  .lk-live-dot,
+  .popover-in,
+  .surface-elevated,
+  .is-flash,
+  .sliding-tabs-pill,
+  .cmd-palette-backdrop,
+  .cmd-palette,
+  .modal-backdrop,
+  .modal-card,
+  .toast,
+  .skeleton-shimmer::after,
+  .crawl-progress-fill.indeterminate,
+  .streaming-cursor,
+  .smooth-expand {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .spin {
+    animation: lk-spin 2.4s steps(8, end) infinite !important;
+  }
 }

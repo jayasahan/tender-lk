@@ -36,6 +36,8 @@ export function UniversalRefreshMenu({
   const [dispatchError, setDispatchError] = useState<string | null>(null);
   const menuRef = useRef<HTMLDivElement | null>(null);
 
+  const triggerRef = useRef<HTMLButtonElement | null>(null);
+
   useEffect(() => {
     if (!open) return;
     const onDocClick = (e: MouseEvent) => {
@@ -44,7 +46,11 @@ export function UniversalRefreshMenu({
       }
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpen(false);
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setOpen(false);
+        triggerRef.current?.focus();
+      }
     };
     document.addEventListener('mousedown', onDocClick);
     document.addEventListener('keydown', onKey);
@@ -78,6 +84,7 @@ export function UniversalRefreshMenu({
   return (
     <div ref={menuRef} style={{ position: 'relative', display: 'inline-block' }}>
       <button
+        ref={triggerRef}
         type="button"
         className={`btn btn-primary ${compact ? 'btn-sm' : ''}`}
         aria-expanded={open}
@@ -86,39 +93,52 @@ export function UniversalRefreshMenu({
       >
         <RefreshCw size={compact ? 14 : 15} className={refreshing ? 'spin' : ''} />
         <span>{compact ? 'Refresh' : 'Refresh Tender Intelligence'}</span>
-        <ChevronDown size={14} />
+        <ChevronDown
+          size={14}
+          style={{
+            transform: open ? 'rotate(180deg)' : 'rotate(0deg)',
+            transition: 'transform 180ms var(--ease-fluid, cubic-bezier(0.22, 1, 0.36, 1))',
+          }}
+        />
       </button>
 
       {open && (
         <div
           role="menu"
-          className="surface surface-elevated"
+          className="surface surface-elevated popover-in"
           style={{
             position: 'absolute',
             right: 0,
             top: 'calc(100% + 8px)',
-            width: 310,
+            width: 'min(316px, calc(100vw - 24px))',
             zIndex: 80,
-            padding: 10,
+            padding: 8,
             display: 'flex',
             flexDirection: 'column',
-            gap: 6,
-            boxShadow: 'var(--shadow-lg)',
+            gap: 4,
+            boxShadow: 'var(--shadow-pop, var(--shadow-lg))',
           }}
         >
           <button
             type="button"
             role="menuitem"
-            className="btn"
-            style={{ justifyContent: 'flex-start', height: 'auto', padding: '10px 12px', textAlign: 'left' }}
+            className="btn btn-ghost interactive-row"
+            style={{
+              width: '100%',
+              justifyContent: 'flex-start',
+              height: 'auto',
+              padding: '10px 12px',
+              textAlign: 'left',
+              borderRadius: 'var(--radius-sm)',
+            }}
             onClick={() => {
               onRefreshDashboard();
               setOpen(false);
             }}
           >
-            <RefreshCw size={15} style={{ flexShrink: 0 }} />
+            <RefreshCw size={15} className={refreshing ? 'spin' : ''} style={{ flexShrink: 0, color: 'var(--brand-text)' }} />
             <div>
-              <div style={{ fontWeight: 600, fontSize: 13 }}>Refresh Dashboard Data</div>
+              <div style={{ fontWeight: 600, fontSize: 13, color: 'var(--text-primary)' }}>Refresh Dashboard Data</div>
               <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', fontWeight: 400 }}>
                 Reload latest cloud-synced JSON datasets
               </div>
@@ -128,16 +148,23 @@ export function UniversalRefreshMenu({
           <button
             type="button"
             role="menuitem"
-            className="btn"
-            style={{ justifyContent: 'flex-start', height: 'auto', padding: '10px 12px', textAlign: 'left' }}
+            className="btn btn-ghost interactive-row"
+            style={{
+              width: '100%',
+              justifyContent: 'flex-start',
+              height: 'auto',
+              padding: '10px 12px',
+              textAlign: 'left',
+              borderRadius: 'var(--radius-sm)',
+            }}
             onClick={() => {
               onOpenLocalCrawl();
               setOpen(false);
             }}
           >
-            <Radio size={15} style={{ flexShrink: 0 }} />
+            <Radio size={15} style={{ flexShrink: 0, color: 'var(--brand-text)' }} />
             <div>
-              <div style={{ fontWeight: 600, fontSize: 13 }}>Crawl PROMISe Locally (Optional)</div>
+              <div style={{ fontWeight: 600, fontSize: 13, color: 'var(--text-primary)' }}>Crawl PROMISe Locally (Optional)</div>
               <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', fontWeight: 400 }}>
                 Use Sri Lankan device network (Android / iOS / PC)
               </div>
@@ -147,13 +174,20 @@ export function UniversalRefreshMenu({
           <button
             type="button"
             role="menuitem"
-            className="btn"
-            style={{ justifyContent: 'flex-start', height: 'auto', padding: '10px 12px', textAlign: 'left' }}
+            className="btn btn-ghost interactive-row"
+            style={{
+              width: '100%',
+              justifyContent: 'flex-start',
+              height: 'auto',
+              padding: '10px 12px',
+              textAlign: 'left',
+              borderRadius: 'var(--radius-sm)',
+            }}
             onClick={() => setShowDispatchForm((s) => !s)}
           >
-            <CloudCog size={15} style={{ flexShrink: 0 }} />
+            <CloudCog size={15} style={{ flexShrink: 0, color: 'var(--text-secondary)' }} />
             <div>
-              <div style={{ fontWeight: 600, fontSize: 13 }}>Trigger Cloud Sync Now</div>
+              <div style={{ fontWeight: 600, fontSize: 13, color: 'var(--text-primary)' }}>Trigger Cloud Sync Now</div>
               <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', fontWeight: 400 }}>
                 Optional GitHub Actions run (session PAT)
               </div>

@@ -18,6 +18,7 @@ import type {
 import { ALL_PROVINCE_NAMES, DISTRICT_TO_PROVINCE, PROVINCE_TO_DISTRICTS } from '../lib/sriLankaGeography';
 import { formatColomboDate, formatCountdown } from '../lib/format';
 import { sourceShortLabel, statusBadgeClass, TenderCard } from '../components/TenderCard';
+import { SlidingTabs } from '../components/SlidingTabs';
 
 interface ExplorePageProps {
   tenders: TenderRecord[];
@@ -73,7 +74,7 @@ export function ExplorePage({
   const [onlySaved, setOnlySaved] = useState(false);
   const [onlyRelevant, setOnlyRelevant] = useState(false);
   const [sortBy, setSortBy] = useState<'newest' | 'deadline' | 'relevance' | 'entity'>('newest');
-  const [showAdvanced, setShowAdvanced] = useState(Boolean(initialProvince || initialDistrict || initialNoticeType));
+  const [showMoreFilters, setShowMoreFilters] = useState(Boolean(initialProvince || initialDistrict || initialNoticeType));
   const [visibleLimit, setVisibleLimit] = useState(24);
 
   useEffect(() => {
@@ -81,7 +82,7 @@ export function ExplorePage({
     if (initialDistrict) setDistrictFilter(initialDistrict);
     if (initialStatus) setStatusFilter(initialStatus);
     if (initialNoticeType) setNoticeTypeFilter(initialNoticeType);
-    if (initialProvince || initialDistrict || initialNoticeType) setShowAdvanced(true);
+    if (initialProvince || initialDistrict || initialNoticeType) setShowMoreFilters(true);
   }, [initialProvince, initialDistrict, initialStatus, initialNoticeType]);
 
   const categories = useMemo(
@@ -115,6 +116,34 @@ export function ExplorePage({
     [tenders],
   );
 
+  const quickStatusChips = useMemo(() => {
+    let open = 0;
+    let closingSoon = 0;
+    let amended = 0;
+    let closed = 0;
+    for (const t of tenders) {
+      if (t.status === 'active' || t.status === 'closing-soon') open += 1;
+      if (t.status === 'closing-soon') closingSoon += 1;
+      if (t.status === 'amended' || t.isAmended) amended += 1;
+      if (t.status === 'closed') closed += 1;
+    }
+    return [
+      { id: 'all', label: 'All', count: tenders.length },
+      { id: 'open', label: 'Open', count: open },
+      { id: 'closing-soon', label: 'Closing Soon', count: closingSoon },
+      { id: 'amended', label: 'Amended', count: amended },
+      { id: 'closed', label: 'Closed', count: closed },
+    ] as const;
+  }, [tenders]);
+
+  const viewModeTabs = useMemo(
+    () => [
+      { id: 'cards' as const, label: 'Cards', icon: <LayoutGrid size={14} aria-hidden="true" /> },
+      { id: 'table' as const, label: 'Table', icon: <TableIcon size={14} aria-hidden="true" /> },
+    ],
+    [],
+  );
+
   const filtered = useMemo(() => {
     const tokens = searchQuery
       .toLowerCase()
@@ -125,6 +154,8 @@ export function ExplorePage({
     const result = tenders.filter((t) => {
       if (statusFilter === 'open') {
         if (t.status !== 'active' && t.status !== 'closing-soon') return false;
+      } else if (statusFilter === 'amended') {
+        if (t.status !== 'amended' && !t.isAmended) return false;
       } else if (statusFilter !== 'all' && t.status !== statusFilter) {
         return false;
       }
@@ -235,7 +266,9 @@ export function ExplorePage({
         <div>
           <h1 className="page-title">Explore Tenders</h1>
           <p className="page-subtitle">
-            Showing <strong>{filtered.length}</strong> of {tenders.length} nationwide Sri Lankan procurement notices across {sourceOptions.length} source(s)
+            Showing <strong className="tabular-nums">{filtered.length}</strong> of{' '}
+            <span className="tabular-nums">{tenders.length}</span> nationwide Sri Lankan procurement notices across{' '}
+            <span className="tabular-nums">{sourceOptions.length}</span> source(s)
           </p>
         </div>
 
@@ -243,24 +276,13 @@ export function ExplorePage({
           <button type="button" className="btn btn-sm" onClick={onCrawlPromise}>
             Local PROMISe Crawl
           </button>
-          <div className="segmented-control" role="group" aria-label="Layout switcher">
-            <button
-              type="button"
-              className={`segmented-btn ${viewMode === 'cards' ? 'active' : ''}`}
-              onClick={() => onViewModeChange('cards')}
-            >
-              <LayoutGrid size={14} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-              Cards
-            </button>
-            <button
-              type="button"
-              className={`segmented-btn ${viewMode === 'table' ? 'active' : ''}`}
-              onClick={() => onViewModeChange('table')}
-            >
-              <TableIcon size={14} style={{ verticalAlign: '-2px', marginRight: 4 }} />
-              Table
-            </button>
-          </div>
+          <SlidingTabs
+            items={viewModeTabs}
+            activeId={viewMode}
+            onChange={onViewModeChange}
+            ariaLabel="Layout switcher"
+            variant="segmented"
+          />
 
           <button
             type="button"
@@ -273,7 +295,57 @@ export function ExplorePage({
         </div>
       </div>
 
-      {/* Filter Bar */}
+      {/* Quick-Status Horizontal Chip Strip (smooth mobile scroll, synced with status dropdown) */}
+      <div
+        role="group"
+        aria-label="Quick status filters"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 6,
+          overflowX: 'auto',
+          WebkitOverflowScrolling: 'touch',
+          scrollbarWidth: 'none',
+          paddingBottom: 2,
+          marginBottom: 10,
+        }}
+      >
+        {quickStatusChips.map((chip) => {
+          const isActive = statusFilter === chip.id;
+          return (
+            <button
+              key={chip.id}
+              type="button"
+              aria-pressed={isActive}
+              className={`btn btn-sm ${isActive ? 'btn-primary' : ''}`}
+              onClick={() => setStatusFilter(chip.id)}
+              style={{
+                flexShrink: 0,
+                borderRadius: 'var(--radius-pill)',
+                gap: 6,
+                padding: '0 11px',
+              }}
+            >
+              <span>{chip.label}</span>
+              <span
+                className="tabular-nums"
+                style={{
+                  fontSize: 11,
+                  fontWeight: 700,
+                  opacity: isActive ? 0.92 : 0.72,
+                  padding: '0 5px',
+                  borderRadius: 'var(--radius-pill)',
+                  background: isActive ? 'rgba(255, 255, 255, 0.2)' : 'var(--bg-subtle)',
+                }}
+              >
+                {chip.count}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Primary Filter Bar */}
       <div className="surface filter-bar">
         <select
           className="field-select"
@@ -282,8 +354,9 @@ export function ExplorePage({
           onChange={(e) => setStatusFilter(e.target.value)}
         >
           <option value="all">All Statuses</option>
-          <option value="open">Active & Closing Soon</option>
+          <option value="open">Active &amp; Closing Soon</option>
           <option value="closing-soon">Closing Within 7 Days</option>
+          <option value="amended">Amended</option>
           <option value="awarded">Contract Awards</option>
           <option value="closed">Closed</option>
           <option value="unknown">Deadline Unspecified</option>
@@ -331,8 +404,9 @@ export function ExplorePage({
 
         <button
           type="button"
-          className={`btn btn-sm ${showAdvanced ? 'btn-primary' : ''}`}
-          onClick={() => setShowAdvanced((s) => !s)}
+          className={`btn btn-sm ${showMoreFilters ? 'btn-primary' : ''}`}
+          aria-expanded={showMoreFilters}
+          onClick={() => setShowMoreFilters((s) => !s)}
         >
           <Filter size={14} /> More Filters
         </button>
@@ -344,74 +418,100 @@ export function ExplorePage({
         )}
       </div>
 
-      {showAdvanced && (
-        <div className="surface filter-bar" style={{ marginTop: -8 }}>
-          <select
-            className="field-select"
-            aria-label="Filter by district"
-            value={districtFilter}
-            onChange={(e) => setDistrictFilter(e.target.value)}
-          >
-            <option value="all">All Districts</option>
-            {districts.map((d) => (
-              <option key={d} value={d}>{d}</option>
-            ))}
-          </select>
+      {/* Smoothly Expanding Secondary Filters */}
+      <div
+        className={`smooth-expand ${showMoreFilters ? 'is-open' : ''}`}
+        data-open={showMoreFilters ? 'true' : 'false'}
+        aria-hidden={!showMoreFilters}
+      >
+        <div className="smooth-expand-inner">
+          <div className="surface filter-bar" style={{ marginTop: 0 }}>
+            <select
+              className="field-select"
+              aria-label="Filter by district"
+              value={districtFilter}
+              disabled={!showMoreFilters}
+              onChange={(e) => setDistrictFilter(e.target.value)}
+            >
+              <option value="all">All Districts</option>
+              {districts.map((d) => (
+                <option key={d} value={d}>{d}</option>
+              ))}
+            </select>
 
-          <select
-            className="field-select"
-            aria-label="Filter by category"
-            value={categoryFilter}
-            onChange={(e) => setCategoryFilter(e.target.value)}
-          >
-            <option value="all">All Categories</option>
-            {categories.map((c) => (
-              <option key={c} value={c}>{c}</option>
-            ))}
-          </select>
+            <select
+              className="field-select"
+              aria-label="Filter by category"
+              value={categoryFilter}
+              disabled={!showMoreFilters}
+              onChange={(e) => setCategoryFilter(e.target.value)}
+            >
+              <option value="all">All Categories</option>
+              {categories.map((c) => (
+                <option key={c} value={c}>{c}</option>
+              ))}
+            </select>
 
-          <select
-            className="field-select"
-            aria-label="Filter by notice type"
-            value={noticeTypeFilter}
-            onChange={(e) => setNoticeTypeFilter(e.target.value)}
-          >
-            <option value="all">All Notice Types</option>
-            {noticeTypes.map((nt) => (
-              <option key={nt} value={nt}>{nt}</option>
-            ))}
-          </select>
+            <select
+              className="field-select"
+              aria-label="Filter by notice type"
+              value={noticeTypeFilter}
+              disabled={!showMoreFilters}
+              onChange={(e) => setNoticeTypeFilter(e.target.value)}
+            >
+              <option value="all">All Notice Types</option>
+              {noticeTypes.map((nt) => (
+                <option key={nt} value={nt}>{nt}</option>
+              ))}
+            </select>
 
-          <select
-            className="field-select"
-            aria-label="Filter by funding source"
-            value={fundingFilter}
-            onChange={(e) => setFundingFilter(e.target.value)}
-          >
-            <option value="all">All Funding Sources</option>
-            {fundingSources.map((f) => (
-              <option key={f} value={f}>{f.slice(0, 48)}</option>
-            ))}
-          </select>
+            <select
+              className="field-select"
+              aria-label="Filter by funding source"
+              value={fundingFilter}
+              disabled={!showMoreFilters}
+              onChange={(e) => setFundingFilter(e.target.value)}
+            >
+              <option value="all">All Funding Sources</option>
+              {fundingSources.map((f) => (
+                <option key={f} value={f}>{f.slice(0, 48)}</option>
+              ))}
+            </select>
 
-          <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, cursor: 'pointer' }}>
-            <input type="checkbox" checked={onlyDocs} onChange={(e) => setOnlyDocs(e.target.checked)} />
-            Has Documents
-          </label>
-
-          <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, cursor: 'pointer' }}>
-            <input type="checkbox" checked={onlySaved} onChange={(e) => setOnlySaved(e.target.checked)} />
-            Saved Only
-          </label>
-
-          {activeProfile && (
             <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, cursor: 'pointer' }}>
-              <input type="checkbox" checked={onlyRelevant} onChange={(e) => setOnlyRelevant(e.target.checked)} />
-              Pursue / Investigate Only
+              <input
+                type="checkbox"
+                checked={onlyDocs}
+                disabled={!showMoreFilters}
+                onChange={(e) => setOnlyDocs(e.target.checked)}
+              />
+              Has Documents
             </label>
-          )}
+
+            <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, cursor: 'pointer' }}>
+              <input
+                type="checkbox"
+                checked={onlySaved}
+                disabled={!showMoreFilters}
+                onChange={(e) => setOnlySaved(e.target.checked)}
+              />
+              Saved Only
+            </label>
+
+            {activeProfile && (
+              <label style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13, cursor: 'pointer' }}>
+                <input
+                  type="checkbox"
+                  checked={onlyRelevant}
+                  disabled={!showMoreFilters}
+                  onChange={(e) => setOnlyRelevant(e.target.checked)}
+                />
+                Pursue / Investigate Only
+              </label>
+            )}
+          </div>
         </div>
-      )}
+      </div>
 
       {filtered.length === 0 ? (
         <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>
@@ -455,7 +555,7 @@ export function ExplorePage({
       ) : (
         <>
           <div className="surface table-wrap">
-            <table className="data-table">
+            <table className="data-table responsive-cards">
               <thead>
                 <tr>
                   <th>Tender &amp; Institution</th>
@@ -495,25 +595,36 @@ export function ExplorePage({
                           {t.referenceNumber ? ` · ${t.referenceNumber}` : ''}
                         </div>
                       </td>
-                      <td><span className={statusBadgeClass(t.status)}>{t.status}</span></td>
-                      <td style={{ fontSize: 12 }}>{t.district || t.province || '—'}</td>
-                      <td style={{ fontSize: 12.5 }}>{t.category}</td>
-                      <td style={{ whiteSpace: 'nowrap', fontSize: 12.5 }}>{cd.label}</td>
-                      <td style={{ whiteSpace: 'nowrap', fontSize: 12.5 }}>{formatColomboDate(t.publishedAt)}</td>
+                      <td data-label="Status">
+                        <span className={statusBadgeClass(t.status)}>{t.status}</span>
+                      </td>
+                      <td data-label="Location" style={{ fontSize: 12 }}>
+                        {t.district || t.province || '—'}
+                      </td>
+                      <td data-label="Category" style={{ fontSize: 12.5 }}>
+                        {t.category}
+                      </td>
+                      <td data-label="Deadline" className="tabular-nums" style={{ whiteSpace: 'nowrap', fontSize: 12.5 }}>
+                        {cd.label}
+                      </td>
+                      <td data-label="Published" className="tabular-nums" style={{ whiteSpace: 'nowrap', fontSize: 12.5 }}>
+                        {formatColomboDate(t.publishedAt)}
+                      </td>
                       {activeProfile && (
-                        <td>
+                        <td data-label="Fit" className="tabular-nums">
                           {rel ? (
                             <span className="badge badge-muted">{rel.recommendation} ({rel.score})</span>
                           ) : '—'}
                         </td>
                       )}
-                      <td>
+                      <td data-label="Actions">
                         <div style={{ display: 'flex', gap: 4 }}>
                           <button
                             type="button"
                             className={`btn btn-icon btn-sm ${isSaved ? 'btn-primary' : ''}`}
                             onClick={() => onToggleSave(t.id)}
                             aria-label="Toggle save"
+                            aria-pressed={isSaved}
                           >
                             {isSaved ? <BookmarkCheck size={14} /> : <Bookmark size={14} />}
                           </button>
@@ -522,12 +633,14 @@ export function ExplorePage({
                             className={`btn btn-icon btn-sm ${compareIds.includes(t.id) ? 'btn-primary' : ''}`}
                             onClick={() => onToggleCompare(t.id)}
                             aria-label="Toggle compare"
+                            aria-pressed={compareIds.includes(t.id)}
                           >
                             <GitCompare size={14} />
                           </button>
                           <button
                             type="button"
                             className="btn btn-ai btn-sm"
+                            aria-label="Ask Gemini"
                             onClick={() => onAskGemini([t])}
                           >
                             <Sparkles size={13} />

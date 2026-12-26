@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'tender-lk-v1.5.0';
+const CACHE_VERSION = 'tender-lk-v1.5.1-fluid';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 

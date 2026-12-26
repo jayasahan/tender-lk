@@ -4,6 +4,7 @@ import {
   Award,
   BookmarkCheck,
   Calendar,
+  Command,
   Compass,
   Download,
   FileText,
@@ -12,6 +13,7 @@ import {
   KeyRound,
   Map as MapIcon,
   Moon,
+  MoreHorizontal,
   Palette,
   PanelLeftClose,
   PanelLeftOpen,
@@ -118,6 +120,10 @@ import { ShareModal } from './components/ShareModal';
 import { ImportPromiseModal } from './components/ImportPromiseModal';
 import { LoadingSkeleton } from './components/LoadingSkeleton';
 import { LiveSriLankaClock } from './components/LiveSriLankaClock';
+import { CommandPalette } from './components/CommandPalette';
+import { SlidingTabs } from './components/SlidingTabs';
+
+const SIDEBAR_COLLAPSED_KEY = 'tender-lk-sidebar-collapsed';
 
 const GeographicMapPage = lazy(() => import('./pages/GeographicMapPage'));
 
@@ -229,9 +235,19 @@ export function App() {
   const [logisticsProfile, setLogisticsProfile] = useState<LogisticsProfile>(defaultLogisticsProfile);
   const [prefs, setPrefs] = useState<UiPreferences>(loadPreferences);
   const [appearance, setAppearance] = useState<AppearanceSettings>(loadAppearanceSettings);
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState<boolean>(() => {
+    try {
+      return window.localStorage.getItem(SIDEBAR_COLLAPSED_KEY) === 'true';
+    } catch {
+      return false;
+    }
+  });
+  const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
+  const [mobileMoreOpen, setMobileMoreOpen] = useState(false);
   const [, setKeyRevision] = useState(0);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const mobileMorePopoverRef = useRef<HTMLDivElement | null>(null);
+  const mobileMoreBtnRef = useRef<HTMLButtonElement | null>(null);
 
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
@@ -243,6 +259,14 @@ export function App() {
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [swUpdateWaiting, setSwUpdateWaiting] = useState<ServiceWorker | null>(null);
 
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(SIDEBAR_COLLAPSED_KEY, String(sidebarCollapsed));
+    } catch {
+      // Ignore storage restrictions
+    }
+  }, [sidebarCollapsed]);
+
   const showToast = useCallback((msg: string) => {
     setToast(msg);
     setTimeout(() => setToast((curr) => (curr === msg ? null : curr)), 3400);
@@ -250,6 +274,7 @@ export function App() {
 
   const navigate = useCallback(
     (target: string) => {
+      setMobileMoreOpen(false);
       const clean = target.replace(/^#\/?/, '');
       const nextHash = `#/${clean}`;
       if (window.location.hash === nextHash) {
@@ -289,20 +314,53 @@ export function App() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setMobileMoreOpen(false);
+        setCommandPaletteOpen((open) => !open);
+        return;
+      }
       const target = e.target as HTMLElement | null;
       const isEditing =
         target?.tagName === 'INPUT' ||
         target?.tagName === 'TEXTAREA' ||
         target?.tagName === 'SELECT' ||
         target?.isContentEditable;
-      if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !isEditing) {
+      if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !isEditing && !commandPaletteOpen) {
         e.preventDefault();
         searchInputRef.current?.focus();
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, []);
+  }, [commandPaletteOpen]);
+
+  useEffect(() => {
+    if (!mobileMoreOpen) return;
+    const onDocPointerDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (
+        mobileMorePopoverRef.current?.contains(target) ||
+        mobileMoreBtnRef.current?.contains(target)
+      ) {
+        return;
+      }
+      setMobileMoreOpen(false);
+    };
+    const onEsc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setMobileMoreOpen(false);
+        mobileMoreBtnRef.current?.focus();
+      }
+    };
+    document.addEventListener('mousedown', onDocPointerDown);
+    document.addEventListener('keydown', onEsc);
+    return () => {
+      document.removeEventListener('mousedown', onDocPointerDown);
+      document.removeEventListener('keydown', onEsc);
+    };
+  }, [mobileMoreOpen]);
 
   useEffect(() => {
     const onHash = () => {
@@ -680,27 +738,177 @@ export function App() {
     return unsub;
   }, [navigate, handleSaveLocalRecords, showToast]);
 
-  const navItems = [
-    { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
-    { id: 'explore', label: 'All Tenders', icon: Compass, badge: allTenders.length || null },
-    { id: 'map', label: 'Sri Lanka Map', icon: MapIcon, badge: '25' },
-    { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
-    { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
-    { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
-    { id: 'gemini', label: 'Gemini Chat', icon: Sparkles, badge: null },
-    { id: 'digests', label: 'Digests & Changes', icon: FileText, badge: digests.length || null },
-    { id: 'saved', label: 'Shortlist', icon: BookmarkCheck, badge: savedCount || null },
-    { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
-    { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length || null },
-    { id: 'coverage', label: 'Source Coverage', icon: Activity, badge: coverage?.stateCounts?.active || null },
-    { id: 'downloads', label: 'Downloads & Devices', icon: Download, badge: null },
-    { id: 'appearance', label: 'Appearance & Themes', icon: Palette, badge: null },
-    { id: 'ai-settings', label: 'AI & API Key', icon: KeyRound, badge: null },
-    { id: 'settings', label: 'Settings', icon: Settings, badge: null },
-  ];
+  const openTendersCount = useMemo(() => {
+    const active = allTenders.filter(
+      (t) => t.status === 'active' || t.status === 'closing-soon' || t.status === 'amended',
+    ).length;
+    return active || allTenders.length;
+  }, [allTenders]);
+
+  const isSyncHealthy = useMemo(() => {
+    if (offline || !syncStatus?.lastSuccessfulAt) return false;
+    const ts = Date.parse(syncStatus.lastSuccessfulAt);
+    if (Number.isNaN(ts)) return false;
+    return Date.now() - ts < 36 * 60 * 60 * 1000;
+  }, [offline, syncStatus?.lastSuccessfulAt]);
+
+  const navGroups = useMemo(
+    () => [
+      {
+        label: 'Discover',
+        items: [
+          { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
+          { id: 'explore', label: 'Explore', icon: Compass, badge: openTendersCount || null },
+          { id: 'map', label: 'Sri Lanka Map', icon: MapIcon, badge: '25' },
+          { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
+          { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
+        ],
+      },
+      {
+        label: 'Workspace',
+        items: [
+          { id: 'saved', label: 'Shortlist', icon: BookmarkCheck, badge: savedCount || null },
+          { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length > 0 ? compareIds.length : null },
+          { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
+          { id: 'digests', label: 'Digests', icon: FileText, badge: digests.length || null },
+        ],
+      },
+      {
+        label: 'Intelligence',
+        items: [
+          { id: 'gemini', label: 'Gemini AI', icon: Sparkles, badge: null },
+          { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
+          { id: 'coverage', label: 'Source Coverage', icon: Activity, badge: coverage?.stateCounts?.active || null },
+        ],
+      },
+      {
+        label: 'System',
+        items: [
+          { id: 'downloads', label: 'Downloads', icon: Download, badge: null },
+          { id: 'appearance', label: 'Appearance', icon: Palette, badge: null },
+          { id: 'ai-settings', label: 'AI Settings', icon: KeyRound, badge: null },
+          { id: 'settings', label: 'Settings', icon: Settings, badge: null },
+        ],
+      },
+    ],
+    [
+      openTendersCount,
+      plannedItems.length,
+      awardItems.length,
+      savedCount,
+      compareIds.length,
+      digests.length,
+      localUnsyncedCount,
+      coverage?.stateCounts?.active,
+    ],
+  );
+
+  const mobileMoreItems = useMemo(
+    () => [
+      { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
+      { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
+      { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
+      { id: 'saved', label: 'Shortlist', icon: BookmarkCheck, badge: savedCount || null },
+      { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
+      { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length > 0 ? compareIds.length : null },
+      { id: 'digests', label: 'Digests', icon: FileText, badge: digests.length || null },
+      { id: 'coverage', label: 'Source Coverage', icon: Activity, badge: coverage?.stateCounts?.active || null },
+      { id: 'downloads', label: 'Downloads & Devices', icon: Download, badge: null },
+      { id: 'appearance', label: 'Appearance & Themes', icon: Palette, badge: null },
+      { id: 'ai-settings', label: 'AI Settings', icon: KeyRound, badge: null },
+      { id: 'settings', label: 'Settings', icon: Settings, badge: null },
+    ],
+    [
+      plannedItems.length,
+      awardItems.length,
+      localUnsyncedCount,
+      savedCount,
+      compareIds.length,
+      digests.length,
+      coverage?.stateCounts?.active,
+    ],
+  );
 
   const isPublicShare = route.page === 'tender' && route.publicShare;
   const resolvedColorMode = resolveColorMode(appearance.colorMode);
+
+  const handleToggleColorMode = useCallback(() => {
+    handleUpdateAppearance({
+      colorMode: resolvedColorMode === 'dark' ? 'light' : 'dark',
+    });
+  }, [handleUpdateAppearance, resolvedColorMode]);
+
+  const activeSubNav = useMemo(() => {
+    if (route.page === 'tender') return null;
+
+    if (
+      route.page === 'dashboard' ||
+      route.page === 'explore' ||
+      route.page === 'map' ||
+      route.page === 'radar' ||
+      route.page === 'awards'
+    ) {
+      return {
+        sectionLabel: 'Discovery',
+        items: [
+          { id: 'dashboard', label: 'Overview', testId: 'subnav-dashboard' },
+          { id: 'explore', label: 'Explore', badge: openTendersCount || undefined, testId: 'subnav-explore' },
+          { id: 'map', label: 'Map', testId: 'subnav-map' },
+          { id: 'radar', label: 'Radar', testId: 'subnav-radar' },
+          { id: 'awards', label: 'Awards', testId: 'subnav-awards' },
+        ],
+      };
+    }
+
+    if (
+      route.page === 'saved' ||
+      route.page === 'calendar' ||
+      route.page === 'compare' ||
+      route.page === 'digests'
+    ) {
+      return {
+        sectionLabel: 'Workspace',
+        items: [
+          { id: 'saved', label: 'Shortlist', badge: savedCount || undefined, testId: 'subnav-saved' },
+          { id: 'calendar', label: 'Calendar', testId: 'subnav-calendar' },
+          { id: 'compare', label: 'Compare', badge: compareIds.length || undefined, testId: 'subnav-compare' },
+          { id: 'digests', label: 'Digests', testId: 'subnav-digests' },
+        ],
+      };
+    }
+
+    if (route.page === 'gemini' || route.page === 'crawl' || route.page === 'coverage') {
+      return {
+        sectionLabel: 'Intelligence',
+        items: [
+          { id: 'gemini', label: 'Gemini AI', testId: 'subnav-gemini' },
+          { id: 'crawl', label: 'Crawl', testId: 'subnav-crawl' },
+          { id: 'coverage', label: 'Sources', testId: 'subnav-coverage' },
+        ],
+      };
+    }
+
+    if (
+      route.page === 'settings' ||
+      route.page === 'appearance' ||
+      route.page === 'ai-settings' ||
+      route.page === 'downloads'
+    ) {
+      return {
+        sectionLabel: 'System',
+        items: [
+          { id: 'settings', label: 'General', testId: 'subnav-settings' },
+          { id: 'appearance', label: 'Appearance', testId: 'subnav-appearance' },
+          { id: 'ai-settings', label: 'AI & Key', testId: 'subnav-ai-settings' },
+          { id: 'downloads', label: 'Downloads', testId: 'subnav-downloads' },
+        ],
+      };
+    }
+
+    return null;
+  }, [route.page, openTendersCount, savedCount, compareIds.length]);
+
+  const isMobileMoreRouteActive = mobileMoreItems.some((item) => item.id === route.page);
 
   return (
     <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
@@ -719,24 +927,29 @@ export function App() {
           </div>
 
           <nav className="nav-section">
-            {navItems.map((item) => {
-              const Icon = item.icon;
-              const active = route.page === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={`nav-item ${active ? 'active' : ''}`}
-                  aria-current={active ? 'page' : undefined}
-                  title={sidebarCollapsed ? item.label : undefined}
-                  onClick={() => navigate(item.id)}
-                >
-                  <Icon size={16} />
-                  <span className="nav-item-label">{item.label}</span>
-                  {item.badge !== null && <span className="nav-badge">{item.badge}</span>}
-                </button>
-              );
-            })}
+            {navGroups.map((group) => (
+              <div key={group.label} className="nav-group" role="group" aria-label={group.label}>
+                <div className="nav-group-label">{group.label}</div>
+                {group.items.map((item) => {
+                  const Icon = item.icon;
+                  const active = route.page === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      className={`nav-item ${active ? 'active' : ''}`}
+                      aria-current={active ? 'page' : undefined}
+                      title={sidebarCollapsed ? item.label : undefined}
+                      onClick={() => navigate(item.id)}
+                    >
+                      <Icon size={16} />
+                      <span className="nav-item-label">{item.label}</span>
+                      {item.badge !== null && <span className="nav-badge nav-count">{item.badge}</span>}
+                    </button>
+                  );
+                })}
+              </div>
+            ))}
           </nav>
 
           <div className="sidebar-footer">
@@ -752,7 +965,10 @@ export function App() {
 
             <div className="sync-mini-card">
               <div className="sync-mini-row">
-                <span>Cloud Sync</span>
+                <span className="sync-mini-status">
+                  {isSyncHealthy && <span className="live-dot" aria-hidden="true" />}
+                  <span>Cloud Sync</span>
+                </span>
                 <strong>{formatRelativeTime(syncStatus?.lastSuccessfulAt)}</strong>
               </div>
               <div className="sync-mini-row" style={{ marginTop: 4 }}>
@@ -766,40 +982,66 @@ export function App() {
 
       <div className="main-stage" style={isPublicShare ? { marginLeft: 0 } : undefined}>
         <header className="topbar">
-          {!isPublicShare && (
+          <div className="topbar-left">
+            {!isPublicShare && (
+              <button
+                type="button"
+                className="btn btn-ghost btn-icon desktop-only"
+                aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+                title={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+                onClick={() => setSidebarCollapsed((c) => !c)}
+              >
+                {sidebarCollapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
+              </button>
+            )}
+            {!isPublicShare && (
+              <button
+                type="button"
+                className="mobile-brand-btn"
+                aria-label="Go to Tender LK Dashboard"
+                onClick={() => navigate('dashboard')}
+              >
+                <span className="brand-mark brand-mark-sm" aria-hidden="true">T</span>
+                <span className="mobile-brand-title">Tender LK</span>
+              </button>
+            )}
+          </div>
+
+          <div className="topbar-search-wrap">
+            <div className="topbar-search">
+              <Search size={15} className="search-icon" />
+              <input
+                ref={searchInputRef}
+                type="search"
+                aria-label="Search Sri Lankan tenders"
+                placeholder="Search tenders, ministries, IFB refs, districts..."
+                value={searchQuery}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  if (route.page !== 'explore' && e.target.value.trim().length > 0) {
+                    navigate('explore');
+                  }
+                }}
+              />
+              <span className="search-kbd" aria-hidden="true">/</span>
+            </div>
+
             <button
               type="button"
-              className="btn btn-ghost btn-icon desktop-only"
-              aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-              title={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-              onClick={() => setSidebarCollapsed((c) => !c)}
+              className="cmd-trigger-btn"
+              aria-label="Open quick command palette"
+              title="Quick Command Palette (⌘K / Ctrl+K)"
+              onClick={() => setCommandPaletteOpen(true)}
             >
-              {sidebarCollapsed ? <PanelLeftOpen size={17} /> : <PanelLeftClose size={17} />}
+              <Command size={13} aria-hidden="true" />
+              <span>K</span>
             </button>
-          )}
-
-          <div className="topbar-search">
-            <Search size={15} className="search-icon" />
-            <input
-              ref={searchInputRef}
-              type="search"
-              aria-label="Search Sri Lankan tenders"
-              placeholder="Search tenders, ministries, IFB refs, districts..."
-              value={searchQuery}
-              onChange={(e) => {
-                setSearchQuery(e.target.value);
-                if (route.page !== 'explore' && e.target.value.trim().length > 0) {
-                  navigate('explore');
-                }
-              }}
-            />
-            <span className="search-kbd" aria-hidden="true">/</span>
           </div>
 
           <div className="topbar-actions">
             <button
               type="button"
-              className="btn btn-ghost btn-icon"
+              className="btn btn-ghost btn-icon desktop-only"
               aria-label="Downloads and devices"
               title="Downloads & Devices"
               onClick={() => navigate('downloads')}
@@ -820,11 +1062,7 @@ export function App() {
               className="btn btn-ghost btn-icon"
               aria-label="Toggle light or dark mode"
               title="Toggle light/dark mode"
-              onClick={() =>
-                handleUpdateAppearance({
-                  colorMode: resolvedColorMode === 'dark' ? 'light' : 'dark',
-                })
-              }
+              onClick={handleToggleColorMode}
             >
               {resolvedColorMode === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
             </button>
@@ -835,11 +1073,26 @@ export function App() {
               title="Check for latest sync"
               onClick={handleRefreshData}
             >
-              <RefreshCw size={17} />
+              <RefreshCw size={17} className={refreshing ? 'spin' : ''} />
             </button>
             <LiveSriLankaClock onOpenCalendar={() => navigate('calendar')} />
           </div>
         </header>
+
+        {!isPublicShare && activeSubNav && (
+          <div className="topbar-subnav" aria-label={`${activeSubNav.sectionLabel} sub-navigation`}>
+            <div className="topbar-subnav-scroller">
+              <SlidingTabs
+                items={activeSubNav.items}
+                activeId={route.page}
+                onChange={(id: string) => navigate(id)}
+                ariaLabel={`${activeSubNav.sectionLabel} views`}
+                variant="track"
+                className="topbar-subnav-tabs"
+              />
+            </div>
+          </div>
+        )}
 
         <main id="main-content" className="content-container">
           {offline && (
@@ -1148,58 +1401,100 @@ export function App() {
         </main>
       </div>
 
-      {/* Adaptive Mobile Bottom Tab Bar: Home, Explore, Crawl, Gemini, Settings */}
+      {/* Floating Mobile 4+More Capsule Dock: Home, Explore, Map, Gemini, More */}
       {!isPublicShare && (
-        <nav className="mobile-tabbar" aria-label="Mobile navigation">
-          <button
-            type="button"
-            className={`mobile-tab ${route.page === 'dashboard' ? 'active' : ''}`}
-            onClick={() => navigate('dashboard')}
-          >
-            <Home size={20} />
-            <span>Home</span>
-          </button>
-          <button
-            type="button"
-            className={`mobile-tab ${route.page === 'explore' ? 'active' : ''}`}
-            onClick={() => navigate('explore')}
-          >
-            <Compass size={20} />
-            <span>Explore</span>
-          </button>
-          <button
-            type="button"
-            className={`mobile-tab ${route.page === 'crawl' ? 'active' : ''}`}
-            onClick={() => navigate('crawl')}
-          >
-            <Radio size={20} />
-            <span>Crawl</span>
-          </button>
-          <button
-            type="button"
-            className={`mobile-tab ${route.page === 'gemini' ? 'active' : ''}`}
-            onClick={() => navigate('gemini')}
-          >
-            <Sparkles size={20} />
-            <span>Gemini</span>
-          </button>
-          <button
-            type="button"
-            className={`mobile-tab ${
-              route.page === 'settings' ||
-              route.page === 'ai-settings' ||
-              route.page === 'appearance' ||
-              route.page === 'downloads'
-                ? 'active'
-                : ''
-            }`}
-            onClick={() => navigate('settings')}
-          >
-            <Settings size={20} />
-            <span>Settings</span>
-          </button>
-        </nav>
+        <>
+          {mobileMoreOpen && (
+            <div
+              ref={mobileMorePopoverRef}
+              className="mobile-more-popover surface-elevated popover-in"
+              role="menu"
+              aria-label="More navigation views"
+            >
+              <div className="mobile-more-heading">More Views</div>
+              {mobileMoreItems.map((item) => {
+                const Icon = item.icon;
+                const active = route.page === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    role="menuitem"
+                    className={`mobile-more-item interactive-row ${active ? 'active' : ''}`}
+                    aria-current={active ? 'page' : undefined}
+                    onClick={() => navigate(item.id)}
+                  >
+                    <Icon size={16} aria-hidden="true" />
+                    <span style={{ flex: 1 }}>{item.label}</span>
+                    {item.badge !== null && <span className="nav-badge nav-count">{item.badge}</span>}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          <nav className="mobile-tabbar" aria-label="Mobile navigation">
+            <button
+              type="button"
+              className={`mobile-tab ${route.page === 'dashboard' ? 'active' : ''}`}
+              aria-current={route.page === 'dashboard' ? 'page' : undefined}
+              onClick={() => navigate('dashboard')}
+            >
+              <Home size={20} />
+              <span>Home</span>
+            </button>
+            <button
+              type="button"
+              className={`mobile-tab ${route.page === 'explore' ? 'active' : ''}`}
+              aria-current={route.page === 'explore' ? 'page' : undefined}
+              onClick={() => navigate('explore')}
+            >
+              <Compass size={20} />
+              <span>Explore</span>
+            </button>
+            <button
+              type="button"
+              className={`mobile-tab ${route.page === 'map' ? 'active' : ''}`}
+              aria-current={route.page === 'map' ? 'page' : undefined}
+              onClick={() => navigate('map')}
+            >
+              <MapIcon size={20} />
+              <span>Map</span>
+            </button>
+            <button
+              type="button"
+              className={`mobile-tab ${route.page === 'gemini' ? 'active' : ''}`}
+              aria-current={route.page === 'gemini' ? 'page' : undefined}
+              onClick={() => navigate('gemini')}
+            >
+              <Sparkles size={20} />
+              <span>Gemini</span>
+            </button>
+            <button
+              ref={mobileMoreBtnRef}
+              type="button"
+              className={`mobile-tab ${mobileMoreOpen || isMobileMoreRouteActive ? 'active' : ''}`}
+              aria-expanded={mobileMoreOpen}
+              aria-haspopup="menu"
+              onClick={() => setMobileMoreOpen((o) => !o)}
+            >
+              <MoreHorizontal size={20} />
+              <span>More</span>
+            </button>
+          </nav>
+        </>
       )}
+
+      <CommandPalette
+        open={commandPaletteOpen}
+        onClose={() => setCommandPaletteOpen(false)}
+        tenders={allTenders}
+        currentRoute={route.page}
+        resolvedColorMode={resolvedColorMode}
+        onNavigate={navigate}
+        onOpenTender={handleOpenTender}
+        onToggleColorMode={handleToggleColorMode}
+      />
 
       {geminiTarget && (
         <GeminiModal

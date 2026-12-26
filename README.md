@@ -65,9 +65,13 @@ npm run build               # Build production PWA bundle
 | [MACOS_INSTALLER.md](docs/MACOS_INSTALLER.md) | Apple Silicon & Intel `.dmg`, LaunchAgents & Shortcut |
 | [APPLE_SHORTCUT.md](docs/APPLE_SHORTCUT.md) | `Tender LK — Crawl PROMISe` iOS/iPadOS Shortcut guide |
 | [ANDROID_SETUP.md](docs/ANDROID_SETUP.md) | Capacitor Android APK setup for local `promise.lk` access |
-| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular 6-theme CSS architecture & semantic tokens |
-| [THEMES.md](docs/THEMES.md) | All 6 design systems, light/dark palettes |
+| [UI_UX_GUIDELINES.md](docs/UI_UX_GUIDELINES.md) | Canonical UI/UX, fluidity, multi-theme & motion engineering handbook |
+| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Modular 6-theme CSS architecture, tokens & UI primitives |
+| [THEMES.md](docs/THEMES.md) | All 6 design systems, Apple Liquid Glass Light default & palettes |
 | [LIQUID_GLASS.md](docs/LIQUID_GLASS.md) | Enhanced Liquid Glass Light default & Glass Intensity |
+| [UX_MOTION.md](docs/UX_MOTION.md) | Flicker-free fluid motion, FLIP pills & reduced-motion safeguards |
+| [APPEARANCE_SETTINGS.md](docs/APPEARANCE_SETTINGS.md) | Appearance controls, Glass Intensity & `⌘K` quick theme switching |
+| [ACCESSIBILITY.md](docs/ACCESSIBILITY.md) | WCAG 2.2 AA compliance, keyboard nav & mobile touch ergonomics |
 | [GEMINI_INTEGRATION.md](docs/GEMINI_INTEGRATION.md) | BYOK streaming Gemini chat & Web Handoff |
 | [BYOK_SECURITY.md](docs/BYOK_SECURITY.md) | API key storage, CSP & privacy terms |
 | [SECURITY.md](docs/SECURITY.md) | SSRF, prompt-injection fencing & secret scanning |

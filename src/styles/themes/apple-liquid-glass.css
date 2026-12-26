@@ -129,8 +129,8 @@
   --status-muted-bg: rgba(184, 194, 209, 0.15);
 
   --glass-card-bg: linear-gradient(155deg, rgba(34, 43, 60, 0.74) 0%, rgba(20, 26, 38, 0.62) 100%);
-  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -1px 0 rgba(255, 255, 255, 0.06),
-    0 0 0 1px rgba(0, 0, 0, 0.35);
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(255, 255, 255, 0.03),
+    0 0 0 1px rgba(0, 0, 0, 0.38);
   --shadow-sm: 0 4px 18px rgba(0, 0, 0, 0.28);
   --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.42);
   --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.62);
@@ -181,6 +181,15 @@
   -webkit-backdrop-filter: var(--chrome-blur);
 }
 
+/* Clear the floating collapsed rail (12px inset + 76px width + 12px gutter = 100px) */
+[data-design-system='apple-liquid-glass'] .app-shell.sidebar-collapsed .desktop-sidebar {
+  width: 76px;
+}
+
+[data-design-system='apple-liquid-glass'] .app-shell.sidebar-collapsed .main-stage {
+  margin-left: calc(76px + 24px);
+}
+
 [data-design-system='apple-liquid-glass'] .topbar {
   margin: 12px 20px 0;
   border-radius: 999px;
@@ -229,7 +238,8 @@
 [data-design-system='apple-liquid-glass'] .tender-card,
 [data-design-system='apple-liquid-glass'] .crawler-status-panel,
 [data-design-system='apple-liquid-glass'] .theme-card,
-[data-design-system='apple-liquid-glass'] .settings-hub-card {
+[data-design-system='apple-liquid-glass'] .settings-hub-card,
+[data-design-system='apple-liquid-glass'] .region-tile {
   background: var(--glass-card-bg);
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-sm), var(--glass-rim);
@@ -237,11 +247,27 @@
   -webkit-backdrop-filter: var(--glass-card-blur);
 }
 
+[data-design-system='apple-liquid-glass'] .surface-elevated,
+[data-design-system='apple-liquid-glass'] .cmd-palette {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-pop), var(--chrome-specular);
+  backdrop-filter: var(--chrome-blur);
+  -webkit-backdrop-filter: var(--chrome-blur);
+}
+
+[data-design-system='apple-liquid-glass'][data-theme='dark'] .surface-elevated,
+[data-design-system='apple-liquid-glass'][data-theme='dark'] .cmd-palette,
+[data-design-system='apple-liquid-glass'][data-theme='dark'] .modal-card {
+  box-shadow: var(--shadow-pop), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
 [data-design-system='apple-liquid-glass'] .kpi-card.clickable:hover,
 [data-design-system='apple-liquid-glass'] .tender-card:hover,
 [data-design-system='apple-liquid-glass'] .theme-card:hover,
-[data-design-system='apple-liquid-glass'] .settings-hub-card:hover {
-  border-color: rgba(0, 113, 227, 0.28);
+[data-design-system='apple-liquid-glass'] .settings-hub-card:hover,
+[data-design-system='apple-liquid-glass'] .region-tile:hover {
+  border-color: color-mix(in srgb, var(--brand) 34%, transparent);
   box-shadow: var(--shadow-md), var(--glass-rim);
 }
 
@@ -272,6 +298,7 @@
 
 [data-design-system='apple-liquid-glass'][data-theme='dark'] .segmented-btn.active {
   background: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 [data-design-system='apple-liquid-glass'] .btn {
@@ -292,7 +319,7 @@
 
 [data-design-system='apple-liquid-glass'][data-theme='dark'] .btn {
   background: rgba(255, 255, 255, 0.09);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 [data-design-system='apple-liquid-glass'][data-theme='dark'] .btn-ghost {
@@ -307,16 +334,28 @@
 
 [data-design-system='apple-liquid-glass'] .btn-primary,
 [data-design-system='apple-liquid-glass'][data-theme='dark'] .btn-primary {
-  background: linear-gradient(180deg, #1A86F5 0%, var(--brand) 100%);
-  border-color: rgba(255, 255, 255, 0.3);
-  color: #FFFFFF;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 4px 14px rgba(0, 113, 227, 0.28);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--brand) 84%, #FFFFFF) 0%,
+    var(--brand) 100%
+  );
+  border-color: color-mix(in srgb, var(--brand) 52%, rgba(255, 255, 255, 0.45));
+  color: var(--brand-on);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    0 4px 14px color-mix(in srgb, var(--brand) 30%, transparent);
 }
 
 [data-design-system='apple-liquid-glass'] .btn-primary:hover:not(:disabled),
 [data-design-system='apple-liquid-glass'][data-theme='dark'] .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(180deg, #3397FF 0%, var(--brand-hover) 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 6px 18px rgba(0, 113, 227, 0.34);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--brand-hover) 82%, #FFFFFF) 0%,
+    var(--brand-hover) 100%
+  );
+  border-color: color-mix(in srgb, var(--brand-hover) 48%, rgba(255, 255, 255, 0.55));
+  color: var(--brand-on);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.44),
+    0 6px 18px color-mix(in srgb, var(--brand) 36%, transparent);
 }
 
 @media (max-width: 860px) {
@@ -338,13 +377,24 @@
 }
 
 [data-design-system='apple-liquid-glass'] .nav-item.active {
-  background: rgba(0, 113, 227, 0.14);
+  background: color-mix(in srgb, var(--brand) 14%, transparent);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+[data-design-system='apple-liquid-glass'][data-theme='dark'] .nav-item.active {
+  background: color-mix(in srgb, var(--brand) 22%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 [data-design-system='apple-liquid-glass'] .brand-mark {
   border-radius: 12px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 12px rgba(0, 113, 227, 0.26);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--brand) 86%, #FFFFFF) 0%,
+    var(--brand) 100%
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 4px 12px color-mix(in srgb, var(--brand) 28%, transparent);
 }
 
 /* Reduced Transparency Solid Fallback */
@@ -353,13 +403,19 @@
 }
 
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .surface,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .surface-elevated,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .briefing-strip,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .kpi-card,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .tender-card,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .theme-card,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .settings-hub-card,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .region-tile,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .crawler-status-panel,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .desktop-sidebar,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .topbar,
 [data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .mobile-tabbar,
-[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .modal-card {
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .modal-card,
+[data-design-system='apple-liquid-glass'][data-reduced-transparency='true'] .cmd-palette {
   background: #FFFFFF !important;
   border-color: #CBD5E1 !important;
   backdrop-filter: none !important;
@@ -367,13 +423,19 @@
 }
 
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .surface,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .surface-elevated,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .briefing-strip,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .kpi-card,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .tender-card,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .theme-card,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .settings-hub-card,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .region-tile,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .crawler-status-panel,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .desktop-sidebar,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .topbar,
 [data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .mobile-tabbar,
-[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .modal-card {
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .modal-card,
+[data-design-system='apple-liquid-glass'][data-theme='dark'][data-reduced-transparency='true'] .cmd-palette {
   background: #161B26 !important;
   border-color: #334155 !important;
 }
