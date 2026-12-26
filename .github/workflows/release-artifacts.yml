@@ -1,9 +1,6 @@
 name: Build & Publish Tender LK Multi-Platform Release
 
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
     inputs:
       release_tag:
