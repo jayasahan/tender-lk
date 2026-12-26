@@ -1,4 +1,38 @@
 {
-  "updatedAt": "2026-12-26T08:27:58.310Z",
-  "items": []
+  "updatedAt": "2026-12-26T08:48:37.376Z",
+  "items": [
+    {
+      "detectedAt": "2026-12-26T08:48:37.376Z",
+      "field": "status",
+      "previousValue": "active",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"active\" to \"closed\".",
+      "tenderId": "treasury-178",
+      "tenderTitle": "Issuance of Addendum III - Procurement of Design, Development and Implementation of a Payroll System for Government Organizations — Department of State Accounts",
+      "procuringEntity": "Department of State Accounts",
+      "referenceNumber": "DSA/PROC/NCB/2026/02"
+    },
+    {
+      "detectedAt": "2026-12-26T08:48:37.376Z",
+      "field": "status",
+      "previousValue": "active",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"active\" to \"closed\".",
+      "tenderId": "treasury-170",
+      "tenderTitle": "Central Bank of Sri Lanka Procurement of Minting and Supplying of Circulation Coins for the Central Bank of Sri Lanka (2026-2028) — Central Bank of Sri Lanka",
+      "procuringEntity": "Central Bank of Sri Lanka",
+      "referenceNumber": null
+    },
+    {
+      "detectedAt": "2026-12-26T08:48:37.376Z",
+      "field": "status",
+      "previousValue": "active",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"active\" to \"closed\".",
+      "tenderId": "treasury-164",
+      "tenderTitle": "INVITATION FOR BIDS FOR PROVISIONING AUTOMATED ROUTING CONNECTION SERVICE FOR SRILANKAN AIRLINES",
+      "procuringEntity": "INVITATION FOR BIDS",
+      "referenceNumber": "CPIT/ICB/04/26 INVITATION FOR BIDS FOR PROVISI"
+    }
+  ]
 }
