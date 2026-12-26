@@ -264,7 +264,7 @@
 }
 
 .btn:active:not(:disabled) {
-  transform: scale(0.98);
+  transform: translateY(0.5px);
 }
 
 .btn-primary {

@@ -80,8 +80,8 @@ import { GeminiChatPage } from './pages/GeminiChatPage';
 import { AiSettingsPage } from './pages/AiSettingsPage';
 import { AppearanceSettingsPage } from './pages/AppearanceSettingsPage';
 import { DownloadsDevicesPage } from './pages/DownloadsDevicesPage';
+import { CalendarPage } from './pages/CalendarPage';
 import {
-  CalendarPage,
   ComparePage,
   DigestsPage,
   SavedPage,
@@ -92,6 +92,7 @@ import { GeminiModal } from './components/GeminiModal';
 import { ShareModal } from './components/ShareModal';
 import { ImportPromiseModal } from './components/ImportPromiseModal';
 import { LoadingSkeleton } from './components/LoadingSkeleton';
+import { LiveSriLankaClock } from './components/LiveSriLankaClock';
 
 type RouteState =
   | { page: 'dashboard' }
@@ -184,8 +185,13 @@ export function App() {
   const navigate = useCallback(
     (target: string) => {
       const clean = target.replace(/^#\/?/, '');
+      const nextHash = `#/${clean}`;
+      if (window.location.hash === nextHash) {
+        return;
+      }
       runViewTransition(() => {
-        window.location.hash = `#/${clean}`;
+        window.location.hash = nextHash;
+        setRoute(parseHashRoute());
         window.scrollTo({ top: 0, behavior: 'auto' });
       }, appearance.reducedMotion);
     },
@@ -676,6 +682,7 @@ export function App() {
             >
               <RefreshCw size={17} />
             </button>
+            <LiveSriLankaClock onOpenCalendar={() => navigate('calendar')} />
           </div>
         </header>
 
@@ -821,7 +828,11 @@ export function App() {
                   onAskGemini={handleAskGeminiAction}
                 />
               ) : route.page === 'calendar' ? (
-                <CalendarPage tenders={allTenders} onOpenTender={handleOpenTender} />
+                <CalendarPage
+                  tenders={allTenders}
+                  userStates={userStates}
+                  onOpenTender={handleOpenTender}
+                />
               ) : route.page === 'compare' ? (
                 <ComparePage
                   tenders={allTenders}

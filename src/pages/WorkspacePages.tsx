@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import {
   Bell,
-  Calendar as CalendarIcon,
   CheckCircle2,
   CloudUpload,
   Download,
@@ -37,7 +36,6 @@ import { detectPlatformCapability } from '../lib/mobileCrawler';
 import { getStoredGeminiApiKey } from '../lib/geminiClient';
 import {
   formatColomboDateTime,
-  formatCountdown,
   formatCurrency,
   formatRelativeTime,
 } from '../lib/format';
@@ -225,99 +223,8 @@ export function DigestsPage({
   );
 }
 
-/* 3. Deadline Calendar Page */
-export function CalendarPage({
-  tenders,
-  onOpenTender,
-}: {
-  tenders: TenderRecord[];
-  onOpenTender: (id: string) => void;
-}) {
-  const withDeadlines = tenders
-    .filter((t) => t.closingAt && t.status !== 'awarded' && t.status !== 'cancelled')
-    .sort((a, b) => Date.parse(a.closingAt!) - Date.parse(b.closingAt!));
-
-  const downloadIcs = (t: TenderRecord) => {
-    if (!t.closingAt) return;
-    const dt = new Date(t.closingAt).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-    const ics = [
-      'BEGIN:VCALENDAR',
-      'VERSION:2.0',
-      'PRODID:-//Tender LK//Sri Lanka Procurement//EN',
-      'BEGIN:VEVENT',
-      `UID:${t.id}@tender-lk`,
-      `DTSTART:${dt}`,
-      `DTEND:${dt}`,
-      `SUMMARY:[Tender Deadline] ${t.title.replace(/\n/g, ' ')}`,
-      `DESCRIPTION:Entity: ${t.procuringEntity}\\nRef: ${t.referenceNumber ?? t.sourceId}\\nOfficial URL: ${t.sourceUrl}`,
-      'END:VEVENT',
-      'END:VCALENDAR',
-    ].join('\r\n');
-    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `${t.id}-deadline.ics`;
-    a.click();
-    URL.revokeObjectURL(url);
-  };
-
-  return (
-    <div>
-      <div className="page-header">
-        <div>
-          <h1 className="page-title">Submission Deadline Calendar</h1>
-          <p className="page-subtitle">
-            Chronological bid closing dates in Sri Lanka Time (Asia/Colombo, UTC+05:30)
-          </p>
-        </div>
-      </div>
-
-      {withDeadlines.length === 0 ? (
-        <div className="surface surface-padded">
-          <p style={{ margin: 0, color: 'var(--text-secondary)' }}>
-            No tenders currently have explicit machine-parsed closing timestamps. Check individual notices and attached PDFs for exact dates.
-          </p>
-        </div>
-      ) : (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          {withDeadlines.map((t) => {
-            const cd = formatCountdown(t.closingAt, t.status);
-            return (
-              <div
-                key={t.id}
-                className="surface surface-padded"
-                style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}
-              >
-                <div style={{ flex: 1, minWidth: 240 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
-                    <span className={statusBadgeClass(t.status)}>{cd.label}</span>
-                    <span style={{ fontSize: 12.5, fontWeight: 600 }}>
-                      {formatColomboDateTime(t.closingAt)}
-                    </span>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => onOpenTender(t.id)}
-                    style={{ border: 'none', background: 'transparent', padding: 0, textAlign: 'left', fontWeight: 600, fontSize: 15 }}
-                  >
-                    {t.title}
-                  </button>
-                  <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 2 }}>
-                    {t.procuringEntity} {t.referenceNumber ? `· ${t.referenceNumber}` : ''}
-                  </div>
-                </div>
-                <button type="button" className="btn btn-sm" onClick={() => downloadIcs(t)}>
-                  <CalendarIcon size={14} /> Add .ics
-                </button>
-              </div>
-            );
-          })}
-        </div>
-      )}
-    </div>
-  );
-}
+/* 3. Deadline Calendar Page — Upgraded Apple-Style Grid Calendar */
+export { CalendarPage } from './CalendarPage';
 
 /* 4. Side-by-Side Comparison Page */
 export function ComparePage({
