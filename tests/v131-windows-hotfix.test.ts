@@ -15,10 +15,9 @@ describe('Tender LK v1.3.1 — Windows 11 Installation Hotfix, Recovery & Diagno
       devDependencies: Record<string, string>;
       build: {
         appId: string;
-        win: { target: Array<{ target: string }>; verifyUpdateCodeSignature?: boolean };
+        win: { artifactName: string; target: Array<{ target: string }>; verifyUpdateCodeSignature?: boolean };
         nsis: Record<string, unknown>;
         portable: { artifactName: string };
-        zip: { artifactName: string };
       };
     };
 
@@ -38,7 +37,7 @@ describe('Tender LK v1.3.1 — Windows 11 Installation Hotfix, Recovery & Diagno
     expect(pkg.build.nsis.artifactName).toBe('TenderLK-Setup-x64.exe');
     expect(pkg.build.nsis.include).toBe('installer.nsh');
     expect(pkg.build.portable.artifactName).toBe('TenderLK-Portable-x64.exe');
-    expect(pkg.build.zip.artifactName).toBe('TenderLK-Windows-x64.zip');
+    expect(pkg.build.win.artifactName).toBe('TenderLK-Windows-${arch}.${ext}');
   });
 
   it('hardens desktop/installer.nsh with per-user default, task suspension, scoped shutdown, recovery & rollback', () => {

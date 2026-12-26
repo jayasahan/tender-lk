@@ -9,12 +9,12 @@
   "scripts": {
     "prepare:web": "node prepare-web.cjs",
     "start": "electron .",
-    "build:win": "npm run prepare:web && electron-builder --win nsis portable zip --x64",
-    "build:win-nsis": "npm run prepare:web && electron-builder --win nsis --x64",
-    "build:win-portable": "npm run prepare:web && electron-builder --win portable --x64",
-    "build:win-zip": "npm run prepare:web && electron-builder --win zip --x64",
-    "build:mac-arm64": "npm run prepare:web && electron-builder --mac dmg --arm64",
-    "build:mac-x64": "npm run prepare:web && electron-builder --mac dmg --x64"
+    "build:win": "npm run prepare:web && electron-builder --win nsis portable zip --x64 --publish never",
+    "build:win-nsis": "npm run prepare:web && electron-builder --win nsis --x64 --publish never",
+    "build:win-portable": "npm run prepare:web && electron-builder --win portable --x64 --publish never",
+    "build:win-zip": "npm run prepare:web && electron-builder --win zip --x64 --publish never",
+    "build:mac-arm64": "npm run prepare:web && electron-builder --mac dmg --arm64 --publish never",
+    "build:mac-x64": "npm run prepare:web && electron-builder --mac dmg --x64 --publish never"
   },
   "devDependencies": {
     "electron": "^35.1.5",
@@ -41,6 +41,7 @@
       }
     ],
     "win": {
+      "artifactName": "TenderLK-Windows-${arch}.${ext}",
       "target": [
         {
           "target": "nsis",
@@ -76,9 +77,6 @@
     },
     "portable": {
       "artifactName": "TenderLK-Portable-x64.exe"
-    },
-    "zip": {
-      "artifactName": "TenderLK-Windows-x64.zip"
     },
     "mac": {
       "category": "public.app-category.business",
