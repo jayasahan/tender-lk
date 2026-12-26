@@ -20,7 +20,9 @@
 
 Var /GLOBAL TLK_LogFile
 Var /GLOBAL TLK_SuspendedTasks
-Var /GLOBAL TLK_LegacyProgramFilesFound
+!ifndef BUILD_UNINSTALLER
+  Var /GLOBAL TLK_LegacyProgramFilesFound
+!endif
 
 !macro TLK_LOG MSG
   Push $R8
