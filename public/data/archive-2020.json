@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.4.0",
-  "generatedAt": "2026-12-26T15:42:40.248Z",
+  "schemaVersion": "1.5.0",
+  "generatedAt": "2026-12-26T16:36:52.247Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2020).",
   "count": 1,
   "tenders": [
@@ -23,7 +23,7 @@
       "category": "Medical & Pharmaceuticals",
       "cpvCodes": [],
       "location": "Western Province",
-      "district": "Kurunegala",
+      "district": null,
       "province": "Western",
       "projectLocation": "Western Province",
       "officeLocation": "Kurunegala, North Western",
@@ -39,7 +39,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -89,8 +89,8 @@
       "isFixture": false,
       "contentHash": "a4fcf2c234eb19d5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -127,7 +127,34 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "a4fcf2c234eb19d5"
-      }
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Western",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2020-01-01T08:30:00.000Z",
+            "rawText": "2020-01-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     }
   ]
 }

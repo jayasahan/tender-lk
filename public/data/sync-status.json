@@ -1,8 +1,8 @@
 {
-  "schemaVersion": "1.4.0",
+  "schemaVersion": "1.5.0",
   "timezone": "Asia/Colombo",
-  "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-  "lastSuccessfulAt": "2026-12-26T15:42:40.248Z",
+  "lastAttemptedAt": "2026-12-26T16:36:52.247Z",
+  "lastSuccessfulAt": "2026-12-26T16:36:52.247Z",
   "nextScheduledColombo": "2026-12-27T02:30:00.000Z",
   "scheduleSlotsColombo": [
     "08:00",
@@ -10,326 +10,54 @@
     "18:00"
   ],
   "totals": {
-    "all": 346,
-    "active": 7,
-    "closingSoon": 0,
-    "newRecent": 346,
+    "all": 491,
+    "active": 43,
+    "closingSoon": 21,
+    "newRecent": 491,
     "amended": 23,
     "awarded": 73,
-    "closed": 80,
+    "closed": 107,
     "planned": 60,
     "awards": 101,
-    "supplierRegistrations": 8,
-    "archived": 188
+    "supplierRegistrations": 11,
+    "archived": 209
   },
-  "registrySourceCount": 216,
-  "activeConnectorCount": 22,
+  "registrySourceCount": 222,
+  "activeConnectorCount": 39,
   "provincesWithLiveData": 9,
-  "districtsWithLiveData": 22,
+  "districtsWithLiveData": 25,
   "categories": {
-    "General Public Procurement": 90,
-    "Construction & Civil Works": 134,
-    "Industrial Machinery & Equipment": 2,
-    "Medical & Pharmaceuticals": 55,
-    "Office Supplies, Uniforms & Furniture": 3,
-    "Transport, Aviation & Fleet": 4,
-    "ICT & Digital Systems": 50,
-    "Security, Insurance & General Services": 4,
-    "Consultancy & Advisory": 4
+    "ICT & Digital Systems": 54,
+    "General Public Procurement": 152,
+    "Construction & Civil Works": 168,
+    "Medical & Pharmaceuticals": 62,
+    "Security, Insurance & General Services": 10,
+    "Energy, Power & Utilities": 16,
+    "Transport, Aviation & Fleet": 16,
+    "Industrial Machinery & Equipment": 5,
+    "Consultancy & Advisory": 5,
+    "Office Supplies, Uniforms & Furniture": 3
   },
   "sources": [
     {
-      "sourceSystem": "treasury-lk",
-      "label": "Ministry of Finance Sri Lanka (treasury.gov.lk)",
-      "officialUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "sourceSystem": "emb-doha-lk",
+      "label": "Embassy of Sri Lanka in Qatar (Tender Mirror)",
+      "officialUrl": "https://www.emb-doha.gov.lk/en/tender-notices",
       "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 100,
+      "lastAttemptedAt": "2026-12-26T16:36:52.247Z",
+      "lastSucceededAt": "2026-12-26T16:36:52.247Z",
+      "fetchedCount": 5,
       "newCount": 0,
       "updatedCount": 0,
       "errorMessage": null,
-      "notes": "Fetched 100 official notices across 5 page(s) (14 PDF notice(s) parsed for deadlines & requirements)."
-    },
-    {
-      "sourceSystem": "worldbank-lk",
-      "label": "World Bank — Sri Lanka Procurement Notices API",
-      "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 142,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Retrieved 122 official Sri Lanka procurement notices & 20 General Procurement Notices (Radar)."
-    },
-    {
-      "sourceSystem": "worldbank-lk-awards",
-      "label": "World Bank — Sri Lanka Contract Awards API",
-      "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 100,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Fetched 100 latest official World Bank Sri Lanka contract awards (7081 total historical upstream)."
-    },
-    {
-      "sourceSystem": "epms-nprocom-plans",
-      "label": "National Procurement Commission — ePMS Master Procurement Plans",
-      "officialUrl": "https://epms.nprocom.gov.lk/procurement-plans",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 40,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Collected 40 official Master Procurement Plan(s) across 4 page(s) for Procurement Radar."
-    },
-    {
-      "sourceSystem": "health-gov-lk",
-      "label": "Ministry of Health — Tenders & Procurements",
-      "officialUrl": "https://www.health.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 40,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 40 tender(s) & 0 award(s) from HTML table."
-    },
-    {
-      "sourceSystem": "irrigation-gov-lk",
-      "label": "Department of Irrigation — Procurement Notices",
-      "officialUrl": "https://www.irrigation.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 25,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 25 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "sltda-gov-lk",
-      "label": "Sri Lanka Tourism Development Authority (SLTDA)",
-      "officialUrl": "https://www.sltda.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 2,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 2 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "boi-lk",
-      "label": "Board of Investment of Sri Lanka (BOI)",
-      "officialUrl": "https://investsrilanka.com/",
-      "status": "degraded",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:31:44.451Z",
-      "fetchedCount": 0,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": "0 procurement items matched selector on page",
-      "notes": "Parsed 0 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "cecb-lk",
-      "label": "Central Engineering Consultancy Bureau (CECB)",
-      "officialUrl": "https://www.cecb.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 3,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 3 tender(s) & 0 award(s) from 25 WP REST API posts."
-    },
-    {
-      "sourceSystem": "spc-lk",
-      "label": "State Pharmaceuticals Corporation of Sri Lanka (SPC)",
-      "officialUrl": "https://www.spc.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 13,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 13 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "waterboard-lk",
-      "label": "National Water Supply & Drainage Board (NWSDB)",
-      "officialUrl": "https://www.waterboard.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 25,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 25 tender(s) & 0 award(s) from HTML table."
-    },
-    {
-      "sourceSystem": "uom-lk",
-      "label": "University of Moratuwa — Procurements",
-      "officialUrl": "https://uom.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 20,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 20 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "cmb-ac-lk",
-      "label": "University of Colombo — Procurements",
-      "officialUrl": "https://cmb.ac.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 23,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 23 tender(s) & 0 award(s) from 24 WP REST API posts."
-    },
-    {
-      "sourceSystem": "sjp-ac-lk",
-      "label": "University of Sri Jayewardenepura — Tenders & Notices",
-      "officialUrl": "https://www.sjp.ac.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 25,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 25 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "ou-ac-lk",
-      "label": "Open University of Sri Lanka — Procurements",
-      "officialUrl": "https://ou.ac.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 1,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 1 tender(s) & 0 award(s) from 1 WP REST API posts."
-    },
-    {
-      "sourceSystem": "jfn-ac-lk",
-      "label": "University of Jaffna — Procurement Notices",
-      "officialUrl": "https://jfn.ac.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 13,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 13 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "cmc-lk",
-      "label": "Colombo Municipal Council — Tender Notices",
-      "officialUrl": "https://www.colombo.mc.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 30,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 30 tender(s) & 0 award(s) from public HTML listing."
-    },
-    {
-      "sourceSystem": "prda-sp-lk",
-      "label": "Southern Provincial Road Development Authority (PRDA-SP)",
-      "officialUrl": "https://www.prda.sp.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 11,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 11 tender(s) & 0 award(s) from HTML table."
-    },
-    {
-      "sourceSystem": "np-gov-lk",
-      "label": "Northern Provincial Council — Bids & Tenders",
-      "officialUrl": "https://np.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 21,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 21 tender(s) & 0 award(s) from 25 WP REST API posts."
-    },
-    {
-      "sourceSystem": "ep-gov-lk",
-      "label": "Eastern Provincial Council — Tender Notices Board",
-      "officialUrl": "https://www.ep.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 35,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 35 tender(s) & 0 award(s) from HTML table."
-    },
-    {
-      "sourceSystem": "health-nw-lk",
-      "label": "PDHS North Western Province — Tenders & Advertisements",
-      "officialUrl": "https://www.healthdept.nw.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 20,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 20 tender(s) & 0 award(s) from HTML table."
-    },
-    {
-      "sourceSystem": "health-nc-lk",
-      "label": "PDHS North Central Province — Procurement Notices",
-      "officialUrl": "https://healthdept.nc.gov.lk/",
-      "status": "ok",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
-      "fetchedCount": 6,
-      "newCount": 0,
-      "updatedCount": 0,
-      "errorMessage": null,
-      "notes": "Parsed 5 tender(s) & 1 award(s) from HTML table."
+      "notes": "Diplomatic mission procurement mirror parsed 5 official tender notice(s)."
     },
     {
       "sourceSystem": "promise-lk",
       "label": "PROMISe — Electronic Government Procurement System (e-GP)",
       "officialUrl": "https://www.promise.lk/",
       "status": "skipped",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:36:52.247Z",
       "lastSucceededAt": null,
       "fetchedCount": 0,
       "newCount": 0,
@@ -339,6 +67,288 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "sync-1798303012247",
+      "startedAt": "2026-12-26T16:36:52.247Z",
+      "completedAt": "2026-12-26T16:37:21.506Z",
+      "trigger": "manual",
+      "status": "success",
+      "totalTenders": 491,
+      "newTenders": 5,
+      "updatedTenders": 0,
+      "amendedTenders": 0,
+      "aiSummarizedCount": 5,
+      "durationMs": 29259,
+      "sourceSummaries": [
+        {
+          "sourceSystem": "emb-doha-lk",
+          "status": "ok",
+          "fetchedCount": 5,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "promise-lk",
+          "status": "skipped",
+          "fetchedCount": 0,
+          "errorMessage": "Cooldown mode in overseas cloud runner (TCP timeout on 124.43.177.184)."
+        }
+      ]
+    },
+    {
+      "runId": "sync-1798302750092",
+      "startedAt": "2026-12-26T16:32:30.092Z",
+      "completedAt": "2026-12-26T16:33:59.180Z",
+      "trigger": "manual",
+      "status": "success",
+      "totalTenders": 486,
+      "newTenders": 167,
+      "updatedTenders": 2,
+      "amendedTenders": 0,
+      "aiSummarizedCount": 168,
+      "durationMs": 89088,
+      "sourceSummaries": [
+        {
+          "sourceSystem": "treasury-lk",
+          "status": "ok",
+          "fetchedCount": 100,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "worldbank-lk",
+          "status": "ok",
+          "fetchedCount": 142,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "worldbank-lk-awards",
+          "status": "ok",
+          "fetchedCount": 100,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "epms-nprocom-plans",
+          "status": "ok",
+          "fetchedCount": 40,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "health-gov-lk",
+          "status": "ok",
+          "fetchedCount": 40,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "irrigation-gov-lk",
+          "status": "ok",
+          "fetchedCount": 25,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "sltda-gov-lk",
+          "status": "ok",
+          "fetchedCount": 2,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "boi-lk",
+          "status": "degraded",
+          "fetchedCount": 0,
+          "errorMessage": "0 procurement items matched selector on page"
+        },
+        {
+          "sourceSystem": "cecb-lk",
+          "status": "ok",
+          "fetchedCount": 3,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "spc-lk",
+          "status": "ok",
+          "fetchedCount": 13,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "waterboard-lk",
+          "status": "ok",
+          "fetchedCount": 25,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "doa-gov-lk",
+          "status": "ok",
+          "fetchedCount": 3,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "uom-lk",
+          "status": "ok",
+          "fetchedCount": 20,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "cmb-ac-lk",
+          "status": "ok",
+          "fetchedCount": 23,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "sjp-ac-lk",
+          "status": "ok",
+          "fetchedCount": 25,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "ou-ac-lk",
+          "status": "ok",
+          "fetchedCount": 1,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "jfn-ac-lk",
+          "status": "ok",
+          "fetchedCount": 13,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "cmc-lk",
+          "status": "ok",
+          "fetchedCount": 30,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "prda-sp-lk",
+          "status": "ok",
+          "fetchedCount": 11,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "np-gov-lk",
+          "status": "ok",
+          "fetchedCount": 21,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "ep-gov-lk",
+          "status": "ok",
+          "fetchedCount": 35,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "health-nw-lk",
+          "status": "ok",
+          "fetchedCount": 20,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "health-nc-lk",
+          "status": "ok",
+          "fetchedCount": 6,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "ceb-lk",
+          "status": "ok",
+          "fetchedCount": 3,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "rda-gov-lk",
+          "status": "ok",
+          "fetchedCount": 27,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "buildingsdept-gov-lk",
+          "status": "ok",
+          "fetchedCount": 2,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "ucsc-cmb-lk",
+          "status": "ok",
+          "fetchedCount": 11,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "rjt-ac-lk",
+          "status": "ok",
+          "fetchedCount": 1,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "kmc-lk",
+          "status": "ok",
+          "fetchedCount": 3,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "srilankan-com",
+          "status": "ok",
+          "fetchedCount": 2,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "mahaweli-gov-lk",
+          "status": "ok",
+          "fetchedCount": 25,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "slpost-gov-lk",
+          "status": "ok",
+          "fetchedCount": 2,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "eastern-univ",
+          "status": "ok",
+          "fetchedCount": 25,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "emb-tokyo-lk",
+          "status": "ok",
+          "fetchedCount": 40,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "slhc-canberra-lk",
+          "status": "ok",
+          "fetchedCount": 15,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "emb-doha-lk",
+          "status": "degraded",
+          "fetchedCount": 0,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "agrimin-gov-lk",
+          "status": "ok",
+          "fetchedCount": 5,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "tri-lk",
+          "status": "ok",
+          "fetchedCount": 1,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "ntc-gov-lk",
+          "status": "ok",
+          "fetchedCount": 1,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "promise-lk",
+          "status": "skipped",
+          "fetchedCount": 0,
+          "errorMessage": "Cooldown mode in overseas cloud runner (TCP timeout on 124.43.177.184)."
+        }
+      ]
+    },
     {
       "runId": "sync-1798299760248",
       "startedAt": "2026-12-26T15:42:40.248Z",

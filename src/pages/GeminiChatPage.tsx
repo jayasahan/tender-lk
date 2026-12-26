@@ -11,10 +11,12 @@ import type {
   BusinessProfile,
   ContractAward,
   GeminiChatMessage,
+  LogisticsProfile,
   PlannedProcurement,
   TenderRecord,
   UserTenderState,
 } from '../types/tender';
+import { ALL_DISTRICT_NAMES } from '../lib/sriLankaGeography';
 import {
   chatWithGeminiGrounded,
   GeminiApiError,
@@ -31,8 +33,10 @@ interface GeminiChatPageProps {
   awardItems?: ContractAward[];
   userStates: Record<string, UserTenderState>;
   activeProfile: BusinessProfile | null;
+  logisticsProfile?: LogisticsProfile | null;
   chatHistory: GeminiChatMessage[];
   initialScope?: GeminiChatScope;
+  initialDistrict?: string;
   initialPrompt?: string | null;
   focusedTenderId?: string | null;
   onAddChatMessage: (msg: GeminiChatMessage) => Promise<void>;
@@ -56,8 +60,10 @@ export function GeminiChatPage({
   awardItems = [],
   userStates,
   activeProfile,
+  logisticsProfile = null,
   chatHistory,
   initialScope = 'all',
+  initialDistrict = '',
   initialPrompt = null,
   focusedTenderId = null,
   onAddChatMessage,
@@ -70,6 +76,7 @@ export function GeminiChatPage({
   const [scope, setScope] = useState<GeminiChatScope>(
     focusedTenderId ? 'single' : initialScope,
   );
+  const [districtFilter, setDistrictFilter] = useState<string>(initialDistrict || '');
   const [selectedTenderId, setSelectedTenderId] = useState<string>(focusedTenderId || tenders[0]?.id || '');
   const [input, setInput] = useState(initialPrompt || '');
   const [sending, setSending] = useState(false);
@@ -148,10 +155,13 @@ export function GeminiChatPage({
         plannedItems,
         awardItems,
         scope,
+        districtFilter: districtFilter || null,
         activeProfile,
         userStates,
+        logisticsProfile,
         includeProfile: settings.includeProfileConsent,
         includeNotes: settings.includePrivateNotesConsent,
+        includeLogistics: settings.includeLogisticsConsent,
         maxOutputTokens: settings.maxOutputTokens,
         onChunk: (accumulated) => setStreamingText(accumulated),
       });
@@ -183,6 +193,9 @@ export function GeminiChatPage({
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 6 }}>
             <span className={`badge ${hasKey ? 'badge-ok' : 'badge-muted'}`}>
               {hasKey ? `API Connected · ${settings.model}` : 'BYOK Not Configured (Web Handoff Ready)'}
+            </span>
+            <span className="badge badge-brand">
+              BM25 + Verified Local Stats
             </span>
             <span className="badge badge-muted">
               Max Output: {settings.maxOutputTokens} tokens · Scope: {scopeCountLabel}
@@ -239,6 +252,20 @@ export function GeminiChatPage({
             </option>
             <option value="single">Single Specific Tender</option>
           </select>
+
+          {scope !== 'plans' && scope !== 'awards' && scope !== 'single' && (
+            <select
+              className="field-select"
+              aria-label="Filter AI retrieval by district"
+              value={districtFilter}
+              onChange={(e) => setDistrictFilter(e.target.value)}
+            >
+              <option value="">All Districts</option>
+              {ALL_DISTRICT_NAMES.map((d) => (
+                <option key={d} value={d}>{d}</option>
+              ))}
+            </select>
+          )}
 
           {scope === 'single' && (
             <select

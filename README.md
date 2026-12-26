@@ -1,10 +1,16 @@
 # Tender LK — Nationwide Sri Lankan Government Procurement Intelligence Platform
 
-**Tender LK v1.4.0** is a zero-cost, cloud-first Progressive Web App (PWA) and multi-source procurement intelligence pipeline that aggregates real Sri Lankan government tenders, planned procurements (**Procurement Radar**), and disclosed **Contract Awards** across national ministries, SOEs, universities, provincial councils, and international donor APIs — running unattended in the cloud without requiring your computer to remain powered on.
+**Tender LK v1.5.0** is a zero-cost, cloud-first Progressive Web App (PWA) and multi-source procurement intelligence pipeline that aggregates real Sri Lankan government tenders, planned procurements (**Procurement Radar**), and disclosed **Contract Awards** across national ministries, SOEs, universities, provincial councils, and international donor APIs — running unattended in the cloud without requiring your computer to remain powered on.
 
 - **Live HTTPS PWA:** `https://jayasahan.github.io/tender-lk/`
 - **Source Repository:** `https://github.com/jayasahan/tender-lk`
 - **Recurring Additional Cost:** **$0.00 / month** (GitHub Free, GitHub Pages, free public GitHub Actions runners, IndexedDB, and optional BYOK Google AI Studio / Google AI Pro)
+
+## What's new in v1.5.0
+- **Sri Lanka Map** (`#/map`): offline 25-district map, choropleths, verified ports and airports, and a private logistics calculator.
+- **39 active connectors**, 491 primary tenders (43 open), **25/25 districts**, Colombo share cut from 64% to 25%.
+- **Grounded Gemini:** BM25 + verified local stats, cached Decision Briefs, private consents off by default.
+- Bid profitability calculator, amendment diffs, `.ics` critical dates, 10-stage workflow, supplier quotes.
 
 ## Key Highlights (v1.4.0)
 
@@ -51,7 +57,7 @@ npm run build               # Build production PWA bundle
 | [INGESTION.md](docs/INGESTION.md) | Multi-source orchestrator, circuit breakers & integrity gate |
 | [AUTOMATIONS.md](docs/AUTOMATIONS.md) | Unattended GitHub Actions schedules & OCR toolchain |
 | [TEST_REPORT.md](docs/TEST_REPORT.md) | Automated tests, dataset verification & live visual QA |
-| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (`v1.0.0` – `v1.4.0`) |
+| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (`v1.0.0` – `v1.5.0`) |
 | [ROADMAP.md](docs/ROADMAP.md) | Next milestones & 2027 PROMISe v2 OCDS readiness |
 | [DOWNLOADS_AND_DEVICES.md](docs/DOWNLOADS_AND_DEVICES.md) | Optional `v1.3.1` local crawlers for `promise.lk` |
 | [WINDOWS_INSTALLER.md](docs/WINDOWS_INSTALLER.md) | `v1.3.1` Windows installer & signing disclosures |

@@ -137,6 +137,50 @@ export interface TenderAiInsight {
   sourceContentHash: string;
 }
 
+export type GeoConfidence =
+  | 'verified-exact'
+  | 'verified-locality'
+  | 'verified-district'
+  | 'inferred-district'
+  | 'unknown';
+
+export type LocationScope =
+  | 'district'
+  | 'multi-district'
+  | 'province'
+  | 'nationwide'
+  | 'unknown';
+
+export interface CriticalDateEntry {
+  kind:
+    | 'published'
+    | 'pre-bid-meeting'
+    | 'site-visit'
+    | 'clarification-deadline'
+    | 'bid-closing'
+    | 'bid-opening'
+    | 'validity-end'
+    | 'document-sale-end'
+    | 'amendment-notice';
+  label: string;
+  date: string; // ISO date or datetime
+  rawText: string;
+  mandatory: boolean | null; // null unless explicitly stated in source
+  location?: string | null;
+}
+
+export interface CriticalDates {
+  preBidMeetingAt: string | null;
+  siteVisitAt: string | null;
+  clarificationDeadlineAt: string | null;
+  documentSaleEndAt: string | null;
+  bidClosingAt: string | null;
+  bidOpeningAt: string | null;
+  validityDays: number | null;
+  hasMandatorySiteVisit: boolean | null;
+  entries: CriticalDateEntry[];
+}
+
 export interface TenderRecord {
   id: string;
   sourceId: string;
@@ -162,6 +206,16 @@ export interface TenderRecord {
   province?: string | null;
   projectLocation?: string | null;
   officeLocation?: string | null;
+  /** v1.5 rich geography & critical dates (optional for backwards compatibility) */
+  districts?: string[];
+  locationScope?: LocationScope;
+  geoConfidence?: GeoConfidence;
+  geoEvidence?: string | null;
+  deliveryLocation?: string | null;
+  submissionLocation?: string | null;
+  siteVisitLocation?: string | null;
+  criticalDates?: CriticalDates;
+  hasMandatorySiteVisit?: boolean | null;
   languages?: ('English' | 'Sinhala' | 'Tamil')[];
   extractionMethod?: ExtractionMethod;
   extractionConfidence?: 'high' | 'medium' | 'low';
@@ -276,6 +330,10 @@ export interface SourceRegistryEntry {
     | 'html-table'
     | 'html-list'
     | 'ep-post-table'
+    | 'doa-drive-ocr'
+    | 'ceb-bounded'
+    | 'embassy-table'
+    | 'rda-json'
     | 'promise-cooldown'
     | 'manual-import'
     | 'backlog';
@@ -289,6 +347,28 @@ export interface SourceRegistryEntry {
   failureThreshold: number;
   provenanceNotes: string;
   knownLimitations: string | null;
+}
+
+export type SourceStatusClassification =
+  | 'healthy'
+  | 'degraded'
+  | 'unreachable'
+  | 'empty-upstream'
+  | 'legitimate-empty'
+  | 'restricted'
+  | 'cooldown'
+  | 'stale';
+
+export interface SourceQualityMetrics {
+  closingDateRate: number; // 0..1
+  publishedDateRate: number; // 0..1
+  districtSpecificityRate: number; // 0..1 (non-null non-HQ fallback)
+  attachmentRate: number; // 0..1
+  referenceNumberRate: number; // 0..1
+  activeRecordRatio: number; // 0..1
+  overallScore: number; // 0..100
+  sampleSize: number;
+  evaluatedAt: string;
 }
 
 export interface SourceRuntimeMetrics {
@@ -331,6 +411,9 @@ export interface SourceRuntimeMetrics {
     | 'cooldown'
     | 'empty-result';
   diagnostic: string | null;
+  statusClassification?: SourceStatusClassification;
+  extractedClosingRate?: number;
+  quality?: SourceQualityMetrics;
 }
 
 export interface DistrictCoverageRow {
@@ -571,7 +654,7 @@ export interface TendersDataset {
 }
 
 // Local-only private user state (stored ONLY in IndexedDB / localStorage, NEVER pushed to GitHub)
-export type WorkflowStage =
+export type LegacyWorkflowStage =
   | 'watching'
   | 'evaluating'
   | 'pursue'
@@ -579,12 +662,42 @@ export type WorkflowStage =
   | 'submitted'
   | 'no-bid';
 
+export type WorkflowStage =
+  | 'discovered'
+  | 'reviewing'
+  | 'shortlisted'
+  | 'site-visit'
+  | 'preparing-bid'
+  | 'clarification-sent'
+  | 'submitted'
+  | 'won'
+  | 'lost'
+  | 'no-bid'
+  | LegacyWorkflowStage;
+
 export interface FollowUpTask {
   id: string;
   title: string;
   assignee: string;
   dueDate: string | null;
   done: boolean;
+}
+
+export interface SupplierQuote {
+  id: string;
+  supplierName: string;
+  itemOrScope: string;
+  amount: number | null;
+  currency: string;
+  leadTimeDays: number | null;
+  validityDate: string | null;
+  notes: string;
+  selected: boolean;
+}
+
+export interface ReminderSetting {
+  leadHours: 24 | 72 | 168;
+  enabled: boolean;
 }
 
 export interface UserTenderState {
@@ -598,6 +711,9 @@ export interface UserTenderState {
   notes: string;
   checklistCompleted: Record<string, boolean>;
   tasks: FollowUpTask[];
+  /** v1.5 private workflow extensions */
+  supplierQuotes?: SupplierQuote[];
+  reminderSettings?: ReminderSetting[];
   updatedAt: string;
 }
 
@@ -633,3 +749,180 @@ export interface RelevanceEvaluation {
   missingInfo: string[];
   dimensions: RelevanceDimension[];
 }
+
+// =========================================================================
+// v1.5 Geographic Intelligence, Infrastructure, Logistics & Economics Types
+// =========================================================================
+
+export type InfrastructureCategory = 'commercial-port' | 'fishery-harbour' | 'airport';
+
+export interface InfrastructureFacility {
+  id: string;
+  name: string;
+  altNames: string[];
+  category: InfrastructureCategory;
+  subType: string;
+  lat: number;
+  lng: number;
+  province: string;
+  district: string;
+  operationalStatus: 'operational' | 'limited' | 'domestic-only' | 'unknown';
+  cargoCapable: boolean;
+  services: string[];
+  officialUrl: string;
+  coordinateSource: string;
+  verifiedAt: string;
+  notes?: string;
+}
+
+export interface InfrastructureDataset {
+  schemaVersion: string;
+  generatedAt: string;
+  attribution: string;
+  facilities: InfrastructureFacility[];
+}
+
+export interface DistrictMapFeature {
+  district: string;
+  province: string;
+  code: string;
+  path: string;
+  labelX: number;
+  labelY: number;
+  area: number;
+  centroidLat: number;
+  centroidLng: number;
+}
+
+export interface SriLankaMapDataset {
+  schemaVersion: string;
+  source: string;
+  sourceId: string;
+  license: string;
+  attribution: string;
+  boundaryYear: string;
+  viewBox: { width: number; height: number };
+  bbox?: { minLon: number; maxLon: number; minLat: number; maxLat: number };
+  generatedAt: string;
+  districts: DistrictMapFeature[];
+}
+
+export interface UserGeoPoint {
+  id: string;
+  label: string;
+  kind: 'head-office' | 'warehouse' | 'supplier' | 'distribution';
+  district: string;
+  lat: number | null;
+  lng: number | null;
+  notes?: string;
+}
+
+export interface LogisticsProfile {
+  locations: UserGeoPoint[];
+  preferredPortIds: string[];
+  defaultRatePerKmLkr: number | null;
+  defaultVehicleCapacityTons: number | null;
+  defaultReturnTrip: boolean;
+  deliveryNotes: string;
+  updatedAt: string;
+}
+
+export interface LogisticsScenario {
+  id: string;
+  name: string;
+  originLabel: string;
+  destinationLabel: string;
+  oneWayRoadKm: number | null;
+  returnTrip: boolean;
+  ratePerKm: number | null;
+  vehicleCapacityTons: number | null;
+  cargoWeightTons: number | null;
+  loadingCost: number | null;
+  unloadingCost: number | null;
+  tolls: number | null;
+  handlingFees: number | null;
+  currency: string;
+}
+
+export interface BidEconomicsCostItem {
+  id: string;
+  label: string;
+  amount: number | null;
+  category:
+    | 'supply'
+    | 'subcontractor'
+    | 'labour'
+    | 'transport'
+    | 'insurance'
+    | 'document-fee'
+    | 'finance-cost'
+    | 'overhead'
+    | 'other';
+  notes?: string;
+}
+
+export interface BidEconomicsScenario {
+  id: string;
+  name: string;
+  proposedBidAmount: number | null;
+  currency: string;
+  costItems: BidEconomicsCostItem[];
+  contingencyPct: number | null;
+  taxPct: number | null; // Never auto-assumed; strictly user-entered
+  /** Refundable securities tracked separately from expenses */
+  bidSecurityAmount: number | null;
+  performanceSecurityAmount: number | null;
+  retentionAmount: number | null;
+  securityCashflowDays: number | null;
+  paymentDelayDays: number | null;
+}
+
+export interface BidEconomicsModel {
+  tenderId: string;
+  activeScenarioId: string;
+  scenarios: BidEconomicsScenario[];
+  updatedAt: string;
+}
+
+export interface SavedSearch {
+  id: string;
+  name: string;
+  query: string;
+  filters: Record<string, string | boolean>;
+  createdAt: string;
+}
+
+export interface WatchedFilter {
+  id: string;
+  kind: 'district' | 'province' | 'institution' | 'category';
+  value: string;
+  createdAt: string;
+}
+
+export interface UserGeoOverride {
+  tenderId: string;
+  province: string | null;
+  district: string | null;
+  districts: string[];
+  deliveryLocation: string | null;
+  evidence: string;
+  updatedAt: string;
+}
+
+export interface OpportunityDecisionBrief {
+  tenderId: string;
+  summary: string;
+  fitRating: 'Strong Fit' | 'Moderate Fit' | 'Verify First' | 'Low Fit';
+  keyRequirements: string[];
+  eligibilityCheck: string[];
+  commercialAndLogisticsRisks: string[];
+  mandatoryDatesAndSiteVisit: string[];
+  questionsForClarification: string[];
+  recommendedNextStep: string;
+  citations: string[];
+  generatedAt: string;
+  modelUsed: string;
+  promptVersion: string;
+  fromCache?: boolean;
+}
+

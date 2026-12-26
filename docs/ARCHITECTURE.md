@@ -51,3 +51,8 @@ flowchart LR
 | Deduplication | `deduplicator.ts` | Merges corroborated notices cleanly without hiding conflicting deadlines/fees |
 | Private State | Browser IndexedDB + `localStorage` | Bookmarks, Radar watchlist, profiles, notes, and chat never touch GitHub |
 | Local Crawlers | Optional `v1.3.1` Android APK / Windows / macOS / Shortcut | Supplementary Sri Lankan network access strictly for `promise.lk` |
+
+
+## v1.5.0 update
+See [GEOGRAPHIC_INTELLIGENCE.md](GEOGRAPHIC_INTELLIGENCE.md), [SOURCE_QUALITY.md](SOURCE_QUALITY.md), [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md), [AI_EVALUATION.md](AI_EVALUATION.md), [AMENDMENT_TRACKING.md](AMENDMENT_TRACKING.md) and [PERFORMANCE_BUDGETS.md](PERFORMANCE_BUDGETS.md).
+Current metrics: 222 registered sources, 39 active connectors (38 returning data), 491 primary tenders (43 open), 209 archived, 60 planned, 101 awards, 9/9 provinces, 25/25 districts, Colombo share 25%, `closingAt` 30%, dataset `schemaVersion` `1.5.0`, IndexedDB v3, 101 passing tests.

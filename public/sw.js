@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'tender-lk-v1.4.0';
+const CACHE_VERSION = 'tender-lk-v1.5.0';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
@@ -12,9 +12,17 @@ const SHELL_ASSETS = [
   './icons/apple-touch-icon.png',
 ];
 
+const OFFLINE_STATIC_DATA = [
+  './data/sri-lanka-map.json',
+  './data/sri-lanka-infrastructure.json',
+];
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(APP_SHELL_CACHE).then((cache) => cache.addAll(SHELL_ASSETS).catch(() => undefined)),
+    Promise.all([
+      caches.open(APP_SHELL_CACHE).then((cache) => cache.addAll(SHELL_ASSETS).catch(() => undefined)),
+      caches.open(DATA_CACHE).then((cache) => cache.addAll(OFFLINE_STATIC_DATA).catch(() => undefined)),
+    ]),
   );
 });
 

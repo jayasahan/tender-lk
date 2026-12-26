@@ -158,27 +158,61 @@ export function DashboardPage({
         </div>
       )}
 
-      {/* Compact Sync Freshness & Coverage Strip */}
+      {/* Compact Sync Freshness & Coverage Strip (no stranded separator dot on wrap) */}
       {syncStatus && (
         <div className="briefing-strip">
-          <div className="briefing-strip-meta">
+          <div className="briefing-strip-meta" style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 16px' }}>
             <span>
               <strong>Last Cloud Sync:</strong> {formatColomboDateTime(syncStatus.lastSuccessfulAt)} ({formatRelativeTime(syncStatus.lastSuccessfulAt)})
             </span>
-            <span>·</span>
             <span>
               <strong>Next Run:</strong> {formatColomboDateTime(syncStatus.nextScheduledColombo)}
             </span>
           </div>
-          <button
-            type="button"
-            className="btn btn-sm"
-            onClick={() => onNavigate('coverage')}
-          >
-            Source Coverage ({activeConnectorCount} active · {registryCount} cataloged)
-          </button>
+          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+            <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('map')}>
+              <MapPin size={13} /> Sri Lanka Map
+            </button>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => onNavigate('coverage')}
+            >
+              Source Coverage ({activeConnectorCount} active · {registryCount} cataloged)
+            </button>
+          </div>
         </div>
       )}
+
+      {/* v1.5 Compact Local Daily Briefing (0 AI calls) */}
+      <section
+        className="surface surface-padded"
+        aria-label="Daily Procurement Briefing"
+        style={{ marginBottom: 16, display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}
+      >
+        <div style={{ fontSize: 13, lineHeight: 1.5 }}>
+          <strong style={{ fontFamily: 'var(--font-display)' }}>Daily Briefing (Local):</strong>{' '}
+          <span><strong>{newTenders.length}</strong> new in 48h</span>
+          {' · '}
+          <span><strong>{closingSoon.length}</strong> closing ≤7d</span>
+          {' · '}
+          <span><strong>{amendedTenders.length}</strong> amended</span>
+          {activeProfile && (
+            <>
+              {' · '}
+              <span><strong>{relevantTenders.length}</strong> fit <em>{activeProfile.name}</em></span>
+            </>
+          )}
+        </div>
+        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button type="button" className="btn btn-sm" onClick={() => onNavigate('explore?status=open')}>
+            Open Tenders ({activeTenders.length})
+          </button>
+          <button type="button" className="btn btn-sm" onClick={() => onNavigate('calendar')}>
+            Deadlines Calendar
+          </button>
+        </div>
+      </section>
 
       {/* Nationwide KPI Strip */}
       <section className="kpi-grid" aria-label="Key Procurement Metrics">

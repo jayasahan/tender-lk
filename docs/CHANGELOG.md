@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.5.0 — 2026-12-26 (Geographic Intelligence, Stronger Data Collection & Meaningful AI)
+- **Data collection:** 222 registered sources, **39 active connectors** (38 returning data). New adapters: `rda-json` (official RDA JSON endpoint), `doa-drive-ocr` (cached Drive OCR), `ceb-bounded` (280 KB prefix, honours Crawl-delay 30), `embassy-table` (Tokyo, Canberra, Doha). Bounded PDF enrichment (≤15 uncached PDFs per run) with a 260-entry LRU extract cache.
+- **Results vs v1.4.0:** 346 → 491 primary tenders, 7 → 43 open, 22/25 → 25/25 districts, Colombo share 64% → 25% (national bodies no longer fall back to their Colombo head office), `closingAt` 24% → 30%. A full run takes 89.1 s.
+- **Sri Lanka Map (`#/map`):** lazy-loaded, offline 25-district SVG map (geoBoundaries, ODbL, 10.5 kB gzip). It has 7 choropleth metrics, an accessible table view, and opt-in markers for 31 verified ports, harbours and airports (fishery harbours are not cargo-capable). Includes a private Haversine logistics calculator with Google Maps directions links.
+- **Bid economics:** private calculator with up to 3 scenarios. Refundable securities are kept separate from costs; tax is never assumed.
+- **AI:** BM25 retrieval, `<LOCAL_VERIFIED_STATS>`, hash-keyed IndexedDB AI cache (14-day TTL), Opportunity Decision Brief, 4 private-data consent toggles that default to off, and the March 23, 2026 Gemini Free Tier data-use notice.
+- **Workflow:** amendment old→new diffs, critical dates with `.ics` export and local reminders, a 10-stage workflow (legacy stages migrated), supplier quotes, private geography overrides, watched regions, IndexedDB v3, and v2 backups.
+- **Polish:** dashboard Daily Briefing, all 6 v1.4 live-QA fixes, SW `tender-lk-v1.5.0`. `release-artifacts.yml` now runs only when triggered manually.
+- **Quality:** 101 tests in 21 files; initial JS 175.49 kB gzip (+14.41 kB).
+
 ## v1.4.0 — 2026-12-26 (Nationwide Multi-Source Procurement Intelligence Platform)
 - **Strategic Cloud-First Pivot:** Made the zero-cost GitHub Pages PWA the primary nationwide product; optional `v1.3.1` Windows/macOS/Android/iOS local crawlers remain linked on `#/downloads` solely for direct Sri Lankan network access to `promise.lk` (via `desktopBridge.ts` release-asset fallback).
 - **Centralized Source Registry (`config/sources.json`):** Catalogued **216 distinct real Sri Lankan procurement sources** spanning **9/9 provinces & 25/25 districts**, with **22 active verified HTTPS connectors** (`21` returning `ok`, `boi-lk` degraded on stricter generic-title filter in latest snapshot). Demoted `uda-gov-lk`, `doa-gov-lk`, `irrig-sp-lk`, and `prda-cp-lk` honestly to `under-verification` after live quality audits.

@@ -23,6 +23,7 @@ import type {
 } from '../src/types/tender.ts';
 import {
   DISTRICT_TO_PROVINCE,
+  extractRichGeography,
   SRI_LANKA_PROVINCES,
 } from '../src/lib/sriLankaGeography.ts';
 import {
@@ -38,13 +39,25 @@ import {
   updateCircuitOnSuccess,
 } from './lib/circuitBreaker.ts';
 import { deduplicateAcrossSources } from './lib/deduplicator.ts';
-import { detectOcrCapabilities } from './lib/documentIntelligence.ts';
+import {
+  getCachedDocument,
+  loadDocumentCache,
+  saveDocumentCache,
+  setCachedDocument,
+} from './lib/documentCache.ts';
+import {
+  detectOcrCapabilities,
+  fetchAndExtractDocument,
+} from './lib/documentIntelligence.ts';
 import { maybeEnrichWithCloudGemini } from './lib/geminiCloudSummarizer.ts';
 import { buildAllowedHostSet, type HttpCacheEntry } from './lib/httpClient.ts';
+import { classifySourceStatus, computeSourceQuality } from './lib/sourceQuality.ts';
 import { buildGroundedSummary } from './lib/summarizer.ts';
 import {
   computeTenderStatus,
   detectNoticeType,
+  extractCriticalDates,
+  extractFactsFromNoticeText,
   getColomboParts,
   getCurrentColomboSlot,
   getNextScheduledColomboIso,
@@ -133,7 +146,7 @@ function loadArchivedTenders(): TenderRecord[] {
   for (const name of fs.readdirSync(DATA_DIR)) {
     if (!/^archive-\w+\.json$/.test(name)) continue;
     const ds = readJsonSafe<TendersDataset>(path.join(DATA_DIR, name), {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: '',
       sourceNotice: '',
       count: 0,
@@ -177,8 +190,8 @@ function buildCoverageSnapshot(params: {
     ).length;
     const matchingPlanned = params.allPlanned.filter((p) => p.sourceSystem === entry.id).length;
     const matchingAwards = params.allAwards.filter((a) => a.sourceSystem === entry.id).length;
-
-    return {
+    const quality = computeSourceQuality(matchingTenders, params.nowIso);
+    const baseRt = {
       id: entry.id,
       name: entry.name,
       shortLabel: entry.shortLabel,
@@ -208,6 +221,19 @@ function buildCoverageSnapshot(params: {
       failureKind: rt?.failureKind ?? 'none',
       diagnostic: rt?.diagnostic ?? null,
     };
+    const statusClassification = classifySourceStatus(
+      entry,
+      baseRt,
+      quality,
+      Date.parse(params.nowIso) || Date.now(),
+    );
+
+    return {
+      ...baseRt,
+      statusClassification,
+      extractedClosingRate: quality.closingDateRate,
+      quality,
+    };
   });
 
   // Build 9-province x 25-district matrix separating registry vs active vs live data
@@ -215,7 +241,9 @@ function buildCoverageSnapshot(params: {
     const districts: DistrictCoverageRow[] = pm.districts.map((dist) => {
       const regDist = params.registry.filter((s) => s.district === dist);
       const actDist = regDist.filter((s) => s.state === 'active' && s.enabled);
-      const liveTenderCount = params.allTenders.filter((t) => t.district === dist).length;
+      const liveTenderCount = params.allTenders.filter(
+        (t) => t.district === dist || (t.districts?.includes(dist) ?? false),
+      ).length;
       const plannedCount = params.allPlanned.filter((p) => p.district === dist).length;
       const awardCount = params.allAwards.filter((a) => a.district === dist).length;
       return {
@@ -234,7 +262,8 @@ function buildCoverageSnapshot(params: {
     const liveTenderProv = params.allTenders.filter(
       (t) =>
         t.province === pm.name ||
-        (t.district && DISTRICT_TO_PROVINCE[t.district] === pm.name),
+        (t.district && DISTRICT_TO_PROVINCE[t.district] === pm.name) ||
+        (t.districts?.some((d) => DISTRICT_TO_PROVINCE[d] === pm.name) ?? false),
     ).length;
     const plannedProv = params.allPlanned.filter(
       (p) =>
@@ -268,7 +297,7 @@ function buildCoverageSnapshot(params: {
     .filter((d) => d.liveTenderCount + d.plannedCount + d.awardCount > 0).length;
 
   return {
-    schemaVersion: '1.4.0',
+    schemaVersion: '1.5.0',
     generatedAt: params.nowIso,
     totalRegistrySources: params.registry.length,
     stateCounts,
@@ -297,14 +326,14 @@ async function main(): Promise<void> {
 
   try {
     console.log(
-      `[Tender LK v1.4] Starting multi-source ingestion (trigger=${trigger}, slot=${slot}, dryRun=${dryRun}, budgetMs=${budgetMs})`,
+      `[Tender LK v1.5] Starting multi-source ingestion (trigger=${trigger}, slot=${slot}, dryRun=${dryRun}, budgetMs=${budgetMs})`,
     );
 
     const registry = loadSourceRegistry(ROOT_DIR);
     const allowedHosts = buildAllowedHostSet(registry);
 
     const previousDataset = readJsonSafe<TendersDataset>(TENDERS_PATH, {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       sourceNotice: 'Public Sri Lankan Government Procurement Records',
       count: 0,
@@ -312,14 +341,14 @@ async function main(): Promise<void> {
     });
     const previousArchived = loadArchivedTenders();
     const previousPlanned = readJsonSafe<PlannedDataset>(PLANNED_PATH, {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       sourceNotice: 'Official Master/Annual Procurement Plans & GPNs',
       count: 0,
       items: [],
     });
     const previousAwards = readJsonSafe<AwardsDataset>(AWARDS_PATH, {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       coverageNotice: 'Publicly disclosed contract awards only — not exhaustive.',
       count: 0,
@@ -353,7 +382,7 @@ async function main(): Promise<void> {
     const selectedEntries = registry.filter((entry) =>
       shouldRunSourceForSlot(entry, slot, onlySourceId),
     );
-    console.log(`[Tender LK v1.4] Selected ${selectedEntries.length} active source adapter(s) out of ${registry.length} registry entries.`);
+    console.log(`[Tender LK v1.5] Selected ${selectedEntries.length} active source adapter(s) out of ${registry.length} registry entries.`);
 
     const adapterCtx = {
       now,
@@ -615,27 +644,172 @@ async function main(): Promise<void> {
       }
     }
 
-    // Refresh time-sensitive statuses on preserved records
+    // Refresh time-sensitive statuses, rich geography (fixing Colombo HQ fallback), and critical dates
+    const registryById = new Map(registry.map((r) => [r.id, r]));
+    const docCache = loadDocumentCache(ROOT_DIR);
+    let docCacheDirty = false;
+    let freshPdfFetches = 0;
+    const maxFreshPdfs = skipPdf ? 0 : 15;
     const refreshedAll: TenderRecord[] = [];
+
     for (const record of mergedMap.values()) {
+      const regEntry = registryById.get(record.sourceSystem);
+      let enrichedRecord = record;
+
+      // Bounded PDF fact enrichment for records missing closingAt or rich text (cached by URL)
+      if (!enrichedRecord.closingAt && enrichedRecord.attachments.length > 0 && Date.now() - startedMs < budgetMs - 30000) {
+        const pdfAtt = enrichedRecord.attachments.find(
+          (a) => a.url.startsWith('https://') && (/\.pdf(\?|$)/i.test(a.url) || a.mimeType === 'application/pdf'),
+        );
+        if (pdfAtt) {
+          let cached = getCachedDocument(docCache, pdfAtt.url, nowIso);
+          if (!cached && freshPdfFetches < maxFreshPdfs) {
+            freshPdfFetches++;
+            try {
+              const extracted = await fetchAndExtractDocument(pdfAtt.url, {
+                allowedHosts,
+                maxBytes: 4 * 1024 * 1024,
+                maxPages: 3,
+                enableOcr: !skipOcr && adapterCtx.maxOcrDocsRemaining.count > 0,
+                crawlDelayMs: 900,
+              });
+              if (extracted && extracted.text.length >= 60) {
+                if (extracted.ocrUsed && adapterCtx.maxOcrDocsRemaining.count > 0) {
+                  adapterCtx.maxOcrDocsRemaining.count--;
+                }
+                setCachedDocument(docCache, pdfAtt.url, {
+                  url: pdfAtt.url,
+                  sha256: extracted.sha256,
+                  text: extracted.text,
+                  method: extracted.method,
+                  languages: extracted.languages,
+                  confidence: extracted.confidence,
+                  ocrUsed: extracted.ocrUsed,
+                  pageCount: extracted.pageCount,
+                  extractedAt: nowIso,
+                });
+                docCacheDirty = true;
+                cached = docCache.entries[pdfAtt.url];
+              } else {
+                setCachedDocument(docCache, pdfAtt.url, {
+                  url: pdfAtt.url,
+                  sha256: extracted?.sha256 ?? '',
+                  text: '',
+                  method: extracted?.method ?? 'pdf-text',
+                  languages: extracted?.languages ?? ['English'],
+                  confidence: 'low',
+                  ocrUsed: false,
+                  pageCount: 0,
+                  extractedAt: nowIso,
+                  failed: true,
+                  errorMessage: 'Empty or non-PDF response',
+                });
+                docCacheDirty = true;
+              }
+            } catch (err) {
+              setCachedDocument(docCache, pdfAtt.url, {
+                url: pdfAtt.url,
+                sha256: '',
+                text: '',
+                method: 'pdf-text',
+                languages: ['English'],
+                confidence: 'low',
+                ocrUsed: false,
+                pageCount: 0,
+                extractedAt: nowIso,
+                failed: true,
+                errorMessage: err instanceof Error ? err.message : String(err),
+              });
+              docCacheDirty = true;
+            }
+          }
+
+          if (cached && !cached.failed && cached.text.length >= 60) {
+            const pdfFacts = extractFactsFromNoticeText(`${enrichedRecord.title}\n${cached.text}`);
+            enrichedRecord = {
+              ...enrichedRecord,
+              closingAt: enrichedRecord.closingAt || pdfFacts.closingAt,
+              openingAt: enrichedRecord.openingAt || pdfFacts.openingAt,
+              referenceNumber: enrichedRecord.referenceNumber || pdfFacts.referenceNumber,
+              bidSecurity: enrichedRecord.bidSecurity || pdfFacts.bidSecurity,
+              documentFee: enrichedRecord.documentFee || pdfFacts.documentFee,
+              fundingSource: enrichedRecord.fundingSource || pdfFacts.fundingSource,
+              submissionRequirements: enrichedRecord.submissionRequirements || pdfFacts.submissionRequirements,
+              eligibilityCriteria:
+                enrichedRecord.eligibilityCriteria.length > 0
+                  ? enrichedRecord.eligibilityCriteria
+                  : pdfFacts.eligibilityCriteria,
+              requiredDocuments:
+                enrichedRecord.requiredDocuments.length > 0
+                  ? enrichedRecord.requiredDocuments
+                  : pdfFacts.requiredDocuments,
+              description:
+                enrichedRecord.description.length < 220
+                  ? `${enrichedRecord.description}\n\n[Extracted from official PDF]: ${cached.text.slice(0, 1400)}`
+                  : enrichedRecord.description,
+              ocrUsed: enrichedRecord.ocrUsed || cached.ocrUsed,
+              attachments: enrichedRecord.attachments.map((a) =>
+                a.url === pdfAtt.url
+                  ? { ...a, extractedExcerpt: cached!.text.slice(0, 500), ocrUsed: cached!.ocrUsed, extractionMethod: cached!.method }
+                  : a,
+              ),
+            };
+          }
+        }
+      }
+
+      const geo = extractRichGeography({
+        title: enrichedRecord.title,
+        description: enrichedRecord.description,
+        procuringEntity: enrichedRecord.procuringEntity,
+        sourceProvince: regEntry?.province ?? enrichedRecord.province ?? null,
+        sourceDistrict: regEntry?.district ?? null,
+      });
+
+      const criticalDates = extractCriticalDates(
+        `${enrichedRecord.title}\n${enrichedRecord.description}`,
+        enrichedRecord.closingAt,
+        enrichedRecord.openingAt,
+        enrichedRecord.publishedAt,
+      );
+
       const refreshedStatus =
-        record.status === 'awarded' || record.status === 'cancelled'
-          ? record.status
+        enrichedRecord.status === 'awarded' || enrichedRecord.status === 'cancelled'
+          ? enrichedRecord.status
           : computeTenderStatus(
-              record.closingAt,
-              `${record.procurementMethod ?? ''} ${record.title}`,
+              enrichedRecord.closingAt,
+              `${enrichedRecord.procurementMethod ?? ''} ${enrichedRecord.title}`,
               now,
-              record.publishedAt,
+              enrichedRecord.publishedAt,
             );
-      const firstSeenMs = Date.parse(record.firstSeenAt);
+      const firstSeenMs = Date.parse(enrichedRecord.firstSeenAt);
       const isNew = !Number.isNaN(firstSeenMs) && now.getTime() - firstSeenMs <= 48 * 60 * 60 * 1000;
+
       refreshedAll.push({
-        ...record,
+        ...enrichedRecord,
         status: refreshedStatus,
         isNew,
-        noticeType: record.noticeType ?? detectNoticeType(record.title, record.description, record.procurementMethod),
-        ai: record.ai ?? buildGroundedSummary(record, nowIso),
+        province: geo.province,
+        district: geo.district,
+        districts: geo.districts,
+        locationScope: geo.locationScope,
+        geoConfidence: geo.geoConfidence,
+        geoEvidence: geo.geoEvidence,
+        projectLocation: geo.projectLocation,
+        deliveryLocation: geo.deliveryLocation,
+        submissionLocation: geo.submissionLocation,
+        siteVisitLocation: geo.siteVisitLocation,
+        officeLocation: geo.officeLocation,
+        location: geo.projectLocation || (geo.district ? `${geo.district}, Sri Lanka` : geo.province === 'National / All Island' ? 'All Island, Sri Lanka' : 'Sri Lanka'),
+        criticalDates,
+        hasMandatorySiteVisit: criticalDates.hasMandatorySiteVisit,
+        noticeType: enrichedRecord.noticeType ?? detectNoticeType(enrichedRecord.title, enrichedRecord.description, enrichedRecord.procurementMethod),
+        ai: enrichedRecord.ai ?? buildGroundedSummary(enrichedRecord, nowIso),
       });
+    }
+
+    if (docCacheDirty && !dryRun) {
+      saveDocumentCache(docCache, ROOT_DIR);
     }
 
     // Cross-source & multilingual deduplication
@@ -652,7 +826,7 @@ async function main(): Promise<void> {
       );
       if (cloudAi.enrichedCount > 0) {
         aiSummarizedCount += cloudAi.enrichedCount;
-        console.log(`[Tender LK v1.4] Cloud Gemini enriched ${cloudAi.enrichedCount} new/changed tender(s).`);
+        console.log(`[Tender LK v1.5] Cloud Gemini enriched ${cloudAi.enrichedCount} new/changed tender(s).`);
       }
     }
 
@@ -768,7 +942,7 @@ async function main(): Promise<void> {
     };
 
     const nextSyncStatus: SyncStatus = {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       timezone: 'Asia/Colombo',
       lastAttemptedAt: nowIso,
       lastSuccessfulAt:
@@ -825,7 +999,7 @@ async function main(): Promise<void> {
     };
 
     const nextDataset: TendersDataset = {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       sourceNotice:
         'Aggregated nationwide from verified public Sri Lankan government, provincial, university, SOE, and multilateral procurement sources. Official source notices remain authoritative.',
@@ -834,7 +1008,7 @@ async function main(): Promise<void> {
     };
 
     const nextPlanned: PlannedDataset = {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       sourceNotice:
         'Official upcoming/planned procurements (ePMS Master Procurement Plans & World Bank GPNs). Kept strictly separate from live tender invitations.',
@@ -843,7 +1017,7 @@ async function main(): Promise<void> {
     };
 
     const nextAwards: AwardsDataset = {
-      schemaVersion: '1.4.0',
+      schemaVersion: '1.5.0',
       generatedAt: nowIso,
       coverageNotice:
         'Publicly disclosed contract awards from active verified sources only. This is NOT an exhaustive registry of all Sri Lankan public contracts.',
@@ -855,12 +1029,12 @@ async function main(): Promise<void> {
       if (runStatus === 'failed' && previousDataset.tenders.length > 0) {
         fs.writeFileSync(SYNC_STATUS_PATH, JSON.stringify(nextSyncStatus, null, 2) + '\n');
         fs.writeFileSync(COVERAGE_PATH, JSON.stringify(coverageSnapshot, null, 2) + '\n');
-        console.warn('[Tender LK v1.4] All active sources failed; preserved previous datasets untouched.');
+        console.warn('[Tender LK v1.5] All active sources failed; preserved previous datasets untouched.');
       } else {
         fs.writeFileSync(TENDERS_PATH, JSON.stringify(nextDataset, null, 2) + '\n');
         for (const [bucket, items] of archiveBuckets.entries()) {
           const archDs: TendersDataset = {
-            schemaVersion: '1.4.0',
+            schemaVersion: '1.5.0',
             generatedAt: nowIso,
             sourceNotice: `Archived historical Sri Lankan procurement notices (${bucket}).`,
             count: items.length,

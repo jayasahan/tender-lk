@@ -2,24 +2,34 @@ import { useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
+  Bell,
   Bookmark,
   BookmarkCheck,
+  Calendar,
   CheckSquare,
   ExternalLink,
   FileText,
   GitCompare,
   Lock,
+  MapPin,
   Plus,
   Printer,
+  RefreshCw,
   Share2,
   ShieldCheck,
   Sparkles,
   Trash2,
 } from 'lucide-react';
 import type {
+  BidEconomicsModel,
+  BusinessProfile,
   FollowUpTask,
+  LogisticsProfile,
+  OpportunityDecisionBrief,
   RelevanceEvaluation,
+  SupplierQuote,
   TenderRecord,
+  UserGeoOverride,
   UserTenderState,
   WorkflowStage,
 } from '../types/tender';
@@ -28,6 +38,16 @@ import {
   formatCountdown,
   formatCurrency,
 } from '../lib/format';
+import { ALL_DISTRICT_NAMES, DISTRICT_TO_PROVINCE } from '../lib/sriLankaGeography';
+import { downloadTenderIcs } from '../lib/icsExport';
+import {
+  generateOpportunityDecisionBrief,
+  GeminiApiError,
+  getStoredGeminiApiKey,
+  loadGeminiSettings,
+} from '../lib/geminiClient';
+import { normalizeWorkflowStage, WORKFLOW_STAGES } from '../lib/storage';
+import { BidEconomicsPanel } from '../components/BidEconomicsPanel';
 import { statusBadgeClass } from '../components/TenderCard';
 
 interface TenderDetailPageProps {
@@ -37,22 +57,22 @@ interface TenderDetailPageProps {
   relevance: RelevanceEvaluation | null;
   comparing: boolean;
   publicShareMode?: boolean;
+  activeProfile?: BusinessProfile | null;
+  bidEconomics?: BidEconomicsModel | null;
+  logisticsProfile?: LogisticsProfile | null;
+  geoOverride?: UserGeoOverride | null;
   onBack: () => void;
   onOpenTender: (id: string) => void;
   onUpdateUserState: (next: UserTenderState) => void;
+  onSaveBidEconomics?: (model: BidEconomicsModel) => void;
+  onSaveGeoOverride?: (override: UserGeoOverride) => void;
+  onDeleteGeoOverride?: (tenderId: string) => void;
+  onOpenMapDistrict?: (district: string) => void;
   onToggleCompare: (id: string) => void;
   onShare: (tender: TenderRecord) => void;
   onAskGemini: (tender: TenderRecord) => void;
+  onAskGeminiPrompt?: (tender: TenderRecord, prompt: string) => void;
 }
-
-const STAGES: { id: WorkflowStage; label: string }[] = [
-  { id: 'watching', label: 'Watching' },
-  { id: 'evaluating', label: 'Evaluating' },
-  { id: 'pursue', label: 'Pursue' },
-  { id: 'preparing', label: 'Preparing Bid' },
-  { id: 'submitted', label: 'Submitted' },
-  { id: 'no-bid', label: 'No-Bid' },
-];
 
 export function TenderDetailPage({
   tender,
@@ -61,17 +81,87 @@ export function TenderDetailPage({
   relevance,
   comparing,
   publicShareMode = false,
+  activeProfile = null,
+  bidEconomics = null,
+  logisticsProfile = null,
+  geoOverride = null,
   onBack,
   onOpenTender,
   onUpdateUserState,
+  onSaveBidEconomics,
+  onSaveGeoOverride,
+  onDeleteGeoOverride,
+  onOpenMapDistrict,
   onToggleCompare,
   onShare,
   onAskGemini,
+  onAskGeminiPrompt,
 }: TenderDetailPageProps) {
   const [newTaskTitle, setNewTaskTitle] = useState('');
   const [newTaskAssignee, setNewTaskAssignee] = useState('');
   const [expandedPdf, setExpandedPdf] = useState<string | null>(null);
+  const [brief, setBrief] = useState<OpportunityDecisionBrief | null>(null);
+  const [briefLoading, setBriefLoading] = useState(false);
+  const [briefError, setBriefError] = useState<string | null>(null);
+  const [showGeoEditor, setShowGeoEditor] = useState(false);
+  const [geoDraftDist, setGeoDraftDist] = useState(geoOverride?.district ?? tender.district ?? 'Colombo');
+  const [geoDraftDelivery, setGeoDraftDelivery] = useState(geoOverride?.deliveryLocation ?? tender.deliveryLocation ?? '');
+  const [geoDraftEvidence, setGeoDraftEvidence] = useState(geoOverride?.evidence ?? '');
+  const [quoteSupplier, setQuoteSupplier] = useState('');
+  const [quoteAmount, setQuoteAmount] = useState('');
+  const [quoteLeadDays, setQuoteLeadDays] = useState('');
   const countdown = formatCountdown(tender.closingAt, tender.status);
+
+  const handleAnalyseOpportunity = async (forceRefresh = false) => {
+    const key = getStoredGeminiApiKey();
+    if (!key) {
+      onAskGemini(tender);
+      return;
+    }
+    setBriefLoading(true);
+    setBriefError(null);
+    try {
+      const settings = loadGeminiSettings();
+      const result = await generateOpportunityDecisionBrief({
+        apiKey: key,
+        model: settings.model,
+        tender,
+        activeProfile,
+        userState,
+        bidEconomics,
+        logisticsProfile,
+        settings,
+        forceRefresh,
+      });
+      setBrief(result);
+    } catch (err) {
+      setBriefError(err instanceof GeminiApiError ? err.message : String(err));
+    } finally {
+      setBriefLoading(false);
+    }
+  };
+
+  const handleAddQuote = () => {
+    if (!quoteSupplier.trim()) return;
+    const nextQuote: SupplierQuote = {
+      id: `q-${Date.now()}`,
+      supplierName: quoteSupplier.trim(),
+      itemOrScope: tender.title.slice(0, 60),
+      amount: quoteAmount === '' ? null : Number(quoteAmount),
+      currency: 'LKR',
+      leadTimeDays: quoteLeadDays === '' ? null : Number(quoteLeadDays),
+      validityDate: null,
+      notes: '',
+      selected: false,
+    };
+    onUpdateUserState({
+      ...userState,
+      supplierQuotes: [...(userState.supplierQuotes ?? []), nextQuote],
+    });
+    setQuoteSupplier('');
+    setQuoteAmount('');
+    setQuoteLeadDays('');
+  };
 
   const addTask = () => {
     if (!newTaskTitle.trim()) return;
@@ -493,28 +583,287 @@ export function TenderDetailPage({
             </div>
           </section>
 
-          {/* Amendments & Provenance History */}
+          {/* v1.5 Opportunity Decision Brief (Cached BYOK / Web Handoff) */}
+          {!publicShareMode && (
+            <section className="surface surface-padded no-print">
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 10 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <Sparkles size={16} color="var(--brand)" />
+                  <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)' }}>
+                    Opportunity Decision Brief (AI)
+                  </h2>
+                  {brief?.fromCache && <span className="badge badge-muted">Cached</span>}
+                </div>
+                <div style={{ display: 'flex', gap: 6 }}>
+                  {brief && (
+                    <button
+                      type="button"
+                      className="btn btn-sm"
+                      disabled={briefLoading}
+                      onClick={() => void handleAnalyseOpportunity(true)}
+                    >
+                      <RefreshCw size={13} /> Refresh
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-ai"
+                    disabled={briefLoading}
+                    onClick={() => void handleAnalyseOpportunity(false)}
+                  >
+                    <Sparkles size={13} /> {briefLoading ? 'Analyzing…' : 'Analyse Opportunity'}
+                  </button>
+                </div>
+              </div>
+              {briefError && <div className="banner banner-warn" style={{ fontSize: 12.5 }}>{briefError}</div>}
+              {!brief ? (
+                <p style={{ margin: 0, fontSize: 12.5, color: 'var(--text-secondary)' }}>
+                  Generates a structured, citation-grounded Bid/No-Bid brief cached locally in IndexedDB. Uses your free Google AI Studio BYOK key if set, or opens the Gemini AI Pro Web Handoff with zero key required.
+                </p>
+              ) : (
+                <div style={{ fontSize: 13, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                    <span className="badge badge-brand">{brief.fitRating}</span>
+                    <span style={{ fontSize: 11.5, color: 'var(--text-tertiary)' }}>
+                      AI interpretation ({brief.modelUsed}) — verify against official notice.
+                    </span>
+                  </div>
+                  <p style={{ margin: 0 }}>{brief.summary}</p>
+                  {brief.keyRequirements.length > 0 && (
+                    <div><strong>Key Requirements:</strong><ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>{brief.keyRequirements.map((x, i) => <li key={i}>{x}</li>)}</ul></div>
+                  )}
+                  {brief.commercialAndLogisticsRisks.length > 0 && (
+                    <div><strong>Risks:</strong><ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>{brief.commercialAndLogisticsRisks.map((x, i) => <li key={i}>{x}</li>)}</ul></div>
+                  )}
+                  {brief.questionsForClarification.length > 0 && (
+                    <div><strong>Questions for Clarification:</strong><ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>{brief.questionsForClarification.map((x, i) => <li key={i}>{x}</li>)}</ul></div>
+                  )}
+                  <div><strong>Next Step:</strong> {brief.recommendedNextStep}</div>
+                </div>
+              )}
+            </section>
+          )}
+
+          {/* v1.5 Critical Dates Timeline + .ics Export + Reminders */}
           <section className="surface surface-padded">
-            <h2 style={{ margin: '0 0 10px', fontSize: 16, fontFamily: 'var(--font-display)' }}>
-              Amendments & Provenance History
-            </h2>
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 10 }}>
+              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Calendar size={16} color="var(--brand)" /> Critical Dates &amp; Deadlines
+              </h2>
+              <button type="button" className="btn btn-sm no-print" onClick={() => downloadTenderIcs(tender)}>
+                <Calendar size={13} /> Download .ics
+              </button>
+            </div>
+            {(tender.criticalDates?.entries ?? []).length > 0 ? (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6, marginBottom: 10 }}>
+                {tender.criticalDates!.entries.map((entry, idx) => (
+                  <div
+                    key={`${entry.kind}-${idx}`}
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      gap: 8,
+                      padding: '7px 10px',
+                      borderRadius: 'var(--radius-sm)',
+                      background: 'var(--bg-canvas)',
+                      border: '1px solid var(--border-hairline)',
+                      fontSize: 12.5,
+                    }}
+                  >
+                    <span>
+                      <strong>{entry.label}</strong>{' '}
+                      {entry.mandatory === true && <span className="badge badge-danger">Mandatory</span>}
+                      {entry.mandatory === false && <span className="badge badge-muted">Optional</span>}
+                    </span>
+                    <span style={{ color: 'var(--text-secondary)' }}>{formatColomboDateTime(entry.date)}</span>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginBottom: 10 }}>
+                Closing: <strong>{tender.closingAt ? formatColomboDateTime(tender.closingAt) : 'Not published'}</strong>
+                {tender.openingAt ? ` · Opening: ${formatColomboDateTime(tender.openingAt)}` : ''}
+              </div>
+            )}
+            {tender.criticalDates?.validityDays && (
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginBottom: 8 }}>
+                Bid Validity Period: <strong>{tender.criticalDates.validityDays} days</strong>
+              </div>
+            )}
+            {!publicShareMode && tender.closingAt && (
+              <div className="no-print" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, fontSize: 12 }}>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontWeight: 600 }}>
+                  <Bell size={13} /> Local Reminders:
+                </span>
+                {([24, 72, 168] as const).map((hrs) => {
+                  const list = userState.reminderSettings ?? [
+                    { leadHours: 24, enabled: false },
+                    { leadHours: 72, enabled: false },
+                    { leadHours: 168, enabled: false },
+                  ];
+                  const active = list.some((r) => r.leadHours === hrs && r.enabled);
+                  return (
+                    <label key={hrs} style={{ display: 'inline-flex', alignItems: 'center', gap: 4, cursor: 'pointer' }}>
+                      <input
+                        type="checkbox"
+                        checked={active}
+                        onChange={() => {
+                          const updated = list.map((r) =>
+                            r.leadHours === hrs ? { ...r, enabled: !r.enabled } : r,
+                          );
+                          if (!updated.some((r) => r.leadHours === hrs)) {
+                            updated.push({ leadHours: hrs, enabled: true });
+                          }
+                          onUpdateUserState({ ...userState, reminderSettings: updated });
+                        }}
+                      />
+                      {hrs === 168 ? '7d before' : `${hrs}h before`}
+                    </label>
+                  );
+                })}
+              </div>
+            )}
+          </section>
+
+          {/* v1.5 Geographic Provenance & Private Override */}
+          <section className="surface surface-padded">
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <MapPin size={16} color="var(--brand)" /> Geographic Provenance
+              </h2>
+              <div className="no-print" style={{ display: 'flex', gap: 6 }}>
+                {(geoOverride?.district || tender.district) && onOpenMapDistrict && (
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    onClick={() => onOpenMapDistrict(geoOverride?.district || tender.district!)}
+                  >
+                    Open on Map
+                  </button>
+                )}
+                {!publicShareMode && onSaveGeoOverride && (
+                  <button type="button" className="btn btn-sm" onClick={() => setShowGeoEditor((v) => !v)}>
+                    {showGeoEditor ? 'Cancel' : geoOverride ? 'Edit Override' : 'Private Override'}
+                  </button>
+                )}
+              </div>
+            </div>
+            <div style={{ fontSize: 12.5, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: 8 }}>
+              <div><strong>Scope:</strong> {tender.locationScope ?? 'unknown'}</div>
+              <div><strong>Confidence:</strong> {geoOverride ? 'Private User Override' : tender.geoConfidence ?? 'unknown'}</div>
+              <div><strong>District(s):</strong> {geoOverride?.district || (tender.districts?.length ? tender.districts.join(', ') : tender.district ?? 'Not specified')}</div>
+              <div><strong>Delivery:</strong> {geoOverride?.deliveryLocation || tender.deliveryLocation || 'Not specified'}</div>
+              <div><strong>Submission:</strong> {tender.submissionLocation || 'Not specified'}</div>
+              <div><strong>Office HQ:</strong> {tender.officeLocation || 'Not specified'}</div>
+            </div>
+            <div style={{ fontSize: 11.5, color: 'var(--text-tertiary)', marginTop: 6 }}>
+              Evidence: {geoOverride ? `Private override — ${geoOverride.evidence}` : tender.geoEvidence || 'No location evidence extracted.'}
+            </div>
+            {showGeoEditor && onSaveGeoOverride && (
+              <div className="no-print" style={{ marginTop: 10, paddingTop: 10, borderTop: '1px solid var(--border-hairline)', display: 'flex', flexDirection: 'column', gap: 8 }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: 8 }}>
+                  <select className="field-select" value={geoDraftDist} onChange={(e) => setGeoDraftDist(e.target.value)}>
+                    {ALL_DISTRICT_NAMES.map((d) => <option key={d} value={d}>{d}</option>)}
+                  </select>
+                  <input type="text" className="field-input" placeholder="Delivery town/site (optional)" value={geoDraftDelivery} onChange={(e) => setGeoDraftDelivery(e.target.value)} />
+                </div>
+                <input type="text" className="field-input" placeholder="Evidence source (required, e.g. 'BOQ Section 3 states Galle hospital')" value={geoDraftEvidence} onChange={(e) => setGeoDraftEvidence(e.target.value)} />
+                <div style={{ display: 'flex', gap: 8 }}>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    disabled={geoDraftEvidence.trim().length < 5}
+                    onClick={() => {
+                      onSaveGeoOverride({
+                        tenderId: tender.id,
+                        province: DISTRICT_TO_PROVINCE[geoDraftDist] ?? null,
+                        district: geoDraftDist,
+                        districts: [geoDraftDist],
+                        deliveryLocation: geoDraftDelivery.trim() || null,
+                        evidence: geoDraftEvidence.trim(),
+                        updatedAt: new Date().toISOString(),
+                      });
+                      setShowGeoEditor(false);
+                    }}
+                  >
+                    Save Private Override
+                  </button>
+                  {geoOverride && onDeleteGeoOverride && (
+                    <button type="button" className="btn btn-sm btn-ghost" onClick={() => { onDeleteGeoOverride(tender.id); setShowGeoEditor(false); }}>
+                      Remove Override
+                    </button>
+                  )}
+                </div>
+              </div>
+            )}
+          </section>
+
+          {/* Amendments & Provenance History (Old -> New Diff Table) */}
+          <section className="surface surface-padded">
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 10 }}>
+              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)' }}>
+                Amendments &amp; Provenance History
+              </h2>
+              {tender.amendments.length > 0 && onAskGeminiPrompt && !publicShareMode && (
+                <button
+                  type="button"
+                  className="btn btn-sm btn-ai no-print"
+                  onClick={() =>
+                    onAskGeminiPrompt(
+                      tender,
+                      `Explain the impact of these amendments on my bid preparation and deadlines:\n${tender.amendments.map((a) => `- ${a.field}: "${a.previousValue ?? 'N/A'}" → "${a.newValue ?? 'N/A'}"`).join('\n')}`,
+                    )
+                  }
+                >
+                  <Sparkles size={13} /> Explain Impact
+                </button>
+              )}
+            </div>
             {tender.amendments.length === 0 ? (
               <p style={{ margin: '0 0 8px', fontSize: 13, color: 'var(--text-secondary)' }}>
                 No amendments or deadline changes detected since first indexed.
               </p>
             ) : (
-              <ul style={{ margin: '0 0 12px', paddingLeft: 18, fontSize: 13 }}>
-                {tender.amendments.map((am, idx) => (
-                  <li key={idx} style={{ marginBottom: 6 }}>
-                    <strong>{formatColomboDateTime(am.detectedAt)}:</strong> {am.summary}
-                  </li>
-                ))}
-              </ul>
+              <div style={{ overflowX: 'auto', marginBottom: 12 }}>
+                <table className="data-table">
+                  <thead>
+                    <tr>
+                      <th>Detected (LKT)</th>
+                      <th>Field</th>
+                      <th>Previous</th>
+                      <th>Updated</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tender.amendments.map((am, idx) => (
+                      <tr key={idx}>
+                        <td style={{ whiteSpace: 'nowrap' }}>{formatColomboDateTime(am.detectedAt)}</td>
+                        <td><strong>{am.field}</strong></td>
+                        <td style={{ color: 'var(--text-secondary)' }}>{am.previousValue ?? '—'}</td>
+                        <td style={{ color: 'var(--status-warn)', fontWeight: 600 }}>{am.newValue ?? '—'}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             )}
             <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>
               First seen: {formatColomboDateTime(tender.firstSeenAt)} · Last verified: {formatColomboDateTime(tender.lastVerifiedAt)} · Content hash: <code>{tender.contentHash}</code>
             </div>
           </section>
+
+          {/* v1.5 Private Bid Profitability & Cashflow Calculator */}
+          {!publicShareMode && onSaveBidEconomics && (
+            <div className="no-print">
+              <BidEconomicsPanel
+                tenderId={tender.id}
+                defaultCurrency={tender.estimatedValue.currency || 'LKR'}
+                model={bidEconomics}
+                onSaveModel={onSaveBidEconomics}
+              />
+            </div>
+          )}
 
           {/* Related Tenders */}
           {relatedTenders.length > 0 && (
@@ -569,7 +918,7 @@ export function TenderDetailPage({
                   id="ws-stage"
                   className="field-select"
                   style={{ width: '100%' }}
-                  value={userState.stage}
+                  value={normalizeWorkflowStage(userState.stage)}
                   onChange={(e) =>
                     onUpdateUserState({
                       ...userState,
@@ -579,7 +928,7 @@ export function TenderDetailPage({
                     })
                   }
                 >
-                  {STAGES.map((s) => (
+                  {WORKFLOW_STAGES.map((s) => (
                     <option key={s.id} value={s.id}>
                       {s.label}
                     </option>
@@ -630,7 +979,7 @@ export function TenderDetailPage({
 
               <div>
                 <label className="field-label" htmlFor="ws-notes">
-                  Private Notes & Decision Rationale
+                  Private Notes &amp; Decision Rationale
                 </label>
                 <textarea
                   id="ws-notes"
@@ -641,6 +990,76 @@ export function TenderDetailPage({
                     onUpdateUserState({ ...userState, notes: e.target.value })
                   }
                 />
+              </div>
+            </section>
+
+            {/* v1.5 Private Supplier Quotes Comparison */}
+            <section className="surface surface-padded">
+              <h3 style={{ margin: '0 0 8px', fontSize: 14 }}>Supplier Quotes (Private)</h3>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6, marginBottom: 8 }}>
+                {(userState.supplierQuotes ?? []).length === 0 ? (
+                  <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>No quotes recorded yet.</div>
+                ) : (
+                  (userState.supplierQuotes ?? []).map((q) => (
+                    <div
+                      key={q.id}
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        gap: 6,
+                        fontSize: 12,
+                        padding: '6px 8px',
+                        borderRadius: 'var(--radius-sm)',
+                        background: q.selected ? 'var(--brand-soft)' : 'var(--bg-canvas)',
+                        border: '1px solid var(--border-hairline)',
+                      }}
+                    >
+                      <label style={{ display: 'flex', alignItems: 'center', gap: 6, cursor: 'pointer', flex: 1 }}>
+                        <input
+                          type="checkbox"
+                          checked={q.selected}
+                          onChange={() =>
+                            onUpdateUserState({
+                              ...userState,
+                              supplierQuotes: (userState.supplierQuotes ?? []).map((x) =>
+                                x.id === q.id ? { ...x, selected: !x.selected } : x,
+                              ),
+                            })
+                          }
+                        />
+                        <span>
+                          <strong>{q.supplierName}</strong>
+                          {q.amount !== null ? ` · ${formatCurrency(q.amount, q.currency)}` : ''}
+                          {q.leadTimeDays !== null ? ` · ${q.leadTimeDays}d` : ''}
+                        </span>
+                      </label>
+                      <button
+                        type="button"
+                        className="btn btn-ghost btn-icon btn-sm"
+                        aria-label={`Remove quote from ${q.supplierName}`}
+                        onClick={() =>
+                          onUpdateUserState({
+                            ...userState,
+                            supplierQuotes: (userState.supplierQuotes ?? []).filter((x) => x.id !== q.id),
+                          })
+                        }
+                      >
+                        <Trash2 size={12} />
+                      </button>
+                    </div>
+                  ))
+                )}
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                <input type="text" className="field-input" placeholder="Supplier name" value={quoteSupplier} onChange={(e) => setQuoteSupplier(e.target.value)} />
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 80px', gap: 6 }}>
+                  <input type="number" min={0} className="field-input" placeholder="LKR amount" value={quoteAmount} onChange={(e) => setQuoteAmount(e.target.value)} />
+                  <input type="number" min={0} className="field-input" placeholder="Days" value={quoteLeadDays} onChange={(e) => setQuoteLeadDays(e.target.value)} />
+                </div>
+                <button type="button" className="btn btn-sm" onClick={handleAddQuote}>
+                  <Plus size={13} /> Add Quote
+                </button>
               </div>
             </section>
 

@@ -15,7 +15,7 @@ import type {
   TenderRecord,
   UserTenderState,
 } from '../types/tender';
-import { ALL_PROVINCE_NAMES, PROVINCE_TO_DISTRICTS } from '../lib/sriLankaGeography';
+import { ALL_PROVINCE_NAMES, DISTRICT_TO_PROVINCE, PROVINCE_TO_DISTRICTS } from '../lib/sriLankaGeography';
 import { formatColomboDate, formatCountdown } from '../lib/format';
 import { sourceShortLabel, statusBadgeClass, TenderCard } from '../components/TenderCard';
 
@@ -130,8 +130,14 @@ export function ExplorePage({
       }
       if (categoryFilter !== 'all' && t.category !== categoryFilter) return false;
       if (sourceFilter !== 'all' && t.sourceSystem !== sourceFilter) return false;
-      if (provinceFilter !== 'all' && t.province !== provinceFilter) return false;
-      if (districtFilter !== 'all' && t.district !== districtFilter) return false;
+      if (
+        provinceFilter !== 'all' &&
+        t.province !== provinceFilter &&
+        !(t.districts?.some((d) => DISTRICT_TO_PROVINCE[d] === provinceFilter) ?? false)
+      )
+        return false;
+      if (districtFilter !== 'all' && t.district !== districtFilter && !(t.districts?.includes(districtFilter) ?? false))
+        return false;
       if (noticeTypeFilter !== 'all' && t.noticeType !== noticeTypeFilter) return false;
       if (fundingFilter !== 'all' && t.fundingSource !== fundingFilter) return false;
       if (onlyDocs && t.attachments.length === 0) return false;

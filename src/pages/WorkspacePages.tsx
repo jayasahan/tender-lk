@@ -200,7 +200,7 @@ export function DigestsPage({
                   padding: '10px 12px',
                 }}
               >
-                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
                   <button
                     type="button"
                     onClick={() => onOpenTender(item.tenderId)}
@@ -212,7 +212,13 @@ export function DigestsPage({
                     {formatColomboDateTime(item.detectedAt)}
                   </span>
                 </div>
-                <div style={{ fontSize: 13, color: 'var(--text-secondary)', marginTop: 4 }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6, marginTop: 6, fontSize: 12.5 }}>
+                  <span className="badge badge-warn">{item.field}</span>
+                  <span style={{ color: 'var(--text-secondary)' }}>{item.previousValue ?? 'None'}</span>
+                  <span aria-hidden="true">→</span>
+                  <strong style={{ color: 'var(--text-primary)' }}>{item.newValue ?? 'Updated'}</strong>
+                </div>
+                <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 4 }}>
                   {item.summary}
                 </div>
               </div>

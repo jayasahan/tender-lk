@@ -623,6 +623,157 @@ export function extractFactsFromNoticeText(text: string): ExtractedNoticeFacts {
   };
 }
 
+/**
+ * Extracts structured critical procurement dates (pre-bid, site visit, clarifications,
+ * bid validity, document sale end, closing & opening). Never marks mandatory unless
+ * explicit wording ("mandatory" / "compulsory" / "essential") appears near the clause.
+ */
+export function extractCriticalDates(
+  text: string,
+  closingAt: string | null = null,
+  openingAt: string | null = null,
+  publishedAt: string | null = null,
+): import('../../src/types/tender.ts').CriticalDates {
+  const normalized = (text || '').replace(/\r\n/g, '\n');
+  const entries: import('../../src/types/tender.ts').CriticalDateEntry[] = [];
+
+  const extractClauseDate = (
+    regex: RegExp,
+  ): { iso: string; rawText: string; clause: string } | null => {
+    const m = normalized.match(regex);
+    if (!m?.[1]) return null;
+    const rawClause = normalizeWhitespace(m[1]);
+    const cleaned = rawClause
+      .replace(/\b(at|on|before|up\s+to)\b/gi, ' ')
+      .replace(/(\d{1,2})\.(\d{2})\s*(a\.?m\.?|p\.?m\.?|hrs?)/gi, '$1:$2 $3')
+      .replace(/a\.m\./gi, 'AM')
+      .replace(/p\.m\./gi, 'PM');
+    const dm = cleaned.match(
+      /(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\s+\d{4}|\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?\s*,?\s*\d{4})/i,
+    );
+    if (!dm) return null;
+    const tm = cleaned.match(/(\d{1,2}:\d{2}\s*(?:AM|PM)?)/i);
+    const iso = parseDateToIso(tm ? `${dm[1]} ${tm[1]}` : dm[1]);
+    if (!iso) return null;
+    return { iso, rawText: rawClause.slice(0, 120), clause: m[0] };
+  };
+
+  const preBid = extractClauseDate(
+    /(?:pre[- ]?bid\s+(?:meeting|conference|briefing)[^.\n]{0,30}?(?:on|at|:|held\s+on))\s*([^\n.;]{6,90})/i,
+  );
+  const siteVisit = extractClauseDate(
+    /(?:site\s+(?:visit|inspection)[^.\n]{0,35}?(?:on|at|:|held\s+on|arranged\s+on))\s*([^\n.;]{6,90})/i,
+  );
+  const clarification = extractClauseDate(
+    /(?:clarification[s]?\s+(?:deadline|request|must\s+be\s+received|on\s+or\s+before)|last\s+date\s+for\s+clarification[s]?)\s*[:\-–]?\s*([^\n.;]{6,85})/i,
+  );
+  const docSale = extractClauseDate(
+    /(?:(?:bidding|tender)\s+documents?\s+(?:can\s+be\s+(?:purchased|obtained|collected)|available)[^.\n]{0,40}?(?:until|up\s+to|till|on\s+or\s+before))\s*([^\n.;]{6,80})/i,
+  );
+
+  const validityMatch = normalized.match(/(?:bid\s+validity(?:\s+period)?|valid\s+for)\s*[:\-–]?\s*(?:a\s+period\s+of\s+)?(\d{2,3})\s*(?:calendar\s+)?days/i);
+  const validityDays = validityMatch ? Number(validityMatch[1]) : null;
+
+  const isMandatory = (clause: string | null): boolean | null => {
+    if (!clause) return null;
+    if (/\b(mandatory|compulsory|essential\s+requirement|failure\s+to\s+attend.*reject)/i.test(clause)) return true;
+    if (/\b(optional|encouraged|recommended|not\s+mandatory)\b/i.test(clause)) return false;
+    return null;
+  };
+
+  let hasMandatorySiteVisit: boolean | null = null;
+  if (siteVisit) {
+    const windowIdx = Math.max(0, normalized.indexOf(siteVisit.clause) - 80);
+    const context = normalized.slice(windowIdx, windowIdx + siteVisit.clause.length + 120);
+    hasMandatorySiteVisit = isMandatory(context);
+    entries.push({
+      kind: 'site-visit',
+      label: 'Site Visit / Inspection',
+      date: siteVisit.iso,
+      rawText: siteVisit.rawText,
+      mandatory: hasMandatorySiteVisit,
+    });
+  } else if (/\b(?:mandatory|compulsory)\s+site\s+(?:visit|inspection)\b/i.test(normalized)) {
+    hasMandatorySiteVisit = true;
+  }
+
+  if (preBid) {
+    const windowIdx = Math.max(0, normalized.indexOf(preBid.clause) - 80);
+    const context = normalized.slice(windowIdx, windowIdx + preBid.clause.length + 120);
+    entries.push({
+      kind: 'pre-bid-meeting',
+      label: 'Pre-Bid Meeting',
+      date: preBid.iso,
+      rawText: preBid.rawText,
+      mandatory: isMandatory(context),
+    });
+  }
+
+  if (clarification) {
+    entries.push({
+      kind: 'clarification-deadline',
+      label: 'Clarification Deadline',
+      date: clarification.iso,
+      rawText: clarification.rawText,
+      mandatory: null,
+    });
+  }
+
+  if (docSale) {
+    entries.push({
+      kind: 'document-sale-end',
+      label: 'Document Sale / Collection End',
+      date: docSale.iso,
+      rawText: docSale.rawText,
+      mandatory: null,
+    });
+  }
+
+  if (publishedAt) {
+    entries.push({
+      kind: 'published',
+      label: 'Published',
+      date: publishedAt,
+      rawText: publishedAt.slice(0, 10),
+      mandatory: null,
+    });
+  }
+
+  if (closingAt) {
+    entries.push({
+      kind: 'bid-closing',
+      label: 'Bid Closing Deadline',
+      date: closingAt,
+      rawText: closingAt,
+      mandatory: true,
+    });
+  }
+
+  if (openingAt) {
+    entries.push({
+      kind: 'bid-opening',
+      label: 'Bid Opening',
+      date: openingAt,
+      rawText: openingAt,
+      mandatory: null,
+    });
+  }
+
+  entries.sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0));
+
+  return {
+    preBidMeetingAt: preBid?.iso ?? null,
+    siteVisitAt: siteVisit?.iso ?? null,
+    clarificationDeadlineAt: clarification?.iso ?? null,
+    documentSaleEndAt: docSale?.iso ?? null,
+    bidClosingAt: closingAt,
+    bidOpeningAt: openingAt,
+    validityDays: Number.isFinite(validityDays) ? validityDays : null,
+    hasMandatorySiteVisit,
+    entries,
+  };
+}
+
 export function computeTenderStatus(
   closingAt: string | null,
   hintText: string,

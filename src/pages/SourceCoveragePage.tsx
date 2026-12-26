@@ -162,7 +162,7 @@ export function SourceCoveragePage({
           <div className="section-heading">
             <h2><span className="section-index">02</span>9-Province &amp; 25-District Coverage Matrix</h2>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 12, marginBottom: 22 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 12, marginBottom: 22, alignItems: 'start' }}>
             {coverage.provinces.map((prov) => {
               const isOpen = expandedProvince === prov.province;
               return (
@@ -303,6 +303,11 @@ export function SourceCoveragePage({
                   <span className={`badge ${STATE_BADGE[s.state]}`}>{s.state}</span>
                   {s.circuitState === 'open' && (
                     <div style={{ fontSize: 11, color: 'var(--status-danger)', marginTop: 2 }}>Circuit Open</div>
+                  )}
+                  {s.quality && (
+                    <div style={{ fontSize: 11, color: 'var(--text-tertiary)', marginTop: 2 }} title={s.statusClassification ?? ''}>
+                      Score: {s.quality.overallScore}/100 · {Math.round(s.quality.closingDateRate * 100)}% dates
+                    </div>
                   )}
                 </td>
                 <td style={{ fontSize: 12 }}>

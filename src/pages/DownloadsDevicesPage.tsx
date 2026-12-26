@@ -197,7 +197,7 @@ export function DownloadsDevicesPage({
             <AlertTriangle size={16} style={{ flexShrink: 0, marginTop: 2 }} />
             <div>
               <strong>v1.3.0 Installer Superseded:</strong> The earlier <code>v1.3.0</code> Windows installer (
-              <code>TenderLK-Setup.exe</code>) had defects on Windows 11 (false &ldquo;cannot be closed&rdquo; prompt,
+              <code>TenderLK-Setup.exe</code>) had defects on Windows 11 (false &ldquo;cannot be closed&rdquo; prompt,{' '}
               <code>Program Files</code> write error on <code>Uninstall Tender LK.exe</code>, and NSIS plugin DLL blocks).
               Use <strong>v1.3.1</strong> below — it installs per-user into{' '}
               <code>%LOCALAPPDATA%\Programs\Tender LK</code>, safely recovers incomplete <code>v1.3.0</code> installs,

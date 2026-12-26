@@ -164,8 +164,60 @@ function main(): void {
     throw new Error(`Expected sync timezone Asia/Colombo, got ${syncStatus.timezone}`);
   }
 
+  // Validate v1.5 Sri Lanka Map dataset
+  const mapPath = path.join(DATA_DIR, 'sri-lanka-map.json');
+  let mapDistricts = 0;
+  if (fs.existsSync(mapPath)) {
+    const mapRaw = fs.readFileSync(mapPath, 'utf8');
+    assertNoSecrets(mapPath, mapRaw);
+    const mapData = JSON.parse(mapRaw) as import('../src/types/tender.ts').SriLankaMapDataset;
+    if (mapData.districts.length !== 25) {
+      throw new Error(`sri-lanka-map.json expected 25 districts, got ${mapData.districts.length}`);
+    }
+    if (!mapData.license || !mapData.attribution) {
+      throw new Error('sri-lanka-map.json missing required license/attribution');
+    }
+    for (const d of mapData.districts) {
+      if (!isValidDistrictName(d.district) || !d.path.startsWith('M')) {
+        throw new Error(`Invalid map feature: ${d.district}`);
+      }
+    }
+    mapDistricts = mapData.districts.length;
+  }
+
+  // Validate v1.5 Logistics Infrastructure dataset
+  const infraPath = path.join(DATA_DIR, 'sri-lanka-infrastructure.json');
+  let infraCount = 0;
+  if (fs.existsSync(infraPath)) {
+    const infraRaw = fs.readFileSync(infraPath, 'utf8');
+    assertNoSecrets(infraPath, infraRaw);
+    const infraData = JSON.parse(infraRaw) as import('../src/types/tender.ts').InfrastructureDataset;
+    const seenInfra = new Set<string>();
+    for (const f of infraData.facilities) {
+      if (!f.id || seenInfra.has(f.id)) throw new Error(`Duplicate/empty infra id: ${f.id}`);
+      seenInfra.add(f.id);
+      if (f.lat < 5.5 || f.lat > 10.2 || f.lng < 79.2 || f.lng > 82.3) {
+        throw new Error(`Infrastructure coordinate out of Sri Lanka bounds: ${f.id} (${f.lat}, ${f.lng})`);
+      }
+      if (f.category === 'fishery-harbour' && f.cargoCapable) {
+        throw new Error(`Fishery harbour ${f.id} must not be marked cargoCapable=true`);
+      }
+      if (!isValidDistrictName(f.district)) {
+        throw new Error(`Invalid district on facility ${f.id}: ${f.district}`);
+      }
+    }
+    infraCount = infraData.facilities.length;
+  }
+
+  // Compute v1.5 quality stats
+  const missingClosing = dataset.tenders.filter((t) => !t.closingAt).length;
+  const colomboCount = dataset.tenders.filter((t) => t.district === 'Colombo').length;
+  const activeCount = dataset.tenders.filter((t) => t.status === 'active' || t.status === 'closing-soon').length;
+  const closingRatePct = dataset.count > 0 ? Math.round(((dataset.count - missingClosing) / dataset.count) * 100) : 0;
+  const colomboPct = dataset.count > 0 ? Math.round((colomboCount / dataset.count) * 100) : 0;
+
   console.log(
-    `[Validate v1.4] OK — ${registryCount} registry sources, ${dataset.count} live tenders, ${archiveCount} archived, ${planned.count} planned, ${awards.count} awards, 9 provinces / 25 districts, 0 fixtures, 0 secrets.`,
+    `[Validate v1.5] OK — ${registryCount} registry sources, ${dataset.count} live tenders (${activeCount} open), ${archiveCount} archived, ${planned.count} planned, ${awards.count} awards, closingAt=${closingRatePct}%, Colombo=${colomboPct}%, map=${mapDistricts} districts, infra=${infraCount} facilities, 0 fixtures, 0 secrets.`,
   );
 }
 

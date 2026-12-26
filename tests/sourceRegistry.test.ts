@@ -65,9 +65,9 @@ describe('Tender LK v1.4 — Centralized Source Registry Compliance', () => {
     expect(byId.get('airport-lk')?.state).toBe('temporarily-unavailable');
     expect(byId.get('nw-gov-lk')?.state).toBe('temporarily-unavailable');
 
-    expect(byId.get('ceb-lk')?.state).toBe('under-verification');
-    expect(byId.get('doa-gov-lk')?.state).toBe('under-verification');
-    expect(byId.get('doa-gov-lk')?.enabled).toBe(false);
+    expect(byId.get('ceb-lk')?.state).toBe('active'); // v1.5 bounded-stream connector
+    expect(byId.get('doa-gov-lk')?.state).toBe('active'); // v1.5 Drive OCR connector
+    expect(byId.get('doa-gov-lk')?.enabled).toBe(true);
     expect(byId.get('uda-gov-lk')?.state).toBe('under-verification');
 
     const newspapers = [

@@ -306,33 +306,28 @@ jobs:
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.release_tag }}
+          INPUT_TITLE: ${{ inputs.release_title }}
+          INPUT_NOTES: ${{ inputs.release_notes }}
         run: |
-          TAG="${{ github.ref_type == 'tag' && github.ref_name || inputs.release_tag || 'v1.3.1' }}"
+          TAG="${INPUT_TAG:-v1.5.0}"
+          TITLE="${INPUT_TITLE:-Tender LK $TAG — Multi-Platform Artifacts}"
           NOTES_FILE=$(mktemp)
-          cat << 'EOF' > "$NOTES_FILE"
-          ### Tender LK v1.3.1 — Critical Windows 11 Installation Hotfix, Flicker-Free UX & Live LK Calendar
+          if [ -n "$INPUT_NOTES" ]; then
+            printf '%s\n' "$INPUT_NOTES" > "$NOTES_FILE"
+          else
+            cat << EOF > "$NOTES_FILE"
+          ### Tender LK $TAG — Multi-Platform Desktop & Mobile Artifacts
 
-          > **Supersedes v1.3.0 Windows Installer:** The `v1.3.0` Windows installer (`TenderLK-Setup.exe`) had release-blocking defects on Windows 11 (false "cannot be closed" error, `C:\Program Files\Tender LK\Uninstall Tender LK.exe` write error, and NSIS plugin DLL blocks). Use `v1.3.1` below.
-
-          #### Windows 10 & Windows 11 Distributions (x64)
-          1. **`TenderLK-Setup-x64.exe` (Recommended Installer):** Hardened per-user installer (`%LOCALAPPDATA%\Programs\Tender LK`, zero admin required), `electron-builder` 26.18.0, `$INSTDIR`-scoped graceful process shutdown, scheduled task suspension/restoration, automatic recovery from incomplete `v1.3.0` installations (preserving `%APPDATA%\Tender LK`), strict critical-file verification with clean rollback, and `%LOCALAPPDATA%\Tender LK\install.log` diagnostics.
-          2. **`TenderLK-Windows-x64.zip` (Extract & Run Alternative):** Zero NSIS installer wrapper or plugin DLLs — extract to a user folder and launch `Tender LK.exe`.
-          3. **`TenderLK-Portable-x64.exe` (Portable Single EXE):** Self-contained portable executable with integrated UI and native PROMISe crawler.
-
-          #### Additional Improvements Included in v1.3.1
-          - **Flicker-Free Fluid UX:** Removed root View Transition glass flashing and button-press `backdrop-filter` jitter.
-          - **Apple-Style Expandable Grid Calendar (`#/calendar`) + Live Sri Lanka Clock:** Live `Asia/Colombo` clock in the top-right corner and interactive 7-column month/week/list deadline calendar with inline day expansion.
-          - **Secret-Free Windows Diagnostics Export:** Available in **Downloads & Devices** and **Settings → About & Diagnostics**, including Windows Code Integrity Event Viewer (`Event ID 3077`) guidance.
-          - **Other Platforms Preserved:** `TenderLK-macOS-arm64.dmg`, `TenderLK-macOS-x64.dmg`, `TenderLK-android.apk` (`v1.3.1`, `versionCode 4`), and Apple Shortcut blueprint.
-
-          > **Honest Windows 11 Smart App Control & Zero-Cost Signing Disclosure:** Under Tender LK's $0 recurring infrastructure policy (no paid Authenticode certificate), Windows builds remain unsigned. On Windows 11 devices where **Smart App Control** is in Enforcement mode, Windows Code Integrity (`Event ID 3077`) may still block unsigned binaries across Setup, Portable, and ZIP formats. Portable and ZIP builds resolve installer/permission failures, not Smart App Control enforcement. Never disable Windows Defender, Smart App Control, SmartScreen, or antivirus protection. Always verify downloads against `SHA256SUMS.txt`.
+          Attached unsigned cross-platform builds generated manually from \`$TAG\`. Verify downloads against \`SHA256SUMS.txt\`.
           EOF
+          fi
 
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --title "Tender LK $TAG — Windows 11 Installation Hotfix & Multi-Platform Release" --notes-file "$NOTES_FILE"
+            if [ -n "$INPUT_NOTES" ]; then
+              gh release edit "$TAG" --title "$TITLE" --notes-file "$NOTES_FILE"
+            fi
             gh release upload "$TAG" flat-release/* --clobber
           else
-            gh release create "$TAG" flat-release/* \
-              --title "Tender LK $TAG — Windows 11 Installation Hotfix & Multi-Platform Release" \
-              --notes-file "$NOTES_FILE"
+            gh release create "$TAG" flat-release/* --title "$TITLE" --notes-file "$NOTES_FILE"
           fi

@@ -420,10 +420,22 @@ export function parseStructuredTableHtml(
     }
     if (!absHref.startsWith('https://')) return;
 
-    // Extract leading date like "14-12-2026 "
+    // Extract leading date like "14-12-2026 " and check sibling cells for closing dates
     const dm = text.match(/^(\d{1,2}[-/.]\d{1,2}[-/.]\d{4})\s+(.*)$/);
     const publishedAt = dm ? parseDateToIso(dm[1]) : null;
     const title = dm ? dm[2] : text;
+    let closingAt: string | null = null;
+    const tds = $(tr).find('td');
+    if (tds.length >= 2) {
+      tds.each((ti, td) => {
+        if (ti === 0 || closingAt) return;
+        const cellText = normalizeWhitespace($(td).text());
+        if (cellText.length >= 6 && cellText.length <= 45) {
+          const parsed = parseDateToIso(cellText);
+          if (parsed) closingAt = parsed;
+        }
+      });
+    }
 
     push(
       buildRecordFromRow({
@@ -433,7 +445,7 @@ export function parseStructuredTableHtml(
         description: `${title} — Official procurement notice published by ${entry.name}.`,
         referenceNumber: null,
         publishedAt,
-        closingAt: null,
+        closingAt,
         sourceUrl: entry.listingUrl,
         attachments: [
           {

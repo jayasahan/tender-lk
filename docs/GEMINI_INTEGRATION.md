@@ -19,3 +19,8 @@ We evaluated whether a live embedded Gemini chat widget could run securely insid
 - Packages verified tender metadata, official PDF excerpts, authoritative source URLs, and your active local Business Profile into a clean prompt.
 - **Prompt Injection Defense:** External tender text and PDF excerpts are strictly wrapped inside `<UNTRUSTED_TENDER_DATA>...</UNTRUSTED_TENDER_DATA>` delimiters with explicit grounding instructions forbidding fabrication of contract values, eligibility criteria, or win probabilities.
 - Copies the prompt to clipboard and opens `https://gemini.google.com/app` in one click for instant interactive follow-up inside your existing Google AI Pro account at **$0 additional cost**.
+
+
+## v1.5.0 update
+See [GEOGRAPHIC_INTELLIGENCE.md](GEOGRAPHIC_INTELLIGENCE.md), [SOURCE_QUALITY.md](SOURCE_QUALITY.md), [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md), [AI_EVALUATION.md](AI_EVALUATION.md), [AMENDMENT_TRACKING.md](AMENDMENT_TRACKING.md) and [PERFORMANCE_BUDGETS.md](PERFORMANCE_BUDGETS.md).
+Current metrics: 222 registered sources, 39 active connectors (38 returning data), 491 primary tenders (43 open), 209 archived, 60 planned, 101 awards, 9/9 provinces, 25/25 districts, Colombo share 25%, `closingAt` 30%, dataset `schemaVersion` `1.5.0`, IndexedDB v3, 101 passing tests.

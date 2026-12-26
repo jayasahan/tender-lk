@@ -41,3 +41,10 @@ To enable automated free-tier Gemini summaries for new cloud-ingested tenders wi
 2. Open `https://github.com/jayasahan/tender-lk/settings/secrets/actions` → **New repository secret**.
 3. Name: `GEMINI_API_KEY`, Value: your separate free-tier key.
 4. `scheduled-sync.yml` automatically enforces `GEMINI_MODEL=gemini-3.5-flash-lite` and `GEMINI_MAX_TENDERS_PER_RUN=8`, caches by `contentHash`, and halts AI enrichment gracefully on any `429`/quota error while preserving deterministic data ingestion.
+
+
+## v1.5.0 update
+See [GEOGRAPHIC_INTELLIGENCE.md](GEOGRAPHIC_INTELLIGENCE.md), [SOURCE_QUALITY.md](SOURCE_QUALITY.md), [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md), [AI_EVALUATION.md](AI_EVALUATION.md), [AMENDMENT_TRACKING.md](AMENDMENT_TRACKING.md) and [PERFORMANCE_BUDGETS.md](PERFORMANCE_BUDGETS.md).
+Current metrics: 222 registered sources, 39 active connectors (38 returning data), 491 primary tenders (43 open), 209 archived, 60 planned, 101 awards, 9/9 provinces, 25/25 districts, Colombo share 25%, `closingAt` 30%, dataset `schemaVersion` `1.5.0`, IndexedDB v3, 101 passing tests.
+
+All 4 private AI data-consent toggles (profile, notes, bid economics, logistics) default to `false`. Under the Gemini API terms effective March 23, 2026, unpaid AI Studio requests may be used to improve models and may be reviewed by humans.

@@ -75,7 +75,7 @@ export function formatRelativeTime(iso: string | null | undefined, nowMs: number
   return `${diffDays}d ago`;
 }
 
-export function formatCurrency(amount: number | null, currency: string | null, raw: string | null): string {
+export function formatCurrency(amount: number | null, currency: string | null, raw: string | null = null): string {
   if (raw) return raw;
   if (amount === null) return 'Not disclosed';
   try {

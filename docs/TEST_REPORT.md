@@ -49,3 +49,8 @@ Remote cloud runners do not run on your physical Sri Lankan hardware or ISP. Ple
 2. **MacBook:** Test either `TenderLK-macOS-arm64.dmg` / `x64.dmg` or the free Apple Shortcut on your Sri Lankan Wi-Fi.
 3. **iPhone / iPad:** Install the PWA (`Share → Add to Home Screen`), add the `Tender LK — Crawl PROMISe` Shortcut, and test direct crawl + Safari Share Sheet capture.
 4. **Android Phone:** Install `TenderLK-android.apk` (`v1.3.0`) over v1.2 (confirming local data preservation) and tap **Crawl PROMISe Now**.
+
+
+## v1.5.0 update
+See [GEOGRAPHIC_INTELLIGENCE.md](GEOGRAPHIC_INTELLIGENCE.md), [SOURCE_QUALITY.md](SOURCE_QUALITY.md), [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md), [AI_EVALUATION.md](AI_EVALUATION.md), [AMENDMENT_TRACKING.md](AMENDMENT_TRACKING.md) and [PERFORMANCE_BUDGETS.md](PERFORMANCE_BUDGETS.md).
+Current metrics: 222 registered sources, 39 active connectors (38 returning data), 491 primary tenders (43 open), 209 archived, 60 planned, 101 awards, 9/9 provinces, 25/25 districts, Colombo share 25%, `closingAt` 30%, dataset `schemaVersion` `1.5.0`, IndexedDB v3, 101 passing tests.

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity,
   Award,
@@ -10,6 +10,7 @@ import {
   GitCompare,
   Home,
   KeyRound,
+  Map as MapIcon,
   Moon,
   Palette,
   PanelLeftClose,
@@ -26,11 +27,13 @@ import {
 import type {
   AmendmentsFile,
   AwardsDataset,
+  BidEconomicsModel,
   BusinessProfile,
   ContractAward,
   CrawlRunTelemetry,
   DigestEntry,
   GeminiChatMessage,
+  LogisticsProfile,
   PlannedDataset,
   PlannedProcurement,
   RelevanceEvaluation,
@@ -38,29 +41,42 @@ import type {
   SyncStatus,
   TenderRecord,
   TendersDataset,
+  UserGeoOverride,
   UserTenderState,
+  WatchedFilter,
 } from './types/tender';
 import {
   clearAllPrivateData,
   clearChatHistory,
+  defaultLogisticsProfile,
   defaultUserTenderState,
+  deleteGeoOverride,
   deleteProfile,
+  deleteWatchedFilter,
   exportWorkspaceBackup,
   importWorkspaceBackup,
+  loadAllBidEconomics,
+  loadAllGeoOverrides,
   loadAllUserTenderStates,
   loadChatHistory,
   loadCrawlHistory,
+  loadLogisticsProfile,
   loadManualImports,
   loadPreferences,
   loadProfiles,
   loadRecentViews,
+  loadWatchedFilters,
   recordRecentView,
+  saveBidEconomics,
   saveChatMessage,
   saveCrawlRun,
+  saveGeoOverride,
+  saveLogisticsProfile,
   saveManualImports,
   savePreferences,
   saveProfile,
   saveUserTenderState,
+  saveWatchedFilter,
   type LocalWorkspaceBackup,
   type RecentViewEntry,
   type UiPreferences,
@@ -103,6 +119,8 @@ import { ImportPromiseModal } from './components/ImportPromiseModal';
 import { LoadingSkeleton } from './components/LoadingSkeleton';
 import { LiveSriLankaClock } from './components/LiveSriLankaClock';
 
+const GeographicMapPage = lazy(() => import('./pages/GeographicMapPage'));
+
 type RouteState =
   | { page: 'dashboard' }
   | {
@@ -112,11 +130,12 @@ type RouteState =
       status?: string;
       noticeType?: string;
     }
+  | { page: 'map'; district?: string }
   | { page: 'radar' }
   | { page: 'awards' }
   | { page: 'crawl'; autoImportClipboard: boolean }
   | { page: 'downloads' }
-  | { page: 'gemini'; focusedTenderId: string | null; scope?: GeminiChatScope }
+  | { page: 'gemini'; focusedTenderId: string | null; scope?: GeminiChatScope; district?: string }
   | { page: 'ai-settings' }
   | { page: 'appearance' }
   | { page: 'digests' }
@@ -142,6 +161,12 @@ function parseHashRoute(): RouteState {
       noticeType: params.get('type') || undefined,
     };
   }
+  if (pathPart === 'map' || pathPart === 'geo') {
+    return {
+      page: 'map',
+      district: params.get('district') || undefined,
+    };
+  }
   if (pathPart === 'radar' || pathPart === 'plans') return { page: 'radar' };
   if (pathPart === 'awards') return { page: 'awards' };
   if (pathPart === 'crawl') {
@@ -150,7 +175,12 @@ function parseHashRoute(): RouteState {
   if (pathPart === 'downloads' || pathPart === 'devices') return { page: 'downloads' };
   if (pathPart === 'gemini') {
     const sc = params.get('scope') as GeminiChatScope | null;
-    return { page: 'gemini', focusedTenderId: params.get('tender'), scope: sc || undefined };
+    return {
+      page: 'gemini',
+      focusedTenderId: params.get('tender'),
+      scope: sc || undefined,
+      district: params.get('district') || undefined,
+    };
   }
   if (pathPart === 'ai-settings') return { page: 'ai-settings' };
   if (pathPart === 'appearance' || pathPart === 'themes') return { page: 'appearance' };
@@ -193,6 +223,10 @@ export function App() {
   const [recentViews, setRecentViews] = useState<RecentViewEntry[]>([]);
   const [crawlHistory, setCrawlHistory] = useState<CrawlRunTelemetry[]>([]);
   const [chatHistory, setChatHistory] = useState<GeminiChatMessage[]>([]);
+  const [bidEconomicsMap, setBidEconomicsMap] = useState<Record<string, BidEconomicsModel>>({});
+  const [geoOverridesMap, setGeoOverridesMap] = useState<Record<string, UserGeoOverride>>({});
+  const [watchedFilters, setWatchedFilters] = useState<WatchedFilter[]>([]);
+  const [logisticsProfile, setLogisticsProfile] = useState<LogisticsProfile>(defaultLogisticsProfile);
   const [prefs, setPrefs] = useState<UiPreferences>(loadPreferences);
   const [appearance, setAppearance] = useState<AppearanceSettings>(loadAppearanceSettings);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
@@ -346,13 +380,21 @@ export function App() {
       loadManualImports(),
       loadCrawlHistory(),
       loadChatHistory(),
-    ]).then(([states, profs, recents, imports, crawls, chats]) => {
+      loadAllBidEconomics(),
+      loadAllGeoOverrides(),
+      loadWatchedFilters(),
+      loadLogisticsProfile(),
+    ]).then(([states, profs, recents, imports, crawls, chats, econs, geos, watches, logProf]) => {
       setUserStates(states);
       setProfiles(profs);
       setRecentViews(recents);
       setManualImports(imports);
       setCrawlHistory(crawls);
       setChatHistory(chats);
+      setBidEconomicsMap(econs);
+      setGeoOverridesMap(geos);
+      setWatchedFilters(watches);
+      setLogisticsProfile(logProf);
     });
   }, [fetchDatasets]);
 
@@ -365,10 +407,76 @@ export function App() {
     if (map.size === 0) {
       for (const rv of recentViews) map.set(rv.snapshot.id, rv.snapshot);
     }
-    return Array.from(map.values()).sort(
-      (a, b) => (Date.parse(b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.publishedAt || a.firstSeenAt) || 0),
-    );
-  }, [publicTenders, manualImports, recentViews]);
+    return Array.from(map.values())
+      .map((t) => {
+        const ov = geoOverridesMap[t.id];
+        if (!ov) return t;
+        return {
+          ...t,
+          province: ov.province ?? t.province,
+          district: ov.district ?? t.district,
+          districts: ov.districts.length > 0 ? ov.districts : t.districts,
+          deliveryLocation: ov.deliveryLocation ?? t.deliveryLocation,
+        };
+      })
+      .sort(
+        (a, b) => (Date.parse(b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.publishedAt || a.firstSeenAt) || 0),
+      );
+  }, [publicTenders, manualImports, recentViews, geoOverridesMap]);
+
+  const handleSaveBidEconomics = useCallback(async (model: BidEconomicsModel) => {
+    setBidEconomicsMap((prev) => ({ ...prev, [model.tenderId]: model }));
+    await saveBidEconomics(model);
+  }, []);
+
+  const handleSaveGeoOverride = useCallback(
+    async (override: UserGeoOverride) => {
+      setGeoOverridesMap((prev) => ({ ...prev, [override.tenderId]: override }));
+      await saveGeoOverride(override);
+      showToast(`Saved private location override (${override.district}).`);
+    },
+    [showToast],
+  );
+
+  const handleDeleteGeoOverride = useCallback(
+    async (tenderId: string) => {
+      setGeoOverridesMap((prev) => {
+        const next = { ...prev };
+        delete next[tenderId];
+        return next;
+      });
+      await deleteGeoOverride(tenderId);
+      showToast('Removed private location override.');
+    },
+    [showToast],
+  );
+
+  const handleSaveLogisticsProfile = useCallback(async (profile: LogisticsProfile) => {
+    setLogisticsProfile(profile);
+    await saveLogisticsProfile(profile);
+  }, []);
+
+  const handleToggleWatchDistrict = useCallback(
+    async (district: string) => {
+      const existing = watchedFilters.find((w) => w.kind === 'district' && w.value === district);
+      if (existing) {
+        setWatchedFilters((prev) => prev.filter((w) => w.id !== existing.id));
+        await deleteWatchedFilter(existing.id);
+        showToast(`Stopped watching ${district} district.`);
+      } else {
+        const entry: WatchedFilter = {
+          id: `watch-dist-${district.toLowerCase().replace(/\s+/g, '-')}`,
+          kind: 'district',
+          value: district,
+          createdAt: new Date().toISOString(),
+        };
+        setWatchedFilters((prev) => [...prev, entry]);
+        await saveWatchedFilter(entry);
+        showToast(`Watching ${district} district locally.`);
+      }
+    },
+    [watchedFilters, showToast],
+  );
 
   const localUnsyncedCount = useMemo(
     () => manualImports.filter((t) => t.syncState !== 'synced').length,
@@ -575,6 +683,7 @@ export function App() {
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
     { id: 'explore', label: 'All Tenders', icon: Compass, badge: allTenders.length || null },
+    { id: 'map', label: 'Sri Lanka Map', icon: MapIcon, badge: '25' },
     { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
     { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
     { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
@@ -605,7 +714,7 @@ export function App() {
             <div className="brand-mark">T</div>
             <div className="brand-text-wrap">
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">v1.4.0 · Sri Lanka</div>
+              <div className="brand-subtitle">v1.5.0 · Sri Lanka</div>
             </div>
           </div>
 
@@ -810,6 +919,34 @@ export function App() {
                   onAskGemini={handleAskGeminiAction}
                   onCrawlPromise={() => navigate('crawl')}
                 />
+              ) : route.page === 'map' ? (
+                <Suspense fallback={<LoadingSkeleton />}>
+                  <GeographicMapPage
+                    tenders={allTenders}
+                    plannedItems={plannedItems}
+                    awardItems={awardItems}
+                    coverage={coverage}
+                    relevanceMap={relevanceMap}
+                    watchedFilters={watchedFilters}
+                    logisticsProfile={logisticsProfile}
+                    initialDistrict={route.district}
+                    onSaveLogisticsProfile={handleSaveLogisticsProfile}
+                    onToggleWatchDistrict={handleToggleWatchDistrict}
+                    onExploreDistrict={(prov, dist) => {
+                      const qs = new URLSearchParams();
+                      if (prov) qs.set('province', prov);
+                      if (dist) qs.set('district', dist);
+                      navigate(`explore?${qs.toString()}`);
+                    }}
+                    onAskGeminiDistrict={(dist, distTenders) => {
+                      setGeminiSeedPrompt(
+                        `Analyze procurement opportunities in ${dist} District (${distTenders.length} indexed notices): summarize top categories, active deadlines, and key logistics considerations.`,
+                      );
+                      navigate(`gemini?district=${encodeURIComponent(dist)}`);
+                    }}
+                    onToast={showToast}
+                  />
+                </Suspense>
               ) : route.page === 'radar' ? (
                 <ProcurementRadarPage
                   items={plannedItems}
@@ -866,8 +1003,10 @@ export function App() {
                   awardItems={awardItems}
                   userStates={userStates}
                   activeProfile={activeProfile}
+                  logisticsProfile={logisticsProfile}
                   chatHistory={chatHistory}
                   initialScope={route.scope}
+                  initialDistrict={route.district}
                   initialPrompt={geminiSeedPrompt}
                   focusedTenderId={route.focusedTenderId}
                   onAddChatMessage={handleAddChatMessage}
@@ -975,12 +1114,24 @@ export function App() {
                   relevance={relevanceMap[currentTender.id] ?? null}
                   comparing={compareIds.includes(currentTender.id)}
                   publicShareMode={route.publicShare}
+                  activeProfile={activeProfile}
+                  bidEconomics={bidEconomicsMap[currentTender.id] ?? null}
+                  logisticsProfile={logisticsProfile}
+                  geoOverride={geoOverridesMap[currentTender.id] ?? null}
                   onBack={() => navigate('explore')}
                   onOpenTender={handleOpenTender}
                   onUpdateUserState={handleUpdateUserState}
+                  onSaveBidEconomics={handleSaveBidEconomics}
+                  onSaveGeoOverride={handleSaveGeoOverride}
+                  onDeleteGeoOverride={handleDeleteGeoOverride}
+                  onOpenMapDistrict={(dist) => navigate(`map?district=${encodeURIComponent(dist)}`)}
                   onToggleCompare={handleToggleCompare}
                   onShare={setShareTarget}
                   onAskGemini={(item) => handleAskGeminiAction([item])}
+                  onAskGeminiPrompt={(item, promptText) => {
+                    setGeminiSeedPrompt(promptText);
+                    navigate(`gemini?tender=${encodeURIComponent(item.id)}`);
+                  }}
                 />
               ) : (
                 <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>

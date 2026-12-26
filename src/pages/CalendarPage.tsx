@@ -21,6 +21,7 @@ import {
   type CalendarDayCell,
 } from '../lib/colomboTime';
 import { formatColomboDateTime, formatCountdown } from '../lib/format';
+import { downloadTenderIcs } from '../lib/icsExport';
 import { statusBadgeClass } from '../components/TenderCard';
 
 type CalendarViewMode = 'month' | 'week' | 'list';
@@ -43,31 +44,6 @@ function classifyTenderBucket(
   if (cd.urgency === 'urgent') return 'urgent';
   if (cd.urgency === 'soon') return 'soon';
   return 'active';
-}
-
-function downloadTenderIcs(t: TenderRecord): void {
-  if (!t.closingAt) return;
-  const dt = new Date(t.closingAt).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-  const ics = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Tender LK//Sri Lanka Procurement//EN',
-    'BEGIN:VEVENT',
-    `UID:${t.id}@tender-lk`,
-    `DTSTART:${dt}`,
-    `DTEND:${dt}`,
-    `SUMMARY:[Tender Deadline] ${t.title.replace(/\n/g, ' ')}`,
-    `DESCRIPTION:Entity: ${t.procuringEntity}\\nRef: ${t.referenceNumber ?? t.sourceId}\\nOfficial URL: ${t.sourceUrl}`,
-    'END:VEVENT',
-    'END:VCALENDAR',
-  ].join('\r\n');
-  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = `${t.id}-deadline.ics`;
-  a.click();
-  URL.revokeObjectURL(url);
 }
 
 export function CalendarPage({ tenders, userStates = {}, onOpenTender }: CalendarPageProps) {

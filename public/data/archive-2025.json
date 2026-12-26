@@ -1,9 +1,141 @@
 {
-  "schemaVersion": "1.4.0",
-  "generatedAt": "2026-12-26T15:42:40.248Z",
+  "schemaVersion": "1.5.0",
+  "generatedAt": "2026-12-26T16:36:52.247Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2025).",
-  "count": 51,
+  "count": 52,
   "tenders": [
+    {
+      "id": "slhc-canberra-lk-11241",
+      "sourceId": "11241",
+      "sourceSystem": "slhc-canberra-lk",
+      "sourceLabel": "SLHC Canberra",
+      "sourceUrl": "https://www.slhcaust.org/invitations-for-bids-sri-lankan-catering-ltd-supply-of-juice-items-for-one-year-1st-of-may-2025-to-30th-april-of-2026-reference-slc-dpc-goods-2025-073/",
+      "referenceNumber": null,
+      "title": "Invitations for Bids &#8211; Sri Lankan Catering Ltd &#8211; SUPPLY OF JUICE ITEMS FOR ONE YEAR (1ST OF MAY 2025 TO 30TH APRIL OF 2026) REFERENCE: SLC/DPC/GOODS/2025/073",
+      "procuringEntity": "Sri Lanka High Commission in Australia (Tender Mirror)",
+      "description": "The Sri Lankan Catering Ltd is calling for bids to the above procurement.\n\n The link for the Tender document is given in the below link;\n\n https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf \n\n The closing date for the submission of bids is on or before 18th March 2025.",
+      "publishedAt": null,
+      "openingAt": null,
+      "closingAt": "2025-03-18T08:30:00.000Z",
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Security, Insurance & General Services",
+      "cpvCodes": [],
+      "location": "All Island, Sri Lanka",
+      "district": null,
+      "province": "National / All Island",
+      "projectLocation": null,
+      "officeLocation": null,
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "wp-rest-api",
+      "extractionConfidence": "high",
+      "sourceCitations": [
+        {
+          "sourceId": "slhc-canberra-lk",
+          "sourceLabel": "SLHC Canberra",
+          "sourceUrl": "https://www.slhcaust.org/invitations-for-bids-sri-lankan-catering-ltd-supply-of-juice-items-for-one-year-1st-of-may-2025-to-30th-april-of-2026-reference-slc-dpc-goods-2025-073/",
+          "language": "English",
+          "seenAt": "2026-12-26T16:32:30.092Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Sri Lanka High Commission in Australia (Tender Mirror)",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "slhc-canberra-lk-att-11241-0",
+          "title": "https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf",
+          "url": "https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "e386220c1df45a29",
+      "firstSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Sri Lanka High Commission in Australia (Tender Mirror) invites bids for \"Invitations for Bids &#8211; Sri Lankan Catering Ltd &#8211; SUPPLY OF JUICE ITEMS FOR ONE YEAR (1ST OF MAY 2025 TO 30TH APRIL OF 2026) REFERENCE: SLC/DPC/GOODS/2025/073\" (ID: 11241). Submissions close on 18 Mar 2025, 02:00 pm LKT.",
+        "executiveSummary": "Procuring Entity: Sri Lanka High Commission in Australia (Tender Mirror) (Security, Insurance & General Services, Goods). Status: CLOSED. Submissions close on 18 Mar 2025, 02:00 pm LKT. Official Documents Available: https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "SLHC Canberra — ID: 11241 (https://www.slhcaust.org/invitations-for-bids-sri-lankan-catering-ltd-supply-of-juice-items-for-one-year-1st-of-may-2025-to-30th-april-of-2026-reference-slc-dpc-goods-2025-073/)",
+          "Official Attachment: https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf (https://www.slhcaust.org/wp-content/uploads/2025/02/INVITATION-FOR-SUBMISSION-OF-BIDS-FOR-JUICE-ITEMS-2.pdf)"
+        ],
+        "generatedAt": "2026-12-26T16:32:30.092Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "e386220c1df45a29"
+      },
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project, delivery, or regional location found in notice text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-03-18T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-03-18T08:30:00.000Z",
+            "rawText": "2025-03-18T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
     {
       "id": "uom-lk-a8608d2628",
       "sourceId": "a8608d2628",
@@ -39,7 +171,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/cleaning-hostels-surroundings-university-moratuwa-1",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -64,8 +196,8 @@
       "isFixture": false,
       "contentHash": "cd9db11430cf69df",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -98,7 +230,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "cd9db11430cf69df"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Title: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-02-10T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-02-10T08:30:00.000Z",
+            "rawText": "2025-02-10T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "uom-lk-581eb02def",
@@ -135,7 +296,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-delivery-and-installation-network-equipments",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -160,8 +321,8 @@
       "isFixture": false,
       "contentHash": "efd9dd3884790cae",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -194,7 +355,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "efd9dd3884790cae"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-30T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-30T08:30:00.000Z",
+            "rawText": "2025-12-30T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "uom-lk-09f97e6a7b",
@@ -231,7 +421,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/invitations-bids",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -256,8 +446,8 @@
       "isFixture": false,
       "contentHash": "59513df6a6ea3670",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -290,7 +480,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "59513df6a6ea3670"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-05T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-05T08:30:00.000Z",
+            "rawText": "2025-12-05T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "uom-lk-06ee73de8e",
@@ -327,7 +546,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/registration-suppliers-year-2026",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -352,8 +571,8 @@
       "isFixture": false,
       "contentHash": "48add96f24532198",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -387,7 +606,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "48add96f24532198"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-24T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-24T08:30:00.000Z",
+            "rawText": "2025-12-24T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "uom-lk-3fe78e75ef",
@@ -424,7 +672,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/rehabilitation-existing-roof-slab",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -449,8 +697,8 @@
       "isFixture": false,
       "contentHash": "b6a634e5cff5f21b",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -483,7 +731,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "b6a634e5cff5f21b"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Title: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-07-29T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-07-29T08:30:00.000Z",
+            "rawText": "2025-07-29T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "prda-sp-lk-3428f082a0",
@@ -504,7 +781,7 @@
       "category": "Construction & Civil Works",
       "cpvCodes": [],
       "location": "Southern Province",
-      "district": "Galle",
+      "district": null,
       "province": "Southern",
       "projectLocation": "Southern Province",
       "officeLocation": "Galle, Southern",
@@ -520,7 +797,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -554,8 +831,8 @@
       "isFixture": false,
       "contentHash": "a2ba6da40857841a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -589,7 +866,34 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "a2ba6da40857841a"
-      }
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Southern",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-11T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-11T08:30:00.000Z",
+            "rawText": "2025-12-11T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "prda-sp-lk-2f991ad685",
@@ -626,7 +930,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -660,8 +964,8 @@
       "isFixture": false,
       "contentHash": "71a57ae9d80d0a0d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -694,7 +998,36 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "71a57ae9d80d0a0d"
-      }
+      },
+      "districts": [
+        "Galle"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-district",
+      "geoEvidence": "Notice body: District name \"Galle\"",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-11-18T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-11-18T08:30:00.000Z",
+            "rawText": "2025-11-18T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-134",
@@ -714,8 +1047,8 @@
       "status": "closed",
       "category": "Transport, Aviation & Fleet",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "Gampaha, Western",
+      "district": "Gampaha",
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -757,8 +1090,8 @@
       "isFixture": false,
       "contentHash": "0269fc8b7e08f3ea",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -814,9 +1147,38 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [
+        "Gampaha"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Title: Locality \"JA-ELA\" -> Gampaha",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-05T08:48:00.000Z",
+            "rawText": "2025-12-05",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-133",
@@ -836,8 +1198,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -877,8 +1239,8 @@
       "isFixture": false,
       "contentHash": "5bf1e54ebe8e439b",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -925,8 +1287,8 @@
         "sourceContentHash": "5bf1e54ebe8e439b"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
-      "projectLocation": "Colombo, Western",
+      "province": "National / All Island",
+      "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
         "English"
@@ -939,9 +1301,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-05T04:04:00.000Z",
+            "rawText": "2025-12-05",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-a13f92c022",
@@ -978,14 +1367,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/Advertisement-Sinhala-2026.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1019,8 +1408,8 @@
       "isFixture": false,
       "contentHash": "3241a7ed7ad6c0cc",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1055,7 +1444,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "3241a7ed7ad6c0cc"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-09bb61e6c9",
@@ -1092,14 +1510,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/Advertisement-English-2026-.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1133,8 +1551,8 @@
       "isFixture": false,
       "contentHash": "1de076187f3ca129",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1169,7 +1587,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "1de076187f3ca129"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-3f657bafa9",
@@ -1206,14 +1653,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/sinhala-category-list-2026.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1247,8 +1694,8 @@
       "isFixture": false,
       "contentHash": "bc5171a468b19090",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1283,7 +1730,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "bc5171a468b19090"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-45ea9263bb",
@@ -1320,14 +1796,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/English-Category-list-2026.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1361,8 +1837,8 @@
       "isFixture": false,
       "contentHash": "0265bcab5ea2bb66",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1397,7 +1873,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "0265bcab5ea2bb66"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-6eac2c6712",
@@ -1434,14 +1939,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/Application-2026.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1475,8 +1980,8 @@
       "isFixture": false,
       "contentHash": "7727fe71c6e9bced",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1511,7 +2016,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "7727fe71c6e9bced"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-7f64d56b32",
@@ -1548,14 +2082,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/Annexures-Repairs-and-Services-of-Motor-Vehicles-1.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1589,8 +2123,8 @@
       "isFixture": false,
       "contentHash": "71ef1a9ab5cd43b6",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1625,7 +2159,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "71ef1a9ab5cd43b6"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-4b97caffa6",
@@ -1662,14 +2225,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/12/FORMAT-FOR-DECLARATION-OF-CONFLCT-OF-INTEREST.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -1703,8 +2266,8 @@
       "isFixture": false,
       "contentHash": "f890a21db2fd822d",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1739,7 +2302,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "f890a21db2fd822d"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-12-01T08:30:00.000Z",
+            "rawText": "2025-12-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-132",
@@ -1759,8 +2351,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -1792,8 +2384,8 @@
       "isFixture": false,
       "contentHash": "e0dcafdf8a84dd66",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1838,7 +2430,7 @@
         "sourceContentHash": "e0dcafdf8a84dd66"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -1852,9 +2444,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-22T21:15:00.000Z",
+            "rawText": "2025-11-22",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-131",
@@ -1874,8 +2493,8 @@
       "status": "closed",
       "category": "Security, Insurance & General Services",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -1915,8 +2534,8 @@
       "isFixture": false,
       "contentHash": "6954fa2c12a80d37",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1963,7 +2582,7 @@
         "sourceContentHash": "6954fa2c12a80d37"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -1977,9 +2596,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-20T08:08:00.000Z",
+            "rawText": "2025-11-20",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-126",
@@ -1999,8 +2645,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2062,8 +2708,8 @@
       "isFixture": false,
       "contentHash": "3de0480f9151ef99",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2111,7 +2757,7 @@
         "sourceContentHash": "3de0480f9151ef99"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2125,9 +2771,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-14T02:15:00.000Z",
+            "rawText": "2025-11-14",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-129",
@@ -2147,8 +2820,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2216,8 +2889,8 @@
       "isFixture": false,
       "contentHash": "a7e74e024cb4fb9f",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2265,7 +2938,7 @@
         "sourceContentHash": "a7e74e024cb4fb9f"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2279,9 +2952,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T08:22:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-125",
@@ -2301,8 +3001,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2370,8 +3070,8 @@
       "isFixture": false,
       "contentHash": "4a992ef694eb6b0a",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2419,7 +3119,7 @@
         "sourceContentHash": "4a992ef694eb6b0a"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2433,9 +3133,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T08:18:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-127",
@@ -2455,8 +3182,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2524,8 +3251,8 @@
       "isFixture": false,
       "contentHash": "c0f937f110f243a3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2573,7 +3300,7 @@
         "sourceContentHash": "c0f937f110f243a3"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2587,9 +3314,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T08:16:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-124",
@@ -2609,8 +3363,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2672,8 +3426,8 @@
       "isFixture": false,
       "contentHash": "5d3e04158118060c",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2721,7 +3475,7 @@
         "sourceContentHash": "5d3e04158118060c"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2735,9 +3489,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T04:46:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-128",
@@ -2757,8 +3538,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2820,8 +3601,8 @@
       "isFixture": false,
       "contentHash": "0b126983540edf93",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2869,7 +3650,7 @@
         "sourceContentHash": "0b126983540edf93"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2883,9 +3664,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T04:45:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-130",
@@ -2905,8 +3713,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -2938,8 +3746,8 @@
       "isFixture": false,
       "contentHash": "d7da686c0d7df748",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -2975,7 +3783,7 @@
         "sourceContentHash": "d7da686c0d7df748"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -2989,9 +3797,43 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-15T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-13T04:01:00.000Z",
+            "rawText": "2025-11-13",
+            "mandatory": null
+          },
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-15T08:30:00.000Z",
+            "rawText": "2025-12-15T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "uom-lk-34edc1f6cb",
@@ -3028,7 +3870,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-delivery-installation-servers-network-equipments",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -3053,8 +3895,8 @@
       "isFixture": false,
       "contentHash": "56261f3140401b6d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -3087,7 +3929,43 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "56261f3140401b6d"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional/local entity: Locality \"Moratuwa\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-11-10T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-10T08:30:00.000Z",
+            "rawText": "2025-11-10",
+            "mandatory": null
+          },
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-11-10T08:30:00.000Z",
+            "rawText": "2025-11-10T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-123",
@@ -3107,8 +3985,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -3164,8 +4042,8 @@
       "isFixture": false,
       "contentHash": "4cb04243f33fc134",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3213,7 +4091,7 @@
         "sourceContentHash": "4cb04243f33fc134"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -3227,9 +4105,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-03T02:29:00.000Z",
+            "rawText": "2025-11-03",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-122",
@@ -3249,8 +4154,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": "Government of Sri Lanka (GOSL)",
       "estimatedValue": {
         "amount": null,
@@ -3302,8 +4207,8 @@
       "isFixture": false,
       "contentHash": "91a5f233112de15b",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3351,7 +4256,7 @@
         "sourceContentHash": "91a5f233112de15b"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -3365,9 +4270,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-02T23:05:00.000Z",
+            "rawText": "2025-11-02",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-74c63ed7e4",
@@ -3387,10 +4319,10 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
+      "location": "Colombo, Western",
       "district": "Colombo",
       "province": "Western",
-      "projectLocation": null,
+      "projectLocation": "Colombo, Western",
       "officeLocation": "Colombo, Western",
       "noticeType": "tender-ifb",
       "languages": [
@@ -3404,14 +4336,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/11/Tender-Doc-for-Publish-Web.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -3445,8 +4377,8 @@
       "isFixture": false,
       "contentHash": "260199181697a077",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -3481,7 +4413,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "260199181697a077"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-11-01T08:30:00.000Z",
+            "rawText": "2025-11-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-121",
@@ -3501,8 +4462,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -3554,8 +4515,8 @@
       "isFixture": false,
       "contentHash": "3a81afc4bca3759e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3603,7 +4564,7 @@
         "sourceContentHash": "3a81afc4bca3759e"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -3617,9 +4578,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-23T03:44:00.000Z",
+            "rawText": "2025-10-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-120",
@@ -3639,8 +4627,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -3672,8 +4660,8 @@
       "isFixture": false,
       "contentHash": "696a56d5739549e6",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3719,7 +4707,7 @@
         "sourceContentHash": "696a56d5739549e6"
       },
       "noticeType": "planned-procurement",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -3734,9 +4722,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-22T01:33:00.000Z",
+            "rawText": "2025-10-22",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-119",
@@ -3744,7 +4759,7 @@
       "sourceSystem": "treasury-lk",
       "sourceLabel": "Ministry of Finance Sri Lanka",
       "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
-      "referenceNumber": null,
+      "referenceNumber": "TICE 1. REFERENCE NO",
       "title": "1. REFERENCE NO: CPIT/ICB/05/25",
       "procuringEntity": "SRILANKAN AIRLINES LTD",
       "description": "1. REFERENCE NO: CPIT/ICB/05/25 \n\nINVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF A GROUND HANDLING/ANCILLARY SERVICES BILLING SYSTEM FOR SRILANKAN AIRLINES FOR 05 YEARS\n \n\n \n The bidding forms for this procurement exercises above could be downloaded directly from the following link: \n\n https://www.srilankan.com/en_uk/coporate/tender-notices \n\n \n\n with effect from 21 October 2025 after 10.00 am Sri Lankan time (GMT + 5:30 Time Zone) \n\n Bid closing date: 02 December 2025 at 11.00 am Sri Lankan time (GMT + 5:30 Time Zone )",
@@ -3756,8 +4771,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -3783,19 +4798,19 @@
           "url": "https://www.treasury.gov.lk/api/file/cdc95223-9e0f-473f-b26a-7ddfcaf0ed87",
           "mimeType": null,
           "language": null,
-          "extractedExcerpt": null
+          "extractedExcerpt": "SRILANKAN AIRLINES LTD PROCUREMENT NOTICE 1. REFERENCE NO: CPIT/ICB/05/25 INVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF A GROUND HANDLING/ANCILLARY SERVICES BILLING SYSTEM FOR SRILANKAN AIRLINES FOR 05 YEARS The bidding forms for both procurement exercises above could be downloaded directly from the following link: https://www.srilankan.com/en_uk/coporate/tender-notices with effect from 21 October 2025 after 10.00 am Sri Lankan time (GMT + 5:30 Time Zone) Bid closing date: 02 December 2025 at 11.00 am Sri Lankan time (GMT + 5:30 Time Zone) Chairman of Enterprise Procurement Committee, Ministry of Finance, Planning and Economic Development, On behalf of SriLankan Airlines Limited"
         }
       ],
       "isFixture": false,
-      "contentHash": "6707ab04d8f41a3b",
+      "contentHash": "118f8792ebfdae14",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
       "ai": {
-        "plainEnglishSummary": "SRILANKAN AIRLINES LTD invites bids for \"1. REFERENCE NO: CPIT/ICB/05/25\" (ID: 119) via International Competitive Bidding (ICB). Submissions close on 02 Dec 2025, 02:00 pm LKT.",
+        "plainEnglishSummary": "SRILANKAN AIRLINES LTD invites bids for \"1. REFERENCE NO: CPIT/ICB/05/25\" (Ref: TICE 1. REFERENCE NO) via International Competitive Bidding (ICB). Submissions close on 02 Dec 2025, 02:00 pm LKT.",
         "executiveSummary": "Procuring Entity: SRILANKAN AIRLINES LTD (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Submissions close on 02 Dec 2025, 02:00 pm LKT. Official Documents Available: Procurement Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
@@ -3818,31 +4833,65 @@
           "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
         ],
         "citations": [
-          "Ministry of Finance Sri Lanka — ID: 119 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Ministry of Finance Sri Lanka — Ref: TICE 1. REFERENCE NO (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/cdc95223-9e0f-473f-b26a-7ddfcaf0ed87)"
         ],
-        "generatedAt": "2026-12-26T08:27:58.310Z",
+        "generatedAt": "2026-12-26T16:32:30.092Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "6707ab04d8f41a3b"
+        "sourceContentHash": "118f8792ebfdae14"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
         "English"
       ],
-      "extractionMethod": "html-structured",
-      "extractionConfidence": "medium",
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "high",
       "sourceCitations": [
         {
           "sourceId": "treasury-lk",
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-12-02T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-21T00:00:00.000Z",
+            "rawText": "2025-10-21",
+            "mandatory": null
+          },
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-12-02T08:30:00.000Z",
+            "rawText": "2025-12-02T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-118",
@@ -3862,8 +4911,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -3911,8 +4960,8 @@
       "isFixture": false,
       "contentHash": "e2d878c79f10e8a4",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3960,7 +5009,7 @@
         "sourceContentHash": "e2d878c79f10e8a4"
       },
       "noticeType": "planned-procurement",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -3974,9 +5023,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-15T22:58:00.000Z",
+            "rawText": "2025-10-15",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-117",
@@ -3984,7 +5060,7 @@
       "sourceSystem": "treasury-lk",
       "sourceLabel": "Ministry of Finance Sri Lanka",
       "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
-      "referenceNumber": null,
+      "referenceNumber": "TICE 1. REFERENCE NO",
       "title": "2. REFERENCE NO: CPIT/ICB/04/25",
       "procuringEntity": "SRILANKAN AIRLINES LTD",
       "description": "2. REFERENCE NO: CPIT/ICB/04/25 \n\n INVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF NETWORK TRAFFIC BEHAVIORAL ANALYSIS SOLUTION WITH MAINTENANCE & SUPPORT FOR SRILANKAN AIRLINES FOR THREE (03) YEARS \n\n \n\n A pre-Bid meeting will be organised on 14 October 2025 at 9.00a.m. Sri Lankan time (GMT + 5:30 Time Zone) to provide the prospective bidders with the necessary information related to the project. Please refer the bidding forms for further information of the pre-Bid meeting. \n\n \n\n 2. REFERENCE NO: CPIT/ICB/03/25 \n\n INVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF FLIGHT DATA MONITORING AND ANALYSIS SOLUTION FOR SRILANKAN AIRLINES FOR THREE (03) YEARS. \n\n \n\n The bidding forms for both procurement exercises above could be downloaded directly from the following link: \n\n https://www.srilankan.com/en_uk/coporate/tender-notices \n\n \n\n with effect from 06 October 2025 after 10.00 am Sri Lankan time (GMT + 5:30 Time Zone) \n\n Bid closing date: 18 November 2025 at 11.00 am Sri Lankan time (GMT + 5:30 Time Zone )",
@@ -3996,8 +5072,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4023,19 +5099,19 @@
           "url": "https://www.treasury.gov.lk/api/file/206dd107-99e9-4fe6-9ccd-306eb18e351b",
           "mimeType": null,
           "language": null,
-          "extractedExcerpt": null
+          "extractedExcerpt": "SRILANKAN AIRLINES LTD PROCUREMENT NOTICE 1. REFERENCE NO: CPIT/ICB/04/25 INVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF NETWORK TRAFFIC BEHAVIORAL ANALYSIS SOLUTION WITH MAINTENANCE & SUPPORT FOR SRILANKAN AIRLINES FOR THREE (03) YEARS A pre-Bid meeting will be organised on 14 October 2025 at 9.00a.m. Sri Lankan time (GMT + 5:30 Time Zone) to provide the prospective bidders with the necessary information related to the project. Please refer the bidding forms for further information of the pre-Bid meeting. 2. REFERENCE NO: CPIT/ICB/03/25 INVITATION FOR SUBMISSION OF BIDS FOR PROVISIONING OF FLIGHT DATA MONITORING AND ANALYSIS SOLUTION FOR SRILANKAN AIRLINES FOR THREE (03) YEARS. The bidding forms for both procurement exercises above could be downloaded directly from the following link: https://www.srilankan.com/en_uk/coporate/tender-notices with effect from 06 October 2025 after 10.00 am Sri Lankan time (GMT + 5:30 Time Zone) Bid closing date: 18 November 2025 at 11.00 am Sri Lankan time (GMT + 5:30 Time Zone) Chairman of Enterprise Procurement Committee, Ministry of Finance, Planning and Economic Development, On behalf of SriLankan Airlines Limited"
         }
       ],
       "isFixture": false,
-      "contentHash": "223637e67a855551",
+      "contentHash": "109336873baddbd5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
       "ai": {
-        "plainEnglishSummary": "SRILANKAN AIRLINES LTD invites bids for \"2. REFERENCE NO: CPIT/ICB/04/25\" (ID: 117) via International Competitive Bidding (ICB). Submissions close on 18 Nov 2025, 02:00 pm LKT.",
+        "plainEnglishSummary": "SRILANKAN AIRLINES LTD invites bids for \"2. REFERENCE NO: CPIT/ICB/04/25\" (Ref: TICE 1. REFERENCE NO) via International Competitive Bidding (ICB). Submissions close on 18 Nov 2025, 02:00 pm LKT.",
         "executiveSummary": "Procuring Entity: SRILANKAN AIRLINES LTD (ICT & Digital Systems, Mixed / Unspecified). Status: CLOSED. Submissions close on 18 Nov 2025, 02:00 pm LKT. Official Documents Available: Procurement Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
@@ -4058,31 +5134,72 @@
           "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
         ],
         "citations": [
-          "Ministry of Finance Sri Lanka — ID: 117 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+          "Ministry of Finance Sri Lanka — Ref: TICE 1. REFERENCE NO (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/206dd107-99e9-4fe6-9ccd-306eb18e351b)"
         ],
-        "generatedAt": "2026-12-26T08:27:58.310Z",
+        "generatedAt": "2026-12-26T16:32:30.092Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "223637e67a855551"
+        "sourceContentHash": "109336873baddbd5"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
         "English"
       ],
-      "extractionMethod": "html-structured",
-      "extractionConfidence": "medium",
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "high",
       "sourceCitations": [
         {
           "sourceId": "treasury-lk",
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": "2025-10-14T08:30:00.000Z",
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-11-18T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-06T22:30:00.000Z",
+            "rawText": "2025-10-06",
+            "mandatory": null
+          },
+          {
+            "kind": "pre-bid-meeting",
+            "label": "Pre-Bid Meeting",
+            "date": "2025-10-14T08:30:00.000Z",
+            "rawText": "14 October 2025 at 9",
+            "mandatory": null
+          },
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-11-18T08:30:00.000Z",
+            "rawText": "2025-11-18T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-116",
@@ -4102,8 +5219,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4135,8 +5252,8 @@
       "isFixture": false,
       "contentHash": "dda497aaab332ce5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4182,7 +5299,7 @@
         "sourceContentHash": "dda497aaab332ce5"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4196,9 +5313,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-10-02T21:36:00.000Z",
+            "rawText": "2025-10-02",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-115",
@@ -4218,7 +5362,7 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
+      "location": "Colombo, Western",
       "district": "Colombo",
       "fundingSource": null,
       "estimatedValue": {
@@ -4259,8 +5403,8 @@
       "isFixture": false,
       "contentHash": "72147313fa3e0c20",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4321,9 +5465,38 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-district",
+      "geoEvidence": "Notice body: District name \"Colombo\"",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-09-30T21:43:00.000Z",
+            "rawText": "2025-09-30",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-109",
@@ -4343,8 +5516,8 @@
       "status": "closed",
       "category": "Consultancy & Advisory",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4384,8 +5557,8 @@
       "isFixture": false,
       "contentHash": "844db441423bde00",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4432,7 +5605,7 @@
         "sourceContentHash": "844db441423bde00"
       },
       "noticeType": "eoi",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4446,9 +5619,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-09-25T08:26:00.000Z",
+            "rawText": "2025-09-25",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-113",
@@ -4468,8 +5668,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4509,8 +5709,8 @@
       "isFixture": false,
       "contentHash": "e25a9c35771f424e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4557,7 +5757,7 @@
         "sourceContentHash": "e25a9c35771f424e"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4571,9 +5771,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-09-25T04:46:00.000Z",
+            "rawText": "2025-09-25",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-112",
@@ -4593,8 +5820,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4626,8 +5853,8 @@
       "isFixture": false,
       "contentHash": "e663bb7d25c3e016",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4673,7 +5900,7 @@
         "sourceContentHash": "e663bb7d25c3e016"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4687,9 +5914,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-09-07T22:54:00.000Z",
+            "rawText": "2025-09-07",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-111",
@@ -4709,8 +5963,8 @@
       "status": "closed",
       "category": "Security, Insurance & General Services",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4766,8 +6020,8 @@
       "isFixture": false,
       "contentHash": "29ba23390eaed8b7",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4815,7 +6069,7 @@
         "sourceContentHash": "29ba23390eaed8b7"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4829,9 +6083,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-08-27T05:08:00.000Z",
+            "rawText": "2025-08-27",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-110",
@@ -4851,8 +6132,8 @@
       "status": "closed",
       "category": "ICT & Digital Systems",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": "Government of Sri Lanka (GOSL)",
       "estimatedValue": {
         "amount": null,
@@ -4884,8 +6165,8 @@
       "isFixture": false,
       "contentHash": "f9ba94b96defeb92",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4921,7 +6202,7 @@
         "sourceContentHash": "f9ba94b96defeb92"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -4935,9 +6216,43 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": "2025-10-07T08:30:00.000Z",
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-08-26T00:08:00.000Z",
+            "rawText": "2025-08-26",
+            "mandatory": null
+          },
+          {
+            "kind": "bid-closing",
+            "label": "Bid Closing Deadline",
+            "date": "2025-10-07T08:30:00.000Z",
+            "rawText": "2025-10-07T08:30:00.000Z",
+            "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-108",
@@ -4957,8 +6272,8 @@
       "status": "closed",
       "category": "Construction & Civil Works",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -4990,8 +6305,8 @@
       "isFixture": false,
       "contentHash": "2971582351fcf286",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5037,7 +6352,7 @@
         "sourceContentHash": "2971582351fcf286"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5051,9 +6366,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-08-11T01:34:00.000Z",
+            "rawText": "2025-08-11",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-107",
@@ -5073,8 +6415,8 @@
       "status": "closed",
       "category": "Security, Insurance & General Services",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5122,8 +6464,8 @@
       "isFixture": false,
       "contentHash": "2ca54117f217f66e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5171,7 +6513,7 @@
         "sourceContentHash": "2ca54117f217f66e"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5185,9 +6527,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-08-06T03:53:00.000Z",
+            "rawText": "2025-08-06",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "sjp-ac-lk-b404f10283",
@@ -5207,10 +6576,10 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Colombo, Sri Lanka",
+      "location": "Colombo, Western",
       "district": "Colombo",
       "province": "Western",
-      "projectLocation": null,
+      "projectLocation": "Colombo, Western",
       "officeLocation": "Colombo, Western",
       "noticeType": "general-notice",
       "languages": [
@@ -5224,14 +6593,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2025/08/Desktop-100-38C.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -5265,8 +6634,8 @@
       "isFixture": false,
       "contentHash": "5df1b794fdb9fbaf",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5301,7 +6670,36 @@
         "generatedAt": "2026-12-26T15:36:18.208Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "5df1b794fdb9fbaf"
-      }
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-08-01T08:30:00.000Z",
+            "rawText": "2025-08-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-106",
@@ -5321,8 +6719,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5362,8 +6760,8 @@
       "isFixture": false,
       "contentHash": "18a86fcdfa31a055",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5410,7 +6808,7 @@
         "sourceContentHash": "18a86fcdfa31a055"
       },
       "noticeType": "tender-ifb",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5424,9 +6822,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-07-18T02:04:00.000Z",
+            "rawText": "2025-07-18",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-105",
@@ -5446,8 +6871,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5479,8 +6904,8 @@
       "isFixture": false,
       "contentHash": "8e6f0d01ab083e8b",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5526,7 +6951,7 @@
         "sourceContentHash": "8e6f0d01ab083e8b"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5541,9 +6966,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-07-14T04:15:00.000Z",
+            "rawText": "2025-07-14",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-104",
@@ -5563,8 +7015,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5596,8 +7048,8 @@
       "isFixture": false,
       "contentHash": "887afcb871a6c8b0",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5643,7 +7095,7 @@
         "sourceContentHash": "887afcb871a6c8b0"
       },
       "noticeType": "rfq",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5657,9 +7109,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-07-14T04:05:00.000Z",
+            "rawText": "2025-07-14",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-103",
@@ -5679,8 +7158,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5728,8 +7207,8 @@
       "isFixture": false,
       "contentHash": "e68175bac59fae9f",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5777,7 +7256,7 @@
         "sourceContentHash": "e68175bac59fae9f"
       },
       "noticeType": "amendment",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5791,9 +7270,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-07-07T05:10:00.000Z",
+            "rawText": "2025-07-07",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "treasury-102",
@@ -5813,8 +7319,8 @@
       "status": "closed",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Sri Lanka",
-      "district": "Colombo",
+      "location": "All Island, Sri Lanka",
+      "district": null,
       "fundingSource": null,
       "estimatedValue": {
         "amount": null,
@@ -5846,8 +7352,8 @@
       "isFixture": false,
       "contentHash": "b6c5e989849af460",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5893,7 +7399,7 @@
         "sourceContentHash": "b6c5e989849af460"
       },
       "noticeType": "general-notice",
-      "province": "Western",
+      "province": "National / All Island",
       "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "languages": [
@@ -5907,9 +7413,36 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
-      ]
+      ],
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-07-01T02:47:00.000Z",
+            "rawText": "2025-07-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "health-nw-lk-b48cf7e187",
@@ -5930,7 +7463,7 @@
       "category": "Medical & Pharmaceuticals",
       "cpvCodes": [],
       "location": "Western Province",
-      "district": "Kurunegala",
+      "district": null,
       "province": "Western",
       "projectLocation": "Western Province",
       "officeLocation": "Kurunegala, North Western",
@@ -5946,7 +7479,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -5996,8 +7529,8 @@
       "isFixture": false,
       "contentHash": "1bb95ab95368f699",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6034,7 +7567,34 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "1bb95ab95368f699"
-      }
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Western",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-01-01T08:30:00.000Z",
+            "rawText": "2025-01-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     },
     {
       "id": "health-nw-lk-4ee8f07803",
@@ -6055,7 +7615,7 @@
       "category": "Medical & Pharmaceuticals",
       "cpvCodes": [],
       "location": "Western Province",
-      "district": "Kurunegala",
+      "district": null,
       "province": "Western",
       "projectLocation": "Western Province",
       "officeLocation": "Kurunegala, North Western",
@@ -6071,7 +7631,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T15:42:40.248Z"
+          "seenAt": "2026-12-26T16:32:30.092Z"
         }
       ],
       "fundingSource": null,
@@ -6121,8 +7681,8 @@
       "isFixture": false,
       "contentHash": "e0aa9ce89ceefeab",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T15:42:40.248Z",
-      "lastVerifiedAt": "2026-12-26T15:42:40.248Z",
+      "lastSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6159,7 +7719,34 @@
         "generatedAt": "2026-12-26T15:25:34.003Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "e0aa9ce89ceefeab"
-      }
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Western",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2025-01-01T08:30:00.000Z",
+            "rawText": "2025-01-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
     }
   ]
 }

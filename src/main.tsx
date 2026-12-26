@@ -13,15 +13,20 @@ if ('serviceWorker' in navigator && import.meta.env.PROD) {
     navigator.serviceWorker
       .register(swUrl)
       .then((reg) => {
-        if (reg.waiting) {
-          window.dispatchEvent(new CustomEvent('tender-lk-sw-update', { detail: reg.waiting }));
+        const notifyIfRealUpdate = (worker: ServiceWorker | null) => {
+          if (!worker || !navigator.serviceWorker.controller) return;
+          if (worker === navigator.serviceWorker.controller) return;
+          window.dispatchEvent(new CustomEvent('tender-lk-sw-update', { detail: worker }));
+        };
+        if (reg.waiting && navigator.serviceWorker.controller) {
+          notifyIfRealUpdate(reg.waiting);
         }
         reg.addEventListener('updatefound', () => {
           const installing = reg.installing;
           if (!installing) return;
           installing.addEventListener('statechange', () => {
             if (installing.state === 'installed' && navigator.serviceWorker.controller) {
-              window.dispatchEvent(new CustomEvent('tender-lk-sw-update', { detail: installing }));
+              notifyIfRealUpdate(installing);
             }
           });
         });

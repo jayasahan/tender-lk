@@ -386,10 +386,17 @@
     padding: 8px 10px;
     padding-top: max(8px, env(safe-area-inset-top));
     gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .topbar-search {
+    flex: 1 1 170px;
+    min-width: 170px;
   }
 
   .topbar-actions {
     gap: 3px;
+    flex-shrink: 0;
   }
 
   .topbar-actions .btn-icon {

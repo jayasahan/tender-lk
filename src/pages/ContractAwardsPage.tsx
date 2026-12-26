@@ -47,7 +47,7 @@ export function ContractAwardsPage({
   const topEntities = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const i of items) {
-      const key = i.procuringEntity.slice(0, 48);
+      const key = i.procuringEntity;
       counts[key] = (counts[key] ?? 0) + 1;
     }
     return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 6);
@@ -124,9 +124,14 @@ export function ContractAwardsPage({
           <div className="category-bars">
             {topEntities.map(([name, count]) => (
               <div key={name} className="category-bar-row">
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5 }}>
-                  <span>{name}</span>
-                  <strong>{count}</strong>
+                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, fontSize: 12.5 }}>
+                  <span
+                    title={name}
+                    style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', minWidth: 0, flex: 1 }}
+                  >
+                    {name}
+                  </span>
+                  <strong style={{ flexShrink: 0 }}>{count}</strong>
                 </div>
                 <div className="category-bar-track">
                   <div className="category-bar-fill" style={{ width: `${Math.max(8, Math.round((count / maxEntityCount) * 100))}%` }} />

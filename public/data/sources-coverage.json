@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.4.0",
-  "generatedAt": "2026-12-26T15:42:40.248Z",
-  "totalRegistrySources": 216,
+  "schemaVersion": "1.5.0",
+  "generatedAt": "2026-12-26T16:36:52.247Z",
+  "totalRegistrySources": 222,
   "stateCounts": {
-    "discovered": 149,
-    "under-verification": 13,
-    "active": 22,
+    "discovered": 143,
+    "under-verification": 8,
+    "active": 39,
     "temporarily-unavailable": 14,
     "stale": 0,
     "restricted": 5,
@@ -13,7 +13,7 @@
     "deprecated": 0
   },
   "provincesWithLiveData": 9,
-  "districtsWithLiveData": 22,
+  "districtsWithLiveData": 25,
   "sources": [
     {
       "id": "treasury-lk",
@@ -36,8 +36,8 @@
       ],
       "accessPolicy": "Public official portal; no robots.txt (404); polite rate limiting enforced.",
       "knownLimitations": "Deadlines often reside inside attached PDFs; Sinhala/Tamil PDFs require OCR or manual review.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -47,7 +47,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0.12,
+      "quality": {
+        "closingDateRate": 0.12,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.09,
+        "attachmentRate": 0.99,
+        "referenceNumberRate": 0.48,
+        "activeRecordRatio": 0.01,
+        "overallScore": 42,
+        "sampleSize": 100,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "worldbank-lk",
@@ -68,8 +81,8 @@
       ],
       "accessPolicy": "Official open public JSON API provided by World Bank Group.",
       "knownLimitations": "Covers only World Bank-financed Sri Lankan projects.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -79,7 +92,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0.405,
+      "quality": {
+        "closingDateRate": 0.405,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.736,
+        "attachmentRate": 0.008,
+        "referenceNumberRate": 1,
+        "activeRecordRatio": 0.008,
+        "overallScore": 54,
+        "sampleSize": 121,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "worldbank-lk-awards",
@@ -100,8 +126,8 @@
       ],
       "accessPolicy": "Official open public JSON API provided by World Bank Group.",
       "knownLimitations": "Awarded supplier details may be embedded inside HTML notice_text.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -111,7 +137,20 @@
       "recordsAwarded": 100,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "epms-nprocom-plans",
@@ -132,8 +171,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty). Polite pagination cap applied.",
       "knownLimitations": "Full /procurements HTML page is ~20MB; only paginated /procurement-plans is enabled in cloud sync.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -143,7 +182,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "health-gov-lk",
@@ -166,8 +218,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (only /wp-admin/ disallowed); WP REST returns 401 so HTML table used.",
       "knownLimitations": "Exact bid closing time often inside attached PDF notice.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -177,7 +229,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.025,
+        "activeRecordRatio": 0.025,
+        "overallScore": 35,
+        "sampleSize": 40,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "irrigation-gov-lk",
@@ -198,8 +263,8 @@
       ],
       "accessPolicy": "Public Joomla portal; no robots.txt (404).",
       "knownLimitations": "Some items link to scanned newspaper advertisements.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -209,7 +274,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.28,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.04,
+        "activeRecordRatio": 0.08,
+        "overallScore": 21,
+        "sampleSize": 25,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sltda-gov-lk",
@@ -230,8 +308,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty).",
       "knownLimitations": "Container text groups multiple attachment buttons per tender.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -241,7 +319,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 14,
+        "sampleSize": 2,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "boi-lk",
@@ -262,7 +353,7 @@
       ],
       "accessPolicy": "robots.txt allows public pages; WP REST returns 403 so HTML listing page used.",
       "knownLimitations": "Full notice details sometimes live inside linked post pages or PDFs.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
       "lastSucceededAt": "2026-12-26T15:31:44.451Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
@@ -273,7 +364,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "empty-result",
-      "diagnostic": "0 procurement items matched selector on page"
+      "diagnostic": "0 procurement items matched selector on page",
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 1,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 36,
+        "sampleSize": 1,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uda-gov-lk",
@@ -293,7 +397,7 @@
         "English"
       ],
       "accessPolicy": "Public HTML page; no robots.txt (404).",
-      "knownLimitations": "Upstream Joomla HTML repeats uda_amendment_act_no_70_of_1979.pdf href for bid rows; held under-verification until accurate PDF URL extraction is verified.",
+      "knownLimitations": "Upstream CMS defect confirmed 2026-12-26: all 332 PDF links on procument-notice.html point to uda_amendment_act_no_70_of_1979.pdf.",
       "lastAttemptedAt": "2026-12-26T15:25:34.003Z",
       "lastSucceededAt": "2026-12-26T15:25:34.003Z",
       "consecutiveFailures": 0,
@@ -305,7 +409,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cecb-lk",
@@ -326,8 +443,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Mixes news posts with tender notices; filtered strictly by procurement keywords.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -337,7 +454,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.667,
+        "attachmentRate": 0.333,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 17,
+        "sampleSize": 3,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "spc-lk",
@@ -358,8 +488,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (disallows /demo, /includes, /lib, /admin).",
       "knownLimitations": "Standard bidding documents often lack individual closing dates on index page.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -369,7 +499,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 14,
+        "sampleSize": 13,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "waterboard-lk",
@@ -392,8 +535,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (only /wp-admin/ disallowed).",
       "knownLimitations": "Older archive rows link to Google Drive PDFs; 2016 archive rows excluded from active status.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -403,7 +546,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 32,
+        "sampleSize": 25,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "doa-gov-lk",
@@ -414,11 +570,11 @@
       "listingUrl": "https://doa.gov.lk/procurement/",
       "province": "National / All Island",
       "district": "Kandy",
-      "state": "under-verification",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "html-list",
-      "priority": "medium",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "doa-drive-ocr",
+      "priority": "high",
       "languages": [
         "English",
         "Sinhala",
@@ -426,18 +582,31 @@
       ],
       "accessPolicy": "robots.txt sets Crawl-delay: 5 (strictly honored).",
       "knownLimitations": "HTML page lists generic 'Bid Notice Announcement' rows linking to Google Drive PDFs without inline tender titles or closing dates; requires Drive PDF download and OCR title extraction before production activation.",
-      "lastAttemptedAt": "2026-12-26T15:31:44.451Z",
-      "lastSucceededAt": "2026-12-26T15:31:44.451Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 3,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": "12 Drive links; 4 new OCR",
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.333,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 20,
+        "sampleSize": 3,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uom-lk",
@@ -458,8 +627,8 @@
       ],
       "accessPolicy": "robots.txt allows public /procurements notices.",
       "knownLimitations": "Detail pages host individual bidding PDFs.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -469,7 +638,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0.95,
+      "quality": {
+        "closingDateRate": 0.95,
+        "publishedDateRate": 0.05,
+        "districtSpecificityRate": 0.1,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0.8,
+        "activeRecordRatio": 0.05,
+        "overallScore": 42,
+        "sampleSize": 20,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cmb-ac-lk",
@@ -490,8 +672,8 @@
       ],
       "accessPolicy": "No robots.txt (404); official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Embedded PDF viewers require following post attachment links.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -501,7 +683,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.13,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0.043,
+        "overallScore": 3,
+        "sampleSize": 23,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sjp-ac-lk",
@@ -523,8 +718,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty).",
       "knownLimitations": "Some PDF titles use generic labels like 'Download'.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -534,7 +729,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.44,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 40,
+        "sampleSize": 25,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ou-ac-lk",
@@ -557,8 +765,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Also hosts non-tender announcements; strictly keyword-filtered.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -568,7 +776,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 14,
+        "sampleSize": 1,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "jfn-ac-lk",
@@ -590,8 +811,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; WP REST returned 500 so HTML category page used.",
       "knownLimitations": "WP REST API unstable; HTML category scrape used conservatively.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -601,7 +822,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.769,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 14,
+        "sampleSize": 13,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cmc-lk",
@@ -624,8 +858,8 @@
       ],
       "accessPolicy": "Public municipal website; no disallow rules for tender notices.",
       "knownLimitations": "PDF links sometimes share generic filenames like 'Paper Notice(24).pdf'; text context used for titles.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -635,7 +869,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 32,
+        "sampleSize": 30,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-sp-lk",
@@ -657,8 +904,8 @@
       ],
       "accessPolicy": "Public provincial authority site; no robots.txt (404).",
       "knownLimitations": "Attachments hosted on Google Drive view links (stored as reference links, not auto-scraped).",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -668,7 +915,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 1,
+      "quality": {
+        "closingDateRate": 1,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.636,
+        "attachmentRate": 1,
+        "referenceNumberRate": 1,
+        "activeRecordRatio": 0,
+        "overallScore": 67,
+        "sampleSize": 11,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "irrig-sp-lk",
@@ -701,7 +961,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "empty-result",
-      "diagnostic": "0 procurement items matched selector on page"
+      "diagnostic": "0 procurement items matched selector on page",
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "np-gov-lk",
@@ -724,8 +997,8 @@
       ],
       "accessPolicy": "robots.txt explicitly allows crawling (Allow: /).",
       "knownLimitations": "Some attachments are multilingual PDFs.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -735,7 +1008,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.095,
+        "attachmentRate": 0.571,
+        "referenceNumberRate": 0.048,
+        "activeRecordRatio": 0,
+        "overallScore": 10,
+        "sampleSize": 21,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ep-gov-lk",
@@ -758,8 +1044,8 @@
       ],
       "accessPolicy": "robots.txt allows crawling; public table loaded via POST to tender_view_1.php.",
       "knownLimitations": "Uses Drive/Docs links for full notice PDFs.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -769,7 +1055,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 1,
+      "quality": {
+        "closingDateRate": 1,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.771,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.114,
+        "activeRecordRatio": 0,
+        "overallScore": 79,
+        "sampleSize": 35,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "health-nw-lk",
@@ -792,8 +1091,8 @@
       ],
       "accessPolicy": "Public provincial health site; no robots.txt (404).",
       "knownLimitations": "Contains historical closed notices alongside 2025-2026 bids.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -803,7 +1102,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0.85,
+        "districtSpecificityRate": 0.1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.2,
+        "activeRecordRatio": 0,
+        "overallScore": 33,
+        "sampleSize": 20,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "health-nc-lk",
@@ -826,8 +1138,8 @@
       ],
       "accessPolicy": "Public WordPress provincial health portal.",
       "knownLimitations": "Some PDF buttons point to '#' placeholders until file upload completes.",
-      "lastAttemptedAt": "2026-12-26T15:42:40.248Z",
-      "lastSucceededAt": "2026-12-26T15:42:40.248Z",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -837,7 +1149,20 @@
       "recordsAwarded": 1,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 1,
+        "activeRecordRatio": 0,
+        "overallScore": 28,
+        "sampleSize": 5,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-cp-lk",
@@ -871,7 +1196,20 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "empty-result",
-      "diagnostic": "0 procurement items matched selector on page"
+      "diagnostic": "0 procurement items matched selector on page",
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "gazette-lk",
@@ -905,7 +1243,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "promise-lk",
@@ -939,7 +1290,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "cooldown",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slpa-lk",
@@ -971,7 +1335,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "restricted",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ungm-lk",
@@ -1003,7 +1380,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "restricted",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "boc-lk",
@@ -1035,7 +1425,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "restricted",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "airport-lk",
@@ -1067,7 +1470,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ceb-lk",
@@ -1078,28 +1494,41 @@
       "listingUrl": "https://www.ceb.lk/tender-notice/en",
       "province": "National / All Island",
       "district": "Colombo",
-      "state": "under-verification",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "critical",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "weekly",
+      "connectorType": "ceb-bounded",
+      "priority": "high",
       "languages": [
         "English"
       ],
       "accessPolicy": "robots.txt Crawl-delay: 30; page payload is ~32MB HTML (exceeds free runner memory guard).",
       "knownLimitations": "Electricity sector restructuring also routes new ADB tenders to EDL & NSO.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 3,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": "Prefix 279992B -> 3 tenders",
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0.667,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 26,
+        "sampleSize": 3,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "edl-lk",
@@ -1131,7 +1560,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nso-lk",
@@ -1163,7 +1605,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ceypetco-lk",
@@ -1195,7 +1650,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "rda-gov-lk",
@@ -1206,10 +1674,10 @@
       "listingUrl": "https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en",
       "province": "National / All Island",
       "district": "Colombo",
-      "state": "under-verification",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "rda-json",
       "priority": "critical",
       "languages": [
         "English",
@@ -1217,18 +1685,31 @@
       ],
       "accessPolicy": "Public Joomla portal; HTTP 200 confirmed.",
       "knownLimitations": "Static fetch returned shell without bid rows; inspect POST/filter parameters.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
-      "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsActive": 27,
+      "recordsTotal": 27,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": "27 RDA JSON bids",
+      "statusClassification": "healthy",
+      "extractedClosingRate": 1,
+      "quality": {
+        "closingDateRate": 1,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.704,
+        "attachmentRate": 0,
+        "referenceNumberRate": 1,
+        "activeRecordRatio": 1,
+        "overallScore": 81,
+        "sampleSize": 27,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "adb-sri-lanka",
@@ -1260,7 +1741,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mpclg-gov-lk",
@@ -1294,7 +1788,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nprocom-gov-lk",
@@ -1328,7 +1835,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "peoplesbank-lk",
@@ -1360,7 +1880,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "leco-lk",
@@ -1392,7 +1925,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "railway-gov-lk",
@@ -1426,7 +1972,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nhda-lk",
@@ -1460,7 +2019,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slt-lk",
@@ -1492,40 +2064,66 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "restricted",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "buildingsdept-gov-lk",
       "name": "Department of Buildings",
       "shortLabel": "Buildings Dept",
       "category": "department",
-      "officialWebsite": "https://www.buildingsdept.gov.lk/",
-      "listingUrl": "https://www.buildingsdept.gov.lk/",
+      "officialWebsite": "https://www.buildings.gov.lk/",
+      "listingUrl": "https://www.buildings.gov.lk/index.php?option=com_content&view=category&layout=blog&id=9&Itemid=148&lang=en",
       "province": "National / All Island",
       "district": "Colombo",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "medium",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "html-table",
+      "priority": "high",
       "languages": [
         "English",
         "Sinhala"
       ],
       "accessPolicy": "Pending discovery verification.",
       "knownLimitations": "Exact procurement page URL pending check.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
-      "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsActive": 2,
+      "recordsTotal": 2,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 1,
+      "quality": {
+        "closingDateRate": 1,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 1,
+        "overallScore": 72,
+        "sampleSize": 2,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "secsl-lk",
@@ -1557,7 +2155,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cfc-gov-lk",
@@ -1590,7 +2201,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cfhc-gov-lk",
@@ -1623,7 +2247,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ucsc-cmb-lk",
@@ -1631,31 +2268,44 @@
       "shortLabel": "UCSC",
       "category": "university",
       "officialWebsite": "https://ucsc.cmb.ac.lk/",
-      "listingUrl": "https://ucsc.cmb.ac.lk/procurement/",
+      "listingUrl": "https://ucsc.cmb.ac.lk/wp-json/wp/v2/posts?search=tender&per_page=15",
       "province": "Western",
       "district": "Colombo",
-      "state": "under-verification",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "wp-rest-api",
       "priority": "medium",
       "languages": [
         "English"
       ],
       "accessPolicy": "robots.txt allows public pages; HTTP 200 confirmed.",
       "knownLimitations": "Static fetch returned 4 general PDF links only.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 11,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.545,
+        "attachmentRate": 0.727,
+        "referenceNumberRate": 0.455,
+        "activeRecordRatio": 0,
+        "overallScore": 25,
+        "sampleSize": 11,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "pdn-ac-lk",
@@ -1687,7 +2337,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "kln-ac-lk",
@@ -1719,7 +2382,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ruh-ac-lk",
@@ -1751,7 +2427,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sab-ac-lk",
@@ -1783,7 +2472,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "rjt-ac-lk",
@@ -1791,31 +2493,44 @@
       "shortLabel": "Rajarata Univ.",
       "category": "university",
       "officialWebsite": "https://www.rjt.ac.lk/",
-      "listingUrl": "https://www.rjt.ac.lk/",
+      "listingUrl": "https://www.rjt.ac.lk/wp-json/wp/v2/posts?search=bid&per_page=15",
       "province": "North Central",
       "district": "Anuradhapura",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "low",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "wp-rest-api",
+      "priority": "medium",
       "languages": [
         "English"
       ],
       "accessPolicy": "Homepage HTTP 200 verified.",
       "knownLimitations": "Listing URL pending verification.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 1,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 1,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uwu-ac-lk",
@@ -1847,7 +2562,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "seu-ac-lk",
@@ -1880,7 +2608,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cm-sp-lk",
@@ -1913,7 +2654,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "agri-sp-lk",
@@ -1947,7 +2701,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "clg-sp-lk",
@@ -1980,7 +2747,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sp-gov-lk",
@@ -2013,7 +2793,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-galle",
@@ -2046,7 +2839,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-galle",
@@ -2079,7 +2885,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-karapitiya",
@@ -2112,7 +2931,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-matara",
@@ -2145,7 +2977,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-matara",
@@ -2178,7 +3023,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-hambantota",
@@ -2211,7 +3069,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-hambantota",
@@ -2244,7 +3115,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-weligama",
@@ -2277,7 +3161,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-tangalle",
@@ -2310,7 +3207,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-ambalangoda",
@@ -2343,7 +3253,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "wp-gov-lk",
@@ -2377,7 +3300,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-colombo",
@@ -2411,7 +3347,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-gampaha",
@@ -2444,7 +3393,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-negombo",
@@ -2478,7 +3440,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-kalutara",
@@ -2512,7 +3487,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-dehiwala",
@@ -2545,7 +3533,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-moratuwa",
@@ -2578,7 +3579,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-kotte",
@@ -2611,7 +3625,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cp-gov-lk",
@@ -2645,7 +3672,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "kmc-lk",
@@ -2656,10 +3696,10 @@
       "listingUrl": "https://kandy.mc.gov.lk/Tenders",
       "province": "Central",
       "district": "Kandy",
-      "state": "under-verification",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "html-list",
       "priority": "high",
       "languages": [
         "English",
@@ -2668,18 +3708,31 @@
       ],
       "accessPolicy": "HTTP 200 confirmed; no robots.txt (404).",
       "knownLimitations": "Requires JS rendering verification or API discovery.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 3,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 1,
+        "activeRecordRatio": 0,
+        "overallScore": 42,
+        "sampleSize": 3,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-kandy",
@@ -2713,7 +3766,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-matale",
@@ -2747,7 +3813,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-nuwara-eliya",
@@ -2781,7 +3860,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-jaffna",
@@ -2814,7 +3906,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-kilinochchi",
@@ -2847,7 +3952,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-mannar",
@@ -2880,7 +3998,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-mullaitivu",
@@ -2913,7 +4044,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-vavuniya",
@@ -2947,7 +4091,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-ampara",
@@ -2981,7 +4138,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-batticaloa",
@@ -3014,7 +4184,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-trincomalee",
@@ -3048,7 +4231,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nw-gov-lk",
@@ -3082,7 +4278,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-kurunegala",
@@ -3115,7 +4324,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-puttalam",
@@ -3149,7 +4371,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nc-gov-lk",
@@ -3182,7 +4417,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-anuradhapura",
@@ -3215,7 +4463,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-polonnaruwa",
@@ -3248,7 +4509,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "up-gov-lk",
@@ -3282,7 +4556,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "lgd-up-lk",
@@ -3316,7 +4603,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-badulla",
@@ -3350,7 +4650,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-monaragala",
@@ -3383,7 +4696,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sg-gov-lk",
@@ -3417,7 +4743,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "unreachable",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "health-sg-lk",
@@ -3451,7 +4790,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-ratnapura",
@@ -3484,7 +4836,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ds-kegalle",
@@ -3517,7 +4882,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-jaffna",
@@ -3550,7 +4928,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-batticaloa",
@@ -3583,7 +4974,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-kurunegala",
@@ -3616,7 +5020,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-anuradhapura",
@@ -3649,7 +5066,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-badulla",
@@ -3683,7 +5113,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-ratnapura",
@@ -3716,7 +5159,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-matale",
@@ -3750,7 +5206,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-nuwara-eliya",
@@ -3784,7 +5253,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-kalmunai",
@@ -3817,7 +5299,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-polonnaruwa",
@@ -3850,7 +5345,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-bandarawela",
@@ -3884,7 +5392,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-trincomalee",
@@ -3918,7 +5439,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-kegalle",
@@ -3951,7 +5485,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-chilaw",
@@ -3984,7 +5531,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-kalutara",
@@ -4017,7 +5577,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "min-education",
@@ -4051,7 +5624,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "min-defence",
@@ -4083,7 +5669,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "min-transport",
@@ -4117,7 +5716,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "min-digital",
@@ -4149,7 +5761,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "icta-lk",
@@ -4181,7 +5806,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cbsl-lk",
@@ -4213,7 +5851,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nsb-lk",
@@ -4245,7 +5896,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slic-lk",
@@ -4277,7 +5941,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sltb-lk",
@@ -4311,7 +5988,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "srilankan-com",
@@ -4322,28 +6012,41 @@
       "listingUrl": "https://www.srilankan.com/en_uk/corporate/tender-notices",
       "province": "National / All Island",
       "district": "Gampaha",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "medium",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "html-list",
+      "priority": "high",
       "languages": [
         "English"
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
-      "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsActive": 1,
+      "recordsTotal": 2,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0.5,
+      "quality": {
+        "closingDateRate": 0.5,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 1,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0.5,
+        "overallScore": 56,
+        "sampleSize": 2,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slsi-lk",
@@ -4375,7 +6078,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cea-lk",
@@ -4408,7 +6124,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mahaweli-gov-lk",
@@ -4416,13 +6145,13 @@
       "shortLabel": "Mahaweli Auth.",
       "category": "soe-statutory",
       "officialWebsite": "https://mahaweli.gov.lk/",
-      "listingUrl": "https://mahaweli.gov.lk/",
+      "listingUrl": "https://mahaweli.gov.lk/tenders.html",
       "province": "National / All Island",
       "district": "Colombo",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "html-list",
       "priority": "high",
       "languages": [
         "English",
@@ -4430,18 +6159,31 @@
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 25,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.08,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.04,
+        "activeRecordRatio": 0,
+        "overallScore": 16,
+        "sampleSize": 25,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slpost-gov-lk",
@@ -4449,14 +6191,14 @@
       "shortLabel": "SL Post",
       "category": "department",
       "officialWebsite": "https://slpost.gov.lk/",
-      "listingUrl": "https://slpost.gov.lk/",
+      "listingUrl": "https://slpost.gov.lk/notice/procurement/",
       "province": "National / All Island",
       "district": "Colombo",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "low",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "html-list",
+      "priority": "medium",
       "languages": [
         "English",
         "Sinhala",
@@ -4464,18 +6206,31 @@
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 2,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 32,
+        "sampleSize": 2,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "customs-gov-lk",
@@ -4507,7 +6262,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "police-lk",
@@ -4541,7 +6309,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nhsl-lk",
@@ -4573,7 +6354,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-kandy",
@@ -4605,7 +6399,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-matara",
@@ -4638,7 +6445,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-hambantota",
@@ -4671,7 +6491,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-jaffna",
@@ -4704,7 +6537,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-batticaloa",
@@ -4737,7 +6583,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-kurunegala",
@@ -4770,7 +6629,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-anuradhapura",
@@ -4803,7 +6675,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-badulla",
@@ -4837,7 +6722,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "hosp-ratnapura",
@@ -4870,7 +6768,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "dailynews-lk",
@@ -4902,7 +6813,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sundayobserver-lk",
@@ -4934,7 +6858,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "restricted",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "dinamina-lk",
@@ -4966,7 +6903,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "silumina-lk",
@@ -4998,7 +6948,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "lankadeepa-lk",
@@ -5030,7 +6993,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "sundaytimes-lk",
@@ -5062,7 +7038,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "dailymirror-lk",
@@ -5094,7 +7083,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "divaina-lk",
@@ -5126,7 +7128,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "thinakaran-lk",
@@ -5158,7 +7173,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "virakesari-lk",
@@ -5190,7 +7218,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "parliament-lk",
@@ -5224,7 +7265,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nwsdb-sp",
@@ -5256,7 +7310,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-akmeemana",
@@ -5289,7 +7356,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-habaraduwa",
@@ -5322,7 +7402,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-tissamaharama",
@@ -5355,7 +7448,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-matara",
@@ -5388,7 +7494,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "survey-gov-lk",
@@ -5422,7 +7541,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "coast-conservation",
@@ -5455,7 +7587,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nara-ac-lk",
@@ -5487,7 +7632,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "eda-lk",
@@ -5519,7 +7677,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ida-lk",
@@ -5552,7 +7723,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "nmra-gov-lk",
@@ -5584,7 +7768,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "slpa-hambantota",
@@ -5616,7 +7813,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "epz-koggala",
@@ -5648,7 +7858,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "srilanka-energy-sea",
@@ -5680,7 +7903,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "litro-gas",
@@ -5712,7 +7948,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "water-resources-board",
@@ -5745,7 +7994,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "dgh-kalutara",
@@ -5778,7 +8040,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "cnth-ragama",
@@ -5811,7 +8086,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "eastern-univ",
@@ -5819,32 +8107,45 @@
       "shortLabel": "EUSL",
       "category": "university",
       "officialWebsite": "https://www.esn.ac.lk/",
-      "listingUrl": "https://www.esn.ac.lk/",
+      "listingUrl": "https://www.esn.ac.lk/bid",
       "province": "Eastern",
       "district": "Batticaloa",
-      "state": "discovered",
-      "enabled": false,
-      "scheduleTier": "disabled",
-      "connectorType": "backlog",
-      "priority": "low",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "html-list",
+      "priority": "high",
       "languages": [
         "English",
         "Tamil"
       ],
       "accessPolicy": "Pending discovery verification.",
       "knownLimitations": "Listing URL pending verification.",
-      "lastAttemptedAt": null,
-      "lastSucceededAt": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
       "recordsActive": 0,
-      "recordsTotal": 0,
+      "recordsTotal": 25,
       "recordsPlanned": 0,
       "recordsAwarded": 0,
-      "httpStatus": null,
+      "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0.2,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 36,
+        "sampleSize": 25,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "wusl-ac-lk",
@@ -5876,7 +8177,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "vau-ac-lk",
@@ -5910,7 +8224,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "csw-hospital",
@@ -5942,7 +8269,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "bh-gampola",
@@ -5974,7 +8314,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-wp",
@@ -6007,7 +8360,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-np",
@@ -6040,7 +8406,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-ep",
@@ -6074,7 +8453,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-nwp",
@@ -6107,7 +8499,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-ncp",
@@ -6140,7 +8545,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-up",
@@ -6173,7 +8591,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "prda-sg",
@@ -6206,7 +8637,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "jica-sri-lanka",
@@ -6238,7 +8682,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "aiib-sri-lanka",
@@ -6270,7 +8727,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "treasury-ncp",
@@ -6303,7 +8773,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "engdept-ncp",
@@ -6336,7 +8819,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "manual-import",
@@ -6370,7 +8866,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-gampaha",
@@ -6403,7 +8912,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-dambulla",
@@ -6436,7 +8958,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-akkaraipattu",
@@ -6469,7 +9004,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "mc-kaduwela",
@@ -6502,7 +9050,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-panadura",
@@ -6535,7 +9096,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-horana",
@@ -6568,7 +9142,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-vavuniya",
@@ -6602,7 +9189,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-pointpedro",
@@ -6635,7 +9235,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-puttalam",
@@ -6669,7 +9282,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-kuliyapitiya",
@@ -6702,7 +9328,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-embilipitiya",
@@ -6735,7 +9374,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-balangoda",
@@ -6768,7 +9420,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-haputale",
@@ -6802,7 +9467,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-monaragala",
@@ -6835,7 +9513,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-kataragama",
@@ -6868,7 +9559,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-karachchi",
@@ -6901,7 +9605,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-mannar",
@@ -6934,7 +9651,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-maritimepattu",
@@ -6967,7 +9697,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-gampola",
@@ -7001,7 +9744,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "uc-hatton",
@@ -7035,7 +9791,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-beliatta",
@@ -7068,7 +9837,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-elpitiya",
@@ -7101,7 +9883,20 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     },
     {
       "id": "ps-akuressa",
@@ -7134,7 +9929,294 @@
       "recordsAwarded": 0,
       "httpStatus": null,
       "failureKind": "none",
-      "diagnostic": null
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 0,
+        "sampleSize": 0,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "emb-tokyo-lk",
+      "name": "Embassy of Sri Lanka in Japan (Tender Mirror)",
+      "shortLabel": "SL Embassy Tokyo",
+      "category": "national-portal",
+      "officialWebsite": "https://www.emb-tokyo.gov.lk/",
+      "listingUrl": "https://www.emb-tokyo.gov.lk/en/tender-notice",
+      "province": "National / All Island",
+      "district": null,
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "embassy-table",
+      "priority": "critical",
+      "languages": [
+        "English"
+      ],
+      "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
+      "knownLimitations": "Mirrors international/selected notices; always confirm amendments on the primary procuring entity notice.",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 6,
+      "recordsTotal": 35,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": "40 diplomatic mirror notices",
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0.914,
+      "quality": {
+        "closingDateRate": 0.914,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.229,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0.857,
+        "activeRecordRatio": 0.171,
+        "overallScore": 59,
+        "sampleSize": 35,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "slhc-canberra-lk",
+      "name": "Sri Lanka High Commission in Australia (Tender Mirror)",
+      "shortLabel": "SLHC Canberra",
+      "category": "national-portal",
+      "officialWebsite": "https://www.slhcaust.org/",
+      "listingUrl": "https://www.slhcaust.org/wp-json/wp/v2/posts?search=tender&per_page=15",
+      "province": "National / All Island",
+      "district": null,
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "wp-rest-api",
+      "priority": "high",
+      "languages": [
+        "English"
+      ],
+      "accessPolicy": "Public WordPress REST API on official Sri Lanka High Commission site.",
+      "knownLimitations": "Mirror of selected national tenders; original procuring entity notice remains authoritative.",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 0,
+      "recordsTotal": 15,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0.067,
+      "quality": {
+        "closingDateRate": 0.067,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.333,
+        "attachmentRate": 0.133,
+        "referenceNumberRate": 0.2,
+        "activeRecordRatio": 0,
+        "overallScore": 12,
+        "sampleSize": 15,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "emb-doha-lk",
+      "name": "Embassy of Sri Lanka in Qatar (Tender Mirror)",
+      "shortLabel": "SL Embassy Doha",
+      "category": "national-portal",
+      "officialWebsite": "https://www.emb-doha.gov.lk/",
+      "listingUrl": "https://www.emb-doha.gov.lk/en/tender-notices",
+      "province": "National / All Island",
+      "district": null,
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "embassy-table",
+      "priority": "high",
+      "languages": [
+        "English"
+      ],
+      "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
+      "knownLimitations": "Listing links lead to mission post summaries; verify original entity deadline.",
+      "lastAttemptedAt": "2026-12-26T16:36:52.247Z",
+      "lastSucceededAt": "2026-12-26T16:36:52.247Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 0,
+      "recordsTotal": 5,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": "5 diplomatic mirror notices",
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 18,
+        "sampleSize": 5,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "agrimin-gov-lk",
+      "name": "Ministry of Agriculture, Livestock, Land and Irrigation",
+      "shortLabel": "Ministry of Agriculture",
+      "category": "ministry",
+      "officialWebsite": "https://agrimin.gov.lk/",
+      "listingUrl": "https://agrimin.gov.lk/wp-json/wp/v2/posts?search=tender&per_page=15",
+      "province": "National / All Island",
+      "district": null,
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "core",
+      "connectorType": "wp-rest-api",
+      "priority": "high",
+      "languages": [
+        "English",
+        "Sinhala",
+        "Tamil"
+      ],
+      "accessPolicy": "Public WordPress REST API.",
+      "knownLimitations": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 0,
+      "recordsTotal": 5,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0.8,
+        "attachmentRate": 0,
+        "referenceNumberRate": 0.8,
+        "activeRecordRatio": 0,
+        "overallScore": 22,
+        "sampleSize": 5,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "tri-lk",
+      "name": "Tea Research Institute of Sri Lanka",
+      "shortLabel": "TRI Sri Lanka",
+      "category": "soe-statutory",
+      "officialWebsite": "https://tri.lk/",
+      "listingUrl": "https://tri.lk/procurement-notices/",
+      "province": "Central",
+      "district": "Nuwara Eliya",
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "html-list",
+      "priority": "medium",
+      "languages": [
+        "English"
+      ],
+      "accessPolicy": "Public website.",
+      "knownLimitations": null,
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 0,
+      "recordsTotal": 1,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": null,
+      "statusClassification": "healthy",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 1,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 32,
+        "sampleSize": 1,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
+    },
+    {
+      "id": "ntc-gov-lk",
+      "name": "National Transport Commission",
+      "shortLabel": "NTC Sri Lanka",
+      "category": "soe-statutory",
+      "officialWebsite": "https://www.ntc.gov.lk/",
+      "listingUrl": "https://www.ntc.gov.lk/",
+      "province": "National / All Island",
+      "district": null,
+      "state": "active",
+      "enabled": true,
+      "scheduleTier": "regional",
+      "connectorType": "html-list",
+      "priority": "medium",
+      "languages": [
+        "English",
+        "Sinhala",
+        "Tamil"
+      ],
+      "accessPolicy": "Public website.",
+      "knownLimitations": "Notices are primarily scanned trilingual PDFs; relies on OCR cache for deeper fact extraction.",
+      "lastAttemptedAt": "2026-12-26T16:32:30.092Z",
+      "lastSucceededAt": "2026-12-26T16:32:30.092Z",
+      "consecutiveFailures": 0,
+      "circuitState": "closed",
+      "cooldownUntil": null,
+      "recordsActive": 0,
+      "recordsTotal": 1,
+      "recordsPlanned": 0,
+      "recordsAwarded": 0,
+      "httpStatus": 200,
+      "failureKind": "none",
+      "diagnostic": null,
+      "statusClassification": "degraded",
+      "extractedClosingRate": 0,
+      "quality": {
+        "closingDateRate": 0,
+        "publishedDateRate": 0,
+        "districtSpecificityRate": 0,
+        "attachmentRate": 1,
+        "referenceNumberRate": 0,
+        "activeRecordRatio": 0,
+        "overallScore": 14,
+        "sampleSize": 1,
+        "evaluatedAt": "2026-12-26T16:36:52.247Z"
+      }
     }
   ],
   "provinces": [
@@ -7143,35 +10225,35 @@
       "code": "WP",
       "priorityRegion": false,
       "registrySourcesCount": 27,
-      "activeConnectorsCount": 5,
-      "liveTenderCount": 397,
-      "plannedCount": 20,
-      "awardCount": 43,
+      "activeConnectorsCount": 6,
+      "liveTenderCount": 212,
+      "plannedCount": 21,
+      "awardCount": 33,
       "districts": [
         {
           "district": "Colombo",
           "province": "Western",
           "registrySourcesCount": 78,
-          "activeConnectorsCount": 13,
-          "liveTenderCount": 369,
-          "plannedCount": 19,
-          "awardCount": 42
+          "activeConnectorsCount": 19,
+          "liveTenderCount": 166,
+          "plannedCount": 20,
+          "awardCount": 31
         },
         {
           "district": "Gampaha",
           "province": "Western",
           "registrySourcesCount": 8,
-          "activeConnectorsCount": 0,
-          "liveTenderCount": 10,
+          "activeConnectorsCount": 1,
+          "liveTenderCount": 31,
           "plannedCount": 1,
-          "awardCount": 1
+          "awardCount": 2
         },
         {
           "district": "Kalutara",
           "province": "Western",
           "registrySourcesCount": 5,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 0,
+          "liveTenderCount": 3,
           "plannedCount": 0,
           "awardCount": 0
         }
@@ -7183,7 +10265,7 @@
       "priorityRegion": true,
       "registrySourcesCount": 29,
       "activeConnectorsCount": 1,
-      "liveTenderCount": 18,
+      "liveTenderCount": 28,
       "plannedCount": 2,
       "awardCount": 16,
       "districts": [
@@ -7192,16 +10274,16 @@
           "province": "Southern",
           "registrySourcesCount": 15,
           "activeConnectorsCount": 1,
-          "liveTenderCount": 12,
+          "liveTenderCount": 13,
           "plannedCount": 2,
-          "awardCount": 2
+          "awardCount": 3
         },
         {
           "district": "Matara",
           "province": "Southern",
           "registrySourcesCount": 7,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 2,
+          "liveTenderCount": 8,
           "plannedCount": 0,
           "awardCount": 10
         },
@@ -7210,9 +10292,9 @@
           "province": "Southern",
           "registrySourcesCount": 7,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 4,
+          "liveTenderCount": 8,
           "plannedCount": 0,
-          "awardCount": 4
+          "awardCount": 3
         }
       ]
     },
@@ -7220,9 +10302,9 @@
       "province": "Central",
       "code": "CP",
       "priorityRegion": false,
-      "registrySourcesCount": 14,
-      "activeConnectorsCount": 0,
-      "liveTenderCount": 12,
+      "registrySourcesCount": 15,
+      "activeConnectorsCount": 2,
+      "liveTenderCount": 24,
       "plannedCount": 3,
       "awardCount": 5,
       "districts": [
@@ -7230,8 +10312,8 @@
           "district": "Kandy",
           "province": "Central",
           "registrySourcesCount": 9,
-          "activeConnectorsCount": 0,
-          "liveTenderCount": 2,
+          "activeConnectorsCount": 2,
+          "liveTenderCount": 12,
           "plannedCount": 3,
           "awardCount": 1
         },
@@ -7240,16 +10322,16 @@
           "province": "Central",
           "registrySourcesCount": 3,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 2,
+          "liveTenderCount": 7,
           "plannedCount": 0,
           "awardCount": 1
         },
         {
           "district": "Nuwara Eliya",
           "province": "Central",
-          "registrySourcesCount": 3,
-          "activeConnectorsCount": 0,
-          "liveTenderCount": 3,
+          "registrySourcesCount": 4,
+          "activeConnectorsCount": 1,
+          "liveTenderCount": 5,
           "plannedCount": 0,
           "awardCount": 2
         }
@@ -7261,16 +10343,16 @@
       "priorityRegion": false,
       "registrySourcesCount": 16,
       "activeConnectorsCount": 2,
-      "liveTenderCount": 45,
+      "liveTenderCount": 55,
       "plannedCount": 1,
-      "awardCount": 6,
+      "awardCount": 8,
       "districts": [
         {
           "district": "Jaffna",
           "province": "Northern",
           "registrySourcesCount": 7,
           "activeConnectorsCount": 2,
-          "liveTenderCount": 37,
+          "liveTenderCount": 23,
           "plannedCount": 1,
           "awardCount": 0
         },
@@ -7279,7 +10361,7 @@
           "province": "Northern",
           "registrySourcesCount": 2,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 1,
+          "liveTenderCount": 5,
           "plannedCount": 0,
           "awardCount": 0
         },
@@ -7288,7 +10370,7 @@
           "province": "Northern",
           "registrySourcesCount": 2,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 3,
+          "liveTenderCount": 5,
           "plannedCount": 0,
           "awardCount": 2
         },
@@ -7297,16 +10379,16 @@
           "province": "Northern",
           "registrySourcesCount": 2,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 0,
+          "liveTenderCount": 2,
           "plannedCount": 0,
-          "awardCount": 0
+          "awardCount": 2
         },
         {
           "district": "Vavuniya",
           "province": "Northern",
           "registrySourcesCount": 3,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 2,
+          "liveTenderCount": 6,
           "plannedCount": 0,
           "awardCount": 4
         }
@@ -7317,17 +10399,17 @@
       "code": "EP",
       "priorityRegion": false,
       "registrySourcesCount": 12,
-      "activeConnectorsCount": 1,
-      "liveTenderCount": 39,
+      "activeConnectorsCount": 2,
+      "liveTenderCount": 80,
       "plannedCount": 4,
-      "awardCount": 5,
+      "awardCount": 9,
       "districts": [
         {
           "district": "Ampara",
           "province": "Eastern",
           "registrySourcesCount": 4,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 9,
+          "liveTenderCount": 15,
           "plannedCount": 1,
           "awardCount": 0
         },
@@ -7335,19 +10417,19 @@
           "district": "Batticaloa",
           "province": "Eastern",
           "registrySourcesCount": 4,
-          "activeConnectorsCount": 0,
-          "liveTenderCount": 8,
+          "activeConnectorsCount": 1,
+          "liveTenderCount": 37,
           "plannedCount": 1,
-          "awardCount": 2
+          "awardCount": 3
         },
         {
           "district": "Trincomalee",
           "province": "Eastern",
           "registrySourcesCount": 4,
           "activeConnectorsCount": 1,
-          "liveTenderCount": 22,
+          "liveTenderCount": 23,
           "plannedCount": 2,
-          "awardCount": 3
+          "awardCount": 6
         }
       ]
     },
@@ -7357,16 +10439,16 @@
       "priorityRegion": false,
       "registrySourcesCount": 11,
       "activeConnectorsCount": 1,
-      "liveTenderCount": 27,
+      "liveTenderCount": 25,
       "plannedCount": 2,
-      "awardCount": 3,
+      "awardCount": 6,
       "districts": [
         {
           "district": "Kurunegala",
           "province": "North Western",
           "registrySourcesCount": 8,
           "activeConnectorsCount": 1,
-          "liveTenderCount": 24,
+          "liveTenderCount": 15,
           "plannedCount": 2,
           "awardCount": 2
         },
@@ -7375,9 +10457,9 @@
           "province": "North Western",
           "registrySourcesCount": 3,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 3,
+          "liveTenderCount": 15,
           "plannedCount": 0,
-          "awardCount": 1
+          "awardCount": 4
         }
       ]
     },
@@ -7386,28 +10468,28 @@
       "code": "NCP",
       "priorityRegion": false,
       "registrySourcesCount": 11,
-      "activeConnectorsCount": 1,
-      "liveTenderCount": 12,
+      "activeConnectorsCount": 2,
+      "liveTenderCount": 18,
       "plannedCount": 2,
-      "awardCount": 8,
+      "awardCount": 11,
       "districts": [
         {
           "district": "Anuradhapura",
           "province": "North Central",
           "registrySourcesCount": 9,
-          "activeConnectorsCount": 1,
-          "liveTenderCount": 12,
+          "activeConnectorsCount": 2,
+          "liveTenderCount": 14,
           "plannedCount": 0,
-          "awardCount": 7
+          "awardCount": 9
         },
         {
           "district": "Polonnaruwa",
           "province": "North Central",
           "registrySourcesCount": 2,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 0,
+          "liveTenderCount": 4,
           "plannedCount": 2,
-          "awardCount": 1
+          "awardCount": 2
         }
       ]
     },
@@ -7417,7 +10499,7 @@
       "priorityRegion": false,
       "registrySourcesCount": 12,
       "activeConnectorsCount": 0,
-      "liveTenderCount": 1,
+      "liveTenderCount": 5,
       "plannedCount": 0,
       "awardCount": 2,
       "districts": [
@@ -7426,7 +10508,7 @@
           "province": "Uva",
           "registrySourcesCount": 9,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 0,
+          "liveTenderCount": 1,
           "plannedCount": 0,
           "awardCount": 0
         },
@@ -7435,7 +10517,7 @@
           "province": "Uva",
           "registrySourcesCount": 3,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 1,
+          "liveTenderCount": 5,
           "plannedCount": 0,
           "awardCount": 2
         }
@@ -7447,7 +10529,7 @@
       "priorityRegion": false,
       "registrySourcesCount": 11,
       "activeConnectorsCount": 0,
-      "liveTenderCount": 1,
+      "liveTenderCount": 5,
       "plannedCount": 3,
       "awardCount": 1,
       "districts": [
@@ -7456,7 +10538,7 @@
           "province": "Sabaragamuwa",
           "registrySourcesCount": 9,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 1,
+          "liveTenderCount": 4,
           "plannedCount": 2,
           "awardCount": 1
         },
@@ -7465,7 +10547,7 @@
           "province": "Sabaragamuwa",
           "registrySourcesCount": 2,
           "activeConnectorsCount": 0,
-          "liveTenderCount": 0,
+          "liveTenderCount": 1,
           "plannedCount": 1,
           "awardCount": 0
         }

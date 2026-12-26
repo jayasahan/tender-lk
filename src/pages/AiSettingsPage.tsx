@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   CheckCircle2,
   ExternalLink,
@@ -14,6 +14,7 @@ import {
 import {
   AI_STUDIO_KEY_URL,
   discoverGeminiModels,
+  GEMINI_FREE_TIER_DATA_NOTICE,
   GeminiApiError,
   getStoredGeminiApiKey,
   loadGeminiSettings,
@@ -26,6 +27,7 @@ import {
   type DiscoveredModel,
   type GeminiSettings,
 } from '../lib/geminiClient';
+import { clearAiCache, countAiCacheEntries } from '../lib/aiCache';
 
 interface AiSettingsPageProps {
   onOpenChat: () => void;
@@ -42,6 +44,11 @@ export function AiSettingsPage({ onOpenChat, onToast, onKeyChanged }: AiSettings
   const [testing, setTesting] = useState(false);
   const [discovering, setDiscovering] = useState(false);
   const [testResult, setTestResult] = useState<{ ok: boolean; text: string } | null>(null);
+  const [cacheCount, setCacheCount] = useState<number>(0);
+
+  useEffect(() => {
+    void countAiCacheEntries().then(setCacheCount);
+  }, []);
 
   const hasKey = apiKey.trim().length > 0;
 
@@ -300,13 +307,13 @@ export function AiSettingsPage({ onOpenChat, onToast, onKeyChanged }: AiSettings
         </div>
       </section>
 
-      {/* Local Usage & Privacy Consent */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
+      {/* Local Usage, AI Cache & Privacy Consent */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 16 }}>
         <section className="surface surface-padded">
           <h2 style={{ margin: '0 0 10px', fontSize: 16, fontFamily: 'var(--font-display)' }}>
             Today&apos;s Local API Usage ({usage.dateUtc})
           </h2>
-          <div className="fact-grid">
+          <div className="fact-grid" style={{ marginBottom: 14 }}>
             <div className="fact-box">
               <div className="fact-box-label">Requests Used</div>
               <div className="fact-box-value">
@@ -323,32 +330,66 @@ export function AiSettingsPage({ onOpenChat, onToast, onKeyChanged }: AiSettings
               <div className="fact-box-label">Rate Limit Hits</div>
               <div className="fact-box-value">{usage.rateLimitHits}</div>
             </div>
+            <div className="fact-box">
+              <div className="fact-box-label">Cached Briefs</div>
+              <div className="fact-box-value">{cacheCount}</div>
+            </div>
           </div>
+          <button
+            type="button"
+            className="btn btn-sm"
+            disabled={cacheCount === 0}
+            onClick={async () => {
+              await clearAiCache();
+              setCacheCount(0);
+              onToast('Cleared local IndexedDB AI brief cache.');
+            }}
+          >
+            <Trash2 size={13} /> Clear AI Cache ({cacheCount})
+          </button>
         </section>
 
         <section className="surface surface-padded">
           <h2 style={{ margin: '0 0 10px', fontSize: 16, fontFamily: 'var(--font-display)' }}>
-            Data Handling & Privacy Consent
+            Data Handling &amp; Privacy Consent (All Off by Default)
           </h2>
-          <p style={{ margin: '0 0 10px', fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            On Google AI Studio&apos;s free tier, Google may review prompts/responses to improve products under Gemini API Terms. Never transmit confidential banking or personal credentials. Opt in below only if you want local business profile or private notes included in Gemini Chat context:
-          </p>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, marginBottom: 8, cursor: 'pointer' }}>
-            <input
-              type="checkbox"
-              checked={settings.includeProfileConsent}
-              onChange={(e) => updateSetting('includeProfileConsent', e.target.checked)}
-            />
-            Allow sending active Business Profile to Gemini Chat
-          </label>
-          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, cursor: 'pointer' }}>
-            <input
-              type="checkbox"
-              checked={settings.includePrivateNotesConsent}
-              onChange={(e) => updateSetting('includePrivateNotesConsent', e.target.checked)}
-            />
-            Allow sending private tender notes to Gemini Chat
-          </label>
+          <div className="banner banner-warn" style={{ fontSize: 12, marginBottom: 12, padding: '8px 10px' }}>
+            <strong>March 23, 2026 Free Tier Data-Use Notice:</strong> {GEMINI_FREE_TIER_DATA_NOTICE}
+          </div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13 }}>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer' }}>
+              <input
+                type="checkbox"
+                checked={settings.includeProfileConsent}
+                onChange={(e) => updateSetting('includeProfileConsent', e.target.checked)}
+              />
+              Allow sending active Business Profile
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer' }}>
+              <input
+                type="checkbox"
+                checked={settings.includePrivateNotesConsent}
+                onChange={(e) => updateSetting('includePrivateNotesConsent', e.target.checked)}
+              />
+              Allow sending private tender notes
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer' }}>
+              <input
+                type="checkbox"
+                checked={settings.includeBidEconomicsConsent}
+                onChange={(e) => updateSetting('includeBidEconomicsConsent', e.target.checked)}
+              />
+              Allow sending Bid Profitability scenarios (confidential pricing)
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer' }}>
+              <input
+                type="checkbox"
+                checked={settings.includeLogisticsConsent}
+                onChange={(e) => updateSetting('includeLogisticsConsent', e.target.checked)}
+              />
+              Allow sending private warehouses &amp; Logistics Profile
+            </label>
+          </div>
         </section>
       </div>
     </div>

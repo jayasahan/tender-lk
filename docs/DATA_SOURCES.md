@@ -37,3 +37,8 @@ See [SOURCE_REGISTRY.md](SOURCE_REGISTRY.md), [NATIONAL_COVERAGE.md](NATIONAL_CO
 - **Provincial & Municipal Authorities:** `cmc-lk` (Colombo MC), `prda-sp-lk` (Southern Province PRDA), `np-gov-lk` (Northern PC), `ep-gov-lk` (Eastern PC POST table), `health-nw-lk` (PDHS North Western), `health-nc-lk` (PDHS North Central).
 
 Non-active notable sources honestly classified rather than bypassed: `promise-lk` (cooldown, TCP timeout on overseas runners), `gazette-lk` (`manual-import-only`, public index redirects to `/auth`), `slpa-lk` (`restricted`, `robots.txt` `Disallow: /`), `ungm-lk` & `boc-lk` (`restricted`, HTTP 403), `airport-lk` & `nw-gov-lk` (`temporarily-unavailable`, TLS errors), `ceb-lk` (`under-verification`, 32 MB HTML + `Crawl-delay: 30`; successors `edl-lk` & `nso-lk` tracked), `ceypetco-lk` (`under-verification`, HTTP 401 API), `doa-gov-lk` (`under-verification`, generic Drive links), `uda-gov-lk` (`under-verification`, broken attachment hrefs), and 10 major newspapers (`manual-import-only` / `restricted`).
+
+
+## v1.5.0 update
+See [GEOGRAPHIC_INTELLIGENCE.md](GEOGRAPHIC_INTELLIGENCE.md), [SOURCE_QUALITY.md](SOURCE_QUALITY.md), [AI_ARCHITECTURE.md](AI_ARCHITECTURE.md), [AI_EVALUATION.md](AI_EVALUATION.md), [AMENDMENT_TRACKING.md](AMENDMENT_TRACKING.md) and [PERFORMANCE_BUDGETS.md](PERFORMANCE_BUDGETS.md).
+Current metrics: 222 registered sources, 39 active connectors (38 returning data), 491 primary tenders (43 open), 209 archived, 60 planned, 101 awards, 9/9 provinces, 25/25 districts, Colombo share 25%, `closingAt` 30%, dataset `schemaVersion` `1.5.0`, IndexedDB v3, 101 passing tests.

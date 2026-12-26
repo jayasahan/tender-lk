@@ -10,6 +10,10 @@ import { htmlTableAdapter } from './htmlTableAdapter.ts';
 import { htmlListAdapter } from './htmlListAdapter.ts';
 import { gazetteAdapter } from './gazetteAdapter.ts';
 import { promiseCooldownAdapter } from './promiseCooldownAdapter.ts';
+import { doaDriveOcrAdapter } from './doaDriveOcrAdapter.ts';
+import { cebBoundedAdapter } from './cebBoundedAdapter.ts';
+import { embassyTableAdapter } from './embassyTableAdapter.ts';
+import { rdaJsonAdapter } from './rdaJsonAdapter.ts';
 
 const ADAPTERS: Record<string, SourceAdapterFn> = {
   'treasury-nextjs': treasuryAdapter,
@@ -21,6 +25,10 @@ const ADAPTERS: Record<string, SourceAdapterFn> = {
   'ep-post-table': htmlTableAdapter,
   'html-list': htmlListAdapter,
   'gazette-pdf': gazetteAdapter,
+  'doa-drive-ocr': doaDriveOcrAdapter,
+  'ceb-bounded': cebBoundedAdapter,
+  'embassy-table': embassyTableAdapter,
+  'rda-json': rdaJsonAdapter,
   'promise-cooldown': promiseCooldownAdapter,
 };
 

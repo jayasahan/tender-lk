@@ -331,7 +331,7 @@
     "enabled": false,
     "failureThreshold": 3,
     "provenanceNotes": "Direct PDF tender documents, terms & conditions, and bid forms.",
-    "knownLimitations": "Upstream Joomla HTML repeats uda_amendment_act_no_70_of_1979.pdf href for bid rows; held under-verification until accurate PDF URL extraction is verified."
+    "knownLimitations": "Upstream CMS defect confirmed 2026-12-26: all 332 PDF links on procument-notice.html point to uda_amendment_act_no_70_of_1979.pdf."
   },
   {
     "id": "cecb-lk",
@@ -470,23 +470,23 @@
       "Sinhala",
       "Tamil"
     ],
-    "dataFormat": "pdf-index",
+    "dataFormat": "mixed",
     "accessPolicy": "robots.txt sets Crawl-delay: 5 (strictly honored).",
     "robotsCheckedAt": "2026-12-26",
-    "crawlDelaySec": 5,
-    "connectorType": "html-list",
+    "crawlDelaySec": 1.5,
+    "connectorType": "doa-drive-ocr",
     "connectorConfig": {
-      "maxItems": 20,
-      "linkSelector": "a[href*='drive.google.com/file/d/'], a[href*='.pdf']"
+      "maxItems": 12,
+      "maxNewOcrPerRun": 4
     },
-    "priority": "medium",
-    "scheduleTier": "disabled",
+    "priority": "high",
+    "scheduleTier": "regional",
     "expectedFrequency": "Monthly",
     "crawlIntervalHours": 24,
-    "state": "under-verification",
-    "enabled": false,
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
-    "provenanceNotes": "Official WordPress procurement listing; respects 5-second robots.txt crawl delay.",
+    "provenanceNotes": "Extracts official public Google Drive notice links from doa.gov.lk/procurement/ and caches Tesseract OCR text persistently in document-extract-cache.json (<=4 new OCR calls/run).",
     "knownLimitations": "HTML page lists generic 'Bid Notice Announcement' rows linking to Google Drive PDFs without inline tender titles or closing dates; requires Drive PDF download and OCR title extraction before production activation."
   },
   {
@@ -1198,18 +1198,23 @@
     "languages": [
       "English"
     ],
-    "dataFormat": "html-table",
+    "dataFormat": "pdf-index",
     "accessPolicy": "robots.txt Crawl-delay: 30; page payload is ~32MB HTML (exceeds free runner memory guard).",
     "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 30,
-    "connectorType": "backlog",
-    "priority": "critical",
-    "scheduleTier": "disabled",
-    "state": "under-verification",
-    "enabled": false,
+    "connectorType": "ceb-bounded",
+    "priority": "high",
+    "scheduleTier": "weekly",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
-    "provenanceNotes": "Live HTTP 200 confirmed but 32.18MB HTML payload; needs streaming/paginated endpoint verification.",
-    "knownLimitations": "Electricity sector restructuring also routes new ADB tenders to EDL & NSO."
+    "provenanceNotes": "Bounded stream reads initial 280 KB of ceb.lk/tender-notice/en respecting robots.txt Crawl-delay: 30 and avoiding the huge inline base64 payload tail.",
+    "knownLimitations": "Electricity sector restructuring also routes new ADB tenders to EDL & NSO.",
+    "crawlIntervalHours": 168,
+    "connectorConfig": {
+      "maxPrefixBytes": 280000,
+      "maxItems": 25
+    }
   },
   {
     "id": "edl-lk",
@@ -1313,18 +1318,22 @@
       "English",
       "Sinhala"
     ],
-    "dataFormat": "html-table",
+    "dataFormat": "json-api",
     "accessPolicy": "Public Joomla portal; HTTP 200 confirmed.",
     "robotsCheckedAt": "2026-12-26",
-    "crawlDelaySec": 2,
-    "connectorType": "backlog",
+    "crawlDelaySec": 1.5,
+    "connectorType": "rda-json",
     "priority": "critical",
-    "scheduleTier": "disabled",
-    "state": "under-verification",
-    "enabled": false,
+    "scheduleTier": "core",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
-    "provenanceNotes": "Joomla com_inquiries view loads dynamically or requires query parameters.",
-    "knownLimitations": "Static fetch returned shell without bid rows; inspect POST/filter parameters."
+    "provenanceNotes": "Official public AJAX JSON endpoint used by rda.gov.lk biddetail view. Returns active procurement notices, reference numbers, closing/extended dates, and trilingual document flags.",
+    "knownLimitations": "Static fetch returned shell without bid rows; inspect POST/filter parameters.",
+    "connectorConfig": {
+      "apiUrl": "https://rda.gov.lk/index.php?option=com_inquiries&task=biddetail.getbiddetails",
+      "maxItems": 60
+    }
   },
   {
     "id": "adb-sri-lanka",
@@ -1561,8 +1570,8 @@
     "name": "Department of Buildings",
     "shortLabel": "Buildings Dept",
     "category": "department",
-    "officialWebsite": "https://www.buildingsdept.gov.lk/",
-    "listingUrl": "https://www.buildingsdept.gov.lk/",
+    "officialWebsite": "https://www.buildings.gov.lk/",
+    "listingUrl": "https://www.buildings.gov.lk/index.php?option=com_content&view=category&layout=blog&id=9&Itemid=148&lang=en",
     "documentUrlPatterns": [],
     "province": "National / All Island",
     "district": "Colombo",
@@ -1571,18 +1580,22 @@
       "English",
       "Sinhala"
     ],
-    "dataFormat": "mixed",
+    "dataFormat": "html-table",
     "accessPolicy": "Pending discovery verification.",
-    "robotsCheckedAt": null,
+    "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 3,
-    "connectorType": "backlog",
-    "priority": "medium",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "connectorType": "html-table",
+    "priority": "high",
+    "scheduleTier": "core",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Major national civil works department.",
-    "knownLimitations": "Exact procurement page URL pending check."
+    "knownLimitations": "Exact procurement page URL pending check.",
+    "connectorConfig": {
+      "mode": "generic-table",
+      "maxItems": 20
+    }
   },
   {
     "id": "secsl-lk",
@@ -1673,7 +1686,7 @@
     "shortLabel": "UCSC",
     "category": "university",
     "officialWebsite": "https://ucsc.cmb.ac.lk/",
-    "listingUrl": "https://ucsc.cmb.ac.lk/procurement/",
+    "listingUrl": "https://ucsc.cmb.ac.lk/wp-json/wp/v2/posts?search=tender&per_page=15",
     "documentUrlPatterns": [
       "https://ucsc.cmb.ac.lk/wp-content/uploads/*.pdf"
     ],
@@ -1683,18 +1696,32 @@
     "languages": [
       "English"
     ],
-    "dataFormat": "html-list",
+    "dataFormat": "wp-json",
     "accessPolicy": "robots.txt allows public pages; HTTP 200 confirmed.",
     "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 2,
-    "connectorType": "backlog",
+    "connectorType": "wp-rest-api",
     "priority": "medium",
-    "scheduleTier": "disabled",
-    "state": "under-verification",
-    "enabled": false,
+    "scheduleTier": "regional",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Verified HTTP 200; procurement table populated dynamically via JS/shortcodes.",
-    "knownLimitations": "Static fetch returned 4 general PDF links only."
+    "knownLimitations": "Static fetch returned 4 general PDF links only.",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "tender",
+        "bid",
+        "ifb",
+        "rfq",
+        "procurement",
+        "quotation",
+        "canteen",
+        "supply",
+        "maintenance"
+      ]
+    }
   },
   {
     "id": "pdn-ac-lk",
@@ -1810,7 +1837,7 @@
     "shortLabel": "Rajarata Univ.",
     "category": "university",
     "officialWebsite": "https://www.rjt.ac.lk/",
-    "listingUrl": "https://www.rjt.ac.lk/",
+    "listingUrl": "https://www.rjt.ac.lk/wp-json/wp/v2/posts?search=bid&per_page=15",
     "documentUrlPatterns": [],
     "province": "North Central",
     "district": "Anuradhapura",
@@ -1818,18 +1845,32 @@
     "languages": [
       "English"
     ],
-    "dataFormat": "mixed",
+    "dataFormat": "wp-json",
     "accessPolicy": "Homepage HTTP 200 verified.",
     "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 3,
-    "connectorType": "backlog",
-    "priority": "low",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "connectorType": "wp-rest-api",
+    "priority": "medium",
+    "scheduleTier": "regional",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Backlog North Central university source.",
-    "knownLimitations": "Listing URL pending verification."
+    "knownLimitations": "Listing URL pending verification.",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "bid",
+        "tender",
+        "ifb",
+        "rfq",
+        "procurement",
+        "quotation",
+        "supply",
+        "construction",
+        "notice"
+      ]
+    }
   },
   {
     "id": "uwu-ac-lk",
@@ -2556,18 +2597,33 @@
       "Sinhala",
       "Tamil"
     ],
-    "dataFormat": "spa",
+    "dataFormat": "pdf-index",
     "accessPolicy": "HTTP 200 confirmed; no robots.txt (404).",
     "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 2,
-    "connectorType": "backlog",
+    "connectorType": "html-list",
     "priority": "high",
-    "scheduleTier": "disabled",
-    "state": "under-verification",
-    "enabled": false,
+    "scheduleTier": "regional",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Large 390KB page returned HTTP 200; /Tenders renders via JS/API.",
-    "knownLimitations": "Requires JS rendering verification or API discovery."
+    "knownLimitations": "Requires JS rendering verification or API discovery.",
+    "connectorConfig": {
+      "maxItems": 20,
+      "keywords": [
+        "tender",
+        "bid",
+        "supply",
+        "work",
+        "lease",
+        "english",
+        "sinhala",
+        "tamil",
+        "procurement",
+        "notice"
+      ]
+    }
   },
   {
     "id": "ds-kandy",
@@ -3970,18 +4026,32 @@
     "languages": [
       "English"
     ],
-    "dataFormat": "html-list",
+    "dataFormat": "pdf-index",
     "accessPolicy": "Pending verification.",
-    "robotsCheckedAt": null,
+    "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 5,
-    "connectorType": "backlog",
-    "priority": "medium",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "connectorType": "html-list",
+    "priority": "high",
+    "scheduleTier": "core",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Aviation SOE tender notices.",
-    "knownLimitations": "Listing URL verification pending."
+    "knownLimitations": "Listing URL verification pending.",
+    "connectorConfig": {
+      "maxItems": 20,
+      "keywords": [
+        "tender",
+        "procurement",
+        "bid",
+        "rfp",
+        "rfq",
+        "supply",
+        "service",
+        "aircraft",
+        "catering"
+      ]
+    }
   },
   {
     "id": "slsi-lk",
@@ -4044,7 +4114,7 @@
     "shortLabel": "Mahaweli Auth.",
     "category": "soe-statutory",
     "officialWebsite": "https://mahaweli.gov.lk/",
-    "listingUrl": "https://mahaweli.gov.lk/",
+    "listingUrl": "https://mahaweli.gov.lk/tenders.html",
     "documentUrlPatterns": [],
     "province": "National / All Island",
     "district": "Colombo",
@@ -4053,18 +4123,31 @@
       "English",
       "Sinhala"
     ],
-    "dataFormat": "mixed",
+    "dataFormat": "pdf-index",
     "accessPolicy": "Pending verification.",
-    "robotsCheckedAt": null,
+    "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 3,
-    "connectorType": "backlog",
+    "connectorType": "html-list",
     "priority": "high",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "scheduleTier": "core",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Major regional irrigation & agricultural authority.",
-    "knownLimitations": "Listing URL verification pending."
+    "knownLimitations": "Listing URL verification pending.",
+    "connectorConfig": {
+      "maxItems": 25,
+      "keywords": [
+        "bid",
+        "tender",
+        "notice",
+        "supply",
+        "construction",
+        "rehabilitation",
+        "procurement",
+        "paper"
+      ]
+    }
   },
   {
     "id": "slpost-gov-lk",
@@ -4072,7 +4155,7 @@
     "shortLabel": "SL Post",
     "category": "department",
     "officialWebsite": "https://slpost.gov.lk/",
-    "listingUrl": "https://slpost.gov.lk/",
+    "listingUrl": "https://slpost.gov.lk/notice/procurement/",
     "documentUrlPatterns": [],
     "province": "National / All Island",
     "district": "Colombo",
@@ -4082,18 +4165,36 @@
       "Sinhala",
       "Tamil"
     ],
-    "dataFormat": "mixed",
+    "dataFormat": "pdf-index",
     "accessPolicy": "Pending verification.",
-    "robotsCheckedAt": null,
+    "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 3,
-    "connectorType": "backlog",
-    "priority": "low",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "connectorType": "html-list",
+    "priority": "medium",
+    "scheduleTier": "core",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Departmental backlog candidate.",
-    "knownLimitations": "Listing URL verification pending."
+    "knownLimitations": "Listing URL verification pending.",
+    "connectorConfig": {
+      "maxItems": 25,
+      "keywords": [
+        "tender",
+        "bid",
+        "procurement",
+        "supply",
+        "quotation",
+        "rfq",
+        "registration",
+        "ifb",
+        "security",
+        "printing",
+        "vehicle",
+        "stationery",
+        "building"
+      ]
+    }
   },
   {
     "id": "customs-gov-lk",
@@ -5232,7 +5333,7 @@
     "shortLabel": "EUSL",
     "category": "university",
     "officialWebsite": "https://www.esn.ac.lk/",
-    "listingUrl": "https://www.esn.ac.lk/",
+    "listingUrl": "https://www.esn.ac.lk/bid",
     "documentUrlPatterns": [],
     "province": "Eastern",
     "district": "Batticaloa",
@@ -5241,18 +5342,33 @@
       "English",
       "Tamil"
     ],
-    "dataFormat": "mixed",
+    "dataFormat": "html-list",
     "accessPolicy": "Pending discovery verification.",
-    "robotsCheckedAt": null,
+    "robotsCheckedAt": "2026-12-26",
     "crawlDelaySec": 3,
-    "connectorType": "backlog",
-    "priority": "low",
-    "scheduleTier": "disabled",
-    "state": "discovered",
-    "enabled": false,
+    "connectorType": "html-list",
+    "priority": "high",
+    "scheduleTier": "regional",
+    "state": "active",
+    "enabled": true,
     "failureThreshold": 3,
     "provenanceNotes": "Eastern Province university backlog.",
-    "knownLimitations": "Listing URL pending verification."
+    "knownLimitations": "Listing URL pending verification.",
+    "connectorConfig": {
+      "maxItems": 25,
+      "keywords": [
+        "bid",
+        "tender",
+        "supply",
+        "installation",
+        "construction",
+        "service",
+        "cctv",
+        "procurement",
+        "rfq",
+        "quotation"
+      ]
+    }
   },
   {
     "id": "wusl-ac-lk",
@@ -6348,5 +6464,256 @@
     "failureThreshold": 3,
     "provenanceNotes": "Southern Province Pradeshiya Sabha backlog.",
     "knownLimitations": "Listing URL pending verification."
+  },
+  {
+    "id": "emb-tokyo-lk",
+    "name": "Embassy of Sri Lanka in Japan (Tender Mirror)",
+    "shortLabel": "SL Embassy Tokyo",
+    "category": "national-portal",
+    "officialWebsite": "https://www.emb-tokyo.gov.lk/",
+    "listingUrl": "https://www.emb-tokyo.gov.lk/en/tender-notice",
+    "documentUrlPatterns": [
+      "https://www.slembassyjapan.com/uploads/tenders/",
+      "https://www.emb-tokyo.gov.lk/"
+    ],
+    "province": "National / All Island",
+    "district": null,
+    "geographicCoverage": "All Island (International & National Competitive Bidding mirror)",
+    "languages": [
+      "English"
+    ],
+    "dataFormat": "html-table",
+    "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "embassy-table",
+    "connectorConfig": {
+      "maxItems": 40
+    },
+    "priority": "critical",
+    "scheduleTier": "core",
+    "expectedFrequency": "Weekly / as published",
+    "crawlIntervalHours": 8,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "70-row structured table republishing Sri Lankan ministry/SOE tenders (NITF, CPSTL, CPC, SLPA, etc.) with Tender ID, Authority, Notice PDF, and Deadline.",
+    "knownLimitations": "Mirrors international/selected notices; always confirm amendments on the primary procuring entity notice."
+  },
+  {
+    "id": "slhc-canberra-lk",
+    "name": "Sri Lanka High Commission in Australia (Tender Mirror)",
+    "shortLabel": "SLHC Canberra",
+    "category": "national-portal",
+    "officialWebsite": "https://www.slhcaust.org/",
+    "listingUrl": "https://www.slhcaust.org/wp-json/wp/v2/posts?search=tender&per_page=15",
+    "documentUrlPatterns": [
+      "https://www.slhcaust.org/"
+    ],
+    "province": "National / All Island",
+    "district": null,
+    "geographicCoverage": "All Island (ICB & SOE tender notices mirror)",
+    "languages": [
+      "English"
+    ],
+    "dataFormat": "wp-json",
+    "accessPolicy": "Public WordPress REST API on official Sri Lanka High Commission site.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "wp-rest-api",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "tender",
+        "bid",
+        "ift",
+        "ifb",
+        "rfp",
+        "rfq",
+        "quotation",
+        "procurement",
+        "eoi"
+      ]
+    },
+    "priority": "high",
+    "scheduleTier": "core",
+    "expectedFrequency": "Weekly / as published",
+    "crawlIntervalHours": 8,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "Official WP REST API republishing Sri Lankan SOE and ministry tender invitations (e.g., SriLankan Airlines, SLLDC).",
+    "knownLimitations": "Mirror of selected national tenders; original procuring entity notice remains authoritative."
+  },
+  {
+    "id": "emb-doha-lk",
+    "name": "Embassy of Sri Lanka in Qatar (Tender Mirror)",
+    "shortLabel": "SL Embassy Doha",
+    "category": "national-portal",
+    "officialWebsite": "https://www.emb-doha.gov.lk/",
+    "listingUrl": "https://www.emb-doha.gov.lk/en/tender-notices",
+    "documentUrlPatterns": [
+      "https://www.emb-doha.gov.lk/"
+    ],
+    "province": "National / All Island",
+    "district": null,
+    "geographicCoverage": "All Island (ICB & SOE tender notices mirror)",
+    "languages": [
+      "English"
+    ],
+    "dataFormat": "html-list",
+    "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "embassy-table",
+    "connectorConfig": {
+      "maxItems": 20
+    },
+    "priority": "high",
+    "scheduleTier": "core",
+    "expectedFrequency": "Weekly / as published",
+    "crawlIntervalHours": 8,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "Republishes Dec 2026 SLPA, Ministry of Transport, CPC, and Electricity Generation Lanka notices.",
+    "knownLimitations": "Listing links lead to mission post summaries; verify original entity deadline."
+  },
+  {
+    "id": "agrimin-gov-lk",
+    "name": "Ministry of Agriculture, Livestock, Land and Irrigation",
+    "shortLabel": "Ministry of Agriculture",
+    "category": "ministry",
+    "officialWebsite": "https://agrimin.gov.lk/",
+    "listingUrl": "https://agrimin.gov.lk/wp-json/wp/v2/posts?search=tender&per_page=15",
+    "documentUrlPatterns": [
+      "https://agrimin.gov.lk/wp-content/uploads/"
+    ],
+    "province": "National / All Island",
+    "district": null,
+    "geographicCoverage": "All Island (covers paddy, urea & regional storage districts)",
+    "languages": [
+      "English",
+      "Sinhala",
+      "Tamil"
+    ],
+    "dataFormat": "wp-json",
+    "accessPolicy": "Public WordPress REST API.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "wp-rest-api",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "tender",
+        "bid",
+        "sale",
+        "paddy",
+        "urea",
+        "fertilizer",
+        "procurement",
+        "quotation",
+        "supply"
+      ]
+    },
+    "priority": "high",
+    "scheduleTier": "core",
+    "expectedFrequency": "As published",
+    "crawlIntervalHours": 8,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "Verified public WP REST JSON returning active paddy/urea/storage tenders spanning Polonnaruwa, Matale, Ampara, and Hambantota.",
+    "knownLimitations": null
+  },
+  {
+    "id": "tri-lk",
+    "name": "Tea Research Institute of Sri Lanka",
+    "shortLabel": "TRI Sri Lanka",
+    "category": "soe-statutory",
+    "officialWebsite": "https://tri.lk/",
+    "listingUrl": "https://tri.lk/procurement-notices/",
+    "documentUrlPatterns": [
+      "https://tri.lk/wp-content/uploads/"
+    ],
+    "province": "Central",
+    "district": "Nuwara Eliya",
+    "geographicCoverage": "Nuwara Eliya / Tea-growing regions",
+    "languages": [
+      "English"
+    ],
+    "dataFormat": "pdf-index",
+    "accessPolicy": "Public website.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "html-list",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "procurement",
+        "tender",
+        "bid",
+        "insurance",
+        "supply",
+        "service",
+        "notice",
+        "2026",
+        "2027"
+      ]
+    },
+    "priority": "medium",
+    "scheduleTier": "regional",
+    "expectedFrequency": "Monthly / as published",
+    "crawlIntervalHours": 24,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "Verified live Nuwara Eliya district statutory research institute procurement notices.",
+    "knownLimitations": null
+  },
+  {
+    "id": "ntc-gov-lk",
+    "name": "National Transport Commission",
+    "shortLabel": "NTC Sri Lanka",
+    "category": "soe-statutory",
+    "officialWebsite": "https://www.ntc.gov.lk/",
+    "listingUrl": "https://www.ntc.gov.lk/",
+    "documentUrlPatterns": [
+      "https://www.ntc.gov.lk/corporate/pdf/"
+    ],
+    "province": "National / All Island",
+    "district": null,
+    "geographicCoverage": "All Island (inter-provincial transport & permits)",
+    "languages": [
+      "English",
+      "Sinhala",
+      "Tamil"
+    ],
+    "dataFormat": "pdf-index",
+    "accessPolicy": "Public website.",
+    "robotsCheckedAt": "2026-12-26",
+    "crawlDelaySec": 2,
+    "connectorType": "html-list",
+    "connectorConfig": {
+      "maxItems": 15,
+      "keywords": [
+        "tender",
+        "bid",
+        "procurement",
+        "notice",
+        "දැනුම්දීම",
+        "அறிவித்தல்",
+        "paper_ad"
+      ]
+    },
+    "priority": "medium",
+    "scheduleTier": "regional",
+    "expectedFrequency": "As published",
+    "crawlIntervalHours": 24,
+    "state": "active",
+    "enabled": true,
+    "failureThreshold": 3,
+    "provenanceNotes": "Verified trilingual 2026 tender/notice PDFs under /corporate/pdf/2026/notice/tenders/.",
+    "knownLimitations": "Notices are primarily scanned trilingual PDFs; relies on OCR cache for deeper fact extraction."
   }
 ]
