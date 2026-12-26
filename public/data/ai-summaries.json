@@ -2418,11 +2418,11 @@
     "keyCommercialRequirements": [
       "Procurement Method: Selection of Consultancy Services of Consultant (Software Development) (Individual Consultant) for system improvements of IT Division of DFAR",
       "Estimated Contract Value: Not disclosed in published notice",
-      "Bid Security: Verify exact amount/validity in official bidding document"
+      "Bid Security: Verify exact amount/validity in official bidding document",
+      "Document Fee: Rs. 1000"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
     ],
     "documentChecklist": [
       "Download and inspect complete official Bidding Document / RFP",
@@ -2433,17 +2433,15 @@
     ],
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?"
     ],
     "citations": [
       "Ministry of Finance Sri Lanka — ID: 116 (https://www.treasury.gov.lk/procurement/procurement-notices)",
       "Official Attachment: Bid Document (https://www.treasury.gov.lk/api/file/46a1e36e-3598-4202-af95-d38da8effa52)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-26T16:54:33.213Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "dda497aaab332ce5"
+    "sourceContentHash": "a9f380701451406b"
   },
   "treasury-115": {
     "plainEnglishSummary": "MINISTRY OF URBAN DEVELOPMENT, CONSTRUCTION AND HOUSING invites bids for \"Investment Opportunities in Real Estate Development Projects of the Urban Development Authority\" (ID: 115) via URBAN DEVELOPMENT AUTHORITY. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -21549,5 +21547,122 @@
     "generatedAt": "2026-12-26T16:36:52.247Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "216bb73bf8494424"
+  },
+  "doa-gov-lk-f1e724f768": {
+    "plainEnglishSummary": "Department of Agriculture — Procurement invites bids for \"ලංසු සඳහා ආරාධනය කිරීම (4 ලංකාණ්ඩ්‍රවේ ද්‍රරපාද්න 80௯௦2) කෘෂිකර්ම දෙපාර්තමේන්තුව ~ පරණ ගලහ පාර, පේරාදෙණිය\" (ID: 1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of Agriculture — Procurement (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Ratnapura, Sri Lanka. Official Documents Available: Official Notice (OCR).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?"
+    ],
+    "citations": [
+      "Agriculture Dept — ID: 1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7 (https://doa.gov.lk/procurement/)",
+      "Official Attachment: Official Notice (OCR) (https://drive.google.com/file/d/1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7/view)"
+    ],
+    "generatedAt": "2026-12-26T16:54:33.213Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "d507ff6c6627c58d"
+  },
+  "doa-gov-lk-23166fa836": {
+    "plainEnglishSummary": "Department of Agriculture — Procurement invites bids for \"CSF Pe 3m | ලංසු සඳහා ආරාධනය කිරීම | කෘෂිකර්ම දෙපාර්තමේන්තුව - පරණ ගලහා පාර, පේරාදෙණිය\" (ID: 1DiFY_0V0tpEBfbwBh2ZcknMujvpXqCAw). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of Agriculture — Procurement (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Official Notice (OCR).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?"
+    ],
+    "citations": [
+      "Agriculture Dept — ID: 1DiFY_0V0tpEBfbwBh2ZcknMujvpXqCAw (https://doa.gov.lk/procurement/)",
+      "Official Attachment: Official Notice (OCR) (https://drive.google.com/file/d/1DiFY_0V0tpEBfbwBh2ZcknMujvpXqCAw/view)"
+    ],
+    "generatedAt": "2026-12-26T16:54:33.213Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "580a7901641d2674"
+  },
+  "doa-gov-lk-0df9988cde": {
+    "plainEnglishSummary": "Department of Agriculture — Procurement invites bids for \"– INVITATION FOR BIDS Purchasing a RTK High Precision GNSS Mobile Station for Dji MATRICE 210 V2 Drone Farm Mechanization Research Centre – Mahailluppallama Department of Agriculture Pr\" (ID: 1-1dUqUc23hxnzaTJFwEtKFeuFM-cSoKz). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of Agriculture — Procurement (Agriculture, Fisheries & Environment, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Anuradhapura, Sri Lanka. Official Documents Available: Official Notice (Drive).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security Required: LKR 24,000"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
+    ],
+    "documentChecklist": [
+      "Bid Security / Bid Bond"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?"
+    ],
+    "citations": [
+      "Agriculture Dept — ID: 1-1dUqUc23hxnzaTJFwEtKFeuFM-cSoKz (https://doa.gov.lk/procurement/)",
+      "Official Attachment: Official Notice (Drive) (https://drive.google.com/file/d/1-1dUqUc23hxnzaTJFwEtKFeuFM-cSoKz/view)"
+    ],
+    "generatedAt": "2026-12-26T16:54:33.213Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "e4dadd2a05a8e725"
+  },
+  "doa-gov-lk-b454661e75": {
+    "plainEnglishSummary": "Department of Agriculture — Procurement invites bids for \"ලංසු සඳහා ආරාධනයයි ග ාවිපල යාන්ත්‍රික පර්ගේෂණ මධයස්ථානය - මහඉලුප්පල්ලම කෘෂිකර්ම ගෙපාර්තගේන්ත්‍රුව Dji MATRICE 210 V2 ගරෝන්ත්‍ර යානය සඳහා RTK High Precision GNSS Mobile Station එකක් මිල \" (ID: 141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of Agriculture — Procurement (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Official Notice (Drive).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?"
+    ],
+    "citations": [
+      "Agriculture Dept — ID: 141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB (https://doa.gov.lk/procurement/)",
+      "Official Attachment: Official Notice (Drive) (https://drive.google.com/file/d/141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB/view)"
+    ],
+    "generatedAt": "2026-12-26T16:54:33.213Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "b814a3bdf19f38a0"
   }
 }

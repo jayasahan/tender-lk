@@ -4,14 +4,19 @@
     "slot": "evening",
     "slotLabel": "Evening Digest (18:00 LKT)",
     "dateColombo": "2026-12-26",
-    "generatedAt": "2026-12-26T16:36:52.247Z",
-    "summary": "Aggregated 491 recent/active notices across 9/9 provinces & 39 active connectors (43 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 5 newly discovered).",
+    "generatedAt": "2026-12-26T16:54:33.213Z",
+    "summary": "Aggregated 495 recent/active notices across 9/9 provinces & 39 active connectors (43 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 10 newly discovered).",
     "newTenderIds": [
-      "emb-doha-lk-4781bf8974",
-      "emb-doha-lk-3c882ad58f",
-      "emb-doha-lk-0dd35a4693",
-      "emb-doha-lk-b816839997",
-      "emb-doha-lk-5667d3630a"
+      "wb-OP00437475",
+      "doa-gov-lk-f1e724f768",
+      "doa-gov-lk-23166fa836",
+      "doa-gov-lk-0df9988cde",
+      "doa-gov-lk-b454661e75",
+      "emb-tokyo-lk-c46514035c",
+      "emb-tokyo-lk-80071eb22b",
+      "emb-tokyo-lk-a85d946be9",
+      "emb-tokyo-lk-0a801c14fc",
+      "emb-tokyo-lk-e14e492b39"
     ],
     "closingSoonIds": [
       "emb-tokyo-lk-d7105b12fc",
@@ -31,30 +36,11 @@
       "rda-gov-lk-2324"
     ],
     "amendedTenderIds": [
-      "treasury-208",
-      "treasury-207",
-      "treasury-204",
-      "treasury-203",
-      "treasury-201",
-      "treasury-197",
-      "treasury-180",
-      "treasury-198",
-      "treasury-196",
-      "treasury-195",
-      "treasury-194",
-      "treasury-193",
-      "treasury-190",
-      "treasury-189",
-      "treasury-192",
-      "treasury-191",
-      "treasury-188",
-      "treasury-187",
-      "treasury-184",
-      "treasury-183"
+      "treasury-116"
     ],
     "stats": {
       "totalActive": 43,
-      "newCount": 5,
+      "newCount": 10,
       "closingSoonCount": 21,
       "amendedCount": 23
     }

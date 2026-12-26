@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "updatedAt": "2026-12-26T16:36:52.247Z",
+  "updatedAt": "2026-12-26T16:54:33.213Z",
   "entries": {
     "gdrive:1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG": {
       "url": "https://drive.google.com/file/d/1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG/view",
@@ -15,7 +15,7 @@
       "ocrUsed": true,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:32:30.092Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "gdrive:1GkL5ZUI36T3p7N-4ox5P0Fg9f5eJccT5": {
       "url": "https://drive.google.com/file/d/1GkL5ZUI36T3p7N-4ox5P0Fg9f5eJccT5/view",
@@ -31,7 +31,7 @@
       "ocrUsed": true,
       "pageCount": 9,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:32:30.092Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "gdrive:1665kkituYpaaEDe66P7cySil_Z_xNre_": {
       "url": "https://drive.google.com/file/d/1665kkituYpaaEDe66P7cySil_Z_xNre_/view",
@@ -46,7 +46,7 @@
       "ocrUsed": true,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:32:30.092Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "gdrive:1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn": {
       "url": "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view",
@@ -61,7 +61,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:32:30.092Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/20261113162307_IWWRMP_eng.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/20261113162307_IWWRMP_eng.pdf",
@@ -77,7 +77,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf",
@@ -93,7 +93,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf",
@@ -107,7 +107,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf",
@@ -121,7 +121,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Application-English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Application-English.pdf",
@@ -135,7 +135,7 @@
       "ocrUsed": false,
       "pageCount": 6,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf",
@@ -151,7 +151,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf",
@@ -165,7 +165,7 @@
       "ocrUsed": false,
       "pageCount": 7,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf",
@@ -179,7 +179,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf",
@@ -195,7 +195,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf",
@@ -211,7 +211,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf",
@@ -227,7 +227,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf",
@@ -243,7 +243,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf",
@@ -257,7 +257,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/Downloads/Tender_Notices/Bid_03072026_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/Downloads/Tender_Notices/Bid_03072026_English.pdf",
@@ -273,7 +273,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf",
@@ -289,7 +289,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view": {
       "url": "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view",
@@ -305,7 +305,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.ceb.lk/front_img/tender_pdf": {
       "url": "https://www.ceb.lk/front_img/tender_pdf",
@@ -321,7 +321,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf",
@@ -336,7 +336,7 @@
       "ocrUsed": false,
       "pageCount": 12,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf",
@@ -352,7 +352,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf",
@@ -367,7 +367,7 @@
       "ocrUsed": false,
       "pageCount": 9,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf",
@@ -382,7 +382,7 @@
       "ocrUsed": false,
       "pageCount": 11,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf",
@@ -396,7 +396,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/a459369f-143f-430e-9912-1569a736a534.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/a459369f-143f-430e-9912-1569a736a534.pdf",
@@ -410,7 +410,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/339efd7c-8180-421b-99a0-ba894922132e.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/339efd7c-8180-421b-99a0-ba894922132e.pdf",
@@ -424,7 +424,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.srilankan.com/download/tender/TN-Procurementforsupply-20261218121522709.pdf": {
       "url": "https://www.srilankan.com/download/tender/TN-Procurementforsupply-20261218121522709.pdf",
@@ -438,7 +438,7 @@
       "ocrUsed": false,
       "pageCount": 46,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf": {
       "url": "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf",
@@ -466,7 +466,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf",
@@ -480,7 +480,7 @@
       "ocrUsed": false,
       "pageCount": 128,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf",
@@ -495,7 +495,7 @@
       "ocrUsed": false,
       "pageCount": 10,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf",
@@ -509,7 +509,280 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-26T16:36:52.247Z"
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "gdrive:1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7": {
+      "url": "https://drive.google.com/file/d/1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7/view",
+      "sha256": "d17cbb151a66eac12aba",
+      "text": "ලංසු සඳහා ආරාධනය කිරීම (4 ලංකාණ්ඩ්‍රවේ ද්‍රරපාද්න 80௯௦2) කෘෂිකර්ම දෙපාර්තමේන්තුව ~ පරණ ගලහ පාර, පේරාදෙණිය. ட்‌ පේරාදෙණිය කෘෂිකර්ම දෙපාර්තමේන්නුවේ, ව්‍යාප්ති භෘ පුහුණු මධාස්ථානයේ ප්‍රාදේශීය ප්‍රසම්පාදන කමිටුවේ සභාපති විසින්‌ පහන සඳහන්‌ භාණ්ඩ wo සේචා ප්‍රසම්පාදනය පිණිස මෙයින්‌ ලංසු කැඳවනු ලැබේ. 2024.03.19 දින සිට 2024.04.08 දක්චා සතියේ වැඩ කරන දිනවලදි පෙ.ව.9.00 BO ප.ච 2.00 දක්චා ආපසු නොගෙවන නැන්පතු මුදල ගෙවීමෙන්‌ 86850 අඩංගු ලියවිලි පහත ලිපිනයේ පිහිටි කාර්යාලයෙන්‌ ලබා ගන හැක. මිලදී ගන්නා භාණ්ඩය / බැංකු සුරක්ෂණයක්‌ ලංසු අංකය ආපසු මුදලින්‌ සේවාව නොගෙවන ගෙවන්නේ නම්‌ ලස ලර නම්‌ රත්නපුර, කරපිංච කෘෂිකර්ම ව්‍යාං/පු/6/2/ | විද්‍යාලයේ ශ්‍රවණාගාරය 2024-21 සදා පුටු මිලදි ගැනීම රු.1,000.00 රු.21,750.00 රු.43,500.00 2024.04.09 දින පෙ.ච 10.30 ට පෙර මෙම කාර්යාලයේ තබා ඇති ලංසු ලේඛනයේ සටහන්‌ කර එහි තබා ඇති ලංසු පෙට්ටියේ බහාලීමෙන්‌ හෝ ලියාපදිංචි නැපෑලෙන්‌ OBO මඟින්‌ ලංසු භාර දිය හැක.එදිනම පෙ.ව. 10.30 ට ලංසු විවෘත කරනු ලැබේ.ඒම අවස්ථාව සඳහා ලංසුකරුට හෝ ඔහුගේ ලිඛිත බලයලන්‌ නියෝජිතයෙකුට සහභාගී චිය හැකිය. උක්ත කාර්යය සම්බන්ධව වැඩිදුරටන්‌ ௪6௦ තොරතුරු චෙතොනත්‌ කෘෂිකර්ම දෙපාර්තමේන්නූචේ ව්‍යාප්ති භා පුහුණු මධාස්ථානයට පැමිණ හෝ පහන සඳූහන්‌ දුරකථන අංක මගින්‌ චිමසා දැනගත හැක.ලංසු ලේඛණය බහාලන කවරයේ ඉහළ 66 කෙළවරේ රන්නපුර,කරපිංච කෘෂිකර්ම විද්‍යාලයේ ශ්‍රවණාගාරය සඳහා පුටු SCF ගැනීම 2024.04.09 දින පෙ.ව.10.30 ලෙස සඳහන්‌ කළ යුතුය.ප්‍රමාද 8 ලැබෙන ලංසු ප්‍රතික්ෂේප කෙරේ. සභාපනි | ප්‍රාදේශීය ප්‍රසම්පාදන කමිටුව | ව්‍යාප්ති භා පුහුණු මධ්‍යස්ථානය න්‌ | කෘෂිකර්ම දෙපාර්නමේන්තුව 9௫9 at පරණ ගලහ පාර, පේරාදෙණිය ය ; දුරකථන අංක - 081-2389127 Hod. ප්ශවර්ධන ෆැක්ස්‌- 081-2387403 අධ්‍යන (ව්‍යාප්ඞ්‌ 60 පුහු) |",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "gdrive:1DiFY_0V0tpEBfbwBh2ZcknMujvpXqCAw": {
+      "url": "https://drive.google.com/file/d/1DiFY_0V0tpEBfbwBh2ZcknMujvpXqCAw/view",
+      "sha256": "8164453f64112e7389d2",
+      "text": "CSF Pe 3m | ලංසු සඳහා ආරාධනය කිරීම | කෘෂිකර්ම දෙපාර්තමේන්තුව - පරණ ගලහා පාර, පේරාදෙණිය. පේරාදෙණිය කෘෂිකර්ම දෙපාර්තමේන්තුවේ ව්‍යාප්ති හා පුහුණු ම්ධාස්ථානයේ ප්‍රාදේශීය ප්‍රසම්පාදන කමිටුවේ සභාපති විසින්‌ සිදු කරනු ලබන පහත සඳූහන්‌ අලුත්වැඩියාව සඳහා මෙයින්‌ ලංසු කැඳවනු ; ලැබේ. ்‌ _ 2023.11.21 දින සිට 2023.12.01 දින ප.ච.2.00 දක්වා කාර්යාල වේලාව තුළදී මෙම දෙපාර්තමේන්තූචවේ ව්‍යාප්ති හා පුහුණු මධ්‍යස්ථානයෙන්‌ ලංසු ලේඛන භා අනෙකුත්‌ විස්තර නොමිලේ පරික්ෂා කර බලා වගුවේ දක්චා ඇති ආපසු නොගෙවන තැන්පතු මුදල ගෙවීමෙන්‌ පසු ලබා ගත හැකි අතර 2023.12.04 දින පෙ.ව10.30 ට පෙර කෘෂිකර්ම දෙපාර්තමේන්තුවේ ව්‍යාප්ති හා පුහුණු මධ්‍යස්ථානයේ තබා ඇති ලංසු ලේඛනයේ සටහන්‌ කර එහි තබා ඇති ලංසු පෙට්ටියේ බහාලීමෙන්‌ හෝ පහත ලිපිනයට ලියාපදිංචි තැපෑලෙන්‌ එවීම මගින්‌ ලංසු භාර දිය හැක. එදිනම පෙ.ව 10.30 ට ෂූ ලංසු චිවෘත කරනු ලැබේ .ඒ සඳහා ලංසුකරුට හෝ ඔහුගේ ලිඛින බලයලත්‌ නියෝජිතයෙකුට : සහභාගී චිය හැකිය. උක්ත කාර්යය සම්බන්ධව වැඩිදුරටන්‌ අවශ්‍ය තොරතුරු වෙතොත්‌ කෘෂිකර්ම දෙපාර්තමේන්තුවේ ॥ ව්‍යාප්ති හා පුහුණු මධ්‍යස්ථානයට පැමිණ හෝ පහත සඳූහන්‌ දුරකථන අංක මගින්‌ විමසා දැනගත හැක. ලංසු ලේඛනය බහාලන කවරයේ ඉහළ වම්‌ කෙළවරේ කොන්ත්‍රාත්තුවේ නම සහ චිවෘත කරන ඳිනය, වේලාව සඳහන්‌ කළ යුතුය .ප්‍රමාද 8 ලැබෙන ලංසු ප්‍රතික්ෂේප කෙරේ. ලංසු සුරක්ෂණය ආපසු බැංකු ය මිලදී ගන්නා භාණ්ඩය | නොගෙවන මුදලින්‌ සුරක්ෂණයක්‌ ලංසු අංක සේවාව ~ ලංසු ගාස්තු | ගෙවන්නේ නම්‌ ඉදිරිපත්‌ (රු.ශත) (රු.ශත) කරන්නේ නම්‌ | රු.ශන | කුණ්ඩසාලේ කෘෂිකර්ම | විද්‍යාලයේ පටක රොපණ විද්‍යාගාරයේ වායු ்‌ | Ex/Tr/06/02/2023/176 | සමීකරණ 04 ක්‌ ௨௧௮ ම 13:200.00 හය ය සචිකර ගැනීම (රු.1.390,000.00) සභාපති ප්‍රාදේශීය ප්‍රසම්පාදන කමිටුව, ව්‍යාප්ති හා පුහුණු මධාස්ථානය, | කෘෂිකර්ම දෙපාර්තමේන්තුව, | පරණ ගලහා පාර, පේරාදෙණිය. சம අංකය - 081-2388098 | | ;",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "gdrive:1-1dUqUc23hxnzaTJFwEtKFeuFM-cSoKz": {
+      "url": "https://drive.google.com/file/d/1-1dUqUc23hxnzaTJFwEtKFeuFM-cSoKz/view",
+      "sha256": "b65993eee2db0fa8c922",
+      "text": "PROCUREMENT NOTICE – INVITATION FOR BIDS Purchasing a RTK High Precision GNSS Mobile Station for Dji MATRICE 210 V2 Drone Farm Mechanization Research Centre – Mahailluppallama Department of Agriculture Procurement No: - FMRC/1/8/ප්‍රසම්/2023/30 1. The Chairperson, Procurement committee of Farm Mechanization Research Centre, Mahailluppallama invites sealed bids from eligible and qualified bidders for Purchasing a RTK High Precision GNSS Mobile Station for Dji MATRICE 210 V2 Drone as follows. Procurement Activity Location Purchasing a RTK High Precision GNSS Mobile Station for Dji MATRICE 210 V2 Drone Anuradhapura 2. Bidding will be conducted through the National competitive Bidding procedure. 3. Bid documents may be inspected at free of charge and bidder may obtain further information and clarifications from the Engineer (Mechanical Research), Farm Mechanization Research Centre, Mahailluppallama over the telephone number 025 – 2249222 or e-mail: fmrc@doa.gov.lk during normal office hours. (08.30 hrs to 16.15 hrs) 4. A complete set of bidding documents in English language may be purchased by the interested bidders for this procurement activity on the submission of a written application on a business letter head to Engineer (Mechanical Research), Farm Mechanization Research Centre, Mahailuppallama until 30 th of October 2023 during normal working days from 09.00 hrs to 15.00 hrs upon payment of a non – refundable amount of LKR 5,000/- (The payment method will be cash). 5. The separately sealed bids for the above procurement activity marked “Purchasing a RTK High Precision GNSS Mobile Station for Dji MATRICE 210 V2 Drone” on the top left-hand corner may be deposited to the tender box provided at the office, Farm Mechanization Research Centre, Mahailluppallama or could be sent by registered post to reach the Engineer (Mechanical Research), Farm Mechanization Research Centre, Mahailluppallama on or before 10.30 hrs on 31 st October 2023. Late bids will be rejected. Bids will be opened soon after the closing time at the following place in the presence of the bidder’s representatives who choose to attend. Bidders are advised to present ten minutes before the bid opening time. 6. Bid validity period should be 49 days starting from the bid opening date. 7. All the bids shall be accompanied by a bid security of LKR 24,000/- if provide a bank guarantee or bank draft issued by a commercial bank operating in Sri Lanka, having registered under the Central Bank of Sri Lanka or a receipt obtained by paying LKR 12,000/- by cash to the office. Bid security should be valid until 16 th January 2024 (valid for 77 days). Chairperson, Procurement committee, Farm Mechanization Research Centre, Mahailluppallama. Tel: 025 – 224 9222 Fax: 025 – 224 9222 Email: fmrc@doa.gov.lk",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "gdrive:141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB": {
+      "url": "https://drive.google.com/file/d/141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB/view",
+      "sha256": "3334a73c72e287b6b12b",
+      "text": "ලංසු සඳහා ආරාධනයයි ග ාවිපල යාන්ත්‍රික පර්ගේෂණ මධයස්ථානය - මහඉලුප්පල්ලම කෘෂිකර්ම ගෙපාර්තගේන්ත්‍රුව Dji MATRICE 210 V2 ගරෝන්ත්‍ර යානය සඳහා RTK High Precision GNSS Mobile Station එකක් මිල දී ැනීම ලංසු අංකය :- FMRC/1/8/32/ප්‍රසම්/2023/30 1. මහඉලුප්පල්ලම, ග ොවිපල යොන්ත්‍රික පර්ගේෂණ මධ්‍යස්ථොනගේ ප්‍රසම්පොදන කමිටු සභොපති විසින්ත්‍ර \" Dji MATRICE 210 V2 ගරෝන්ත්‍ර යානය සඳහා RTK High Precision GNSS Mobile Station එකක්\" මිල දී ැනීමට මිල ණන්ත්‍ර කැඳවනු ලැගේ. විස්තර ස්ථානය Dji MATRICE 210 V2 ගරෝන්ත්‍ර යානය සඳහා RTK High Precision GNSS Mobile Station එකක් මිල දී ැනීම අනුරොධ්‍පුර 2. ලංසු කැඳවීම ජොතික තරඟකොරී ලංසුකරණ ක්‍රියො පටිපොටිය මඟින්ත්‍ර ගමගහයවනු ලැගේ. 3. ගම් සඳහො උනන්ත්‍රු ලංසුකරුවන්ත්‍ර හට ඉංජිගන්ත්‍රරු (යොන්ත්‍රික පර්ගේෂණ), ග ොවිපල යොන්ත්‍රික පර්ගේෂණ මධ්‍යස්ථොනය, මහඉලුප්පල්ලම ගවතින්ත්‍ර (ු.ක. 025 224 9222) ඊගම්ල් (fmrc@doa.gov.lk) වැඩිමනත් ගතොරතුරු ලබො ැනීමටත්, සතිගේ වැඩ කරන දිනයන්ත්‍රි කොර්යොල ගේලොවන්ත්‍ර (ගප.ව. 08.30 සිට ප.ව.16.15 දක්වො) තුල ොස්තු ග වීමකින්ත්‍ර ගතොරව ලංසුකරණ ලිපි ගල්ඛණ පරීක්ෂො කර බැලීමටත් හැකිය. 4. අභිලොෂී ලංසුකරුවන්ත්‍රට ලිඛිත අයඳුම්පතක් ඉදිරිපත් කිරීගමන්ත්‍ර හො ආපසු ගනොග වන ශ්‍රී ලංකො රු.5,000/- මුදලක් ග වීගමන්ත්‍ර අනතුරුව ඉංජිගන්ත්‍රරු (යොන්ත්‍රික පර්ගේෂණ), ග ොවිපල යොන්ත්‍රික පර්ගේෂණ මධ්‍යස්ථොනය, මහඉලුප්පල්ලම කොර්යොලගයන්ත්‍ර ලංසු කැඳවීගම් ගල්ඛණවල ඉංග්‍රීසි භොෂොමය පිටපතක් 2023 ඔක්ගතෝබර් 30 වන දින දක්වො සොමොනය වැඩ කරන දිනයන්ත්‍රී දී ගප.ව. 09.00 සිට ප.ව. 03.00 දක්වො මිල දී ත හැකිය. ග වීම් කළ යුත්ගත් මුදලිනි. 5. මුද්‍රො තැබූ ලංසු හො අගනකුත් අදොල ලිපි ගල්ඛණ අනු පිටපතක් සිතව ඉහල වම් ගකලවගර් \" Dji MATRICE 210 V2 ගරෝන්ත්‍ර යානය සඳහා RTK High Precision GNSS Mobile Station එකක් මිල දී ැනීම\" යනුගවන්ත්‍ර සඳහන්ත්‍ර ගකොට ලංසු විවෘත කරනු ලබන දිනය වන 2023 ඔක්ගතෝබර් 31 දින ගප.ව. 10.30 ට ගපර \"ඉංජිගන්ත්‍රරු (යොන්ත්‍රික පර්ගේෂණ), ග ොවිපල යොන්ත්‍රික පර්ගේෂණ මධ්‍යස්ථොනය, මහඉලුප්පල්ලම\" යන ලිපිනය ගවත ලියොපදිංචි තැපෑගලන්ත්‍ර එවීම ගහෝ අතින්ත්‍ර ග නවිත් ගටන්ත්‍රඩර් ගපට්ටටියට බහොලීම සිු කළ යුතුය. ප්‍රමොද වී ලැගබන ලංසුපත් ප්‍රතික්ගෂ්ප කරනු ලැගේ. ලංසු භොර ැනීම අවසන්ත්‍ර වූ වහොම ලංසු විවෘත කරනු ලබන අතර, ලංසුකරුට ගහෝ ඔහුගේ ලිඛිත බලය ලත් නිගයෝජිතගයකුට ලංසු විවෘත කරන අවස්ථොවට සහභොගී විය හැක. ලංසු විවෘත කිරීමට මිනිත්තු 10 කට ගපර ලංසු විවෘත කරන ස්ථොනයට පැමිගණන ගලස ලංසුකරුවන්ත්‍රට දැනුම් ගදනු ලැගේ. 6. ලංසු වලංගු කොලය ලංසු විවෘත කරන දින සිට දින 49 ක් විය යුතුය. 7. ලංසු සුරක්ෂණ ඉදිරිපත් කළ යුතු අතර, ඒ සඳහො ශ්‍රී ලංකො මහ බැංකුව විසින්ත්‍ර අනුමත කර ඇති පිළි ත් වොණිජ බැංකුවකින්ත්‍ර ලබො ත් ඉල්ූ විට ග වන රු. 24,000/- බැංකු ඇපකරයකින්ත්‍ර ගහෝ බැංකු අණකරයකින්ත්‍ර ගහෝ මුදලින්ත්‍ර රු. 12,000/- කොර්යොලයට ග වො ලබො ත් ලුපතක් මඟින්ත්‍ර ඉදිරිපත් කළ හැකිය. ඉදිරිපත් කර ඇති ලංසු සුරක්ෂණ 2024 ජනවාරි 16 වන දින දක්වො (දින 77 ක්) වලංගු විය යුතුය. සභොපති, ප්‍රසම්පොදන කමිටුව, ග ොවිපල යොන්ත්‍රික පර්ගේෂණ මධ්‍යස්ථොනය, මහඉලුප්පල්ලම. ුරකථන අංකය :- 025 224 9222, ෆැක්ස් :- 025 224 9222, ඊ.ගම්ල් :- fmrc@doa.gov.lk",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20Sinhala%20%282%29.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20Sinhala%20%282%29.pdf",
+      "sha256": "204936af3516eb54d25d",
+      "text": "කෘෂිකර්ම, පශුසම්පත්, ඉඩම් සහ වාරිමාර්ග අමාත්‍ාාංශය ශ්‍රී ලාංකා මහවැලි අධිකාරිය ලාංසු කැඳවීම ශ්‍රී ලංකා මහවැලි අධිකාරියෙහි යෙපාර්තයේන්තු ප්‍රසේපාෙන කමිටු සභාපති යවනුයවන්ත එහි අධ්‍යක්ෂ ජනරාල් විසින්ත පහත සඳහන්ත භාණ්ඩ සැපයීම සඳහා වගුයේ සඳහන්ත පරිදි මුද්‍රා තබන ලෙ මිල ගණන්ත කැඳවනු ලැයේ. 2. යමම ලංසු කැඳවීම ජාතික තරඟකාරී මිළ කැඳවීම ෙටයේ (NCB) සිදු කරනු ලැයේ. 3. අොල ලංසු පත්‍රිකා, සමාගේ ලිපි ශීර්ෂෙක් මගින්ත ලිඛිත ඉල්ීමක් ඉදිරිපේකර ඉහත් සඳහන් වගුවේ පරිදි ආපසු යනායගවන තැන්තපේ මුෙලක් යගවා යකාළඹ 10, ටී. බී. ජො මාවත, අංක 500 ෙරණ ස්ථානයේ පිහිටි ශ්‍රී ලංකා මහවැලි අධිකාරියේ 9 වන මහවේ ප්‍රසම්පාදන අාංශවයන් 2026 වනාවැම්බර් මස 20 වන දින සිට 2026 වදසැම්බර් මස 03 වන දින ෙක්වා සතිවේ දින වල වප.ව. 09.30 සිට ප.ව. 03.00 ෙක්වා ලබා ගත හැක. යපර ලංසු කැෙවීයේ රැස්වීම පිළිබඳ දිනෙන්ත හා යේලාව ඉහත වගුයේ ෙක්වා ඇති අතර පහත සඳහන්ත ලිපිනයේදී පවේවනු ලැයේ. 4. නිසි යලස සේූර්ණ කරන ලෙ ලංසු, පිටපතක්ෙ සමග ආෙතනයේ නම, ලිපිනෙ හා ලංසුයවහි නම ලිෙන ලෙ කවරයේ බහා මුද්‍රා තබා ඉහත් වගුවේ දක්වා ඇති දිනට යපර ලැයබන යස් පහත ලිපිනයෙහි 9 වන මහවේ ප්‍රසම්පාදන අාංශය යවත ලිොපදිංචි තැපෑයලන්ත යහා් කුරිෙර් යස්වාව මගින්ත එවිෙ යුුෙ. නැතයහාේ එහි ඇති යටන්තඩර් යපට්ටටිෙට යගනවිේ ෙැමිෙ හැකිෙ. මිල ගණන්ත විවෘත කිරීම මිල ගණන්ත භාර ගැනීම අවසන්ත වූ වහාම ඉහත වගුයේ සඳහන්ත යේලායේදී එම ස්ථානයේදීම සිදුකරනු ලබන අතර එම අවස්ථාවට අෙදුේකරුට යහා් ඔහුයේ නියෝජිතයෙකුට පමණක් සහභාගි විෙ හැකිෙ. 5. අොල ලංසු යල්ඛණ www.mahaweli.gov.lk යවේ අඩවිෙට පිවිස පරික්ෂා කළ හැකිෙ. 6. අොල ලංසුව සමග ලංසු යල්ඛනවල සඳහන්ත පරිදි ලංසු සුරක්ෂණ ඇපකරෙ ඉදිරිපේ කළ යුුෙ. 7. වැඩිදුර යතාරුරු සඳහා ප්‍රසේපාෙන අංශෙ - දුරකතන අංක 011 2687235, 011-2687484. ඊ යේල් - masldpcsec@gmail.com අධ්‍‍ක්ෂ ජනරාේ, ශ්‍රී ලාංකා මහවැලි අධිකාරිය, අාංක 500, ටී.බී ජයා මාවත්, වකාළඹ 10. අනු අාංකය වකාන්රාත් අාංකය විස්ත්රය ආපසු වනාවගවනු ලබන ඇප ත්ැන්පත් මුදල (රු.) ලාංසු සුරක්ෂණය වටිනාකම (රු.) වපර ලාංසු කැඳවීවම් රැස්වීම පැවැත්වවන දිනය සහ වේලාව ලාංසු භාර ගැනීම අවසන්වන/ විවෘත් කිරීවම් දිනය සහ වේලාව 01 MASL/PROC/ GOODS/NCB/ 2026/SPCM/12 එච් කලාපය සඳහා බීජ වී පිරිසිදු කිරීවම් යන්රයක් මිලදී ගැනීම 4,500.00 240,000.00 2026 වනාවැම්බර් මස 27 වන දින වප.ව. 9.30 2026 යෙසැේබර් මස 04 වන දින වප.ව. 11.00 02 MASL/PROC/ GOODS/ NCB/2026/ PDM/13 එච් කලාපය සඳහා වී වියළන යන්ර 07 ක් මිලදී ගැනීම 9,500.00 470,000.00 2026 වනාවැම්බර් මස 27 වන දින වප.ව. 10.30 2026 යෙසැේබර් මස 04 වන දින වප.ව. 11.00",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf",
+      "sha256": "b9f20785a5d245f5c6dd",
+      "text": "1 -*QAzqaZA \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ Ministry of Agriculture, Livestock, Land & Irrigation MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR PROCUREMENT OF SEED PADDY CLEANING MACHINE FOR SYSTEM H NATIONAL COMPETITIVE BIDDING MASL/PROC/GOODS/NCB/2026/SPCM/12 November 2026 0 Table of Contents Section I. Instructions to Bidders (ITB) ............................................................................... 1 Section II. Bidding Data Sheet (BDS) .............................................................................. 19 Section III. Evaluation and Qualification Criteria ............................................................. 25 Section IV. Bidding Forms ............................................................................................... 29 Section V. Schedule of Requirements .............................................................................. 41 Section VI. Conditions of Contract .................................................................................... 51 Section VII. Contract Data ................................................................................................ 67 Section VIII. Contract Forms ............................................................................................. 71",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 79,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf",
+      "sha256": "0241820f232563d74497",
+      "text": "1 -*QAzqaZA \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ Ministry of Agriculture, Livestock, Land & Irrigation MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR PROCUREMENT OF 07 NOS PADDY DRYERS MACHINES FOR SYSTEM H. NATIONAL COMPETITIVE BIDDING MASL/PROC/GOODS/NCB/2026/PDM/13 NOVEMBER 2026 0 Table of Contents Section I. Instructions to Bidders (ITB) ............................................................................... 1 Section II. Bidding Data Sheet (BDS) .............................................................................. 19 Section III. Evaluation and Qualification Criteria ............................................................. 25 Section IV. Bidding Forms ............................................................................................... 29 Section V. Schedule of Requirements .............................................................................. 41 Section VI. Conditions of Contract .................................................................................... 51 Section VII. Contract Data ................................................................................................ 67 Section VIII. Contract Forms ............................................................................................. 70",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 78,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf",
+      "sha256": "176581f933f6d21b14aa",
+      "text": "1 MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS & IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BID NOTICE On behalf of the Chairman, Department Procurement Committee of Mahaweli Authority of Sri Lanka (MASL), sealed Bids will be received by the Director General, Mahaweli Authority of Sri Lanka, 9 th Floor, No. 500, T.B. Jayah Mawatha, Colombo 10, up to 11.00 hrs on 08.12.2026 for the Work No. 01 and 02 and up to 11.00 hrs on 01.12.2026 for the Work No. 03, 04, 05, 06 and 07. No Contract No. Description of Work Required CIDA Field and Grade of Registration Non- Refundable Bid Fee per Set of a Bidding Document (Rs.) Pre-bid meeting 01 DDG/TS/CON/ HW/RAND/R D/54 Rehabilitation of Inspection Road for the Bottom Outlet Gates and Tunnel in the Randenigala Dam Location – Randenigala Dam Estimate Rs. 292.00 Mn (Exclusive of Contingencies) without VAT Contract period 365 days C3 and above for Highway Construction 43,000.00 Date: 26.11.2026 Time: 10.00 a.m. onwards Venue: EIC Office, Randenigala Dam Premises 02 DDG/TS/CON/ L/RD/62 Renovation of Nikawewa Tank Bund Road (0+890 km to 2+300 km), Nikawewa Village Road (Next to the Sampathnuwara School) and Alternative Road from Sampathnuwara to Mullaitivu Main Road (0+000 km to 0+329 km) System “L” (Estimate Rs. 66.0 Mn (Exclusive of Contingencies) without VAT, Contract period 300 days) C5, C4 and C3 for Highway Construction 15,000.00 Date: 01.12.2026 Time: 10.00 a.m. onwards Venue: RPM office System L 03 DDG/TS/CON/ HW/MAPA/ Fence/62 Extend the Existing Guardrail (Fence) Stage I up to Arawaththa Bridge (21+ 710 km) along the Service Road at LHS of Minipe (RB) Trance Basin Canal, EIC- Office, Mapakada (Estimate Rs. 19.49 Mn (Exclusive of Contingencies) without VAT, Contract period 210 days) C6, C5 and C4 for Highway Construction 6,000.00 Date: 20.11.2026 Time: 10.00 a.m. onwards Venue: EIC Office, Mapakada 04 DDG/TS/CON /B/IRR/108 Construction of Entrance Gates and Chain Link Fence Around the Fishponds at Aralaganvila Seed Farm in System \"B\" C7, C6 and C5 for Irrigation and Drainage Canals or Building 5,500.00 Date: 25.11.2026 Time: 10.00 a.m. onwards Venue: 2 (Estimate Rs. 17.87 Mn (Exclusive of Contingencies) without VAT, Contract period 180 days) RPM office System B 05 DDG/TS/CON/ G/B/15 Renovation of Block Manager’s Office in Bakamuna in System “G” (Estimate Rs. 6.01 Mn (Exclusive of Contingencies) without VAT, Contract period 120 days) C8, C7 and C6 for Building 3,000.00 Date: 25.11.2026 Time: 10.00 a.m. onwards Venue: RPM office System G 06 DDG/TS/CON/ W/IRR/90 Construction of Turnout, Regulator structure & Box Culvert at Ch. 0+225Km of MD-15A Canal System ‘’Walawa” (Estimate Rs. 15.03 Mn (Exclusive of Contingencies) without VAT, Contract period 150 days) C7, C6 and C5 for Irrigation and Drainage Canals 4,500.00 Date: 25.11.2026 Time: 10.00 a.m. onwards Venue: RPM office System Walawa 07 DDG/TS/CON/ HW/ KOTMALE/RD /49 Improvements to Rear Access Road of Kotmale Dam from Gate G9 to Control Room. (Estimate Rs. 5.51 Mn (Exclusive of Contingencies) without VAT, Contract period 105 days) C8, C7 & C6 For Highway Construction 3,000.00 Date: 20.11.2026 Time: 10.00 a.m. onwards Venue: EIC Office, Kothmale Bidders, who have the Grade and final of registration under the CIDA scheme of registration mentioned in the above table against the work and in the case of the contract value above Rs. 5 Mn. registered in Department of the Registrar of companies under the provision of public contract Act No. 3 of 1987 only will be eligible for bidding. Bidding will be conducted through National Competitive Bidding (NCB) and shall apply the Public Finance Circular and other Government Circulars issued time to time. Prospective Bidders can obtain the Bidding Documents by a written request on a company/firm letter head, addressed to the Deputy Director General (Technical Services), Mahaweli Authority of Sri Lanka, 3 rd Floor, No. 500, T.B. Jayah Mawatha, Colombo 10, for Work No. 01 and 02 from 17.11.2026 up to 07.12.2026 from 9.30 hrs to 15.00 hrs on working days, and for Work No. 03, 04, 05, 06 and 07 from 17.11.2026 up to 30.11.2026 from 9.30 hrs to 15.00 hrs on working days on payment of a non-refundable tender fee as given above per set of Bidding Documents. Bidders are free to bid for more than one tender but selections will be made according to the capacity limits in the CIDA registration. The Bidding documents may be available for inspection in Deputy Director General (Technical Services) Office, Mahaweli Authority of Sri Lanka, 3 rd Floor, No. 500, T.B. Jayah Mawatha, Colombo 10 for free of charge for work No. 01 and 02 from 17.11.2026 up to 07.12.2026 from 9.30 hrs to 16.00 hrs and for work No. 03, 04, 05, 06 and 07 from 17.11.2026 up to 30.11.2026 from 9.30 hrs to 16.00 hrs on working days and in the http//mahaweli.gov.lk website. Sealed Bids in duplicate clearly marked the contract name and the number on the top left corner of the envelope may be dispatched either by Registered Post or hand delivered to the Director General, Mahaweli Authority of Sri Lanka, 9 th Floor, No. 500, T.B. Jayah Mawatha, Colombo 10 for work No. 01 and 02 before 11.00 hrs on 08.12.2026 and for Work No. 03, 04, 05, 06 and 07 before 11.00 hrs on 01.12.2026 Bids will be opened immediately thereafter. Bidders or their authorized representatives, not exceeding two (2) in numbers are permitted to be present at the opening of bids. For further details, please contact Technical Services Division of Mahaweli Authority of Sri Lanka on Tel: 011-2473264, 011-2689651. Director General, Mahaweli Authority of Sri Lanka",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf",
+      "sha256": "046b3eaca9d89c863ecc",
+      "text": "1 කෘෂිකර්ම, පශු සම්පත්, ඉඩම් හා වාරිමාර්ග අමාත්‍ාාංශය ශ්‍රී ලාංකා මහවැලි අධිකාරිය ටෙන්ඩර් දැන්ීම ශ්‍රී ලංකා මහවැලි අධිකාරියේ යෙපාර්තයේන්තු ප්‍රසේපාෙන කමිටු සභාපති යවනුයවන්ත ශ්‍රී ලංකා මහවැලි අධිකාරියේ අධ්‍යක්ෂ ජනරාල් විසින්ත අංක 500, ටී. බී. ජයා මාවත, යකාළඹ 10, ස්ථානයේ පිහිටි ශ්‍රී ලංකා මහවැලි අධිකාරියේ 09 මහයල්දී කාර්යය අාංක 01 හා 02 සඳහා 2026.12.08 දින ටප.ව. 11.00 යේලාව වන යතක්ෙ කාර්‍යය අංක 03, 04, 05,06 හා 07 සඳහා 2026.12.01 දින ටප.ව. 11.00 පහත සඳහන්ත කාර්යයන්ත සඳහා යකාන්තරාත්කරුවන්ත යතෝරා ගැනීම සඳහා මුද්‍රා තබන ලෙ යෙන්තඩර් පත් භාරගනු ලැයේ. අාංක ටකාන්රාත් අාංකය වැඩ විස්ත්රය අවශ‍ සීඩා ටර්ණිය හා කටෂ්රය ආපසු ටනාටගවන ටෙන්ඩර් ත්ැන්පත් මුදල (රු.) පූර්ව ලාංසු රැස්ීම 01 DDG/TS/CON /HW/RAND/ RD/54 රන්ටදනිගල ටේල්ටල් පහළ පිෙවුම් ටදාරටු (Bottom Outlet Gates) සහ උමග සඳහා වන පිරිකසුම් මාර්ගය ප්‍රතිසාංස්කරණය කිරීම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු. මි. 292.00 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 365) C3 හා ඉහල මහා මාර්ග සඳහා 43,000.00 දිනය : 2026.11.26 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: කාර්ය භාර ඉංජියන්තරු කාර්යාලය, රන්ටදණිගල ටේලි පරිරය 02 DDG/TS/CON/ L/RD/62 මහවැලි “එල්” කලාපයේ, නිකවැව වැව බැමි මාර්ගය (කි.මි. 0+890 සිෙ 2+300 ෙක්වා), නිකවැව ගේමාන මාර්ගය (සේපත්නුවර පාසැල අසල) සහ සේපත්නුවර සිෙ මුලතිවු ප්‍රධ්‍ාන මාර්ගය ෙක්වා විකල්ප මාර්ගය (කි.මි. 0+000 සිෙ කි.මි. 0+329 ෙක්වා) පිළිසකර කිරීම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු. මි. 60.0 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 300) C5, C4 හා C3 මහා මාර්ග සඳහා 15,000.00 දිනය : 2026.12.01 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: නේවාසික වයාපාර කළමනාකා ර කාර්‍යාලය, L කලාපය 03 DDG/TS/CON/ HW/MAP/ Fence/62 මාපාකඩ කාර්ය භාර ඉාංජිටන්රු කාර්යාලයෙ අදාල, මිනිටේ (දකුණු ඉවුර) ටරෝණි ඇටළහි (Trance Basin Canal) වම් පස පිහිටි ටස්වා මාර්ගය ඔස්ටස්, දැනෙ පවතින ආරකෂක වැෙ (I වන අදියර) අරවත්ත් පාලම (කි.මී. 21+710) දකවා දීර්ඝ කිරීම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු. මි. 19.49 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 210) C6, C5 හා C4 මහා මාර්ග සඳහා 6,000.00 දිනය : 2026.11.20 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: කාර්ය භාර ඉාංජිටන්රු කාර්යාලය, මාපාකඩ 2 04 DDG/TS/CON /B/IRR/108 මහවැලි “බී” කලාපටේ, අරලගාංවිල බීජ ටගාවිපටළහි මත්ස‍ ටපාකුණු වො පිවිසුම් ටදාරටු සහ දැල් වැෙ (chain link fence) ඉදිකිරීම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු. මි. 17.87 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 180) C7, C6 හා C5 වාරිමාර්ග හා ජලාපවාහ න ටහෝ ටගාඩනැ ගිලි සඳහා 5,500.00 දිනය : 2026.11.23 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: නේවාසික වයාපාර කළමනාකා ර කාර්‍යාලය, B කලාපය 05 DDG/TS/CON/ G/B/15 මහවැලි “ජී” කලාපටේ, බකමුණ යකාට්ඨාශ් කාර්යාල යගාඩනැගිල්ල අළුත්වැඩියා කිරීම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු. මි. 6.01 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 120) C8, C7 හා C6 ටගාඩනැ ගිලි සඳහා 3,000.00 දිනය : 2026.11.25 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: නේවාසික වයාපාර කළමනාකා ර කාර්‍යාලය, G කලාපය 06 DDG/TS/CON/ W/IRR/90 මහවැලි “වලව” කලාපටේ, MD 15 A ඇයළහි 0+225 කි.මි. හි හැරවුේ නිර්මිතය (Turnout), යරගුයල්ෙර් වුහය (Regulator Structure) සහ යපට්ටි යබෝක්ුව (Box Culvert) ඉදිකිරිම. (වැට් රහිත ඇස්තයේන්තු මුෙල රු.මි. 15.03 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 150) C7, C6 හා C5 වාරිමාර්ග හා ජලාපවාහ න 4,500.00 දිනය : 2026.11.25 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: නේවාසික වයාපාර කළමනාකා ර කාර්‍යාලය, වලව කලාපය 07 DDG/TS/CON/ HW/ KOTMALE/ RD/49 ටකාත්මටල් ටේල්ටල් G9 ටේට්ටටුටේ සිෙ පාලන කාමරය දකවා පසුපස ප්‍රටේශ මාර්ගටේ වැඩිදියුණු කිරීම (වැට් රහිත ඇස්තයේන්තු මුෙල රු.මි. 5.51 (අවිනිශ්්ිත මිල විචලනයන්ත අන්තතර්ගත ටනාටේ) සහ යකාන්තරාත් කාලය දින 105) C8, C7 හා C6 මහා මාර්ග සඳහා 3,000.00 දිනය : 2026.11.20 ටේලාව : ටප. ව. 10.00 ෙ ස්ථානය: කාර්ය භාර ඉාංජිටන්රු කාර්යාලය, ටකාත්මටල් යමම කාර්යයන්ත සෙහා ඉල්ුේ කිරීමෙ සුදුසු වනුයේ ඒ ඒ කාර්යය සඳහා ඉහත සෙහයනහි සඳහන්ත කර ඇති ඉදිකිරීේ යර්ණියෙ සහ ක්යෂ්රයෙ අොලව ඉදිකිරීේ කර්මාන්තත සංවර්ධ්‍න අධිකාරියේ (CIDA) ලියාපදිංි වී ඇති සහ මිලියන 5 ඉක්මවන යකාන්තරාත් සේබන්තධ්‍යයන්ත වන විෙ ලංසුකරුවන්ත 1987 අංක 03 ෙරන යපාදු යකාන්තරාත් පනයත් විධිවිොන යෙයත් සමාගේ යරජිස්ොර් කාර්යාලයේෙ ලියාපදිංි යකාන්තරාත්කරුවන්ත පමණි. යමම ප්‍රසේපාෙන ක්‍රියාවලිය ජාතික තරගකාරී ලංසු කැෙවීම යෙයත් සිදු කරන අතර, රජය විසින්ත වරින්ත වර නිුත් කරන ලබන රාජය මුලය චක්‍රයල්ඛනයන්තයේ සඳහන්ත යකාන්තයේසි ෙ අොලයේ. අොල සුදුසුකේ සහිත යකාන්තරාත්කරුවන්ත සමාගේ ලිපි ශීර්ෂයක් මගින්ත ලිඛිත ඉල්ීමක් ඉදිරිපත් කර මුෙලින්ත ආපසු යනායගවන යෙන්තඩර් ගාස්ුවක් යගවා ටකාළඹ 10, ටී. බී. ජයා මාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා මහවැලි අධිකාරිටේ 3 වන මහටල් නිටයෝජ‍ අධ්‍‍කෂ ජනරාල් (ත්ාකෂණ ටස්වා) යේ කාර්යයාලයයන්ත යමම කාර්යයන්ත සඳහා වූ යෙන්තඩර් පත් කට්ෙල ලබා ගත හැක. යෙන්තඩර් පත් නිුත් කරනුයේ කාර්‍යය අංක 01 හා 02 සඳහා 2026.11.17 දින සිෙ 2026.12.07 දින දකවා ටප.ව. 09.30 සිෙ ප.ව. 03.00 දකවාත් කාර්‍යය අාංක 03, 04, 05,06 හා 07 සඳහා 2026.11.17 දින සිෙ 2026.11.30 දින දකවා ටප.ව. 09.30 සිෙ ප.ව. 03.00 දකවාත් පමණි. ඕනෑම යෙන්තඩර්කරුවුෙ එක් කාර්යයකෙ වඩා යෙන්තඩර් ඉදිරිපත් කිරීමෙ හැකි වුවත් යකාන්තරාත් ප්‍රොනය කරනු ලබන්තයන්ත යකාන්තරාත්කරුයේ (CIDA) ලියාපදිංි සීමාවන්තෙ අනුුලව පමණි. 3 යෙන්තඩර් පත් ටකාළඹ 10, ටී. බී. ජයා මාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා මහවැලි අධිකාරිටේ 3 වන මහටල් නිටයෝජ‍ අධ්‍‍කෂ ජනරාල් (ත්ාකෂණ ටස්වා) යේ කාර්යයාලයයන්ත කාර්‍යය අංක 01 හා 02 සඳහා 2026.11.17 දින සිෙ 2026.12.07 දින දකවාත් කාර්‍යය අාංක 03, 04, 05,06 හා 07 සඳහා 2026.11.17 දින සිෙ 2026.11.30 දින දකවාත් වැඩකරන දිනයන්හි ටප.ව. 09.30 සිෙ ප.ව 04.00 දකවා කිසිදු යගවීමකින්ත යතාරව පරීක්ෂා කල හැකි අතර http//mahaweli.gov.lk යවේ අඩවිය හරහාෙ යෙනඩර් පත් පරීක්ෂා කල හැක. කවරයේ ඉහල වේ යකලවර යෙන්තඩරයේ නම සහ අංකය පැහැදිලිව සඳහන්ත කර, මුල් පිෙපත හා තවත් පිෙපතකින්ත යුුව කවරයේ බහා මුද්‍රා තබන ලෙ යෙන්තඩර් පත් කාර්යය අංක 01 හා 02 සඳහා 2026.12.08 දින යප.ව. 11.00 ෙ යපරත් කාර්‍යය අාංක 03, 04, 05,06 හා 07 සඳහා 2026.12.01 දින ටප.ව. 11.00 ෙ ටපරත් ලැයබන යස් ටකාළඹ 10, ටී. බී. ජයා මාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා මහවැලි අධිකාරිටේ 9 වන මහටල් අධ්‍‍කෂ ජනරාල් යවත ලියාපදිංි තැපෑයලන්ත එවිය යුුය, නැතයහාත් අතින්ත යගනවිත් භාර දිය යුුය. යෙන්තඩර් පත් භාර ගැනීම අවසන්ත වූ වහාම යෙන්තඩර් පත් විවෘත කරන අතර යෙන්තඩර් පත් ඉදිරිපත් කල යෙන්තඩර්කරුෙ ඔහුයේ නියයෝජිතයින්තෙ ඇුළුව යෙයෙයනුෙ යනාවැඩි වන සංඛයාවකෙ එම අවස්ථාවෙ සහභාගී විය හැක. යමම කාර්යයන්ත පිලිබඳ වැඩි විස්තර නියයෝජය අධ්‍යක්ෂ ජනරාල් (තාක්ෂණ යස්වා), ශ්‍රී ලංකා මහවැලි අධිකාරිය, තාක්ෂණ යස්වා අංශ්ය යවතින්ත ලබාගත හැක. දුරකථන අංක 011-2473264, 011-2689651 අධ්‍‍කෂ ජනරාල් ශ්‍රී ලාංකා මහවැලි අධිකාරිය",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 3,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf",
+      "sha256": "5f460e8a222a78f2ff5e",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND BUILDING MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR Renovation of Block Manager’s Office in Bakamuna. CONTRACT NO: DDG/TS/CON/G/B/15 NAME OF THE BIDDER : ................................................ EMAIL ADDRESS : ................................................ WHATSAPP NUMBER : ................................................ November 2026 TABLE OF CONTENTS Volume 1 Section 1 - Instruction to Bidders 01 Section 2 - Standard Forms (Contract) 02 ❖ Form of Agreement 03 ❖ Form of Performance Guarantee 05 ❖ Form of Advance Payment Guarantee 06 ❖ Form of Retention money Guarantee 07 Section 3 - Conditions of Contract 08 Volume 2 Invitation for Bids 09 Section 4 - Form of Bid and Qualification Information 10 Section 5 - Schedule 13 Section 6 - Specifications 17 Section 7 - Bill of Quantities 18 Section 8 - Drawings 26 Section 9 - Standard Form (Bid) 35 ❖ Form of Bid Guarantee 36 Annex - 01 37 Annex - 02 38 Annex - 03 39 Annex - 04 40 1-1 VOLUME 1 SECTION - 01 INSTRUCTIONS TO BIDDERS Instructions to Bidders that will be applicable for this Contract is as given in section – 1 of the Standard Bidding Document Procurement of Works ICTAD/SBD/03 Second Edition - January 2007, published by the Construction Industry Development Authority (CIDA/ICTAD) and Subsequent Addendum 1 Issued by the ICTAD/CIDA dated 12.01.2009 The Bidders are advised to procure the above document from ICTAD/CIDA, and the Standard Bidding Document will not be issued with the Bidding Documents. Instructions to Bidders shall be read in conjunction with Conditions of Contract given in section - 3 of the same documents and the Schedule provided under section 5 of the bidding document. (Volume2)",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 41,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf",
+      "sha256": "74db877701edee4ea00a",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND IRRIGATION . MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR Improvements to Rear Access Road of Kotmale Dam from Gate G9 to Control Room. CONTRACT NO: DDG/TS/CON/HW/KOT/RD/49 Name of the Bidder: ................................................ November - 2026 TABLE OF CONTENTS Volume 1 Section 1 – Instruction to Bidders 1-1 Section 2 - Standard Forms (Contract) ❖ Form of Agreement 2-2 ❖ Form of Performance Guarantee 2-4 ❖ Form of Advance Payment Guarantee 2-5 ❖ Form of Retention money Guarantee 2-6 Section 3–Conditions of Contract 3-1 Volume 2 Invitation for Bids Section 4 - Form of Bid & Qualification Information 4-1 Section 5 –Schedule 5-1 Section 6 – Specifications 6-1 Section 7 - Bill of Quantities 7-1 Section 8 – Drawings 8-1 Section 9 – Standard Form (Bid) ❖ Form of Bid Guarantee 9-1 Annex – 01 10-1 Annex – 2a 10-2 Annex –2b 10-3 Annex – 03 11-1",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 42,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf",
+      "sha256": "748f39e6360e4f2cbb99",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT For EXTEND THE EXISTING GUARDRAIL (FENCE) STAGE-I UP TO ARAWATHTHA BRIDGE (21+710 KM) ALONG THE SERVICE ROAD AT LHS OF MINIPE (RB) TRANCE BASIN CANAL-EIC OFFICE, MAPAKADA CONTRACT NO: DDG/TS/CON/HW/MAPA/Fence/62 NAME OF THE BIDDER : ................................................ EMAIL ADDRESS : ................................................ WHATSAPP NUMBER : ................................................ NOVEMBER 2026 TABLE OF CONTENTS Volume 1 Section 1 – Instruction to Bidders 1-1 Section 2 - Standard Forms 2-1 ❖ Form of Agreement 2-2 ❖ Form of Performance Security 2-4 ❖ Form of Advance Payment Security 2-5 ❖ Form of Retention Money Guarantee 2-6 Section 3 – Conditions of Contract 3-1 Volume 2 Invitation for Bids Section 4 - Form of Bid & Qualification Information 4-1 Section 5 – Bidding Data and Contract Data 5-1 Section 6 – Specifications 6-1 Section 7 –List of Works & Bill of Quantities 7-1 Section 8 – Drawings 8-1 Section 9 – Standard Forms (Bid) 9-1 Form of Bid Security 9-2 Annex – 01 Annex – 02 Annex – 03a Annex – 03b Affidavit Annex – 04 Check list for Bidders",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 47,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf",
+      "sha256": "e1e8a5da4ed3e486dc6d",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR Construction of Turnout, Regulator Structure and Box Culvert at Ch. 0+225 Km of MD-15A Canal - Walawa CONTRACT NO: DDG/TS/CON/ W/IRR/90 NAME OF THE BIDDER : ................................................ EMAIL ADDRESS : ................................................ WHATSAPP NUMBER : ................................................ 2026 TABLE OF CONTENTS Volume 1 Section 1 – Instruction to Bidders 1 Section 2 - Standard Forms 2  Form of Agreement 3  Form of performance Security 5  Form of Advance Payment Security 6  Form of Retention Money Guarantee 7 Section 3 – Conditions of Contract 8 Volume 2 Invitation for Bids 9 Section 4 - Form of Bid & Qualification Information 10 Section 5 – Bidding Data and Contract Data 13 Section 6 – Specifications 21 Section 7 – List of Works & Bill of Quantities 22 Section 8 – Drawings 32 Section 9 – Standard Forms (Bid) 39 Form of Bid Security 40 Annex 1-Contract Management 41 Form Exp 1 (General Experience) 42 Form Exp 2 (Specific Experience) 43 Form CCC 45 Form FIN 1 46 Form FIN 2 48 Affidavit 49 Check lists for Bidders 50",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 50,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf",
+      "sha256": "4372dca5255ac39b68a3",
+      "text": "Democratic Socialist Republic of Sri Lanka Ministry of Agriculture, Livestock, Lands and Irrigation MAHAWELI AUTHORITY OF SRI LANKA PROCUREMENT OF WORKS UNDER NATIONAL COMPETITIVE BIDDING BIDDING DOCUMENT For REHABILITATION OF INSPECTION ROAD FOR THE BOTTOM OUTLET GATES AND TUNNEL IN THE RANDENIGALA DAM Contract No: DDG/TS/CON/HW/RAND/RD/54 NOVEMBER 2026 Name of Bidder Contents of Bidding Documents Volume Section Description Page Nos. 1 1 3 5 Instructions to Bidders Conditions of Contract Standard Forms (Contract) 2 2 4 6 7 8 9 10 11 Invitation for Bid Bidding Data Contract Data Specifications Form of Bid Bills of Quantities Schedules Drawings Standard Forms (Bid) Annex- 01 Check List for Bidder",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 130,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf",
+      "sha256": "42ca4e27d526a7e7ea07",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR RENOVATION OF NIKAWEWA TANK BUND ROAD (0+890 KM TO 2+300 KM), NIKAWEWA VILLAGE ROAD (NEXT TO THE SAMPATHNUWARA SCHOOL) AND ALTERNATIVE ROAD FROM SAMPATHNUWARA TO MULLAITIVU MAIN ROAD (0+000 KM TO 0+329 KM) SYSTEM “L” CONTRACT NO: DDG/TS/CON/L/RD/62 NAME OF THE BIDDER : ................................................ EMAIL ADDRESS : ................................................ WHATSAPP NUMBER : ................................................ NOVEMBER 2026 TABLE OF CONTENTS Volume 1 Section 1 - Instruction to Bidders 1-1 Section 2 - Standard Forms (Contract) ❖ Form of Agreement 2-2 ❖ Form of Performance Guarantee 2-4 ❖ Form of Advance Payment Guarantee 2-5 ❖ Form of Retention Money Guarantee 2-6 Section 3 - Conditions of Contract 3-1 Volume 2 Invitation for Bids Section 4 - Form of Bid & Qualification Information 4-2 Section 5 - Bidding Data & Contract Data 5-1 Section 6 - Specifications 6-1 Section 7 - List of Works & Bill of Quantities 7-1 Section 8 - Drawings 8-1 Section 9 - Standard Form (Bid) ❖ Form of Bid Security 9-2 Annex 01 - Contract Management 10-1 Form Exp - 1 (General Experience) 10-2 Form Exp - 2 (Specific Experience) 10-3 Form CCC 10-5 Form FIN - 1 10-6 Form FIN - 2 10-8 Annex 02 - Affidavit 10-9 Annex 03 - Check lists for Bidders 10-10 1-1 VOLUME 1 SECTION 1 INSTRUCTIONS TO BIDDERS Instructions to Bidders applicable for this Contract is that given in Section - 01 of the Standard Bidding Document for Procurement of Works, ICTAD Publication No. ICTAD/SBD/01 Second Edition - January 2007, published by the Institute for Construction Training and Development (ICTAD). This publication will not be issued with the Documents and the Bidders is advised to procure it from ICTAD. Instructions to Bidders shall be read in conjunction with Bidding Data provided under Section- 05 of the Bidding Document. Instructions to Bidders will not be a part of the Contract",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 47,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf",
+      "sha256": "b71f33a837d8d12e7254",
+      "text": "THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS AND IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BIDDING DOCUMENT FOR CONSTRUCTION OF ENTRANCE GATES AND CHAIN LINK FENCE AROUND THE FISHPONDS AT ARALAGANVILA SEED FARM IN SYSTEM \"B\" CONTRACT NO: DDG/TS/CON/B/IRR/108 NAME OF THE BIDDER : ................................................ EMAIL ADDRESS : ................................................ WHATSAPP NUMBER : ................................................ NOVEMBER 2026 TABLE OF CONTENTS Volume 1 Section 1 – Instruction to Bidders 1-1 Section 2 - Standard Forms (Contract) ❖ Form of Agreement 2-2 ❖ Form of Performance Guarantee 2-4 ❖ Form of Advance Payment Guarantee 2-5 ❖ Form of Retention Money Guarantee 2-6 Section 3–Conditions of Contract 3-1 Volume 2 Invitation for Bids Section 4 - Form of Bid and Qualification Information 4-2 Section 5 – Bidding Data and Contract Data 5-1 Section 6 – Specifications 6-1 Section 7 – List of Works and Bill of Quantities 7-1 Section 8 – Drawings 8-1 Section 9 – Standard Form (Bid) ❖ Form of Bid Security 9-2 Annex 01 - Contract Management 10-1 Form Exp - 1 (General Experience) 10-2 Form Exp - 2 (Specific Experience) 10-3 Form CCC 10-5 Form FIN - 1 10-6 Form FIN - 2 10-8 Annex 02 - Affidavit 10-9 Check lists for Bidders 10-10 1-1 VOLUME 1 SECTION 1 INSTRUCTIONS TO BIDDERS Instructions to Bidders applicable for this Contract is that given in Section - 01 of the Standard Bidding Document for Procurement of Works, ICTAD Publication No. ICTAD/SBD/01 Second Edition - January 2007, published by the Institute for Construction Training and Development (ICTAD). This publication will not be issued with the Documents, and the Bidders is advised to procure it from ICTAD. Instructions to Bidders shall be read in conjunction with Bidding Data provided under Section- 05 of the Bidding Document. Instructions to Bidders will not be a part of the Contract",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 47,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf",
+      "sha256": "2d90953c98c8f11dbd2c",
+      "text": "MINISTRY OF AGRICULTURE, LIVESTOCK, LANDS & IRRIGATION MAHAWELI AUTHORITY OF SRI LANKA BID NOTICE On behalf of the Chairman, Department Procurement Committee of Mahaweli Authority of Sri Lanka (MASL), sealed Bids will be received by the Director General, Mahaweli Authority of Sri Lanka, 9 th Floor, No. 500, T.B. Jayah Mawatha, Colombo 10, up to 11.00 hrs on 18.11.2026 for the following works. No Description of Work Contract No. Required CIDA Field and Grade of Registration Non- Refundable Bid Fee per Set of a Bidding Document (Rs.) 1 Rehabilitation of Left Bank of the Spillway Tail Canal and renovation of Rip Rap at (0+000 – 0+085) km of Bowathenna Reservoir Estimated Amount: Rs. . 44.5 Mn without VAT excluding Contingencies Contract period 280 days DDG/TS/CO N/HW/BOW/ DAM/58 Grade: C6, C5 and C4 Specialty: Irrigation and Drainage Canals Rs. 7,800.00 Bidders, who have the Grade and final of registration under the CIDA scheme of registration mentioned in the above table against the work and in the case of the contract value above Rs. 5 Mn. registered in Department of the Registrar of companies under the provision of public contract Act No. 3 of 1987 only will be eligible for bidding. Bidding will be conducted through National Competitive Bidding (NCB) and shall apply the Public Finance Circular and other Government Circulars issued time to time. Prospective Bidders can obtain the Bidding Documents by a written request on a company/firm letter head, addressed to the Deputy Director General (Technical Services), Mahaweli Authority of Sri Lanka, 3 rd Floor, No. 500, T.B. Jayah Mawatha, Colombo 10, from 28.10.2026 up to 17.11.2026 from 9.30 hrs to 15.00 hrs on working days, on payment of a non-refundable tender fee as given above per set of Bidding Documents. The Bidding documents may be available for inspection in Deputy Director General (Technical Services) Office, Mahaweli Authority of Sri Lanka, 3 rd Floor, No. 500, T.B. Jayah Mawatha, Colombo 10 for free of charge from 28.10.2026 up to 17.11.2026 from 9.30 hrs to 16.00 hrs working days and in the http//mahaweli.gov.lk website. Sealed Bids in duplicate clearly marked the contract name and the number on the top left corner of the envelope may be dispatched either by Registered Post or hand delivered to the Director General, Mahaweli Authority of Sri Lanka, 9 th Floor, No. 500, T.B. Jayah Mawatha, Colombo 10 before 11.00 hrs on 18.11.2026. Bids will be opened immediately thereafter. Bidders or their authorized representatives, not exceeding two (2) in numbers are permitted to be present at the opening of bids. For further details, please contact Technical Services Division of Mahaweli Authority of Sri Lanka on Tel: 011-2473264, 011-2689651. Director General, Mahaweli Authority of Sri Lanka",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf",
+      "sha256": "1d3d574cbcabd61e74eb",
+      "text": "1 කෘෂිකර්ම, පශු සම්පත්, ඉඩම් හා වාරිර්ාර්ම අර්ාත්‍ාාංශය ශ්‍රී ලාංකා ර්හවැලි අධිකාරිය ටෙන්ඩම දැන්ීර් ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ ටදපාත්මටම්න්ු ප්‍රසම්පාදන කමිටු සභාපති ටවනුටවන් ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ අධ්‍‍ක්ෂ ජනරාල් විසින් අාංක 500, ටී. බී. ජයා ර්ාවත්, ටකාළඹ 10, ස්ථානටේ පිහිටි ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ 09 ර්හටල්දී 2026.11.18 දින ටප.ව. 11.00 ටේලාව වන ටත්ක් පහත් සඳහන් කායමයන් සඳහා ටකාන්රාත්කරුවන් ටත්ෝරා ර්ැනීර් සඳහා මුද්‍රා ත්බන ලද ටෙන්ඩම පත් භාරර්නු ලැටේ. අාංක ටකාන්රාත් අාංකය වැඩ විස්ත්රය අවශ‍ සීඩා/ ඉක්ෙෑඩ් ටර්ණිය හා ක්ටෂ්රය ආපසු ටනාටර්වන ටෙන්ඩම ත්ැන්පත් මුදල (රු.) 1 DDG/TS/CON/H W/BOW/DAM/58 ටබෝවත්ැන්න ජලාශටේ පිොර ඇටලහි වම් ඉවුර ප්‍රතිසාංස්කරණය කිරීර් සහ ජලාශටයහි කි.මී. 0+000 සිෙ කි.මී. 0+085 දක්වා ර්ල් අුරා (Rip Rap) අලුත්වැඩියා කිරීර් (වැට් රහිත් ඇස්ත්ටම්න්ු මුදල රු. මි. 44.5 (අවිනිශ්ිත් මිල විචලනයන් අන්ත්ර්මත් ටනාටේ) සහ ටකාන්රාත් කාලය දින 280) C6, C5 ටහෝ C4 වාරිර්ාර්ම හා ජලාපවාහන සඳහා 7,800.00 ටර්ර් කායමයන් සදහා ඉල්ලුම් කිරීර්ෙ සුදුසු වනුටේ ඒ ඒ කායමය සඳහා ඉහත් සෙහටනහි සඳහන් කර ඇති ඉදිකිරීම් ටර්ණියෙ සහ ක්ටෂ්රයෙ අදාලව ඉදිකිරීම් කර්මාන්ත් සාංවධ්‍මන අධිකාරිටේ (CIDA) ලියාපදිාංි ී ඇති සහ මිලියන 5 ඉක්ර්වන ටකාන්රාත් සම්බන්ධ්‍ටයන් වන විෙ ලාංසුකරුවන් 1987 අාංක 03 දරන ටපාදු ටකාන්රාත් පනටත් විධිවිදාන යෙටත් සර්ාර්ම් ටරජිස්ොම කායමාලටේද ලියාපදිාංි ටකාන්රාත්කරුවන් පර්ණි. ටර්ර් ප්‍රසම්පාදන ක්‍රියාවලිය ජාතික ත්රර්කාරී ලාංසු කැදීර් යෙටත් සිදු කරන අත්ර, රජය විසින් වරින් වර නිකුත් කරන ලබන රාජ‍ මුල‍ චක්‍රටල්ඛනයන්ටේ සඳහන් ටකාන්ටේසි ද අදාලටේ. අදාල සුදුසුකම් සහිත් ටකාන්රාත්කරුවන් සර්ාර්ම් ලිපි ශීෂමයක් ර්ගින් ලිඛිත් ඉල්ීර්ක් ඉදිරිපත් කර මුදලින් ආපසු ටනාටර්වන ටෙන්ඩම ර්ාස්ුවක් ටර්වා ටකාළඹ 10, ටී. බී. ජයා ර්ාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ 3 වන ර්හටල් නිටයෝජ‍ අධ්‍‍ක්ෂ ජනරාල් (ත්ාක්ෂණ ටස්වා) ටේ කායමයාලටයන් ටර්ර් කායමයන් සඳහා වූ ටෙන්ඩම පත් කට්ෙල ලබා ර්ත් හැක. ටෙන්ඩම පත් නිකුත් කරනුටේ 2026.10.28 දින සිෙ 2026.11.17 දින දක්වා ටප.ව. 09.30 සිෙ ප.ව. 03.00 දක්වා සහ පර්ණි. ටෙන්ඩම පත් ටකාළඹ 10, ටී. බී. ජයා ර්ාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ 3 වන ර්හටල් නිටයෝජ‍ අධ්‍‍ක්ෂ ජනරාල් (ත්ාක්ෂණ ටස්වා) ටේ කායමයාලටයන් 2026.10.28 දින සිෙ 2026.11.17 දින දක්වා වැඩකරන දිනයන්හි ටප.ව. 09.30 සිෙ ප.ව 04.00 දක්වා කිසිදු ටර්ීර්කින් ටත්ාරව පරීක්ෂා කල හැකි අත්ර http//mahaweli.gov.lk ටවේ අඩවිය හරහාද ටෙනඩම පත් පරීක්ෂා කල හැක. කවරටේ ඉහල වම් ටකලවර ටෙන්ඩරටේ නර් සහ අාංකය පැහැදිලිව සඳහන් කර, මුල් පිෙපත් හා ත්වත් පිෙපත්කින් යුුව කවරටේ බහා මුද්‍රා ත්බන ලද ටෙන්ඩම පත් 2026.11.18 දින ටප.ව. 11.00 ෙ ටපර ලැටබන ටස් ටකාළඹ 10, ටී. බී. ජයා ර්ාවටත්, අාංක 500 දරන ස්ථානටේ පිහිටි ශ්‍රී ලාංකා ර්හවැලි අධිකාරිටේ 9 වන ර්හටල් අධ්‍‍ක්ෂ ජනරාල් ටවත් ලියාපදිාංි ත්ැපෑටලන් එවිය යුුය, නැත්ටහාත් අතින් ටර්නවිත් භාර දිය යුුය. ටෙන්ඩම පත් භාර ර්ැනීර් අවසන් වූ වහාර් ටෙන්ඩම පත් විවෘත් කරන අත්ර ටෙන්ඩම පත් ඉදිරිපත් කල ටෙන්ඩකමරුද ඔහුටේ නිටයෝජිත්යින්ද ඇුළුව ටදටදටනකුෙ ටනාවැඩි වන සාංඛ‍ාවකෙ එර් අවස්ථාවෙ සහභාගී විය හැක. ටර්ර් කායමයන් පිලිබඳ වැඩි විස්ත්ර නිටයෝජ‍ අධ්‍‍ක්ෂ ජනරාල් (ත්ාක්ෂණ ටස්වා), ශ්‍රී ලාංකා ර්හවැලි අධිකාරිය, ත්ාක්ෂණ ටස්වා අාංශය ටවතින් ලබාර්ත් හැක. දුරකථන අාංක 011-2473264, 011-2689651 අධ්‍‍ක්ෂ ජනරාල් ශ්‍රී ලාංකා ර්හවැලි අධිකාරිය",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
+    },
+    "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf": {
+      "url": "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf",
+      "sha256": "77e4e8fcd5c57667990a",
+      "text": "Democratic Socialist Republic of Sri Lanka Ministry of Agriculture, Livestock, Lands and Irrigation MAHAWELI AUTHORITY OF SRI LANKA PROCUREMENT OF WORKS UNDER NATIONAL COMPETITIVE BIDDING BIDDING DOCUMENT For REHABILITATION OF LEFT BANK OF THE SPILLWAY TAIL CANAL AND RENOVATION OF RIP-RAP AT (0+000-0+085) km OF BOWATHENNA RESERVOIR Contract No: DDG/TS/CON/HW/BOW/DAM/58 October 2026 Name of Bidder Contents of Bidding Documents Volume Section Description Page Nos. 1 1 2 3 Instructions to Bidders Standard Forms (Contract) Conditions of Contract 2 4 5 6 7 8 9 Annex- 01 Invitation for Bid Form of Bid and Qualification Information Bidding Data and Contract Data Specifications Bills of Quantities Drawings Standard Forms (Bid) Check List for Bidder",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 114,
+      "extractedAt": "2026-12-26T16:54:33.213Z",
+      "lastUsedAt": "2026-12-26T16:54:33.213Z"
     }
   }
 }

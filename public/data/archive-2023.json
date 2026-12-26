@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-26T16:36:52.247Z",
+  "generatedAt": "2026-12-26T16:54:33.213Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2023).",
   "count": 11,
   "tenders": [
@@ -55,8 +55,8 @@
       "isFixture": false,
       "contentHash": "5f79afd8be141ec0",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -116,7 +116,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "districts": [
@@ -184,14 +184,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/11/Paper-Add-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -225,8 +225,8 @@
       "isFixture": false,
       "contentHash": "c7e2db5791b7afc5",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -343,8 +343,8 @@
       "isFixture": false,
       "contentHash": "f041112c62727e91",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -404,7 +404,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "districts": [],
@@ -486,8 +486,8 @@
       "isFixture": false,
       "contentHash": "8f6cde52be5c2f43",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -547,7 +547,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "districts": [],
@@ -613,14 +613,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/download-advertisement-sinhala.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -654,8 +654,8 @@
       "isFixture": false,
       "contentHash": "e4d3c98f309f0de9",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -756,14 +756,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Advertisement-%E2%80%93-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -797,8 +797,8 @@
       "isFixture": false,
       "contentHash": "10f09a42833b2b59",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -899,14 +899,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Application-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -940,8 +940,8 @@
       "isFixture": false,
       "contentHash": "51ca281ca7837da7",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1058,8 +1058,8 @@
       "isFixture": false,
       "contentHash": "e7820752e6a7701e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1119,7 +1119,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "districts": [],
@@ -1201,8 +1201,8 @@
       "isFixture": false,
       "contentHash": "ce859c7bff854e2f",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1251,7 +1251,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "districts": [],
@@ -1324,7 +1324,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -1374,8 +1374,8 @@
       "isFixture": false,
       "contentHash": "1f957d2dfe88acc6",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1476,7 +1476,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:32:30.092Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -1526,8 +1526,8 @@
       "isFixture": false,
       "contentHash": "1e1f67d8918b0d7f",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastVerifiedAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],

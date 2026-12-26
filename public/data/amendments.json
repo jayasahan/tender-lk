@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T16:36:52.247Z",
+  "updatedAt": "2026-12-26T16:54:33.213Z",
   "items": [
+    {
+      "detectedAt": "2026-12-26T16:54:33.213Z",
+      "field": "status",
+      "previousValue": "closed",
+      "newValue": "unknown",
+      "summary": "Procurement status updated from \"closed\" to \"unknown\".",
+      "tenderId": "treasury-116",
+      "tenderTitle": "Selection of Consultancy Services of Consultant (Software Development) (Individual Consultant) for system improvements of IT Division of DFAR — DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES",
+      "procuringEntity": "DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES",
+      "referenceNumber": null
+    },
     {
       "detectedAt": "2026-12-26T15:25:34.003Z",
       "field": "status",
