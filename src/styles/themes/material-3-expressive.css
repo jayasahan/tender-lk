@@ -1,0 +1,127 @@
+/* ==========================================================================
+   Theme 03 — Material 3 Expressive
+   Tonal Surface Hierarchy, Expressive Pill Shapes & Dynamic Tonal Containers
+   ========================================================================== */
+
+[data-design-system='material-3-expressive'] {
+  --font-sans: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Inter', 'Roboto', sans-serif;
+
+  --bg-canvas: #F5FBF6;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #EAF3EC;
+  --bg-subtle: #E3EDE5;
+  --bg-hover: #D8E6DC;
+  --bg-sidebar: #EDF5EE;
+  --bg-topbar: #F5FBF6;
+
+  --text-primary: #171D1A;
+  --text-secondary: #404944;
+  --text-tertiary: #66716B;
+
+  --border-hairline: rgba(23, 29, 26, 0.11);
+  --border-strong: rgba(23, 29, 26, 0.24);
+  --border-width: 1px;
+  --border-card-width: 0px;
+
+  --brand: #0B6B51;
+  --brand-hover: #085641;
+  --brand-soft: #C5F1DE;
+  --brand-text: #00513C;
+  --brand-on: #FFFFFF;
+  --m3-primary-container: #C5F1DE;
+  --m3-on-primary-container: #002116;
+
+  --ai-accent: #3C5E8C;
+  --ai-hover: #2E4C75;
+  --ai-soft: #D6E4FF;
+  --ai-on: #FFFFFF;
+
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 24px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --radius-btn: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(23, 29, 26, 0.06);
+  --shadow-md: 0 4px 14px rgba(23, 29, 26, 0.08);
+  --shadow-lg: 0 14px 36px rgba(23, 29, 26, 0.14);
+}
+
+[data-design-system='material-3-expressive'][data-theme='dark'] {
+  --bg-canvas: #0F1512;
+  --bg-surface: #18201C;
+  --bg-surface-elevated: #212A25;
+  --bg-subtle: #25302A;
+  --bg-hover: #2D3B33;
+  --bg-sidebar: #141B18;
+  --bg-topbar: #0F1512;
+
+  --text-primary: #E0E8E2;
+  --text-secondary: #B9C7BE;
+  --text-tertiary: #8A9990;
+
+  --border-hairline: rgba(224, 232, 226, 0.12);
+  --border-strong: rgba(224, 232, 226, 0.24);
+
+  --brand: #6DDAB4;
+  --brand-hover: #89E6C5;
+  --brand-soft: #00513C;
+  --brand-text: #8AE8C7;
+  --brand-on: #003828;
+  --m3-primary-container: #00513C;
+  --m3-on-primary-container: #C5F1DE;
+
+  --ai-accent: #A9C7FF;
+  --ai-hover: #C2D7FF;
+  --ai-soft: #21416E;
+  --ai-on: #082952;
+
+  --status-ok: #7CE4B3;
+  --status-ok-bg: rgba(124, 228, 179, 0.16);
+  --status-warn: #F7C86A;
+  --status-warn-bg: rgba(247, 200, 106, 0.16);
+  --status-danger: #FFB4AB;
+  --status-danger-bg: rgba(255, 180, 171, 0.18);
+  --status-muted: #B9C7BE;
+  --status-muted-bg: rgba(185, 199, 190, 0.15);
+}
+
+/* Material 3 Expressive tonal cards, pill active indicators & chip contours */
+[data-design-system='material-3-expressive'] .surface,
+[data-design-system='material-3-expressive'] .kpi-card,
+[data-design-system='material-3-expressive'] .tender-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid transparent;
+}
+
+[data-design-system='material-3-expressive'] .tender-card:hover {
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-md);
+}
+
+[data-design-system='material-3-expressive'] .nav-item {
+  border-radius: 999px;
+  padding: 10px 16px;
+}
+
+[data-design-system='material-3-expressive'] .nav-item.active {
+  background: var(--m3-primary-container);
+  color: var(--m3-on-primary-container);
+}
+
+[data-design-system='material-3-expressive'] .btn-primary {
+  border-radius: 16px;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+[data-design-system='material-3-expressive'] .segmented-control {
+  border-radius: 999px;
+  padding: 4px;
+}
+
+[data-design-system='material-3-expressive'] .segmented-btn {
+  border-radius: 999px;
+}

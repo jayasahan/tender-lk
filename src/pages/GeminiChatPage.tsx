@@ -138,10 +138,16 @@ export function GeminiChatPage({
     <div>
       <div className="page-header">
         <div>
+          <div className="page-eyebrow">01 // Retrieval-Grounded AI Workspace</div>
           <h1 className="page-title">Gemini Procurement Intelligence</h1>
-          <p className="page-subtitle">
-            Retrieval-grounded conversational analysis across cloud & newly crawled local PROMISe tenders
-          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 6 }}>
+            <span className={`badge ${hasKey ? 'badge-ok' : 'badge-muted'}`}>
+              {hasKey ? `API Connected · ${settings.model}` : 'BYOK Not Configured (Web Handoff Ready)'}
+            </span>
+            <span className="badge badge-muted">
+              Max Output: {settings.maxOutputTokens} tokens · Scope: {candidateTenders.length} notices
+            </span>
+          </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
           <button
@@ -152,7 +158,7 @@ export function GeminiChatPage({
             <ExternalLink size={15} /> Gemini AI Pro Web Handoff
           </button>
           <button type="button" className="btn btn-primary" onClick={onOpenAiSettings}>
-            <KeyRound size={15} /> {hasKey ? `Model: ${settings.model}` : 'Configure Free API Key'}
+            <KeyRound size={15} /> {hasKey ? 'AI Settings' : 'Configure Free API Key'}
           </button>
         </div>
       </div>

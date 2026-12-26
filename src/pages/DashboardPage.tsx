@@ -81,13 +81,22 @@ export function DashboardPage({
   const featuredTenders =
     relevantTenders.length > 0 ? relevantTenders.slice(0, 6) : activeTenders.slice(0, 6);
 
+  const todayColombo = new Intl.DateTimeFormat('en-LK', {
+    timeZone: 'Asia/Colombo',
+    weekday: 'long',
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+  }).format(new Date());
+
   return (
     <div>
       <div className="page-header">
         <div>
+          <div className="page-eyebrow">01 // {todayColombo} · Asia/Colombo</div>
           <h1 className="page-title">Procurement Intelligence</h1>
           <p className="page-subtitle">
-            Live Sri Lankan government procurement monitoring · Cloud sync (08:00, 12:00, 18:00 LKT) + On-demand Sri Lanka PROMISe crawl
+            Sri Lankan government procurement terminal · Automated cloud sync (08:00, 12:00, 18:00 LKT) + on-demand Sri Lanka PROMISe crawl
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -100,15 +109,6 @@ export function DashboardPage({
           </button>
           <button
             type="button"
-            className="btn"
-            onClick={onRefreshData}
-            disabled={refreshing}
-          >
-            <RefreshCw size={15} className={refreshing ? 'spin' : ''} />
-            {refreshing ? 'Checking…' : 'Check Updates'}
-          </button>
-          <button
-            type="button"
             className="btn btn-ai"
             onClick={() => onAskGemini(featuredTenders.slice(0, 4))}
             disabled={featuredTenders.length === 0}
@@ -116,13 +116,22 @@ export function DashboardPage({
             <Sparkles size={15} />
             Ask Gemini
           </button>
+          <button
+            type="button"
+            className="btn"
+            onClick={onRefreshData}
+            disabled={refreshing}
+          >
+            <RefreshCw size={15} className={refreshing ? 'spin' : ''} />
+            {refreshing ? 'Checking…' : 'Refresh'}
+          </button>
         </div>
       </div>
 
       {localUnsyncedCount > 0 && (
         <div className="banner banner-info">
           <span>
-            <strong>{localUnsyncedCount} locally crawled PROMISe tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
+            <strong>{localUnsyncedCount} local-only PROMISe tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
           </span>
           <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('crawl')}>
             Review &amp; Sync
@@ -130,21 +139,16 @@ export function DashboardPage({
         </div>
       )}
 
-      {/* Sync freshness & source health summary strip */}
+      {/* Compact Sync Freshness & Briefing Strip */}
       {syncStatus && (
-        <div
-          className={`banner ${
-            syncStatus.sources.some((s) => s.status === 'unreachable') ? 'banner-warn' : 'banner-ok'
-          }`}
-        >
-          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
-            <strong>Last sync:</strong>
+        <div className="briefing-strip">
+          <div className="briefing-strip-meta">
             <span>
-              {formatColomboDateTime(syncStatus.lastSuccessfulAt)} ({formatRelativeTime(syncStatus.lastSuccessfulAt)})
+              <strong>Last Cloud Sync:</strong> {formatColomboDateTime(syncStatus.lastSuccessfulAt)} ({formatRelativeTime(syncStatus.lastSuccessfulAt)})
             </span>
             <span>·</span>
             <span>
-              Next scheduled: <strong>{formatColomboDateTime(syncStatus.nextScheduledColombo)}</strong>
+              <strong>Next Run:</strong> {formatColomboDateTime(syncStatus.nextScheduledColombo)}
             </span>
           </div>
           <button
@@ -235,6 +239,7 @@ export function DashboardPage({
       {/* Featured / Relevant Opportunities */}
       <div className="section-heading">
         <h2>
+          <span className="section-index">02</span>
           {relevantTenders.length > 0
             ? `Top Matches for ${activeProfile?.name}`
             : 'Latest Active Government Opportunities'}

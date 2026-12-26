@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Theme 01 — Swiss Brutalism (DEFAULT)
+   International Typographic Style + Restrained Digital Brutalism
+   ========================================================================== */
+
+[data-design-system='swiss-brutalism'] {
+  --font-sans: 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif;
+  --font-display: 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif;
+  --heading-tracking: -0.03em;
+
+  --bg-canvas: #F4F3EE;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-subtle: #EAE8E0;
+  --bg-hover: #E2DFD5;
+  --bg-sidebar: #F4F3EE;
+  --bg-topbar: #F4F3EE;
+
+  --text-primary: #111111;
+  --text-secondary: #4A4A4A;
+  --text-tertiary: #666666;
+
+  --border-hairline: #111111;
+  --border-strong: #111111;
+  --border-width: 1.5px;
+  --border-card-width: 1.5px;
+
+  --brand: #D62323;
+  --brand-hover: #B41B1B;
+  --brand-soft: rgba(214, 35, 35, 0.1);
+  --brand-text: #B41B1B;
+  --brand-on: #FFFFFF;
+
+  --ai-accent: #111111;
+  --ai-hover: #2C2C2C;
+  --ai-soft: #EAE8E0;
+  --ai-on: #FFFFFF;
+
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+  --radius-btn: 0px;
+
+  --shadow-sm: none;
+  --shadow-md: 4px 4px 0 #111111;
+  --shadow-lg: 8px 8px 0 #111111;
+  --chrome-blur: none;
+}
+
+[data-design-system='swiss-brutalism'][data-theme='dark'] {
+  --bg-canvas: #0E0E0D;
+  --bg-surface: #161614;
+  --bg-surface-elevated: #161614;
+  --bg-subtle: #22221F;
+  --bg-hover: #2B2B27;
+  --bg-sidebar: #0E0E0D;
+  --bg-topbar: #0E0E0D;
+
+  --text-primary: #F4F3EE;
+  --text-secondary: #BDBBB2;
+  --text-tertiary: #96948B;
+
+  --border-hairline: #E5E4DC;
+  --border-strong: #F4F3EE;
+
+  --brand: #FF453A;
+  --brand-hover: #E0352B;
+  --brand-soft: rgba(255, 69, 58, 0.16);
+  --brand-text: #FF6961;
+  --brand-on: #111111;
+
+  --ai-accent: #F4F3EE;
+  --ai-hover: #DCDAD0;
+  --ai-soft: #242420;
+  --ai-on: #111111;
+
+  --status-ok: #4ADE80;
+  --status-ok-bg: rgba(74, 222, 128, 0.14);
+  --status-warn: #FBBF24;
+  --status-warn-bg: rgba(251, 191, 36, 0.15);
+  --status-danger: #FF6961;
+  --status-danger-bg: rgba(255, 105, 97, 0.18);
+  --status-muted: #BDBBB2;
+  --status-muted-bg: rgba(189, 187, 178, 0.14);
+
+  --shadow-md: 4px 4px 0 #F4F3EE;
+  --shadow-lg: 8px 8px 0 #F4F3EE;
+}
+
+/* Swiss Brutalist typographic rules & structural accents */
+[data-design-system='swiss-brutalism'] .page-header {
+  border-bottom: 2px solid var(--border-strong);
+  padding-bottom: 14px;
+}
+
+[data-design-system='swiss-brutalism'] .page-title {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  font-size: clamp(22px, 2.5vw, 32px);
+}
+
+[data-design-system='swiss-brutalism'] .section-heading {
+  border-top: 2px solid var(--border-strong);
+  padding-top: 10px;
+}
+
+[data-design-system='swiss-brutalism'] .section-heading h2 {
+  text-transform: uppercase;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+[data-design-system='swiss-brutalism'] .brand-mark {
+  background: var(--text-primary);
+  color: var(--bg-surface);
+  border: 2px solid var(--border-strong);
+  box-shadow: 3px 3px 0 var(--brand);
+}
+
+[data-design-system='swiss-brutalism'] .nav-item.active {
+  background: var(--text-primary);
+  color: var(--bg-surface);
+  border-left: 4px solid var(--brand);
+}
+
+[data-design-system='swiss-brutalism'] .nav-item.active .nav-badge {
+  background: var(--brand);
+  color: #FFFFFF;
+}
+
+[data-design-system='swiss-brutalism'] .kpi-value {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+[data-design-system='swiss-brutalism'] .kpi-label {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+[data-design-system='swiss-brutalism'] .btn {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+[data-design-system='swiss-brutalism'] .btn-primary {
+  box-shadow: 3px 3px 0 var(--border-strong);
+}
+
+[data-design-system='swiss-brutalism'] .btn-primary:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--border-strong);
+}
+
+[data-design-system='swiss-brutalism'] .badge {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 10.5px;
+  font-weight: 700;
+  border: 1px solid currentColor;
+}
+
+[data-design-system='swiss-brutalism'] .tender-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-md);
+}

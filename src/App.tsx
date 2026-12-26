@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity,
   BookmarkCheck,
@@ -9,6 +9,7 @@ import {
   Home,
   KeyRound,
   Moon,
+  Palette,
   Radio,
   RefreshCw,
   Search,
@@ -54,6 +55,14 @@ import {
   type RecentViewEntry,
   type UiPreferences,
 } from './lib/storage';
+import {
+  applyAppearanceToDocument,
+  loadAppearanceSettings,
+  resetAppearanceSettings,
+  resolveColorMode,
+  saveAppearanceSettings,
+  type AppearanceSettings,
+} from './lib/themeEngine';
 import { evaluateTenderRelevance } from './lib/relevance';
 import { formatRelativeTime } from './lib/format';
 import { getStoredGeminiApiKey } from './lib/geminiClient';
@@ -63,6 +72,7 @@ import { TenderDetailPage } from './pages/TenderDetailPage';
 import { CrawlPromisePage } from './pages/CrawlPromisePage';
 import { GeminiChatPage } from './pages/GeminiChatPage';
 import { AiSettingsPage } from './pages/AiSettingsPage';
+import { AppearanceSettingsPage } from './pages/AppearanceSettingsPage';
 import {
   CalendarPage,
   ComparePage,
@@ -81,6 +91,7 @@ type RouteState =
   | { page: 'crawl'; autoImportClipboard: boolean }
   | { page: 'gemini'; focusedTenderId: string | null }
   | { page: 'ai-settings' }
+  | { page: 'appearance' }
   | { page: 'digests' }
   | { page: 'saved' }
   | { page: 'calendar' }
@@ -103,6 +114,7 @@ function parseHashRoute(): RouteState {
     return { page: 'gemini', focusedTenderId: params.get('tender') };
   }
   if (pathPart === 'ai-settings') return { page: 'ai-settings' };
+  if (pathPart === 'appearance' || pathPart === 'themes') return { page: 'appearance' };
   if (pathPart === 'digests') return { page: 'digests' };
   if (pathPart === 'saved' || pathPart === 'shortlist') return { page: 'saved' };
   if (pathPart === 'calendar') return { page: 'calendar' };
@@ -140,7 +152,9 @@ export function App() {
   const [crawlHistory, setCrawlHistory] = useState<CrawlRunTelemetry[]>([]);
   const [chatHistory, setChatHistory] = useState<GeminiChatMessage[]>([]);
   const [prefs, setPrefs] = useState<UiPreferences>(loadPreferences);
+  const [appearance, setAppearance] = useState<AppearanceSettings>(loadAppearanceSettings);
   const [, setKeyRevision] = useState(0);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
 
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
@@ -157,25 +171,50 @@ export function App() {
   }, []);
 
   const navigate = useCallback((target: string) => {
-    window.location.hash = `#/${target}`;
+    const clean = target.replace(/^#\/?/, '');
+    window.location.hash = `#/${clean}`;
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, []);
 
+  const handleUpdateAppearance = useCallback((patch: Partial<AppearanceSettings>) => {
+    setAppearance((prev) => {
+      const next = { ...prev, ...patch };
+      saveAppearanceSettings(next);
+      applyAppearanceToDocument(next);
+      return next;
+    });
+  }, []);
+
+  const handleResetAppearance = useCallback(() => {
+    const fresh = resetAppearanceSettings();
+    setAppearance(fresh);
+    showToast('Reset appearance to default Swiss Brutalism theme.');
+  }, [showToast]);
+
   useEffect(() => {
-    const applyTheme = () => {
-      const resolved =
-        prefs.theme === 'system'
-          ? window.matchMedia('(prefers-color-scheme: dark)').matches
-            ? 'dark'
-            : 'light'
-          : prefs.theme;
-      document.documentElement.setAttribute('data-theme', resolved);
-    };
-    applyTheme();
+    applyAppearanceToDocument(appearance);
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    mq.addEventListener('change', applyTheme);
-    return () => mq.removeEventListener('change', applyTheme);
-  }, [prefs.theme]);
+    const onChange = () => applyAppearanceToDocument(appearance);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [appearance]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isEditing =
+        target?.tagName === 'INPUT' ||
+        target?.tagName === 'TEXTAREA' ||
+        target?.tagName === 'SELECT' ||
+        target?.isContentEditable;
+      if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey && !isEditing) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     const onHash = () => {
@@ -455,21 +494,27 @@ export function App() {
     { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
     { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length || null },
     { id: 'sync', label: 'Source Health', icon: Activity, badge: null },
+    { id: 'appearance', label: 'Appearance & Themes', icon: Palette, badge: null },
     { id: 'ai-settings', label: 'AI & API Key', icon: KeyRound, badge: null },
     { id: 'settings', label: 'Settings', icon: Settings, badge: null },
   ];
 
   const isPublicShare = route.page === 'tender' && route.publicShare;
+  const resolvedColorMode = resolveColorMode(appearance.colorMode);
 
   return (
     <div className="app-shell">
+      <a href="#main-content" className="skip-link">
+        Skip to content
+      </a>
+
       {!isPublicShare && (
         <aside className="desktop-sidebar" aria-label="Primary navigation">
           <div className="brand-header">
             <div className="brand-mark">T</div>
             <div>
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">v1.1 · Sri Lanka</div>
+              <div className="brand-subtitle">v1.2 · Sri Lanka</div>
             </div>
           </div>
 
@@ -482,9 +527,10 @@ export function App() {
                   key={item.id}
                   type="button"
                   className={`nav-item ${active ? 'active' : ''}`}
+                  aria-current={active ? 'page' : undefined}
                   onClick={() => navigate(item.id)}
                 >
-                  <Icon size={17} />
+                  <Icon size={16} />
                   <span>{item.label}</span>
                   {item.badge !== null && <span className="nav-badge">{item.badge}</span>}
                 </button>
@@ -509,7 +555,7 @@ export function App() {
               </div>
               <div className="sync-mini-row" style={{ marginTop: 4 }}>
                 <span>Cost</span>
-                <span style={{ color: 'var(--brand)', fontWeight: 600 }}>$0 / mo</span>
+                <span style={{ color: 'var(--brand-text)', fontWeight: 700 }}>$0 / mo</span>
               </div>
             </div>
           </div>
@@ -519,11 +565,12 @@ export function App() {
       <div className="main-stage" style={isPublicShare ? { marginLeft: 0 } : undefined}>
         <header className="topbar">
           <div className="topbar-search">
-            <Search size={16} className="search-icon" />
+            <Search size={15} className="search-icon" />
             <input
+              ref={searchInputRef}
               type="search"
               aria-label="Search Sri Lankan tenders"
-              placeholder="Search tenders, ministries, IFB refs, districts, or categories..."
+              placeholder="Search tenders, ministries, IFB refs, districts..."
               value={searchQuery}
               onChange={(e) => {
                 setSearchQuery(e.target.value);
@@ -532,31 +579,31 @@ export function App() {
                 }
               }}
             />
+            <span className="search-kbd" aria-hidden="true">/</span>
           </div>
 
           <div className="topbar-actions">
             <button
               type="button"
               className="btn btn-ghost btn-icon"
-              aria-label="Shortlisted tenders"
-              title="Shortlist"
-              onClick={() => navigate('saved')}
+              aria-label="Appearance and themes"
+              title="Appearance & Themes"
+              onClick={() => navigate('appearance')}
             >
-              <BookmarkCheck size={17} />
+              <Palette size={17} />
             </button>
             <button
               type="button"
               className="btn btn-ghost btn-icon"
               aria-label="Toggle light or dark mode"
-              title="Toggle theme"
+              title="Toggle light/dark mode"
               onClick={() =>
-                handleUpdatePrefs({
-                  ...prefs,
-                  theme: prefs.theme === 'dark' ? 'light' : 'dark',
+                handleUpdateAppearance({
+                  colorMode: resolvedColorMode === 'dark' ? 'light' : 'dark',
                 })
               }
             >
-              {prefs.theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+              {resolvedColorMode === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
             </button>
             <button
               type="button"
@@ -570,7 +617,7 @@ export function App() {
           </div>
         </header>
 
-        <main className="content-container">
+        <main id="main-content" className="content-container">
           {offline && (
             <div className="banner banner-warn">
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -673,6 +720,13 @@ export function App() {
               onToast={showToast}
               onKeyChanged={() => setKeyRevision((r) => r + 1)}
             />
+          ) : route.page === 'appearance' ? (
+            <AppearanceSettingsPage
+              appearance={appearance}
+              onUpdateAppearance={handleUpdateAppearance}
+              onResetAppearance={handleResetAppearance}
+              onNavigate={navigate}
+            />
           ) : route.page === 'digests' ? (
             <DigestsPage
               digests={digests}
@@ -719,6 +773,9 @@ export function App() {
             <SettingsPage
               profiles={profiles}
               prefs={prefs}
+              appearance={appearance}
+              syncStatus={syncStatus}
+              localUnsyncedCount={localUnsyncedCount}
               canInstallPwa={Boolean(installPrompt)}
               onInstallPwa={async () => {
                 if (!installPrompt) return;
@@ -728,7 +785,7 @@ export function App() {
               onSaveProfile={handleSaveProfile}
               onDeleteProfile={handleDeleteProfile}
               onSelectActiveProfile={handleSelectActiveProfile}
-              onUpdatePrefs={handleUpdatePrefs}
+              onUpdateAppearance={handleUpdateAppearance}
               onExportBackup={exportWorkspaceBackup}
               onImportBackup={handleImportBackup}
               onClearAllPrivateData={handleClearPrivate}
@@ -763,7 +820,7 @@ export function App() {
         </main>
       </div>
 
-      {/* Mobile iOS-style Translucent Bottom Tab Bar: Home, Explore, Crawl, Gemini, Settings */}
+      {/* Adaptive Mobile Bottom Tab Bar: Home, Explore, Crawl, Gemini, Settings */}
       {!isPublicShare && (
         <nav className="mobile-tabbar" aria-label="Mobile navigation">
           <button
@@ -787,20 +844,24 @@ export function App() {
             className={`mobile-tab ${route.page === 'crawl' ? 'active' : ''}`}
             onClick={() => navigate('crawl')}
           >
-            <Radio size={20} color="var(--brand)" />
-            <span style={{ color: 'var(--brand)', fontWeight: 600 }}>Crawl</span>
+            <Radio size={20} />
+            <span>Crawl</span>
           </button>
           <button
             type="button"
             className={`mobile-tab ${route.page === 'gemini' ? 'active' : ''}`}
             onClick={() => navigate('gemini')}
           >
-            <Sparkles size={20} color="var(--ai-accent)" />
-            <span style={{ color: 'var(--ai-accent)' }}>Gemini</span>
+            <Sparkles size={20} />
+            <span>Gemini</span>
           </button>
           <button
             type="button"
-            className={`mobile-tab ${route.page === 'settings' || route.page === 'ai-settings' ? 'active' : ''}`}
+            className={`mobile-tab ${
+              route.page === 'settings' || route.page === 'ai-settings' || route.page === 'appearance'
+                ? 'active'
+                : ''
+            }`}
             onClick={() => navigate('settings')}
           >
             <Settings size={20} />

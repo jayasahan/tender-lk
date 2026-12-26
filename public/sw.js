@@ -1,10 +1,11 @@
-const CACHE_VERSION = 'tender-lk-v1.1.0';
+const CACHE_VERSION = 'tender-lk-v1.2.0';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
 const SHELL_ASSETS = [
   './',
   './index.html',
+  './theme-init.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',

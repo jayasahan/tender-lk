@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Tender LK v1.2 — Semantic Design System Tokens & Accessibility Modifiers
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: 'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-display: 'Helvetica Neue', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-size-base: 15px;
+  --heading-transform: none;
+  --heading-tracking: -0.025em;
+  --label-tracking: 0.05em;
+
+  /* Surface & Semantic Colors (overridden per theme) */
+  --bg-canvas: #F4F3EE;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-subtle: #EAE8E1;
+  --bg-hover: #E6E4DC;
+  --bg-sidebar: #F4F3EE;
+  --bg-topbar: #F4F3EE;
+
+  --text-primary: #111111;
+  --text-secondary: #525252;
+  --text-tertiary: #666666;
+
+  --border-hairline: #111111;
+  --border-strong: #111111;
+  --border-width: 1.5px;
+  --border-card-width: 1.5px;
+
+  --brand: #D62323;
+  --brand-hover: #B41B1B;
+  --brand-soft: rgba(214, 35, 35, 0.1);
+  --brand-text: #B41B1B;
+  --brand-on: #FFFFFF;
+
+  --ai-accent: #111111;
+  --ai-hover: #2E2E2E;
+  --ai-soft: rgba(17, 17, 17, 0.08);
+  --ai-on: #FFFFFF;
+
+  --status-ok: #136F3A;
+  --status-ok-bg: rgba(19, 111, 58, 0.12);
+  --status-warn: #9A4A00;
+  --status-warn-bg: rgba(154, 74, 0, 0.12);
+  --status-danger: #C81E1E;
+  --status-danger-bg: rgba(200, 30, 30, 0.12);
+  --status-muted: #525252;
+  --status-muted-bg: rgba(82, 82, 82, 0.12);
+
+  /* Geometry & Elevation */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+  --radius-btn: 0px;
+
+  --shadow-sm: none;
+  --shadow-md: 4px 4px 0 var(--border-strong);
+  --shadow-lg: 8px 8px 0 var(--border-strong);
+
+  /* Material / Blur (enabled selectively by Glass & Fluent themes) */
+  --chrome-blur: none;
+  --chrome-specular: none;
+
+  /* Density & Spacing */
+  --space-page-x: 28px;
+  --space-page-y: 24px;
+  --space-card: 18px;
+  --space-gap: 14px;
+  --control-height: 38px;
+  --sidebar-width: 256px;
+  --mobile-tab-height: 64px;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-med: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* M3 Tonal defaults */
+  --m3-primary-container: var(--brand-soft);
+  --m3-on-primary-container: var(--brand-text);
+}
+
+/* Density Modes */
+[data-density='compact'] {
+  --space-page-x: 20px;
+  --space-page-y: 16px;
+  --space-card: 13px;
+  --space-gap: 10px;
+  --control-height: 34px;
+}
+
+/* Font Size Scaling */
+[data-font-size='sm'] {
+  --font-size-base: 14px;
+}
+[data-font-size='lg'] {
+  --font-size-base: 16.5px;
+}
+
+/* Reduced Motion */
+[data-reduced-motion='true'] *,
+[data-reduced-motion='true'] *::before,
+[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Reduced Transparency (disables glass blur & enforces solid readable chrome) */
+[data-reduced-transparency='true'] {
+  --chrome-blur: none !important;
+  --chrome-specular: none !important;
+  --bg-surface-elevated: var(--bg-surface) !important;
+  --bg-sidebar: var(--bg-surface) !important;
+  --bg-topbar: var(--bg-surface) !important;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --chrome-blur: none !important;
+    --chrome-specular: none !important;
+  }
+}
+
+/* High Contrast Accessibility Enhancement */
+[data-high-contrast='true'] {
+  --border-width: 2px;
+  --border-card-width: 2px;
+}
+
+[data-high-contrast='true'][data-theme='light'] {
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EDEDED;
+  --text-primary: #000000;
+  --text-secondary: #1F1F1F;
+  --text-tertiary: #2E2E2E;
+  --border-hairline: #000000;
+  --border-strong: #000000;
+}
+
+[data-high-contrast='true'][data-theme='dark'] {
+  --bg-canvas: #000000;
+  --bg-surface: #0A0A0A;
+  --bg-subtle: #1A1A1A;
+  --text-primary: #FFFFFF;
+  --text-secondary: #E5E5E5;
+  --text-tertiary: #CCCCCC;
+  --border-hairline: #FFFFFF;
+  --border-strong: #FFFFFF;
+}

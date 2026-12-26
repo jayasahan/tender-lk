@@ -1,11 +1,17 @@
 import { useState } from 'react';
 import {
+  Bell,
   Calendar as CalendarIcon,
   CheckCircle2,
+  CloudUpload,
   Download,
   ExternalLink,
   GitCompare,
+  Info,
+  KeyRound,
+  Palette,
   Plus,
+  Radio,
   RefreshCw,
   ShieldAlert,
   Smartphone,
@@ -23,6 +29,12 @@ import type {
   UserTenderState,
 } from '../types/tender';
 import type { LocalWorkspaceBackup, UiPreferences } from '../lib/storage';
+import {
+  DESIGN_SYSTEMS,
+  type AppearanceSettings,
+} from '../lib/themeEngine';
+import { detectPlatformCapability } from '../lib/mobileCrawler';
+import { getStoredGeminiApiKey } from '../lib/geminiClient';
 import {
   formatColomboDateTime,
   formatCountdown,
@@ -703,16 +715,18 @@ export function SyncHealthPage({
   );
 }
 
-/* 6. Settings, Business Profiles, PWA Install & Private Data Backup Page */
+/* 6. Unified Settings Hub: Appearance, AI, Crawler, GitHub Sync, Business Profiles, Notifications, Privacy, Diagnostics */
 export function SettingsPage({
   profiles,
-  prefs,
+  appearance,
+  syncStatus,
+  localUnsyncedCount,
   canInstallPwa,
   onInstallPwa,
   onSaveProfile,
   onDeleteProfile,
   onSelectActiveProfile,
-  onUpdatePrefs,
+  onUpdateAppearance,
   onExportBackup,
   onImportBackup,
   onClearAllPrivateData,
@@ -720,13 +734,16 @@ export function SettingsPage({
   onToast,
 }: {
   profiles: BusinessProfile[];
-  prefs: UiPreferences;
+  prefs?: UiPreferences;
+  appearance: AppearanceSettings;
+  syncStatus: SyncStatus | null;
+  localUnsyncedCount: number;
   canInstallPwa: boolean;
   onInstallPwa: () => void;
   onSaveProfile: (p: BusinessProfile) => Promise<void>;
   onDeleteProfile: (id: string) => Promise<void>;
   onSelectActiveProfile: (id: string) => Promise<void>;
-  onUpdatePrefs: (next: UiPreferences) => void;
+  onUpdateAppearance: (patch: Partial<AppearanceSettings>) => void;
   onExportBackup: () => Promise<LocalWorkspaceBackup>;
   onImportBackup: (b: LocalWorkspaceBackup) => Promise<void>;
   onClearAllPrivateData: () => Promise<void>;
@@ -744,6 +761,25 @@ export function SettingsPage({
   const [certs, setCerts] = useState('ISO 9001, Business Registration');
   const [resources, setResources] = useState('');
   const [excluded, setExcluded] = useState('');
+  const [notifClosingDays, setNotifClosingDays] = useState<number>(() => {
+    try {
+      return Number(localStorage.getItem('tender-lk-notif-days')) || 7;
+    } catch {
+      return 7;
+    }
+  });
+  const [notifDigests, setNotifDigests] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('tender-lk-notif-digests') !== 'false';
+    } catch {
+      return true;
+    }
+  });
+
+  const activeThemeMeta =
+    DESIGN_SYSTEMS.find((d) => d.id === appearance.designSystem) ?? DESIGN_SYSTEMS[0];
+  const capability = detectPlatformCapability();
+  const hasGeminiKey = getStoredGeminiApiKey().trim().length > 0;
 
   const handleSave = async () => {
     if (!name.trim()) {
@@ -786,70 +822,195 @@ export function SettingsPage({
     a.download = `tender-lk-private-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    onToast('Private workspace backup downloaded.');
+    onToast('Private workspace backup downloaded (credentials excluded).');
   };
 
   return (
     <div>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Settings &amp; Business Profiles</h1>
+          <div className="page-eyebrow">01 // System Configuration &amp; Privacy</div>
+          <h1 className="page-title">Settings</h1>
           <p className="page-subtitle">
-            All profiles, saved tenders, and notes are stored strictly on your device (IndexedDB) — never sent to GitHub
+            Manage themes, Gemini BYOK, PROMISe crawling, GitHub sync, business profiles, notifications, and local privacy.
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          <button type="button" className="btn btn-primary" onClick={() => onNavigate('crawl')}>
-            Crawl PROMISe Now
+          <button type="button" className="btn btn-primary" onClick={() => onNavigate('appearance')}>
+            <Palette size={14} /> Appearance &amp; Themes
           </button>
           <button type="button" className="btn btn-ai" onClick={() => onNavigate('ai-settings')}>
-            <Sparkles size={14} /> Gemini API Key (BYOK)
+            <Sparkles size={14} /> AI &amp; API Key
           </button>
         </div>
       </div>
 
-      {/* Appearance & PWA Install */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16, marginBottom: 20 }}>
+      {/* Unified Settings Hub Navigation Cards (Sections 01 - 04) */}
+      <div className="settings-hub-grid" style={{ marginBottom: 20 }}>
+        <button type="button" className="settings-hub-card" onClick={() => onNavigate('appearance')}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+            <Palette size={18} color="var(--brand)" />
+            <span className="badge badge-brand">{activeThemeMeta.name}</span>
+          </div>
+          <strong style={{ fontSize: 15 }}>Appearance &amp; Themes</strong>
+          <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            6 design systems · {appearance.colorMode} mode · {appearance.density} density
+          </span>
+        </button>
+
+        <button type="button" className="settings-hub-card" onClick={() => onNavigate('ai-settings')}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+            <KeyRound size={18} color="var(--ai-accent)" />
+            <span className={`badge ${hasGeminiKey ? 'badge-ok' : 'badge-muted'}`}>
+              {hasGeminiKey ? 'BYOK Active' : 'Web Handoff'}
+            </span>
+          </div>
+          <strong style={{ fontSize: 15 }}>AI &amp; API Key</strong>
+          <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            Google AI Studio free-tier key, model selector, token budget &amp; quota guard
+          </span>
+        </button>
+
+        <button type="button" className="settings-hub-card" onClick={() => onNavigate('crawl')}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+            <Radio size={18} color="var(--brand)" />
+            <span className="badge badge-muted">{capability.recommendedMethod}</span>
+          </div>
+          <strong style={{ fontSize: 15 }}>Crawler Settings</strong>
+          <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            {capability.platformLabel} · Android APK, iOS Shortcut, Windows Crawler &amp; Manual Import
+          </span>
+        </button>
+
+        <button type="button" className="settings-hub-card" onClick={() => onNavigate('sync')}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+            <CloudUpload size={18} color="var(--status-ok)" />
+            <span className={`badge ${localUnsyncedCount > 0 ? 'badge-warn' : 'badge-ok'}`}>
+              {localUnsyncedCount > 0 ? `${localUnsyncedCount} Unsynced` : 'Cloud Synced'}
+            </span>
+          </div>
+          <strong style={{ fontSize: 15 }}>GitHub Synchronization</strong>
+          <span style={{ fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            3× daily Asia/Colombo GitHub Actions + reviewable PR publishing for local crawls
+          </span>
+        </button>
+      </div>
+
+      {/* Quick Appearance & PWA Install + Notifications */}
+      <div className="two-col-grid" style={{ marginBottom: 20 }}>
         <section className="surface surface-padded">
-          <h2 style={{ margin: '0 0 12px', fontSize: 16, fontFamily: 'var(--font-display)' }}>
-            Appearance
+          <h2 style={{ margin: '0 0 10px', fontSize: 15.5, fontFamily: 'var(--font-display)' }}>
+            Quick Display Controls &amp; PWA Install
           </h2>
-          <div className="segmented-control">
-            {(['system', 'light', 'dark'] as const).map((mode) => (
-              <button
-                key={mode}
-                type="button"
-                className={`segmented-btn ${prefs.theme === mode ? 'active' : ''}`}
-                onClick={() => onUpdatePrefs({ ...prefs, theme: mode })}
-              >
-                {mode.charAt(0).toUpperCase() + mode.slice(1)}
+          <div className="toggle-row">
+            <span style={{ fontSize: 13, fontWeight: 600 }}>Color Mode</span>
+            <div className="segmented-control">
+              {(['system', 'light', 'dark'] as const).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  className={`segmented-btn ${appearance.colorMode === mode ? 'active' : ''}`}
+                  onClick={() => onUpdateAppearance({ colorMode: mode })}
+                >
+                  {mode.charAt(0).toUpperCase() + mode.slice(1)}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="toggle-row">
+            <span style={{ fontSize: 13, fontWeight: 600 }}>Density</span>
+            <div className="segmented-control">
+              {(['comfortable', 'compact'] as const).map((d) => (
+                <button
+                  key={d}
+                  type="button"
+                  className={`segmented-btn ${appearance.density === d ? 'active' : ''}`}
+                  onClick={() => onUpdateAppearance({ density: d })}
+                >
+                  {d === 'comfortable' ? 'Comfortable' : 'Compact'}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div style={{ marginTop: 12 }}>
+            <div style={{ fontSize: 13, fontWeight: 600, marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <Smartphone size={15} /> Install Tender LK (PWA)
+            </div>
+            {canInstallPwa ? (
+              <button type="button" className="btn btn-primary btn-sm" onClick={onInstallPwa}>
+                Install Tender LK on This Device
               </button>
-            ))}
+            ) : (
+              <ul style={{ margin: 0, paddingLeft: 18, fontSize: 12, color: 'var(--text-secondary)' }}>
+                <li><strong>iPhone / iPad:</strong> Safari Share → <em>Add to Home Screen</em>.</li>
+                <li><strong>Android:</strong> Chrome menu (⋮) → <em>Install app</em>, or use the native APK.</li>
+                <li><strong>Desktop:</strong> Click the install icon in Chrome / Edge address bar.</li>
+              </ul>
+            )}
           </div>
         </section>
 
+        {/* Section 06: Notifications */}
         <section className="surface surface-padded">
-          <h2 style={{ margin: '0 0 8px', fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 8 }}>
-            <Smartphone size={17} /> Install Tender LK App (PWA)
+          <h2 style={{ margin: '0 0 10px', fontSize: 15.5, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Bell size={16} /> Notifications &amp; Digest Alerts
           </h2>
-          {canInstallPwa ? (
-            <button type="button" className="btn btn-primary" onClick={onInstallPwa}>
-              Install Tender LK on This Device
-            </button>
-          ) : (
-            <ul style={{ margin: 0, paddingLeft: 18, fontSize: 12.5, color: 'var(--text-secondary)' }}>
-              <li><strong>iPhone / iPad (Safari):</strong> Tap Share → <em>Add to Home Screen</em>.</li>
-              <li><strong>Android (Chrome):</strong> Tap menu (⋮) → <em>Install app</em>.</li>
-              <li><strong>macOS / Windows (Chrome / Edge):</strong> Click the install icon in the address bar.</li>
-            </ul>
-          )}
+          <p style={{ margin: '0 0 10px', fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            In-app deadline alerts and morning/midday/evening Colombo digest highlights (zero paid push infrastructure required).
+          </p>
+          <div className="toggle-row">
+            <div>
+              <div style={{ fontSize: 13, fontWeight: 600 }}>Show Daily Briefing Digests</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>08:00, 12:00 &amp; 18:00 LKT summaries</div>
+            </div>
+            <input
+              type="checkbox"
+              aria-label="Show Daily Briefing Digests"
+              checked={notifDigests}
+              onChange={(e) => {
+                setNotifDigests(e.target.checked);
+                try {
+                  localStorage.setItem('tender-lk-notif-digests', String(e.target.checked));
+                } catch {
+                  // ignore
+                }
+                onToast('Updated digest notification preference.');
+              }}
+              style={{ width: 19, height: 19, accentColor: 'var(--brand)' }}
+            />
+          </div>
+          <div className="toggle-row">
+            <div>
+              <div style={{ fontSize: 13, fontWeight: 600 }}>Closing-Soon Alert Window</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>Highlight deadlines within N days</div>
+            </div>
+            <select
+              className="field-select"
+              aria-label="Closing soon alert window"
+              value={notifClosingDays}
+              onChange={(e) => {
+                const days = Number(e.target.value);
+                setNotifClosingDays(days);
+                try {
+                  localStorage.setItem('tender-lk-notif-days', String(days));
+                } catch {
+                  // ignore
+                }
+                onToast(`Closing-soon alert window set to ${days} days.`);
+              }}
+            >
+              <option value={3}>3 days</option>
+              <option value={7}>7 days</option>
+              <option value={14}>14 days</option>
+            </select>
+          </div>
         </section>
       </div>
 
-      {/* Business Profiles */}
+      {/* Section 05: Business Profiles */}
       <section className="surface surface-padded" style={{ marginBottom: 20 }}>
-        <h2 style={{ margin: '0 0 6px', fontSize: 17, fontFamily: 'var(--font-display)' }}>
-          Business Profiles (Relevance Ranking)
+        <h2 style={{ margin: '0 0 6px', fontSize: 16.5, fontFamily: 'var(--font-display)' }}>
+          <span className="section-index">05</span> Business Profiles (Relevance Ranking)
         </h2>
         <p style={{ margin: '0 0 14px', fontSize: 13, color: 'var(--text-secondary)' }}>
           Configure one or more company profiles to rank tenders transparently as <strong>Pursue</strong>, <strong>Investigate</strong>, or <strong>Low Fit</strong>.
@@ -922,7 +1083,7 @@ export function SettingsPage({
             <input id="bp-ind" className="field-input" style={{ width: '100%' }} value={industries} onChange={(e) => setIndustries(e.target.value)} />
           </div>
           <div>
-            <label className="field-label" htmlFor="bp-prod">Products & Services Keywords</label>
+            <label className="field-label" htmlFor="bp-prod">Products &amp; Services Keywords</label>
             <input id="bp-prod" className="field-input" style={{ width: '100%' }} value={products} onChange={(e) => setProducts(e.target.value)} />
           </div>
           <div>
@@ -962,51 +1123,68 @@ export function SettingsPage({
         </div>
       </section>
 
-      {/* Private Local Data Backup & Reset */}
-      <section className="surface surface-padded">
-        <h2 style={{ margin: '0 0 6px', fontSize: 17, fontFamily: 'var(--font-display)' }}>
-          Private Local Data Portability & Privacy
-        </h2>
-        <p style={{ margin: '0 0 14px', fontSize: 13, color: 'var(--text-secondary)' }}>
-          Transfer your private bookmarks, notes, tasks, and business profiles between your phone and laptop using an encrypted-safe local JSON file — zero cloud database required.
-        </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-          <button type="button" className="btn" onClick={handleDownloadBackup}>
-            <Download size={15} /> Export Private Backup (.json)
-          </button>
-          <label className="btn" style={{ display: 'inline-flex' }}>
-            <Upload size={15} /> Import Private Backup
-            <input
-              type="file"
-              accept=".json"
-              style={{ display: 'none' }}
-              onChange={async (e) => {
-                const f = e.target.files?.[0];
-                if (!f) return;
-                try {
-                  const parsed = JSON.parse(await f.text()) as LocalWorkspaceBackup;
-                  await onImportBackup(parsed);
-                  onToast('Private workspace backup restored.');
-                } catch {
-                  onToast('Invalid backup JSON file.');
+      {/* Section 07: Privacy & Local Data + Section 08: About & Diagnostics */}
+      <div className="two-col-grid">
+        <section className="surface surface-padded">
+          <h2 style={{ margin: '0 0 6px', fontSize: 16, fontFamily: 'var(--font-display)' }}>
+            <span className="section-index">07</span> Privacy &amp; Local Data
+          </h2>
+          <p style={{ margin: '0 0 14px', fontSize: 13, color: 'var(--text-secondary)' }}>
+            Export bookmarks, notes, tasks, and business profiles as local JSON. API keys and GitHub tokens are{' '}
+            <strong>strictly excluded</strong> from backups.
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            <button type="button" className="btn btn-sm" onClick={handleDownloadBackup}>
+              <Download size={14} /> Export Backup (.json)
+            </button>
+            <label className="btn btn-sm" style={{ display: 'inline-flex' }}>
+              <Upload size={14} /> Import Backup
+              <input
+                type="file"
+                accept=".json"
+                style={{ display: 'none' }}
+                onChange={async (e) => {
+                  const f = e.target.files?.[0];
+                  if (!f) return;
+                  try {
+                    const parsed = JSON.parse(await f.text()) as LocalWorkspaceBackup;
+                    await onImportBackup(parsed);
+                    onToast('Private workspace backup restored.');
+                  } catch {
+                    onToast('Invalid backup JSON file.');
+                  }
+                }}
+              />
+            </label>
+            <button
+              type="button"
+              className="btn btn-sm btn-danger"
+              onClick={async () => {
+                if (window.confirm('Clear all private saved tenders, notes, profiles, and local imports on this device?')) {
+                  await onClearAllPrivateData();
+                  onToast('All private local data cleared.');
                 }
               }}
-            />
-          </label>
-          <button
-            type="button"
-            className="btn btn-danger"
-            onClick={async () => {
-              if (window.confirm('Clear all private saved tenders, notes, profiles, and local imports on this device?')) {
-                await onClearAllPrivateData();
-                onToast('All private local data cleared.');
-              }
-            }}
-          >
-            <Trash2 size={15} /> Clear Local Private Data
-          </button>
-        </div>
-      </section>
+            >
+              <Trash2 size={14} /> Clear Local Data
+            </button>
+          </div>
+        </section>
+
+        <section className="surface surface-padded">
+          <h2 style={{ margin: '0 0 10px', fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
+            <Info size={16} /> <span className="section-index">08</span> About &amp; Diagnostics
+          </h2>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5, color: 'var(--text-secondary)' }}>
+            <div><strong>Version:</strong> Tender LK v1.2.0 (Zero-Cost Architecture)</div>
+            <div><strong>Active Design System:</strong> {activeThemeMeta.name} ({appearance.colorMode} · {appearance.density})</div>
+            <div><strong>Runtime Platform:</strong> {capability.platformLabel}</div>
+            <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? 'Supported (v1.2.0 cache)' : 'Unavailable'}</div>
+            <div><strong>Cloud Dataset Freshness:</strong> {syncStatus?.lastSuccessfulAt ? formatColomboDateTime(syncStatus.lastSuccessfulAt) : 'Cached / Loading'}</div>
+            <div><strong>Hosting Cost:</strong> $0 / month (GitHub Pages + GitHub Actions Free)</div>
+          </div>
+        </section>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Theme 06 — Editorial / Financial Newspaper
+   Serif Broadsheet Headlines, Warm Newsprint & Thin Column Rules
+   ========================================================================== */
+
+[data-design-system='editorial-newspaper'] {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-display: Georgia, 'Newsreader', 'Iowan Old Style', 'Times New Roman', serif;
+  --heading-tracking: -0.015em;
+
+  --bg-canvas: #FAF7F2;
+  --bg-surface: #FFFDF9;
+  --bg-surface-elevated: #FFFDF9;
+  --bg-subtle: #F1ECE3;
+  --bg-hover: #EAE3D7;
+  --bg-sidebar: #F5F0E7;
+  --bg-topbar: #FAF7F2;
+
+  --text-primary: #1B1917;
+  --text-secondary: #534C44;
+  --text-tertiary: #756C61;
+
+  --border-hairline: #D6CEC2;
+  --border-strong: #292524;
+  --border-width: 1px;
+  --border-card-width: 1px;
+
+  --brand: #7C1D26;
+  --brand-hover: #5E141B;
+  --brand-soft: rgba(124, 29, 38, 0.09);
+  --brand-text: #7C1D26;
+  --brand-on: #FFFFFF;
+
+  --ai-accent: #1D3557;
+  --ai-hover: #142640;
+  --ai-soft: rgba(29, 53, 87, 0.1);
+  --ai-on: #FFFFFF;
+
+  --radius-xs: 2px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --radius-pill: 2px;
+  --radius-btn: 2px;
+
+  --shadow-sm: none;
+  --shadow-md: 0 2px 6px rgba(27, 25, 23, 0.07);
+  --shadow-lg: 0 12px 28px rgba(27, 25, 23, 0.16);
+}
+
+[data-design-system='editorial-newspaper'][data-theme='dark'] {
+  --bg-canvas: #141210;
+  --bg-surface: #1C1916;
+  --bg-surface-elevated: #221E1A;
+  --bg-subtle: #27221E;
+  --bg-hover: #302A25;
+  --bg-sidebar: #181512;
+  --bg-topbar: #141210;
+
+  --text-primary: #F5EFE6;
+  --text-secondary: #C4B9AA;
+  --text-tertiary: #978B7C;
+
+  --border-hairline: #363029;
+  --border-strong: #C4B9AA;
+
+  --brand: #E07A84;
+  --brand-hover: #EB98A0;
+  --brand-soft: rgba(224, 122, 132, 0.16);
+  --brand-text: #F0A3AB;
+  --brand-on: #1B1112;
+
+  --ai-accent: #8AB4E8;
+  --ai-hover: #A8C8F0;
+  --ai-soft: rgba(138, 180, 232, 0.15);
+
+  --status-ok: #7BD49A;
+  --status-ok-bg: rgba(123, 212, 154, 0.15);
+  --status-warn: #F0C36D;
+  --status-warn-bg: rgba(240, 195, 109, 0.15);
+  --status-danger: #F08A92;
+  --status-danger-bg: rgba(240, 138, 146, 0.17);
+  --status-muted: #C4B9AA;
+  --status-muted-bg: rgba(196, 185, 170, 0.14);
+}
+
+/* Broadsheet masthead double rules & serif editorial hierarchy */
+[data-design-system='editorial-newspaper'] .page-header {
+  border-top: 3px double var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+  padding: 14px 0;
+}
+
+[data-design-system='editorial-newspaper'] .page-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(24px, 2.8vw, 34px);
+}
+
+[data-design-system='editorial-newspaper'] .tender-title,
+[data-design-system='editorial-newspaper'] .section-heading h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+[data-design-system='editorial-newspaper'] .section-heading {
+  border-bottom: 1px solid var(--border-hairline);
+  padding-bottom: 6px;
+}
+
+[data-design-system='editorial-newspaper'] .brand-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+[data-design-system='editorial-newspaper'] .kpi-card {
+  border-top: 2px solid var(--brand);
+}

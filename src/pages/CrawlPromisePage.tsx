@@ -19,10 +19,17 @@ import {
 import type { CrawlRunTelemetry, TenderRecord } from '../types/tender';
 import {
   ANDROID_APK_RELEASE_URL,
+  ANDROID_DEEP_LINK_CRAWL,
+  checkBrowserCrawlCompatibility,
+  clearCachedBrowserCompat,
+  CRAWLER_STATE_META,
   detectPlatformCapability,
   IOS_SHORTCUT_RUN_URL,
   IOS_SHORTCUT_STEPS,
+  loadCachedBrowserCompat,
+  resolveCrawlerState,
   runPromiseLiveCrawl,
+  type BrowserCompatCheck,
 } from '../lib/mobileCrawler';
 import { parseStructuredImportUniversal, mergeCrawledTenders } from '../lib/crawlerCore';
 import {
@@ -66,6 +73,8 @@ export function CrawlPromisePage({
   onToast,
 }: CrawlPromisePageProps) {
   const capability = detectPlatformCapability();
+  const [compat, setCompat] = useState<BrowserCompatCheck>(() => loadCachedBrowserCompat());
+  const [checkingCompat, setCheckingCompat] = useState(false);
   const [telemetry, setTelemetry] = useState<CrawlRunTelemetry | null>(crawlHistory[0] ?? null);
   const [running, setRunning] = useState(false);
   const [enriching, setEnriching] = useState(false);
@@ -79,6 +88,19 @@ export function CrawlPromisePage({
 
   const hasGeminiKey = getStoredGeminiApiKey().trim().length > 0;
   const unsyncedLocal = localCrawledTenders.filter((t) => t.syncState !== 'synced');
+  const lastSuccessfulRun = crawlHistory.find(
+    (r) => r.status === 'success' || r.noticesDiscovered > 0,
+  );
+
+  const activeState = checkingCompat
+    ? 'checking-compatibility'
+    : !capability.isNativeCapacitor && compat.status === 'unsupported' && !telemetry
+      ? 'unsupported-method'
+      : resolveCrawlerState(telemetry);
+  const stateMeta = CRAWLER_STATE_META[activeState];
+  const hasMeaningfulStats = Boolean(
+    telemetry && (telemetry.pagesProcessed > 0 || telemetry.noticesDiscovered > 0),
+  );
 
   useEffect(() => {
     if (autoImportClipboard) {
@@ -86,8 +108,24 @@ export function CrawlPromisePage({
     }
   }, [autoImportClipboard, onToast]);
 
+  const handleCheckCompatibility = async () => {
+    setCheckingCompat(true);
+    try {
+      const res = await checkBrowserCrawlCompatibility();
+      setCompat(res);
+      if (res.status === 'supported') {
+        onToast('Direct browser CORS check succeeded — you can run a direct browser crawl.');
+      } else {
+        onToast('Direct browser fetch is unsupported here. Use the recommended platform method below.');
+      }
+    } finally {
+      setCheckingCompat(false);
+    }
+  };
+
   const handleStartCrawl = async (methodOverride?: 'android-native-capacitor' | 'direct-pwa-cors') => {
-    const method =
+    // Strictly prioritize native Capacitor HTTP inside Android APK
+    const method: 'android-native-capacitor' | 'direct-pwa-cors' =
       methodOverride ??
       (capability.isNativeCapacitor ? 'android-native-capacitor' : 'direct-pwa-cors');
 
@@ -105,14 +143,20 @@ export function CrawlPromisePage({
         onProgress: (t) => setTelemetry({ ...t }),
       });
 
+      if (method === 'direct-pwa-cors') {
+        setCompat(loadCachedBrowserCompat());
+      }
+
       await onSaveCrawlRun(res.telemetry);
       if (res.mergedLocalRecords.length > 0) {
         await onSaveLocalRecords(res.mergedLocalRecords);
         onToast(
           `Collected ${res.discoveredRecords.length} PROMISe notice(s) (${res.telemetry.newRecords} new, ${res.telemetry.updatedRecords} updated).`,
         );
+      } else if (res.telemetry.state === 'unsupported-method') {
+        onToast('Direct browser crawl unsupported here — use the platform option below.');
       } else if (res.telemetry.status === 'error') {
-        onToast('Crawl could not access promise.lk with this method — see diagnostics below.');
+        onToast('Could not retrieve notices from promise.lk — check diagnostics.');
       }
     } finally {
       setRunning(false);
@@ -146,6 +190,10 @@ export function CrawlPromisePage({
         startedAt: nowIso,
         completedAt: new Date().toISOString(),
         status: 'success',
+        state: 'completed',
+        summaryMessage: `Imported ${parsed.length} PROMISe notice(s) via Apple Shortcut clipboard transfer.`,
+        recommendedAction: 'Review local results on the Dashboard or open a reviewable GitHub PR.',
+        diagnostics: [`Clipboard payload: ${clip.length} chars`, `Parsed records: ${parsed.length}`],
         pagesProcessed: 1,
         noticesDiscovered: parsed.length,
         newRecords: merged.newCount,
@@ -225,13 +273,24 @@ export function CrawlPromisePage({
     }
   };
 
+  const statusExplanation =
+    telemetry?.summaryMessage ??
+    (!capability.isNativeCapacitor && compat.status === 'unsupported'
+      ? compat.detail
+      : capability.summary);
+
+  const recommendedNext =
+    telemetry?.recommendedAction || capability.recommendedNextAction;
+
   return (
     <div>
       <div className="page-header">
         <div>
+          <div className="page-eyebrow">01 // On-Demand Sri Lankan Network Collector</div>
           <h1 className="page-title">Crawl PROMISe Now</h1>
           <p className="page-subtitle">
-            On-demand Sri Lankan procurement crawling over your own local Sri Lankan internet connection — PC not required
+            Collect public PROMISe tenders over your own Sri Lankan internet connection — no overseas proxy,
+            no VPN, and no always-on PC required.
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -241,154 +300,274 @@ export function CrawlPromisePage({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <ExternalLink size={15} /> Open PROMISe Portal
+            <ExternalLink size={14} /> Check promise.lk Connectivity
           </a>
           <button type="button" className="btn btn-ghost" onClick={onOpenDashboard}>
-            View Dashboard
+            Dashboard
           </button>
         </div>
       </div>
 
-      {/* Auto-Detected Platform Action Card */}
-      <section className="surface surface-padded" style={{ marginBottom: 18 }}>
-        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
-          <div>
-            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, marginBottom: 6 }}>
-              <span className="badge badge-brand">{capability.platformLabel}</span>
-              <span className="badge badge-muted">
-                {navigator.onLine ? 'Online' : 'Offline'} · Foreground Execution
-              </span>
-            </div>
-            <p style={{ margin: 0, fontSize: 13.5, color: 'var(--text-secondary)', maxWidth: 680 }}>
-              {capability.summary}
-            </p>
+      {/* Compact Crawler Status & Primary Action Panel */}
+      <section className="crawler-status-panel" style={{ marginBottom: 18 }} data-testid="crawler-status-panel">
+        <div className="crawler-status-head">
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
+            {activeState === 'completed' ? (
+              <CheckCircle2 size={18} color="var(--status-ok)" />
+            ) : stateMeta.isActive ? (
+              <RefreshCw size={18} color="var(--brand)" />
+            ) : activeState === 'ready' ? (
+              <ShieldCheck size={18} color="var(--text-secondary)" />
+            ) : (
+              <ShieldAlert size={18} color="var(--status-warn)" />
+            )}
+            <strong style={{ fontSize: 15, fontFamily: 'var(--font-display)' }}>
+              PROMISe Collector
+            </strong>
+            <span className={`badge ${stateMeta.badgeClass}`} data-testid="crawler-state-badge">
+              {stateMeta.label}
+            </span>
+            <span className="badge badge-muted">{capability.platformLabel}</span>
           </div>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-            {!running ? (
+            {running ? (
+              <button type="button" className="btn btn-danger" onClick={handleCancel}>
+                <Square size={14} /> Cancel Crawl
+              </button>
+            ) : capability.isNativeCapacitor ? (
               <button
                 type="button"
                 className="btn btn-primary"
-                style={{ height: 44, padding: '0 20px', fontSize: 15, fontWeight: 600 }}
                 disabled={!navigator.onLine}
-                onClick={() => handleStartCrawl()}
+                onClick={() => handleStartCrawl('android-native-capacitor')}
+                data-testid="crawl-native-btn"
               >
-                <Play size={16} />
-                {capability.isNativeCapacitor ? 'Crawl PROMISe Now (Native)' : 'Test Direct Crawl Now'}
+                <Play size={15} /> Crawl PROMISe Now
               </button>
+            ) : capability.platform === 'android-browser' ? (
+              <>
+                <a
+                  className="btn btn-primary"
+                  href={ANDROID_APK_RELEASE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="download-apk-primary-btn"
+                >
+                  <Download size={15} /> Download Android APK
+                </a>
+                <a className="btn" href={ANDROID_DEEP_LINK_CRAWL}>
+                  <Smartphone size={14} /> Open Installed App
+                </a>
+              </>
+            ) : capability.platform === 'ios-browser' ? (
+              <>
+                <a className="btn btn-primary" href={IOS_SHORTCUT_RUN_URL}>
+                  <Play size={14} /> Launch Apple Shortcut
+                </a>
+                <button type="button" className="btn" onClick={handleClipboardImport}>
+                  <ClipboardPaste size={14} /> Import Clipboard
+                </button>
+              </>
             ) : (
-              <button
-                type="button"
-                className="btn btn-danger"
-                style={{ height: 44, padding: '0 20px' }}
-                onClick={handleCancel}
-              >
-                <Square size={15} /> Cancel Crawl
-              </button>
+              <>
+                <button type="button" className="btn btn-primary" onClick={onOpenImportModal}>
+                  <Upload size={14} /> Manual HTML / CSV Import
+                </button>
+                {compat.status === 'supported' ? (
+                  <button
+                    type="button"
+                    className="btn"
+                    disabled={!navigator.onLine}
+                    onClick={() => handleStartCrawl('direct-pwa-cors')}
+                  >
+                    <Play size={14} /> Run Direct Browser Crawl
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    className="btn"
+                    disabled={checkingCompat || !navigator.onLine}
+                    onClick={handleCheckCompatibility}
+                    data-testid="check-compat-btn"
+                  >
+                    <RefreshCw size={14} />
+                    {checkingCompat
+                      ? 'Checking…'
+                      : compat.status === 'unsupported'
+                        ? 'Re-test Compatibility'
+                        : 'Test Browser Compatibility'}
+                  </button>
+                )}
+              </>
             )}
           </div>
         </div>
-      </section>
 
-      {/* Live Crawl Telemetry Panel */}
-      {telemetry && (
-        <section className="surface surface-padded" style={{ marginBottom: 18 }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 12 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              {telemetry.status === 'success' ? (
-                <CheckCircle2 size={18} color="var(--status-ok)" />
-              ) : telemetry.status === 'running' ? (
-                <RefreshCw size={18} color="var(--brand)" />
-              ) : (
-                <ShieldAlert size={18} color="var(--status-warn)" />
-              )}
-              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)' }}>
-                Crawl Telemetry — {telemetry.status.toUpperCase()}
-              </h2>
-              <span className="badge badge-muted">{telemetry.method}</span>
-            </div>
-            <span style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>
-              Started {formatColomboDateTime(telemetry.startedAt)}
+        {/* Concise Metadata Line */}
+        <div className="crawler-meta-line">
+          <span>
+            <strong>Source:</strong> <code>www.promise.lk</code>
+          </span>
+          <span>
+            <strong>Execution Method:</strong>{' '}
+            <code>{telemetry?.method ?? capability.recommendedMethod}</code>
+          </span>
+          <span>
+            <strong>Last Successful Crawl:</strong>{' '}
+            {lastSuccessfulRun ? formatColomboDateTime(lastSuccessfulRun.completedAt ?? lastSuccessfulRun.startedAt) : 'None yet on this device'}
+          </span>
+          <span>
+            <strong>Network:</strong> {navigator.onLine ? 'Online (Foreground)' : 'Offline'}
+          </span>
+        </div>
+
+        {/* Plain-English Status Explanation & Recommended Next Action */}
+        <div
+          className={`banner ${
+            activeState === 'completed'
+              ? 'banner-ok'
+              : activeState === 'connection-failure'
+                ? 'banner-danger'
+                : activeState === 'unsupported-method' || activeState === 'source-unavailable' || activeState === 'partial-success'
+                  ? 'banner-warn'
+                  : 'banner-info'
+          }`}
+          style={{ marginBottom: 0 }}
+        >
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+            <span>{statusExplanation}</span>
+            <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              <strong>Recommended next action:</strong> {recommendedNext}
             </span>
           </div>
+        </div>
 
-          <div className="kpi-grid" style={{ marginBottom: 12 }}>
-            <div className="kpi-card">
-              <span className="kpi-label">Pages</span>
-              <span className="kpi-value">{telemetry.pagesProcessed}</span>
+        {/* Show Numeric Stats Strip ONLY when meaningful (> 0 pages or notices) */}
+        {hasMeaningfulStats && telemetry && (
+          <div className="crawler-stats-strip" data-testid="crawler-stats-strip">
+            <div className="crawler-stat-cell">
+              <strong>{telemetry.pagesProcessed}</strong>
+              <span>Pages</span>
             </div>
-            <div className="kpi-card">
-              <span className="kpi-label">Discovered</span>
-              <span className="kpi-value">{telemetry.noticesDiscovered}</span>
+            <div className="crawler-stat-cell">
+              <strong>{telemetry.noticesDiscovered}</strong>
+              <span>Discovered</span>
             </div>
-            <div className="kpi-card">
-              <span className="kpi-label">New</span>
-              <span className="kpi-value" style={{ color: 'var(--brand)' }}>{telemetry.newRecords}</span>
+            <div className="crawler-stat-cell">
+              <strong style={{ color: 'var(--brand-text)' }}>{telemetry.newRecords}</strong>
+              <span>New</span>
             </div>
-            <div className="kpi-card">
-              <span className="kpi-label">Updated</span>
-              <span className="kpi-value">{telemetry.updatedRecords}</span>
+            <div className="crawler-stat-cell">
+              <strong>{telemetry.updatedRecords}</strong>
+              <span>Updated</span>
             </div>
-            <div className="kpi-card">
-              <span className="kpi-label">Duplicates</span>
-              <span className="kpi-value">{telemetry.duplicateRecords}</span>
+            <div className="crawler-stat-cell">
+              <strong>{telemetry.duplicateRecords}</strong>
+              <span>Duplicates</span>
             </div>
-            <div className="kpi-card">
-              <span className="kpi-label">Attachments</span>
-              <span className="kpi-value">{telemetry.attachmentsProcessed}</span>
+            <div className="crawler-stat-cell">
+              <strong>{telemetry.attachmentsProcessed}</strong>
+              <span>Attachments</span>
             </div>
           </div>
+        )}
 
-          {telemetry.errors.map((e, i) => (
-            <div key={i} className="banner banner-warn" style={{ marginBottom: 8 }}>
-              {e}
-            </div>
-          ))}
-          {telemetry.warnings.map((w, i) => (
-            <div key={i} className="banner banner-info" style={{ marginBottom: 8 }}>
-              {w}
-            </div>
-          ))}
-
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
-            <button type="button" className="btn btn-sm" disabled={running} onClick={() => handleStartCrawl()}>
-              <RefreshCw size={14} /> Retry Crawl
-            </button>
+        {/* Secondary Action Row */}
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          {capability.isNativeCapacitor && telemetry && !running && (
             <button
               type="button"
-              className="btn btn-ai btn-sm"
-              disabled={enriching || localCrawledTenders.length === 0}
-              onClick={handleAiEnrichLocal}
+              className="btn btn-sm"
+              onClick={() => handleStartCrawl('android-native-capacitor')}
             >
-              <Sparkles size={14} />
-              {enriching
-                ? enrichProgress
-                : hasGeminiKey
-                  ? 'Summarize Crawled Tenders (Gemini BYOK)'
-                  : 'Set Up Gemini BYOK Summaries'}
+              <RefreshCw size={13} /> Retry Crawl
             </button>
-            <button type="button" className="btn btn-sm" onClick={onOpenGeminiChat}>
-              <Sparkles size={14} /> Ask Gemini About Local Results
+          )}
+          <button
+            type="button"
+            className="btn btn-ai btn-sm"
+            disabled={enriching || localCrawledTenders.length === 0}
+            onClick={handleAiEnrichLocal}
+          >
+            <Sparkles size={13} />
+            {enriching
+              ? enrichProgress
+              : hasGeminiKey
+                ? 'Summarize Local Tenders (Gemini)'
+                : 'Configure Gemini BYOK'}
+          </button>
+          <button type="button" className="btn btn-sm" onClick={onOpenGeminiChat}>
+            <Sparkles size={13} /> Ask Gemini
+          </button>
+          {unsyncedLocal.length > 0 && (
+            <button
+              type="button"
+              className="btn btn-primary btn-sm"
+              onClick={() => setShowPublishPanel((s) => !s)}
+            >
+              <CloudUpload size={13} /> Sync {unsyncedLocal.length} Record(s) to GitHub
             </button>
-            {unsyncedLocal.length > 0 && (
-              <button
-                type="button"
-                className="btn btn-primary btn-sm"
-                onClick={() => setShowPublishPanel((s) => !s)}
-              >
-                <CloudUpload size={14} /> Sync {unsyncedLocal.length} Public Record(s) to GitHub
-              </button>
+          )}
+        </div>
+
+        {/* Expandable Technical Diagnostics Drawer */}
+        <details className="diagnostics-details">
+          <summary>Technical Diagnostics &amp; Compatibility Details</summary>
+          <div style={{ marginTop: 10, display: 'flex', flexDirection: 'column', gap: 8 }}>
+            <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              <strong>Browser Compatibility Check:</strong> {compat.status}
+              {compat.checkedAt ? ` (checked ${formatColomboDateTime(compat.checkedAt)})` : ''}
+              {!capability.isNativeCapacitor && compat.status !== 'untested' && (
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-sm"
+                  style={{ marginLeft: 8 }}
+                  onClick={() => {
+                    clearCachedBrowserCompat();
+                    setCompat(loadCachedBrowserCompat());
+                    onToast('Cleared cached browser compatibility result.');
+                  }}
+                >
+                  Reset Check
+                </button>
+              )}
+            </div>
+            {telemetry?.failureCategory && (
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                <strong>Failure Category:</strong> <code>{telemetry.failureCategory}</code>
+              </div>
+            )}
+            {telemetry?.errors.map((e, i) => (
+              <div key={`err-${i}`} className="mono" style={{ fontSize: 11.5, color: 'var(--status-danger)' }}>
+                [ERROR] {e}
+              </div>
+            ))}
+            {telemetry?.warnings.map((w, i) => (
+              <div key={`warn-${i}`} className="mono" style={{ fontSize: 11.5, color: 'var(--status-warn)' }}>
+                [WARN] {w}
+              </div>
+            ))}
+            {telemetry?.diagnostics?.map((d, i) => (
+              <div key={`diag-${i}`} className="mono" style={{ fontSize: 11.5, color: 'var(--text-tertiary)' }}>
+                • {d}
+              </div>
+            ))}
+            {!telemetry && (
+              <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>
+                No crawl execution log recorded in this session yet.
+              </div>
             )}
           </div>
-        </section>
-      )}
+        </details>
+      </section>
 
       {/* Authenticated Public GitHub PR Sync Drawer */}
       {(showPublishPanel || unsyncedLocal.length > 0) && (
         <section className="surface surface-padded" style={{ marginBottom: 18 }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 8 }}>
-            <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 8 }}>
-              <CloudUpload size={17} /> Cross-Device Public GitHub Sync ({unsyncedLocal.length} local-only record{unsyncedLocal.length === 1 ? '' : 's'})
+            <h2 style={{ margin: 0, fontSize: 15.5, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 8 }}>
+              <CloudUpload size={16} /> Cross-Device Public GitHub Sync ({unsyncedLocal.length} local-only)
             </h2>
             {ghToken && (
               <button
@@ -405,8 +584,10 @@ export function CrawlPromisePage({
             )}
           </div>
 
-          <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-secondary)' }}>
-            Publish validated public PROMISe records to <code>jayasahan/tender-lk</code> via a <strong>reviewable Pull Request</strong> using a repository-scoped Fine-Grained GitHub Token (<code>Contents: Read &amp; Write</code> + <code>Pull Requests: Read &amp; Write</code>). The token stays in <code>sessionStorage</code> only and is never embedded or saved permanently.
+          <p style={{ margin: '0 0 10px', fontSize: 13, color: 'var(--text-secondary)' }}>
+            Publish validated public PROMISe notices to <code>jayasahan/tender-lk</code> via a{' '}
+            <strong>reviewable Pull Request</strong> using a repository-scoped Fine-Grained Token. Kept in{' '}
+            <code>sessionStorage</code> only.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 10 }}>
@@ -414,7 +595,7 @@ export function CrawlPromisePage({
               type="password"
               className="field-input"
               style={{ flex: 1, minWidth: 240, fontFamily: 'var(--font-mono)' }}
-              placeholder="github_pat_... (fine-grained token scoped to jayasahan/tender-lk only)"
+              placeholder="github_pat_... (scoped to jayasahan/tender-lk only)"
               value={ghToken}
               onChange={(e) => setGhToken(e.target.value)}
             />
@@ -434,13 +615,13 @@ export function CrawlPromisePage({
               checked={confirmPublicPublish}
               onChange={(e) => setConfirmPublicPublish(e.target.checked)}
             />
-            I confirm only public government procurement notices will be submitted (zero private notes, business profiles, or API keys).
+            I confirm only public procurement notices will be submitted (zero private notes, profiles, or API keys).
           </label>
 
           {prUrl && (
             <div className="banner banner-ok" style={{ marginTop: 10, marginBottom: 0 }}>
               <span>
-                Pull Request created! Review and merge to publish to all devices:{' '}
+                Pull Request created:{' '}
                 <a href={prUrl} target="_blank" rel="noopener noreferrer">
                   {prUrl} ↗
                 </a>
@@ -450,38 +631,59 @@ export function CrawlPromisePage({
         </section>
       )}
 
-      {/* Platform Crawling Methods Matrix (Setup Wizard) */}
+      {/* Platform Crawling Methods Matrix */}
       <div className="section-heading">
-        <h2>Supported Sri Lanka Local-Network Crawling Methods</h2>
+        <h2>
+          <span className="section-index">02</span> Platform Crawling Options (Zero Cost)
+        </h2>
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 14 }}>
         {/* Method B: Android Native App */}
         <section className="surface surface-padded">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Smartphone size={18} color="var(--brand)" />
-            <h3 style={{ margin: 0, fontSize: 15 }}>Android Native App (Recommended for Android)</h3>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Smartphone size={17} color="var(--brand)" />
+              <h3 style={{ margin: 0, fontSize: 14.5 }}>Android Native App</h3>
+            </div>
+            <span className="badge badge-brand">Preferred Mobile</span>
           </div>
-          <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-secondary)' }}>
-            Capacitor-packaged Tender LK Android APK uses Android&apos;s native TLS-validating HTTP stack (no browser CORS block) over your Sri Lankan mobile/Wi-Fi connection. Minimal permissions (<code>INTERNET</code> only). Zero Play Store fees.
+          <p style={{ margin: '0 0 10px', fontSize: 13, color: 'var(--text-secondary)' }}>
+            Capacitor Android APK uses native TLS-validated Android HTTP directly over your Sri Lankan mobile/Wi-Fi
+            connection (no browser CORS block, <code>INTERNET</code> permission only). Supports{' '}
+            <code>tenderlk://crawl</code>.
           </p>
-          <a
-            className="btn btn-primary btn-sm"
-            href={ANDROID_APK_RELEASE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Download size={14} /> Download Android APK (GitHub Releases)
-          </a>
+          <ol style={{ margin: '0 0 12px', paddingLeft: 18, fontSize: 12, color: 'var(--text-secondary)' }}>
+            <li>Download <code>TenderLK-android.apk</code> from GitHub Releases.</li>
+            <li>Allow installation from your browser/files app on Android.</li>
+            <li>Open Tender LK and tap <strong>Crawl PROMISe Now</strong> on a Sri Lankan network.</li>
+          </ol>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+            <a
+              className="btn btn-primary btn-sm"
+              href={ANDROID_APK_RELEASE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Download size={13} /> Download Android APK
+            </a>
+            <a className="btn btn-sm" href={ANDROID_DEEP_LINK_CRAWL}>
+              Open App Link
+            </a>
+          </div>
         </section>
 
         {/* Method C: iOS Apple Shortcut */}
         <section className="surface surface-padded">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Smartphone size={18} color="var(--ai-accent)" />
-            <h3 style={{ margin: 0, fontSize: 15 }}>iPhone &amp; iPad (Apple Shortcut)</h3>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Smartphone size={17} color="var(--ai-accent)" />
+              <h3 style={{ margin: 0, fontSize: 14.5 }}>iPhone &amp; iPad (Apple Shortcut)</h3>
+            </div>
+            <span className="badge badge-muted">Device Test Req.</span>
           </div>
-          <p style={{ margin: '0 0 10px', fontSize: 13, color: 'var(--text-secondary)' }}>
-            Uses Apple Shortcuts&apos; native <code>Get Contents of URL</code> (zero Apple Developer fee, no CORS restriction).
+          <p style={{ margin: '0 0 8px', fontSize: 13, color: 'var(--text-secondary)' }}>
+            Uses Apple Shortcuts&apos; native <code>Get Contents of URL</code> (zero Apple Developer fee). Requires
+            one-time setup and physical-device verification in Sri Lanka.
           </p>
           <ol style={{ margin: '0 0 12px', paddingLeft: 18, fontSize: 12, color: 'var(--text-secondary)' }}>
             {IOS_SHORTCUT_STEPS.map((s, idx) => (
@@ -495,19 +697,24 @@ export function CrawlPromisePage({
               <Play size={13} /> Launch Shortcut
             </a>
             <button type="button" className="btn btn-sm" onClick={handleClipboardImport}>
-              <ClipboardPaste size={13} /> Import from Clipboard
+              <ClipboardPaste size={13} /> Import Clipboard
             </button>
           </div>
         </section>
 
         {/* Method D & Windows Local Crawler */}
         <section className="surface surface-padded">
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Laptop size={18} color="var(--text-secondary)" />
-            <h3 style={{ margin: 0, fontSize: 15 }}>Manual Fallback &amp; Optional Windows Crawler</h3>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Laptop size={17} color="var(--text-secondary)" />
+              <h3 style={{ margin: 0, fontSize: 14.5 }}>Windows Crawler &amp; Manual Import</h3>
+            </div>
+            <span className="badge badge-muted">Optional PC</span>
           </div>
           <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-secondary)' }}>
-            <strong>Manual / Browser-Assisted Fallback:</strong> Open <code>promise.lk</code> in your browser, save the public notices HTML/CSV/JSON, and import safely (scripts stripped, never executed). Or install the optional Windows Task Scheduler script (<code>scripts/windows/install-windows-crawler.ps1</code>).
+            <strong>Manual Fallback:</strong> Save public PROMISe HTML/CSV/JSON from your browser and import safely
+            (all scripts stripped). <strong>Windows Crawler:</strong> Optional PowerShell Task Scheduler package
+            (08:00, 12:00, 18:00 Asia/Colombo + startup catch-up).
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
             <button type="button" className="btn btn-sm btn-primary" onClick={onOpenImportModal}>
@@ -529,7 +736,8 @@ export function CrawlPromisePage({
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 12.5 }}>
           <ShieldCheck size={16} />
           <span>
-            <strong>Strict Compliance:</strong> No VPN, proxy, or geo-bypass is used. All requests enforce official allowlisted HTTPS domains, standard TLS verification, and conservative rate limits.
+            <strong>Strict Compliance:</strong> Zero proxies, VPNs, CAPTCHA bypasses, or relaxed TLS checks. All
+            requests stay within allowlisted official HTTPS procurement hosts.
           </span>
         </div>
       </div>

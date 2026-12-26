@@ -113,6 +113,29 @@ export type CrawlExecutionMethod =
   | 'windows-local'
   | 'manual-fallback';
 
+export type CrawlerState =
+  | 'ready'
+  | 'checking-compatibility'
+  | 'connecting'
+  | 'fetching-pages'
+  | 'parsing'
+  | 'processing-attachments'
+  | 'validating'
+  | 'completed'
+  | 'partial-success'
+  | 'unsupported-method'
+  | 'connection-failure'
+  | 'source-unavailable'
+  | 'cancelled';
+
+export type CrawlFailureCategory =
+  | 'browser-unsupported'
+  | 'network-connection'
+  | 'source-unavailable'
+  | 'parser-mismatch'
+  | 'captcha-blocked'
+  | 'cancelled';
+
 export interface CrawlRunTelemetry {
   id: string;
   source: 'promise-lk';
@@ -120,6 +143,11 @@ export interface CrawlRunTelemetry {
   startedAt: string;
   completedAt: string | null;
   status: 'idle' | 'running' | 'success' | 'partial' | 'cancelled' | 'error';
+  state?: CrawlerState;
+  failureCategory?: CrawlFailureCategory | null;
+  summaryMessage?: string;
+  recommendedAction?: string;
+  diagnostics?: string[];
   pagesProcessed: number;
   noticesDiscovered: number;
   newRecords: number;

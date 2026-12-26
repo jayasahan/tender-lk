@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Theme 04 — Minimal / Linear-Inspired
+   High-Density Neutral Productivity Workspace
+   ========================================================================== */
+
+[data-design-system='minimal-linear'] {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --bg-canvas: #FAFAFB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-subtle: #F3F4F6;
+  --bg-hover: #ECEEF2;
+  --bg-sidebar: #F6F7F9;
+  --bg-topbar: #FAFAFB;
+
+  --text-primary: #111318;
+  --text-secondary: #5B6170;
+  --text-tertiary: #7E8594;
+
+  --border-hairline: #E4E7EC;
+  --border-strong: #CBD0DA;
+  --border-width: 1px;
+  --border-card-width: 1px;
+
+  --brand: #4F46E5;
+  --brand-hover: #4338CA;
+  --brand-soft: rgba(79, 70, 229, 0.09);
+  --brand-text: #4338CA;
+  --brand-on: #FFFFFF;
+
+  --ai-accent: #0F766E;
+  --ai-hover: #115E59;
+  --ai-soft: rgba(15, 118, 110, 0.1);
+  --ai-on: #FFFFFF;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-pill: 6px;
+  --radius-btn: 6px;
+
+  --space-card: 14px;
+  --space-gap: 10px;
+  --control-height: 34px;
+
+  --shadow-sm: 0 1px 1px rgba(17, 19, 24, 0.03);
+  --shadow-md: 0 4px 12px rgba(17, 19, 24, 0.06);
+  --shadow-lg: 0 16px 40px rgba(17, 19, 24, 0.12);
+}
+
+[data-design-system='minimal-linear'][data-theme='dark'] {
+  --bg-canvas: #0A0B0E;
+  --bg-surface: #111318;
+  --bg-surface-elevated: #161920;
+  --bg-subtle: #1A1D24;
+  --bg-hover: #21252E;
+  --bg-sidebar: #0D0E12;
+  --bg-topbar: #0A0B0E;
+
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3B2;
+  --text-tertiary: #6B7280;
+
+  --border-hairline: #232732;
+  --border-strong: #343A4A;
+
+  --brand: #6366F1;
+  --brand-hover: #818CF8;
+  --brand-soft: rgba(99, 102, 241, 0.16);
+  --brand-text: #A5B4FC;
+  --brand-on: #FFFFFF;
+
+  --ai-accent: #2DD4BF;
+  --ai-hover: #5EEAD4;
+  --ai-soft: rgba(45, 212, 191, 0.14);
+
+  --status-ok: #34D399;
+  --status-ok-bg: rgba(52, 211, 153, 0.13);
+  --status-warn: #FBBF24;
+  --status-warn-bg: rgba(251, 191, 36, 0.13);
+  --status-danger: #F87171;
+  --status-danger-bg: rgba(248, 113, 113, 0.14);
+  --status-muted: #9CA3B2;
+  --status-muted-bg: rgba(156, 163, 178, 0.13);
+}
+
+[data-design-system='minimal-linear'] .page-title {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+[data-design-system='minimal-linear'] .kpi-value {
+  font-size: 24px;
+  font-weight: 600;
+}
