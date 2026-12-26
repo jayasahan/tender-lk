@@ -4,8 +4,9 @@ contextBridge.exposeInMainWorld('tenderLkDesktop', {
   isDesktop: true,
   platform: process.platform, // 'win32' | 'darwin' | 'linux'
   arch: process.arch,
-  appVersion: '1.3.0',
+  appVersion: '1.3.1',
   fetchOfficialUrl: (url) => ipcRenderer.invoke('desktop:fetchOfficialUrl', url),
+  getDiagnostics: () => ipcRenderer.invoke('desktop:getDiagnostics'),
   getScheduleConfig: () => ipcRenderer.invoke('desktop:getScheduleConfig'),
   saveScheduleConfig: (config) => ipcRenderer.invoke('desktop:saveScheduleConfig', config),
   consumeScheduledCaptures: () => ipcRenderer.invoke('desktop:consumeScheduledCaptures'),

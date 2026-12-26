@@ -1,29 +1,35 @@
-# Windows One-Click Installer Guide (`TenderLK-Setup.exe`)
+# Windows Installation & Recovery Guide (`v1.3.1`)
 
-Tender LK v1.3 replaces the multi-script PowerShell setup with a single graphical installer: **`TenderLK-Setup.exe`**.
+Tender LK `v1.3.1` supersedes the defective `v1.3.0` Windows installer and ships **three** zero-cost Windows 10/11 (64-bit) distributions — no Git, Node.js, npm, or PowerShell commands required.
 
-## End-User Installation (No Technical Steps)
+## Choose Your Windows Format
 
-1. Open **Downloads & Devices** in Tender LK (or go to GitHub Releases `v1.3.0`) and download **`TenderLK-Setup.exe`**.
-2. *(Optional integrity check)* Compare its SHA-256 hash against **`SHA256SUMS.txt`** from the same release.
-3. Double-click **`TenderLK-Setup.exe`**.
-   - Installs per-user into `%LOCALAPPDATA%\Programs\Tender LK` (**no administrator privileges required**).
-   - Creates a **Desktop shortcut** and **Start Menu entry**.
-   - Requires **no Git, no Node.js, no npm, and no PowerShell commands**.
-4. Open **Tender LK** and click **Crawl PROMISe Now** on your Sri Lankan internet connection.
+1. **`TenderLK-Setup-x64.exe` (Recommended Per-User Installer)**
+   - Installs into `%LOCALAPPDATA%\Programs\Tender LK` (no administrator privileges required).
+   - Creates Desktop & Start Menu shortcuts, registers `tenderlk://`, includes graphical Task Scheduler controls, safely recovers incomplete `v1.3.0` installs, verifies critical files with rollback on failure, and writes diagnostics to `%LOCALAPPDATA%\Tender LK\install.log`.
+2. **`TenderLK-Windows-x64.zip` (Extract & Run — No NSIS Installer)**
+   - Contains **zero** NSIS plugin DLLs (`Nsis7z.dll`, `StdUtils.dll`, `nsExec.dll`) and **no** uninstaller executable.
+   - Right-click → **Extract All** into a user folder (e.g. `Documents\TenderLK`) and launch `Tender LK.exe`.
+   - Best alternative if an installer fails due to file locks or installer plugin blocks.
+3. **`TenderLK-Portable-x64.exe` (Single-File Portable)**
+   - Self-contained executable with integrated UI and native Sri Lankan PROMISe crawler. Leaves no `Program Files` or uninstall registry entries.
 
-## Optional Automatic Desktop Scheduling
+> **Important Smart App Control Note:** Portable and ZIP formats solve installer-specific failures, not Windows 11 Smart App Control enforcement against unsigned executables. Never disable Windows Defender, Smart App Control, SmartScreen, or antivirus software. See [`WINDOWS_SIGNING_REPORT.md`](./WINDOWS_SIGNING_REPORT.md).
 
-Inside the Windows app (**Crawl PROMISe → Optional Automatic Desktop Crawling**):
-- Toggle **Enable Automatic Crawling** ON to automatically register per-user Windows Task Scheduler jobs (`LeastPrivilege`) for **08:00, 12:00, and 18:00 Asia/Colombo** (customizable times).
-- Toggle **Run at Login & Catch Up on Missed Crawls** to collect missed tenders automatically when your computer turns on (`StartWhenAvailable`).
-- *Note:* Scheduled Windows crawling runs only while your computer is powered on. Cloud ingestion for Treasury & World Bank continues 3× daily independently even when your PC is switched off.
+## Recovering From a Failed `v1.3.0` Installation
 
-## Upgrades, Uninstall & Signing Disclosure
+- You do **not** need to edit the Windows Registry or delete your private data.
+- Download and run **`TenderLK-Setup-x64.exe` (`v1.3.1`)** from `#/downloads` or GitHub Releases.
+- The `v1.3.1` installer automatically:
+  1. Defaults to per-user `%LOCALAPPDATA%\Programs\Tender LK` instead of `C:\Program Files\Tender LK`.
+  2. Suspends any active `TenderLK-AutoCrawl-*` scheduled tasks during setup.
+  3. Gracefully closes ONLY Tender LK-owned processes running from the installation folder.
+  4. Recovers cleanly even if a prior `v1.3.0` uninstaller is missing or broken.
+  5. Preserves all saved tenders, private notes, business profiles, chats, crawled records, and appearance preferences in `%APPDATA%\Tender LK`.
 
-- **Safe Upgrades:** Installing a newer `TenderLK-Setup.exe` preserves all saved tenders, notes, profiles, and settings stored in `%APPDATA%\Tender LK`.
-- **Clean Uninstall:** Remove via **Windows Settings → Apps → Tender LK → Uninstall**.
-- **Unsigned Software Disclosure:** Because Tender LK maintains $0 recurring costs without a paid Windows code-signing certificate, Windows may display an unrecognized-publisher prompt on newly published releases. Never disable SmartScreen or antivirus software; verify the download against `SHA256SUMS.txt` or inspect the reproducible GitHub Actions build log in `jayasahan/tender-lk`.
+## Verifying Checksums & Exporting Diagnostics
 
-## Developer Note
-Source code for the Electron wrapper lives in [`desktop/`](../desktop/) and is built automatically on `windows-latest` by [`.github/workflows/release-artifacts.yml`](../.github/workflows/release-artifacts.yml), including automated silent install, upgrade, and uninstall verification. Legacy CLI scripts remain archived under `scripts/windows/` for advanced users.
+- Always verify downloaded files against `SHA256SUMS.txt` published in the GitHub Release.
+- To check if Windows 11 Smart App Control blocked a file, open:
+  `Event Viewer → Applications and Services Logs → Microsoft → Windows → CodeIntegrity → Operational` and check **Event ID `3077`**.
+- Inside Tender LK, use **Downloads & Devices → Export Diagnostics** (or **Settings → About & Diagnostics**) to save a secret-free diagnostic JSON file.

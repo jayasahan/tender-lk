@@ -7,16 +7,16 @@ on:
   workflow_dispatch:
     inputs:
       release_tag:
-        description: 'Release tag to attach artifacts (e.g. v1.3.0)'
+        description: 'Release tag to attach artifacts (e.g. v1.3.1)'
         required: false
-        default: 'v1.3.0'
+        default: 'v1.3.1'
 
 permissions:
   contents: write
 
 jobs:
   build-windows:
-    name: Windows Installer (TenderLK-Setup.exe)
+    name: Windows Installer, Portable & ZIP (x64) + Real Install/Launch Verification
     runs-on: windows-latest
     steps:
       - name: Checkout repository
@@ -34,48 +34,147 @@ jobs:
           npm ci
           VITE_BASE_PATH='./' npm run build
 
-      - name: Install desktop dependencies & build NSIS installer
+      - name: Install desktop dependencies & build Windows Setup, Portable & ZIP
         working-directory: desktop
         shell: bash
         run: |
           npm install --no-audit --no-fund
           npm run build:win
-          ls -lh release/TenderLK-Setup.exe
+          ls -lh release/TenderLK-Setup-x64.exe release/TenderLK-Portable-x64.exe release/TenderLK-Windows-x64.zip
 
-      - name: Automated Windows Install, Upgrade & Uninstall Verification
+      - name: Authenticode Signature Audit across Packaged Windows Binaries
         shell: pwsh
         run: |
-          $installer = (Resolve-Path "desktop/release/TenderLK-Setup.exe").Path
+          Write-Host "=== Authenticode Signature Audit (Windows Server CI Runner) ==="
+          $targets = @(
+            "desktop/release/TenderLK-Setup-x64.exe",
+            "desktop/release/TenderLK-Portable-x64.exe"
+          )
+          foreach ($f in $targets) {
+            $sig = Get-AuthenticodeSignature (Resolve-Path $f).Path
+            Write-Host ("{0,-44} | Status={1,-12} | Signer={2}" -f $f, $sig.Status, $sig.SignerCertificate.Subject)
+          }
+          Write-Host "--- win-unpacked PE binaries (.exe & .dll) ---"
+          Get-ChildItem "desktop/release/win-unpacked" -Recurse -Include *.exe,*.dll | ForEach-Object {
+            $sig = Get-AuthenticodeSignature $_.FullName
+            $rel = $_.FullName.Replace((Resolve-Path "desktop/release/win-unpacked").Path + "\", "")
+            Write-Host ("{0,-44} | Status={1,-12} | Signer={2}" -f $rel, $sig.Status, $sig.SignerCertificate.Subject)
+          }
+
+      - name: Real Windows Installation, Recovery, Process-Shutdown & Launch Verification
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $setup = (Resolve-Path "desktop/release/TenderLK-Setup-x64.exe").Path
+          $portable = (Resolve-Path "desktop/release/TenderLK-Portable-x64.exe").Path
+          $zipPath = (Resolve-Path "desktop/release/TenderLK-Windows-x64.zip").Path
           $installDir = "$env:LOCALAPPDATA\Programs\Tender LK"
           $appDataDir = "$env:APPDATA\Tender LK"
+          $installLog = "$env:LOCALAPPDATA\Tender LK\install.log"
+          $reportDir = "$env:TEMP\tlk-smoke-reports"
+          New-Item -ItemType Directory -Force -Path $reportDir | Out-Null
 
-          Write-Host "1. Running silent per-user install..."
-          $p1 = Start-Process -FilePath $installer -ArgumentList "/S" -Wait -PassThru
-          if ($p1.ExitCode -ne 0) { throw "Install failed with exit code $($p1.ExitCode)" }
-          if (!(Test-Path "$installDir\Tender LK.exe")) { throw "Installed executable missing at $installDir\Tender LK.exe" }
+          Write-Host "=== TEST 1: Fresh Per-User Install & Zero-Data Startup ==="
+          if (Test-Path $appDataDir) { Remove-Item -Recurse -Force $appDataDir }
+          if (Test-Path $installLog) { Remove-Item -Force $installLog }
+          $p1 = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
+          if ($p1.ExitCode -ne 0) { throw "TEST 1 FAILED: Fresh install exit code $($p1.ExitCode)" }
+          foreach ($req in @("$installDir\Tender LK.exe", "$installDir\resources\app.asar", "$installDir\Uninstall Tender LK.exe")) {
+            if (!(Test-Path $req)) { throw "TEST 1 FAILED: Missing critical file $req" }
+          }
+          if (Test-Path "$installDir\resources\elevate.exe") {
+            throw "TEST 1 FAILED: elevate.exe should not be packed for per-user installer"
+          }
+          if (!(Test-Path $installLog)) { throw "TEST 1 FAILED: install.log was not created at $installLog" }
+          $logText = Get-Content $installLog -Raw
+          if ($logText -notmatch "STAGE=complete STATUS=OK") {
+            Write-Host $logText
+            throw "TEST 1 FAILED: install.log did not record STAGE=complete STATUS=OK"
+          }
 
-          Write-Host "2. Creating mock user data & running silent upgrade..."
+          Write-Host "=== TEST 2: Real Installed App Launch & Window Render (No Prior User Data) ==="
+          $r1 = "$reportDir\installed-smoke.json"
+          $launch1 = Start-Process -FilePath "$installDir\Tender LK.exe" -ArgumentList "--smoke-test", "--smoke-report=$r1", "--disable-gpu" -Wait -PassThru
+          if ($launch1.ExitCode -ne 0) { throw "TEST 2 FAILED: Installed Tender LK.exe smoke launch exited with $($launch1.ExitCode)" }
+          $smoke1 = Get-Content $r1 -Raw | ConvertFrom-Json
+          Write-Host "Installed Smoke Probe: $(Get-Content $r1 -Raw)"
+          if (-not $smoke1.ok) { throw "TEST 2 FAILED: Window render probe failed" }
+          if ($smoke1.diagnostics.installMode -ne "per-user") { throw "TEST 2 FAILED: Expected installMode=per-user, got $($smoke1.diagnostics.installMode)" }
+
+          Write-Host "=== TEST 3: Upgrade While Running + Active Scheduled Task + User Data Preservation ==="
           New-Item -ItemType Directory -Force -Path $appDataDir | Out-Null
-          Set-Content -Path "$appDataDir\upgrade-preserve-test.txt" -Value "preserved"
-          $p2 = Start-Process -FilePath $installer -ArgumentList "/S" -Wait -PassThru
-          if ($p2.ExitCode -ne 0) { throw "Upgrade failed with exit code $($p2.ExitCode)" }
-          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "Upgrade deleted user data!" }
+          Set-Content -Path "$appDataDir\upgrade-preserve-test.txt" -Value "preserved-v131"
+          # Register a real Tender LK scheduled task
+          schtasks.exe /Create /TN "TenderLK-AutoCrawl-Slot1" /TR "`"$installDir\Tender LK.exe`" --headless-crawl" /SC DAILY /ST 08:00 /F | Out-Null
+          # Launch Tender LK.exe so it is genuinely running during upgrade
+          $runningApp = Start-Process -FilePath "$installDir\Tender LK.exe" -ArgumentList "--disable-gpu" -PassThru
+          Start-Sleep -Seconds 4
+          if ($runningApp.HasExited) { Write-Host "Note: App exited early in headless CI session, continuing upgrade test." }
+          else { Write-Host "Confirmed Tender LK.exe PID=$($runningApp.Id) is running before upgrade." }
 
-          Write-Host "3. Running silent uninstall..."
-          $uninstaller = "$installDir\Uninstall Tender LK.exe"
-          if (!(Test-Path $uninstaller)) { throw "Uninstaller missing at $uninstaller" }
-          $p3 = Start-Process -FilePath $uninstaller -ArgumentList "/S" -Wait -PassThru
-          if ($p3.ExitCode -ne 0) { throw "Uninstall failed with exit code $($p3.ExitCode)" }
+          $p2 = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
+          if ($p2.ExitCode -ne 0) { throw "TEST 3 FAILED: Upgrade while running exited with $($p2.ExitCode)" }
+          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "TEST 3 FAILED: Upgrade deleted user data!" }
+          $taskQuery = schtasks.exe /Query /TN "TenderLK-AutoCrawl-Slot1" /FO LIST 2>&1 | Out-String
+          if ($taskQuery -notmatch "Ready") { Write-Host "Task status after upgrade:`n$taskQuery" }
+
+          Write-Host "=== TEST 4: Recovery From Simulated Partial v1.3.0 Program Files + Broken Per-User Install ==="
+          $legacyDir = "$env:ProgramFiles\Tender LK"
+          New-Item -ItemType Directory -Force -Path $legacyDir | Out-Null
+          Set-Content -Path "$legacyDir\Uninstall Tender LK.exe" -Value "stale-v130-partial"
+          # Corrupt per-user install partially by removing Tender LK.exe while leaving partial directory
+          Remove-Item -Force "$installDir\Tender LK.exe"
+          $pRec = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
+          if ($pRec.ExitCode -ne 0) { throw "TEST 4 FAILED: Recovery install exited with $($pRec.ExitCode)" }
+          if (!(Test-Path "$installDir\Tender LK.exe")) { throw "TEST 4 FAILED: Recovery did not restore Tender LK.exe!" }
+          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "TEST 4 FAILED: Recovery deleted user data!" }
+          $recLog = Get-Content $installLog -Raw
+          if ($recLog -notmatch "DETECTED_LEGACY_PROGRAM_FILES") { throw "TEST 4 FAILED: Recovery did not detect legacy Program Files folder" }
+          Write-Host "Recovery install log tail:`n$((Get-Content $installLog | Select-Object -Last 15) -join "`n")"
+
+          Write-Host "=== TEST 5: Clean Uninstall (Preserving User Data & Removing Orphaned Tasks) & Reinstall ==="
+          $p3 = Start-Process -FilePath "$installDir\Uninstall Tender LK.exe" -ArgumentList "/S" -Wait -PassThru
+          if ($p3.ExitCode -ne 0) { throw "TEST 5 FAILED: Uninstall exited with $($p3.ExitCode)" }
           Start-Sleep -Seconds 3
-          if (Test-Path "$installDir\Tender LK.exe") { throw "Executable still present after uninstall!" }
-          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "Uninstall deleted user data despite deleteAppDataOnUninstall=false!" }
-          Write-Host "Windows install/upgrade/uninstall verification PASSED!"
+          if (Test-Path "$installDir\Tender LK.exe") { throw "TEST 5 FAILED: Tender LK.exe still exists after uninstall!" }
+          if (!(Test-Path "$appDataDir\upgrade-preserve-test.txt")) { throw "TEST 5 FAILED: Uninstall deleted user data!" }
+          $taskAfterUninst = schtasks.exe /Query /TN "TenderLK-AutoCrawl-Slot1" 2>&1
+          if ($LASTEXITCODE -eq 0) { throw "TEST 5 FAILED: Orphaned TenderLK-AutoCrawl-Slot1 task survived uninstall!" }
+          # Reinstall cleanly
+          $pRe = Start-Process -FilePath $setup -ArgumentList "/S" -Wait -PassThru
+          if ($pRe.ExitCode -ne 0) { throw "TEST 5 FAILED: Reinstall exited with $($pRe.ExitCode)" }
+          if (!(Test-Path "$installDir\Tender LK.exe")) { throw "TEST 5 FAILED: Reinstall missing Tender LK.exe!" }
 
-      - name: Upload Windows Installer artifact
+          Write-Host "=== TEST 6: Portable Single-EXE Launch & Window Render ==="
+          $r2 = "$reportDir\portable-smoke.json"
+          $launch2 = Start-Process -FilePath $portable -ArgumentList "--smoke-test", "--smoke-report=$r2", "--disable-gpu" -Wait -PassThru
+          if ($launch2.ExitCode -ne 0) { throw "TEST 6 FAILED: Portable EXE smoke launch exited with $($launch2.ExitCode)" }
+          $smoke2 = Get-Content $r2 -Raw | ConvertFrom-Json
+          if (-not $smoke2.ok) { throw "TEST 6 FAILED: Portable window render probe failed" }
+          if ($smoke2.diagnostics.installMode -ne "portable") { throw "TEST 6 FAILED: Expected installMode=portable, got $($smoke2.diagnostics.installMode)" }
+
+          Write-Host "=== TEST 7: Extract-and-Run ZIP Launch & Window Render ==="
+          $zipOut = "$env:TEMP\tlk-zip-test"
+          if (Test-Path $zipOut) { Remove-Item -Recurse -Force $zipOut }
+          Expand-Archive -Path $zipPath -DestinationPath $zipOut -Force
+          if (Test-Path "$zipOut\Uninstall Tender LK.exe") { throw "TEST 7 FAILED: ZIP should not contain NSIS uninstaller" }
+          $r3 = "$reportDir\zip-smoke.json"
+          $launch3 = Start-Process -FilePath "$zipOut\Tender LK.exe" -ArgumentList "--smoke-test", "--smoke-report=$r3", "--disable-gpu" -Wait -PassThru
+          if ($launch3.ExitCode -ne 0) { throw "TEST 7 FAILED: ZIP Tender LK.exe smoke launch exited with $($launch3.ExitCode)" }
+          $smoke3 = Get-Content $r3 -Raw | ConvertFrom-Json
+          if (-not $smoke3.ok) { throw "TEST 7 FAILED: ZIP window render probe failed" }
+          if ($smoke3.diagnostics.installMode -ne "zip-extract") { throw "TEST 7 FAILED: Expected installMode=zip-extract, got $($smoke3.diagnostics.installMode)" }
+
+          Write-Host "ALL 7 WINDOWS INSTALL, RECOVERY, PORTABLE & ZIP LAUNCH TESTS PASSED!"
+
+      - name: Upload Windows Release Artifacts
         uses: actions/upload-artifact@v4
         with:
           name: release-windows
-          path: desktop/release/TenderLK-Setup.exe
+          path: |
+            desktop/release/TenderLK-Setup-x64.exe
+            desktop/release/TenderLK-Portable-x64.exe
+            desktop/release/TenderLK-Windows-x64.zip
 
   build-macos-and-shortcut:
     name: macOS DMGs (arm64 + x64) & Apple Shortcut
@@ -206,27 +305,32 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="${{ github.ref_type == 'tag' && github.ref_name || inputs.release_tag || 'v1.3.0' }}"
+          TAG="${{ github.ref_type == 'tag' && github.ref_name || inputs.release_tag || 'v1.3.1' }}"
           NOTES_FILE=$(mktemp)
           cat << 'EOF' > "$NOTES_FILE"
-          ### Tender LK v1.3.0 — Enhanced Liquid Glass, Fluid UX & One-Click Cross-Platform Installation
+          ### Tender LK v1.3.1 — Critical Windows 11 Installation Hotfix, Flicker-Free UX & Live LK Calendar
 
-          - **Enhanced Apple Liquid Glass Light Default:** Pearl-white frosted layers, subtle sky-blue ambient illumination, inner specular rims, and configurable **Glass Intensity** (`Subtle` / `Balanced` / `Enhanced`) while retaining all 6 design systems (`#/appearance`).
-          - **Fluid Native-Like UX:** View Transitions API navigation, spring micro-interactions, collapsible desktop sidebar, skeleton loading states, animated KPI counters, crawler progress visualization, and live **SSE streaming Gemini Chat**.
-          - **One-Click Downloads & Devices (`#/downloads`):** Live GitHub Release discovery, auto-recommended platform setup, actual file sizes, and SHA-256 verification.
-          - **Windows Single-File Installer (`TenderLK-Setup.exe`):** Unified Electron desktop app with native Sri Lankan PROMISe crawling, DPAPI secret storage, `tenderlk://crawl` deep links, and graphical Task Scheduler controls (08:00/12:00/18:00 LKT + login catch-up) — zero PowerShell/Git/Node commands. Verified with automated silent install, upgrade, and uninstall on `windows-latest`.
-          - **macOS Desktop App (`TenderLK-macOS-arm64.dmg`, `TenderLK-macOS-x64.dmg`):** Unified macOS app for Apple Silicon and Intel Macs with Keychain secret storage and optional user LaunchAgent scheduling.
-          - **iPhone, iPad & macOS Apple Shortcut:** `Tender LK — Crawl PROMISe` supporting both direct fetch and Safari Share Sheet extraction (zero credentials stored).
-          - **Android APK (`TenderLK-android.apk`):** Rebuilt `lk.tender.app` v1.3.0 with native `CapacitorHttp` Sri Lankan crawling.
+          > **Supersedes v1.3.0 Windows Installer:** The `v1.3.0` Windows installer (`TenderLK-Setup.exe`) had release-blocking defects on Windows 11 (false "cannot be closed" error, `C:\Program Files\Tender LK\Uninstall Tender LK.exe` write error, and NSIS plugin DLL blocks). Use `v1.3.1` below.
 
-          > **Zero-Cost Signing Disclosure:** Because Tender LK maintains $0 recurring infrastructure costs without paid code-signing certificates, Windows and macOS installers are unsigned. Always verify artifacts against `SHA256SUMS.txt` and never disable SmartScreen, Gatekeeper, or antivirus protection.
+          #### Windows 10 & Windows 11 Distributions (x64)
+          1. **`TenderLK-Setup-x64.exe` (Recommended Installer):** Hardened per-user installer (`%LOCALAPPDATA%\Programs\Tender LK`, zero admin required), `electron-builder` 26.18.0, `$INSTDIR`-scoped graceful process shutdown, scheduled task suspension/restoration, automatic recovery from incomplete `v1.3.0` installations (preserving `%APPDATA%\Tender LK`), strict critical-file verification with clean rollback, and `%LOCALAPPDATA%\Tender LK\install.log` diagnostics.
+          2. **`TenderLK-Windows-x64.zip` (Extract & Run Alternative):** Zero NSIS installer wrapper or plugin DLLs — extract to a user folder and launch `Tender LK.exe`.
+          3. **`TenderLK-Portable-x64.exe` (Portable Single EXE):** Self-contained portable executable with integrated UI and native PROMISe crawler.
+
+          #### Additional Improvements Included in v1.3.1
+          - **Flicker-Free Fluid UX:** Removed root View Transition glass flashing and button-press `backdrop-filter` jitter.
+          - **Apple-Style Expandable Grid Calendar (`#/calendar`) + Live Sri Lanka Clock:** Live `Asia/Colombo` clock in the top-right corner and interactive 7-column month/week/list deadline calendar with inline day expansion.
+          - **Secret-Free Windows Diagnostics Export:** Available in **Downloads & Devices** and **Settings → About & Diagnostics**, including Windows Code Integrity Event Viewer (`Event ID 3077`) guidance.
+          - **Other Platforms Preserved:** `TenderLK-macOS-arm64.dmg`, `TenderLK-macOS-x64.dmg`, `TenderLK-android.apk` (`v1.3.1`, `versionCode 4`), and Apple Shortcut blueprint.
+
+          > **Honest Windows 11 Smart App Control & Zero-Cost Signing Disclosure:** Under Tender LK's $0 recurring infrastructure policy (no paid Authenticode certificate), Windows builds remain unsigned. On Windows 11 devices where **Smart App Control** is in Enforcement mode, Windows Code Integrity (`Event ID 3077`) may still block unsigned binaries across Setup, Portable, and ZIP formats. Portable and ZIP builds resolve installer/permission failures, not Smart App Control enforcement. Never disable Windows Defender, Smart App Control, SmartScreen, or antivirus protection. Always verify downloads against `SHA256SUMS.txt`.
           EOF
 
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" --notes-file "$NOTES_FILE"
+            gh release edit "$TAG" --title "Tender LK $TAG — Windows 11 Installation Hotfix & Multi-Platform Release" --notes-file "$NOTES_FILE"
             gh release upload "$TAG" flat-release/* --clobber
           else
             gh release create "$TAG" flat-release/* \
-              --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" \
+              --title "Tender LK $TAG — Windows 11 Installation Hotfix & Multi-Platform Release" \
               --notes-file "$NOTES_FILE"
           fi

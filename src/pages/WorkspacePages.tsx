@@ -33,6 +33,7 @@ import {
   type AppearanceSettings,
 } from '../lib/themeEngine';
 import { detectPlatformCapability } from '../lib/mobileCrawler';
+import { buildSafeDiagnosticsExport, CURRENT_APP_VERSION } from '../lib/desktopBridge';
 import { getStoredGeminiApiKey } from '../lib/geminiClient';
 import {
   formatColomboDateTime,
@@ -1094,12 +1095,39 @@ export function SettingsPage({
             <Info size={16} /> <span className="section-index">08</span> About &amp; Diagnostics
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            <div><strong>Version:</strong> Tender LK v1.3.0 (Zero-Cost Architecture)</div>
+            <div><strong>Version:</strong> Tender LK v{CURRENT_APP_VERSION} (Zero-Cost Architecture)</div>
             <div><strong>Active Design System:</strong> {activeThemeMeta.name} ({appearance.colorMode} · {appearance.glassIntensity} glass · {appearance.density})</div>
             <div><strong>Runtime Platform:</strong> {capability.platformLabel}</div>
-            <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? 'Supported (v1.3.0 cache)' : 'Unavailable'}</div>
+            <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? `Supported (v${CURRENT_APP_VERSION} cache)` : 'Unavailable'}</div>
             <div><strong>Cloud Dataset Freshness:</strong> {syncStatus?.lastSuccessfulAt ? formatColomboDateTime(syncStatus.lastSuccessfulAt) : 'Cached / Loading'}</div>
             <div><strong>Hosting Cost:</strong> $0 / month (GitHub Pages + GitHub Actions Free)</div>
+            <div>
+              <strong>Windows Code Integrity Logs:</strong>{' '}
+              <code>Event Viewer → Applications and Services Logs → Microsoft → Windows → CodeIntegrity → Operational</code>{' '}
+              (Event ID <code>3077</code>)
+            </div>
+          </div>
+          <div style={{ marginTop: 12 }}>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={async () => {
+                const payload = await buildSafeDiagnosticsExport({
+                  platformLabel: capability.platformLabel,
+                  lastSyncAt: syncStatus?.lastSuccessfulAt ?? null,
+                });
+                const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `tender-lk-diagnostics-v${CURRENT_APP_VERSION}.json`;
+                a.click();
+                URL.revokeObjectURL(url);
+                onToast('Exported secret-free diagnostics JSON.');
+              }}
+            >
+              <Download size={14} /> Export Diagnostics (.json)
+            </button>
           </div>
         </section>
       </div>

@@ -559,7 +559,7 @@ export function App() {
             <div className="brand-mark">T</div>
             <div className="brand-text-wrap">
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">v1.3 · Sri Lanka</div>
+              <div className="brand-subtitle">v1.3.1 · Sri Lanka</div>
             </div>
           </div>
 
