@@ -193,9 +193,11 @@ jobs:
           path: release-bundle
           merge-multiple: true
 
-      - name: Generate SHA256SUMS.txt
-        working-directory: release-bundle
+      - name: Flatten artifacts & generate SHA256SUMS.txt
         run: |
+          mkdir -p flat-release
+          find release-bundle -type f -exec cp {} flat-release/ \;
+          cd flat-release
           ls -lh
           sha256sum * > SHA256SUMS.txt
           cat SHA256SUMS.txt
@@ -222,9 +224,9 @@ jobs:
 
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release edit "$TAG" --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" --notes-file "$NOTES_FILE"
-            gh release upload "$TAG" release-bundle/* --clobber
+            gh release upload "$TAG" flat-release/* --clobber
           else
-            gh release create "$TAG" release-bundle/* \
+            gh release create "$TAG" flat-release/* \
               --title "Tender LK $TAG — Enhanced Liquid Glass, Fluid UX & Cross-Platform Installers" \
               --notes-file "$NOTES_FILE"
           fi
