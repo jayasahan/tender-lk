@@ -1,0 +1,97 @@
+name: Scheduled Sri Lanka Procurement Sync (08:00, 12:00, 18:00 LKT)
+
+on:
+  schedule:
+    # 08:00, 12:00, 18:00 Asia/Colombo (UTC+05:30, no DST) = 02:30, 06:30, 12:30 UTC
+    - cron: '30 2 * * *'
+    - cron: '30 6 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Digest slot label'
+        required: false
+        default: 'manual'
+        type: choice
+        options:
+          - manual
+          - scheduled-morning
+          - scheduled-midday
+          - scheduled-evening
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'tender-lk-scheduled-sync'
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Determine Colombo trigger slot
+        id: slot
+        run: |
+          if [ -n "${{ inputs.slot }}" ] && [ "${{ inputs.slot }}" != "manual" ]; then
+            echo "trigger=${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
+          else
+            HOUR_UTC=$(date -u +%H)
+            if [ "$HOUR_UTC" = "02" ]; then
+              echo "trigger=scheduled-morning" >> "$GITHUB_OUTPUT"
+            elif [ "$HOUR_UTC" = "06" ]; then
+              echo "trigger=scheduled-midday" >> "$GITHUB_OUTPUT"
+            elif [ "$HOUR_UTC" = "12" ]; then
+              echo "trigger=scheduled-evening" >> "$GITHUB_OUTPUT"
+            else
+              echo "trigger=manual" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Run deterministic procurement ingestion
+        run: npx tsx scripts/ingest.ts --trigger=${{ steps.slot.outputs.trigger }}
+
+      - name: Validate updated public dataset (schema, zero fixtures, zero secrets)
+        run: npm run validate:data
+
+      - name: Commit and push updated public dataset
+        id: commit
+        run: |
+          git config user.name "tender-lk-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain public/data)" ]; then
+            git add public/data
+            git commit -m "chore(data): unattended Sri Lanka procurement sync (${{ steps.slot.outputs.trigger }})"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No dataset changes detected."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  redeploy-pages:
+    needs: ingest
+    if: needs.ingest.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

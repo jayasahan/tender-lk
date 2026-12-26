@@ -8,3 +8,4 @@ dist/
 coverage/
 .ingest-lock
 tmp/
+*.tsbuildinfo

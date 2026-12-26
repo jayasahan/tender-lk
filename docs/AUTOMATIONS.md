@@ -1,30 +1,35 @@
 # Scheduled Cloud Automations (`Asia/Colombo`)
 
-Tender LK uses **persistent Antigravity Cloud Automations** included with Google AI Pro so synchronization executes unattended remotely even when your personal computer is completely powered off.
+Tender LK executes unattended remote procurement synchronization **three times daily** in Sri Lanka Time (`Asia/Colombo`, UTC+05:30, no DST) without requiring your personal computer to remain powered on and at **$0.00/month**.
 
-## Schedule
+## 1. Active Unattended Cloud Automation — GitHub Actions (Verified Live)
 
-- **Timezone:** `Asia/Colombo` (UTC+05:30)
-- **Daily Slots:**
-  - **08:00 AM LKT** — Morning Digest (`0 8 * * *`)
-  - **12:00 PM LKT** — Midday Digest (`0 12 * * *`)
-  - **06:00 PM LKT** — Evening Digest (`0 18 * * *`)
-- **Cron Equivalent:** `CRON_TZ=Asia/Colombo 0 8,12,18 * * *`
+**Workflow:** `.github/workflows/scheduled-sync.yml`
 
-## Unattended Run Procedure
+| Colombo Slot (LKT) | UTC Cron | Trigger Label |
+| --- | --- | --- |
+| **08:00 AM LKT** (Morning Digest) | `30 2 * * *` | `scheduled-morning` |
+| **12:00 PM LKT** (Midday Digest) | `30 6 * * *` | `scheduled-midday` |
+| **06:00 PM LKT** (Evening Digest) | `30 12 * * *` | `scheduled-evening` |
 
-Each scheduled cloud automation starts a fresh remote agent session and executes a minimal, deterministic, low-quota workflow:
+### What Each Unattended Run Executes
+1. Checks out `jayasahan/tender-lk` (`main`) on a fresh remote Ubuntu runner.
+2. Runs deterministic `npx tsx scripts/ingest.ts --trigger=scheduled-<slot>`:
+   - Queries official sources (`promise-lk`, `treasury-lk` + PDF parsing, `worldbank-lk` REST API).
+   - Deduplicates, detects amendments/deadline shifts, updates grounded summaries only for new/changed `contentHash` records, and builds the Colombo digest.
+   - Preserves the previous dataset if any or all upstream sources are unreachable.
+3. Runs `npm run validate:data` (schema integrity, zero fixtures, zero secrets).
+4. Commits and pushes `public/data/` to `main` if changes occurred.
+5. Automatically chains `.github/workflows/deploy-pages.yml` (`workflow_call`) so `https://jayasahan.github.io/tender-lk/` reflects the updated dataset within ~60 seconds.
 
-1. Clone or pull `jayasahan/tender-lk` (`main`) and run `npm ci`.
-2. Execute `npx tsx scripts/ingest.ts --trigger=scheduled-<slot>` to deterministically fetch updates, parse new PDFs, deduplicate, detect amendments, and refresh `digests.json` & `sync-status.json`.
-3. Inspect the stdout `pendingAiEnrichmentIds` list. **Only if new or changed tenders were detected**, generate concise, strictly source-grounded Gemini summaries for those delta tenders and merge them via `npx tsx scripts/apply-ai-summaries.ts`.
-4. Run `npm run validate:data` to verify schema integrity, zero fixtures, and zero secrets.
-5. If `git status --porcelain public/data` has changes, commit and push `public/data/` to `main`.
-6. GitHub Actions (`deploy-pages.yml`) automatically rebuilds and publishes the updated dataset to `https://jayasahan.github.io/tender-lk/` within ~45 seconds.
-7. Exit cleanly and report sync counts, source health, and any errors.
+### Manual Trigger Anytime
+- Via GitHub Actions UI → **Scheduled Sri Lanka Procurement Sync** → **Run workflow**.
+- Via CLI: `gh workflow run scheduled-sync.yml -R jayasahan/tender-lk -f slot=scheduled-morning`
 
-## Quota Efficiency & Failure Handling
+## 2. Optional Antigravity Agent Cloud Automation (`/schedule`)
 
-- **Zero Code Rewriting:** The recurring prompt instructs the agent to invoke deterministic repository scripts only — never redesigning or modifying application source code.
-- **Graceful Delay/Missed Runs:** Because `ingest.ts` is incremental and idempotent, a delayed or missed run automatically catches up on the next slot without duplicating records.
-- **Outage Resilience:** If `promise.lk` or any upstream source fails, the previous dataset remains live on GitHub Pages and the failure is logged transparently in `sync-status.json`.
+During deployment setup, creating Antigravity remote cron triggers programmatically via `create_trigger` returned an account-level OAuth precondition error (`no valid offline grant for OAuth client`). Because of that account grant restriction, GitHub Actions was configured and verified live as the primary unattended 3× daily zero-cost scheduler.
+
+If you later authorize offline background grants in Antigravity, you can optionally layer Antigravity Gemini narrative summaries on top using `/schedule` with `CRON_TZ=Asia/Colombo 0 8,12,18 * * *` and this self-contained prompt:
+
+> Run `cd /home/antigravity/jayasahan/tender-lk && git pull --ff-only origin main && npx tsx scripts/ingest.ts --trigger=scheduled-morning`. Only if `pendingAiEnrichmentIds` is non-empty, generate strictly source-grounded Gemini summaries for those delta tenders into `/tmp/patch.json` and run `npx tsx scripts/apply-ai-summaries.ts /tmp/patch.json && rm -f /tmp/patch.json`. Validate with `npm run validate:data`, commit `public/data`, and push to `origin main`.
