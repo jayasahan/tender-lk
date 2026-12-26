@@ -1,0 +1,21 @@
+# Gemini Integration & Zero-Cost Security Architecture
+
+## Investigation: Can Embedded Chat Run Securely at $0 on GitHub Pages?
+
+We evaluated whether a live embedded Gemini chat widget could run securely inside a static GitHub Pages PWA at zero recurring cost without a Google Cloud project or billing account:
+
+1. **Client-Side API Key (Rejected — Insecure):** Embedding a Gemini API key inside frontend JavaScript or a public GitHub repository exposes the credential to anyone on the internet, violating security requirements and risking immediate key revocation or quota theft.
+2. **Serverless Proxy Backend (Excluded by Constraints):** Hosting a secure backend proxy requires provisioning external cloud infrastructure (Cloud Run, Cloud Functions, Workers, etc.), which conflicts with the strict constraint of zero Google Cloud projects and zero third-party backend dependencies.
+3. **Google AI Pro Subscription Scope:** A consumer Google AI Pro subscription includes Gemini web app access and Antigravity Remote Agents / Cloud Automations, but does not provide an unauthenticated browser-safe developer API endpoint.
+
+## Implemented Dual-Mode Zero-Cost Solution
+
+### 1. Automated Remote AI Summaries (Included in Google AI Pro via Antigravity)
+- During scheduled 08:00 / 12:00 / 18:00 `Asia/Colombo` runs, the Antigravity remote agent itself reviews newly discovered or modified tenders (`pendingAiEnrichmentIds`) and authors strictly source-grounded executive summaries, commercial takeaways, risk flags, checklists, and clarification questions merged via `scripts/apply-ai-summaries.ts`.
+- All summaries are cached by `sourceContentHash` in `public/data/ai-summaries.json` so AI work is never repeated for unchanged tenders.
+
+### 2. Interactive "Ask Gemini" Handoff (`src/lib/geminiHandoff.ts` & `GeminiModal.tsx`)
+- Supports 6 specialized procurement modes: **Bid / No-Bid Analysis**, **Eligibility Check**, **Document Checklist**, **Clarification Email**, **Delegation Brief**, and **Multi-Tender Side-by-Side Comparison**.
+- Packages verified tender metadata, official PDF excerpts, authoritative source URLs, and your active local Business Profile into a clean prompt.
+- **Prompt Injection Defense:** External tender text and PDF excerpts are strictly wrapped inside `<UNTRUSTED_TENDER_DATA>...</UNTRUSTED_TENDER_DATA>` delimiters with explicit grounding instructions forbidding fabrication of contract values, eligibility criteria, or win probabilities.
+- Copies the prompt to clipboard and opens `https://gemini.google.com/app` in one click for instant interactive follow-up inside your existing Google AI Pro account at **$0 additional cost**.

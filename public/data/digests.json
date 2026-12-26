@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-12-26-midday",
+    "slot": "midday",
+    "slotLabel": "Midday Digest (12:00 LKT)",
+    "dateColombo": "2026-12-26",
+    "generatedAt": "2026-12-26T08:27:58.310Z",
+    "summary": "Indexed 222 official Sri Lankan procurement records (94 active, 0 closing within 7 days, 222 newly discovered in this run, 0 amended).",
+    "newTenderIds": [
+      "treasury-208",
+      "treasury-207",
+      "treasury-206",
+      "treasury-204",
+      "treasury-203",
+      "treasury-201",
+      "treasury-198",
+      "treasury-197",
+      "treasury-196",
+      "treasury-195",
+      "treasury-194",
+      "treasury-193",
+      "treasury-192",
+      "treasury-191",
+      "treasury-190",
+      "treasury-189",
+      "treasury-188",
+      "treasury-187",
+      "treasury-184",
+      "treasury-183"
+    ],
+    "closingSoonIds": [],
+    "amendedTenderIds": [],
+    "stats": {
+      "totalActive": 94,
+      "newCount": 222,
+      "closingSoonCount": 0,
+      "amendedCount": 0
+    }
+  }
+]

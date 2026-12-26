@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "timezone": "Asia/Colombo",
+  "lastAttemptedAt": "2026-12-26T08:27:58.310Z",
+  "lastSuccessfulAt": "2026-12-26T08:27:58.310Z",
+  "nextScheduledColombo": "2026-12-26T12:30:00.000Z",
+  "scheduleSlotsColombo": [
+    "08:00",
+    "12:00",
+    "18:00"
+  ],
+  "totals": {
+    "all": 222,
+    "active": 94,
+    "closingSoon": 0,
+    "newRecent": 222,
+    "amended": 0,
+    "awarded": 73,
+    "closed": 55
+  },
+  "categories": {
+    "Construction & Civil Works": 86,
+    "Transport, Aviation & Fleet": 7,
+    "ICT & Digital Systems": 59,
+    "Medical & Pharmaceuticals": 3,
+    "Consultancy & Advisory": 11,
+    "General Public Procurement": 47,
+    "Industrial Machinery & Equipment": 2,
+    "Security, Insurance & General Services": 6,
+    "Energy, Power & Utilities": 1
+  },
+  "sources": [
+    {
+      "sourceSystem": "promise-lk",
+      "label": "PROMISe Sri Lanka e-GP (promise.lk)",
+      "officialUrl": "https://www.promise.lk/",
+      "status": "unreachable",
+      "lastAttemptedAt": "2026-12-26T08:27:58.310Z",
+      "lastSucceededAt": null,
+      "fetchedCount": 0,
+      "newCount": 0,
+      "updatedCount": 0,
+      "errorMessage": "Unreachable from remote cloud runner (https://www.promise.lk/: This operation was aborted). Likely Sri Lanka geo-restriction or portal downtime.",
+      "notes": "Primary e-GP connector is configured and ready. Previously stored PROMISe records are preserved. Manual/local HTML or JSON import is supported in the PWA."
+    },
+    {
+      "sourceSystem": "treasury-lk",
+      "label": "Ministry of Finance Sri Lanka (treasury.gov.lk)",
+      "officialUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+      "status": "ok",
+      "lastAttemptedAt": "2026-12-26T08:27:58.310Z",
+      "lastSucceededAt": "2026-12-26T08:27:58.310Z",
+      "fetchedCount": 100,
+      "newCount": 100,
+      "updatedCount": 0,
+      "errorMessage": null,
+      "notes": "Fetched 100 official notices across 5 page(s) (18 PDF notice(s) parsed for deadlines & requirements)."
+    },
+    {
+      "sourceSystem": "worldbank-lk",
+      "label": "World Bank Official Procurement API (Sri Lanka)",
+      "officialUrl": "https://projects.worldbank.org/en/projects-operations/procurement?srce=both&qterm=Sri%20Lanka",
+      "status": "ok",
+      "lastAttemptedAt": "2026-12-26T08:27:58.310Z",
+      "lastSucceededAt": "2026-12-26T08:27:58.310Z",
+      "fetchedCount": 122,
+      "newCount": 122,
+      "updatedCount": 0,
+      "errorMessage": null,
+      "notes": "Retrieved 122 official Sri Lanka procurement notices from the World Bank public JSON API (7990 historical notices indexed upstream)."
+    }
+  ],
+  "recentRuns": [
+    {
+      "runId": "sync-1798273678310",
+      "startedAt": "2026-12-26T08:27:58.310Z",
+      "completedAt": "2026-12-26T08:28:31.896Z",
+      "trigger": "manual",
+      "status": "partial",
+      "totalTenders": 222,
+      "newTenders": 222,
+      "updatedTenders": 0,
+      "amendedTenders": 0,
+      "aiSummarizedCount": 222,
+      "durationMs": 33586,
+      "sourceSummaries": [
+        {
+          "sourceSystem": "promise-lk",
+          "status": "unreachable",
+          "fetchedCount": 0,
+          "errorMessage": "Unreachable from remote cloud runner (https://www.promise.lk/: This operation was aborted). Likely Sri Lanka geo-restriction or portal downtime."
+        },
+        {
+          "sourceSystem": "treasury-lk",
+          "status": "ok",
+          "fetchedCount": 100,
+          "errorMessage": null
+        },
+        {
+          "sourceSystem": "worldbank-lk",
+          "status": "ok",
+          "fetchedCount": 122,
+          "errorMessage": null
+        }
+      ]
+    }
+  ]
+}

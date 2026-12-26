@@ -1,0 +1,201 @@
+import {
+  Bookmark,
+  BookmarkCheck,
+  Building2,
+  Calendar,
+  FileText,
+  GitCompare,
+  MapPin,
+  Share2,
+  Sparkles,
+} from 'lucide-react';
+import type { RelevanceEvaluation, TenderRecord } from '../types/tender';
+import { formatColomboDate, formatCountdown } from '../lib/format';
+
+interface TenderCardProps {
+  tender: TenderRecord;
+  saved: boolean;
+  comparing: boolean;
+  relevance: RelevanceEvaluation | null;
+  onOpen: (id: string) => void;
+  onToggleSave: (id: string) => void;
+  onToggleCompare: (id: string) => void;
+  onShare: (tender: TenderRecord) => void;
+  onAskGemini: (tender: TenderRecord) => void;
+}
+
+export function statusBadgeClass(status: TenderRecord['status']): string {
+  switch (status) {
+    case 'active':
+      return 'badge badge-ok';
+    case 'closing-soon':
+      return 'badge badge-danger';
+    case 'amended':
+      return 'badge badge-warn';
+    case 'awarded':
+      return 'badge badge-brand';
+    default:
+      return 'badge badge-muted';
+  }
+}
+
+export function sourceShortLabel(sourceSystem: TenderRecord['sourceSystem']): string {
+  switch (sourceSystem) {
+    case 'promise-lk':
+      return 'PROMISe';
+    case 'treasury-lk':
+      return 'Treasury LK';
+    case 'worldbank-lk':
+      return 'World Bank LK';
+    default:
+      return 'Imported';
+  }
+}
+
+export function TenderCard({
+  tender,
+  saved,
+  comparing,
+  relevance,
+  onOpen,
+  onToggleSave,
+  onToggleCompare,
+  onShare,
+  onAskGemini,
+}: TenderCardProps) {
+  const countdown = formatCountdown(tender.closingAt, tender.status);
+
+  return (
+    <article className="tender-card" aria-label={tender.title}>
+      <div className="tender-card-top">
+        <div className="tender-meta-row">
+          <span className={statusBadgeClass(tender.status)}>
+            {tender.status === 'closing-soon'
+              ? 'Closing Soon'
+              : tender.status.charAt(0).toUpperCase() + tender.status.slice(1)}
+          </span>
+          <span className="badge badge-muted">{sourceShortLabel(tender.sourceSystem)}</span>
+          {tender.isNew && <span className="badge badge-brand">New</span>}
+          {tender.isAmended && <span className="badge badge-warn">Amended</span>}
+        </div>
+        {relevance && (
+          <span
+            className={`badge ${
+              relevance.recommendation === 'Pursue'
+                ? 'badge-ok'
+                : relevance.recommendation === 'Investigate'
+                  ? 'badge-warn'
+                  : 'badge-muted'
+            }`}
+            title={`Profile fit index (${relevance.profileName}) — NOT a win probability`}
+          >
+            {relevance.recommendation} · {relevance.score}
+          </span>
+        )}
+      </div>
+
+      <div>
+        <h3 className="tender-title" onClick={() => onOpen(tender.id)}>
+          {tender.title}
+        </h3>
+        <div className="tender-entity" style={{ marginTop: 4 }}>
+          <Building2 size={14} />
+          <span>{tender.procuringEntity}</span>
+        </div>
+      </div>
+
+      <p className="tender-summary">
+        {tender.ai?.plainEnglishSummary || tender.description}
+      </p>
+
+      <div className="tender-facts-strip">
+        <span className="tender-fact">
+          <Calendar size={13} />
+          <strong
+            style={{
+              color:
+                countdown.urgency === 'urgent'
+                  ? 'var(--status-danger)'
+                  : countdown.urgency === 'soon'
+                    ? 'var(--status-warn)'
+                    : 'var(--text-primary)',
+            }}
+          >
+            {countdown.label}
+          </strong>
+        </span>
+        <span className="tender-fact">{tender.category}</span>
+        {tender.referenceNumber && (
+          <span className="tender-fact" style={{ fontFamily: 'var(--font-mono)', fontSize: 11.5 }}>
+            {tender.referenceNumber}
+          </span>
+        )}
+        {tender.district && (
+          <span className="tender-fact">
+            <MapPin size={13} />
+            {tender.district}
+          </span>
+        )}
+        {tender.attachments.length > 0 && (
+          <span className="tender-fact">
+            <FileText size={13} />
+            {tender.attachments.length} doc{tender.attachments.length > 1 ? 's' : ''}
+          </span>
+        )}
+        {tender.publishedAt && (
+          <span className="tender-fact">Pub {formatColomboDate(tender.publishedAt)}</span>
+        )}
+      </div>
+
+      <div className="tender-actions">
+        <div className="tender-actions-left">
+          <button
+            type="button"
+            className={`btn btn-icon ${saved ? 'btn-primary' : ''}`}
+            aria-label={saved ? 'Remove bookmark' : 'Save tender'}
+            title={saved ? 'Saved in shortlist' : 'Save tender'}
+            onClick={() => onToggleSave(tender.id)}
+          >
+            {saved ? <BookmarkCheck size={16} /> : <Bookmark size={16} />}
+          </button>
+          <button
+            type="button"
+            className={`btn btn-icon ${comparing ? 'btn-primary' : ''}`}
+            aria-label={comparing ? 'Remove from comparison' : 'Add to comparison'}
+            title={comparing ? 'Selected for comparison' : 'Compare tender'}
+            onClick={() => onToggleCompare(tender.id)}
+          >
+            <GitCompare size={16} />
+          </button>
+          <button
+            type="button"
+            className="btn btn-icon"
+            aria-label="Share tender"
+            title="Share public tender brief"
+            onClick={() => onShare(tender)}
+          >
+            <Share2 size={16} />
+          </button>
+        </div>
+
+        <div className="tender-actions-right">
+          <button
+            type="button"
+            className="btn btn-ai btn-sm"
+            onClick={() => onAskGemini(tender)}
+          >
+            <Sparkles size={14} />
+            Ask Gemini
+          </button>
+          <button
+            type="button"
+            className="btn btn-sm"
+            onClick={() => onOpen(tender.id)}
+          >
+            Details
+          </button>
+        </div>
+      </div>
+    </article>
+  );
+}

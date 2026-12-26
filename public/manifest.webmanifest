@@ -1,0 +1,33 @@
+{
+  "id": "/tender-lk/",
+  "name": "Tender LK — Sri Lanka Procurement Intelligence",
+  "short_name": "Tender LK",
+  "description": "AI-powered Sri Lankan government procurement monitor, eligibility analyzer, and offline-capable tender brief workspace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F5F7",
+  "theme_color": "#0A6847",
+  "categories": ["business", "productivity", "government"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
