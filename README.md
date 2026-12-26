@@ -44,5 +44,11 @@ npm run build           # Build production PWA bundle
 | [TEST_REPORT.md](docs/TEST_REPORT.md) | Actual automated & E2E browser QA results and verified coverage |
 | [COST_AND_QUOTAS.md](docs/COST_AND_QUOTAS.md) | Zero-cost breakdown & GitHub/Antigravity quota management |
 | [TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Diagnostics for PROMISe reachability, Pages deploys & offline cache |
-| [CHANGELOG.md](docs/CHANGELOG.md) | Release history |
+| [CHANGELOG.md](docs/CHANGELOG.md) | Release history (v1.0.0 & v1.1.0) |
 | [ROADMAP.md](docs/ROADMAP.md) | Planned enhancements & 2027 PROMISe v2 OCDS readiness |
+| [MOBILE_CRAWLER.md](docs/MOBILE_CRAWLER.md) | Universal crawler architecture, CORS analysis & platform compatibility matrix |
+| [ANDROID_SETUP.md](docs/ANDROID_SETUP.md) | Free Tender LK Capacitor Android APK install & 1-tap PROMISe crawl guide |
+| [IOS_SETUP.md](docs/IOS_SETUP.md) | Free iPhone/iPad Apple Shortcut + Safari PWA crawl setup |
+| [WINDOWS_CRAWLER.md](docs/WINDOWS_CRAWLER.md) | Optional Windows PowerShell local crawler & Task Scheduler setup |
+| [MOBILE_SYNC.md](docs/MOBILE_SYNC.md) | Cross-device public GitHub PR synchronization & fine-grained token security |
+| [BYOK_SECURITY.md](docs/BYOK_SECURITY.md) | Google AI Studio BYOK key setup, free-tier models, CSP & privacy terms |

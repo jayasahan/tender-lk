@@ -1,9 +1,14 @@
 # Changelog
 
+## v1.1.0 — 2026-12-26
+- **Universal Shared Crawler Core (`src/lib/crawlerCore.ts`):** Unified TypeScript parser, HTML sanitizer (strips scripts/iframes/event handlers/`javascript:` URIs), Sri Lanka `Asia/Colombo` date parser, pagination discovery, CAPTCHA/login-wall detector, and cross-source duplicate linker shared across Cloud Actions, Mobile, and Windows.
+- **Crawl PROMISe Now (`#/crawl`):** Platform auto-detecting command center with live telemetry, Start/Cancel/Retry, direct CORS probe (Method A), Capacitor Android native HTTP crawler (Method B), iPhone/iPad Apple Shortcut launcher & clipboard importer (Method C), and clearly labeled sanitized Manual Fallback (Method D).
+- **Capacitor Android Native App (`android/`, `.github/workflows/build-android-apk.yml`):** Unified Android APK wrapping Tender LK with `CapacitorHttp`, `usesCleartextTraffic="false"`, `allowBackup="false"`, minimal `INTERNET` + `ACCESS_NETWORK_STATE` permissions, `tenderlk://` deep links, and automated GitHub Releases APK publishing ($0 Play Store fee).
+- **Optional Windows Local Crawler (`scripts/local-crawl.ts`, `scripts/windows/*.ps1`):** Ready-to-install PowerShell installer, Run Now script, and 08:00/12:00/18:00 LKT + startup catch-up Task Scheduler scripts.
+- **Cross-Device Public GitHub Sync (`src/lib/githubSync.ts`):** Session-only repository-scoped Fine-Grained PAT publishing validated public records via reviewable Pull Requests with conflict-safe cloud merging.
+- **Google AI Studio BYOK & Built-in Gemini Chat (`#/ai-settings`, `#/gemini`):** Official `generativelanguage.googleapis.com/v1beta` client sending keys strictly via `x-goog-api-key` header (session-only default), live model discovery, free-tier model recommendations (`gemini-helium`, `gemini-3.5-flash-lite`, `gemini-3.8-flash`), local daily request budget & usage counters, retrieval-grounded chat with clickable citations, prompt-injection fencing, optional post-crawl AI enrichment (including Sinhala/Tamil translation), and optional GitHub Actions `GEMINI_API_KEY` secret support.
+- **Upgraded Source Health Dashboard & Strict CSP:** Separate monitoring across all 5 source channels (PROMISe Cloud, PROMISe Mobile, PROMISe Windows, Ministry of Finance Treasury, World Bank Sri Lanka), `Local Only` vs `Synced` record indicators, and strict `Content-Security-Policy` meta tag in `index.html`.
+- **Extended QA & Documentation:** Added 11 new automated tests (26 total tests passing), compiled & verified Android APK, and added `MOBILE_CRAWLER.md`, `ANDROID_SETUP.md`, `IOS_SETUP.md`, `WINDOWS_CRAWLER.md`, `MOBILE_SYNC.md`, and `BYOK_SECURITY.md`.
+
 ## v1.0.0 — 2026-12-26
-- Initial production release of **Tender LK** on zero-cost GitHub Free + GitHub Pages + IndexedDB + Antigravity Cloud Automations architecture.
-- Implemented deterministic multi-source Sri Lankan procurement ingestion (`promise-lk`, `treasury-lk` with PDF parsing, `worldbank-lk` REST API), deduplication, SHA-256 content hashing, amendment diffing, and `Asia/Colombo` digest builder.
-- Indexed initial 222 real official Sri Lankan procurement notices with Antigravity Gemini summaries on top active tenders.
-- Built Apple-HIG responsive installable PWA with light/dark modes, Cards/Table layouts, multi-facet filtering, Tender Detail + public-only `#/share/:id` views, IndexedDB private workspace, multi-profile decision support, Comparison Matrix, `.ics` Deadline Calendar, Gemini AI Pro prompt-fenced handoff, local PROMISe importer, and Service Worker offline support.
-- Configured GitHub Pages CI/CD (`.github/workflows/deploy-pages.yml`) and 3× daily `Asia/Colombo` persistent Antigravity Cloud Automations (`08:00`, `12:00`, `18:00 LKT`).
-- Verified with strict TypeScript, ESLint, 15 automated Vitest tests, dataset security validation, and end-to-end desktop/mobile browser QA.
+- Initial production release of **Tender LK** on zero-cost GitHub Free + GitHub Pages + IndexedDB + GitHub Actions 3× daily `Asia/Colombo` scheduler with 222 real Sri Lankan government procurement notices.

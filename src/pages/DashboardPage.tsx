@@ -28,6 +28,7 @@ interface DashboardPageProps {
   activeProfile: BusinessProfile | null;
   recentViews: RecentViewEntry[];
   compareIds: string[];
+  localUnsyncedCount: number;
   refreshing: boolean;
   onRefreshData: () => void;
   onNavigate: (route: string) => void;
@@ -47,6 +48,7 @@ export function DashboardPage({
   activeProfile,
   recentViews,
   compareIds,
+  localUnsyncedCount,
   refreshing,
   onRefreshData,
   onNavigate,
@@ -85,10 +87,17 @@ export function DashboardPage({
         <div>
           <h1 className="page-title">Procurement Intelligence</h1>
           <p className="page-subtitle">
-            Live Sri Lankan government procurement monitoring · Asia/Colombo scheduled updates (08:00, 12:00, 18:00 LKT)
+            Live Sri Lankan government procurement monitoring · Cloud sync (08:00, 12:00, 18:00 LKT) + On-demand Sri Lanka PROMISe crawl
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={() => onNavigate('crawl')}
+          >
+            Crawl PROMISe Now
+          </button>
           <button
             type="button"
             className="btn"
@@ -105,10 +114,21 @@ export function DashboardPage({
             disabled={featuredTenders.length === 0}
           >
             <Sparkles size={15} />
-            Brief in Gemini
+            Ask Gemini
           </button>
         </div>
       </div>
+
+      {localUnsyncedCount > 0 && (
+        <div className="banner banner-info">
+          <span>
+            <strong>{localUnsyncedCount} locally crawled PROMISe tender{localUnsyncedCount > 1 ? 's' : ''}</strong> visible on this device (not yet published to GitHub).
+          </span>
+          <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('crawl')}>
+            Review &amp; Sync
+          </button>
+        </div>
+      )}
 
       {/* Sync freshness & source health summary strip */}
       {syncStatus && (

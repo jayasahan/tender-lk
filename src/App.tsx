@@ -7,7 +7,9 @@ import {
   FileText,
   GitCompare,
   Home,
+  KeyRound,
   Moon,
+  Radio,
   RefreshCw,
   Search,
   Settings,
@@ -18,7 +20,9 @@ import {
 import type {
   AmendmentsFile,
   BusinessProfile,
+  CrawlRunTelemetry,
   DigestEntry,
+  GeminiChatMessage,
   RelevanceEvaluation,
   SyncStatus,
   TenderRecord,
@@ -27,16 +31,21 @@ import type {
 } from './types/tender';
 import {
   clearAllPrivateData,
+  clearChatHistory,
   defaultUserTenderState,
   deleteProfile,
   exportWorkspaceBackup,
   importWorkspaceBackup,
   loadAllUserTenderStates,
+  loadChatHistory,
+  loadCrawlHistory,
   loadManualImports,
   loadPreferences,
   loadProfiles,
   loadRecentViews,
   recordRecentView,
+  saveChatMessage,
+  saveCrawlRun,
   saveManualImports,
   savePreferences,
   saveProfile,
@@ -47,9 +56,13 @@ import {
 } from './lib/storage';
 import { evaluateTenderRelevance } from './lib/relevance';
 import { formatRelativeTime } from './lib/format';
+import { getStoredGeminiApiKey } from './lib/geminiClient';
 import { DashboardPage } from './pages/DashboardPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { TenderDetailPage } from './pages/TenderDetailPage';
+import { CrawlPromisePage } from './pages/CrawlPromisePage';
+import { GeminiChatPage } from './pages/GeminiChatPage';
+import { AiSettingsPage } from './pages/AiSettingsPage';
 import {
   CalendarPage,
   ComparePage,
@@ -65,6 +78,9 @@ import { ImportPromiseModal } from './components/ImportPromiseModal';
 type RouteState =
   | { page: 'dashboard' }
   | { page: 'explore' }
+  | { page: 'crawl'; autoImportClipboard: boolean }
+  | { page: 'gemini'; focusedTenderId: string | null }
+  | { page: 'ai-settings' }
   | { page: 'digests' }
   | { page: 'saved' }
   | { page: 'calendar' }
@@ -74,20 +90,30 @@ type RouteState =
   | { page: 'tender'; id: string; publicShare: boolean };
 
 function parseHashRoute(): RouteState {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-  if (!hash || hash === 'dashboard') return { page: 'dashboard' };
-  if (hash === 'explore' || hash === 'tenders') return { page: 'explore' };
-  if (hash === 'digests') return { page: 'digests' };
-  if (hash === 'saved' || hash === 'shortlist') return { page: 'saved' };
-  if (hash === 'calendar') return { page: 'calendar' };
-  if (hash === 'compare') return { page: 'compare' };
-  if (hash === 'sync') return { page: 'sync' };
-  if (hash === 'settings') return { page: 'settings' };
-  if (hash.startsWith('tender/')) {
-    return { page: 'tender', id: decodeURIComponent(hash.slice('tender/'.length)), publicShare: false };
+  const raw = window.location.hash.replace(/^#\/?/, '');
+  const [pathPart, queryPart] = raw.split('?');
+  const params = new URLSearchParams(queryPart || '');
+
+  if (!pathPart || pathPart === 'dashboard') return { page: 'dashboard' };
+  if (pathPart === 'explore' || pathPart === 'tenders') return { page: 'explore' };
+  if (pathPart === 'crawl') {
+    return { page: 'crawl', autoImportClipboard: params.get('import') === 'clipboard' };
   }
-  if (hash.startsWith('share/')) {
-    return { page: 'tender', id: decodeURIComponent(hash.slice('share/'.length)), publicShare: true };
+  if (pathPart === 'gemini') {
+    return { page: 'gemini', focusedTenderId: params.get('tender') };
+  }
+  if (pathPart === 'ai-settings') return { page: 'ai-settings' };
+  if (pathPart === 'digests') return { page: 'digests' };
+  if (pathPart === 'saved' || pathPart === 'shortlist') return { page: 'saved' };
+  if (pathPart === 'calendar') return { page: 'calendar' };
+  if (pathPart === 'compare') return { page: 'compare' };
+  if (pathPart === 'sync') return { page: 'sync' };
+  if (pathPart === 'settings') return { page: 'settings' };
+  if (pathPart.startsWith('tender/')) {
+    return { page: 'tender', id: decodeURIComponent(pathPart.slice('tender/'.length)), publicShare: false };
+  }
+  if (pathPart.startsWith('share/')) {
+    return { page: 'tender', id: decodeURIComponent(pathPart.slice('share/'.length)), publicShare: true };
   }
   return { page: 'dashboard' };
 }
@@ -111,7 +137,10 @@ export function App() {
   const [userStates, setUserStates] = useState<Record<string, UserTenderState>>({});
   const [profiles, setProfiles] = useState<BusinessProfile[]>([]);
   const [recentViews, setRecentViews] = useState<RecentViewEntry[]>([]);
+  const [crawlHistory, setCrawlHistory] = useState<CrawlRunTelemetry[]>([]);
+  const [chatHistory, setChatHistory] = useState<GeminiChatMessage[]>([]);
   const [prefs, setPrefs] = useState<UiPreferences>(loadPreferences);
+  const [, setKeyRevision] = useState(0);
 
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
@@ -124,15 +153,14 @@ export function App() {
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
-    setTimeout(() => setToast((curr) => (curr === msg ? null : curr)), 3200);
+    setTimeout(() => setToast((curr) => (curr === msg ? null : curr)), 3400);
   }, []);
 
   const navigate = useCallback((target: string) => {
     window.location.hash = `#/${target}`;
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'auto' });
   }, []);
 
-  // Theme application
   useEffect(() => {
     const applyTheme = () => {
       const resolved =
@@ -149,7 +177,6 @@ export function App() {
     return () => mq.removeEventListener('change', applyTheme);
   }, [prefs.theme]);
 
-  // Hash routing + Online/Offline listeners + PWA Install prompt + SW updates
   useEffect(() => {
     const onHash = () => {
       setRoute(parseHashRoute());
@@ -180,36 +207,31 @@ export function App() {
     };
   }, []);
 
-  // Fetch public JSON datasets from GitHub Pages (/data/*.json)
-  const fetchDatasets = useCallback(
-    async (bustCache: boolean = false) => {
-      const base = import.meta.env.BASE_URL || '/tender-lk/';
-      const q = bustCache ? `?t=${Date.now()}` : '';
-      try {
-        const [tRes, sRes, dRes, aRes] = await Promise.all([
-          fetch(`${base}data/tenders.json${q}`),
-          fetch(`${base}data/sync-status.json${q}`),
-          fetch(`${base}data/digests.json${q}`),
-          fetch(`${base}data/amendments.json${q}`),
-        ]);
-        if (tRes.ok) {
-          const ds = (await tRes.json()) as TendersDataset;
-          setPublicTenders(ds.tenders ?? []);
-        }
-        if (sRes.ok) setSyncStatus((await sRes.json()) as SyncStatus);
-        if (dRes.ok) setDigests((await dRes.json()) as DigestEntry[]);
-        if (aRes.ok) setAmendments((await aRes.json()) as AmendmentsFile);
-      } catch {
-        // Offline fallback: previously viewed tenders stay available via IndexedDB
-      } finally {
-        setLoading(false);
-        setRefreshing(false);
+  const fetchDatasets = useCallback(async (bustCache: boolean = false) => {
+    const base = import.meta.env.BASE_URL || '/tender-lk/';
+    const q = bustCache ? `?t=${Date.now()}` : '';
+    try {
+      const [tRes, sRes, dRes, aRes] = await Promise.all([
+        fetch(`${base}data/tenders.json${q}`),
+        fetch(`${base}data/sync-status.json${q}`),
+        fetch(`${base}data/digests.json${q}`),
+        fetch(`${base}data/amendments.json${q}`),
+      ]);
+      if (tRes.ok) {
+        const ds = (await tRes.json()) as TendersDataset;
+        setPublicTenders((ds.tenders ?? []).map((t) => ({ ...t, syncState: 'synced' as const })));
       }
-    },
-    [],
-  );
+      if (sRes.ok) setSyncStatus((await sRes.json()) as SyncStatus);
+      if (dRes.ok) setDigests((await dRes.json()) as DigestEntry[]);
+      if (aRes.ok) setAmendments((await aRes.json()) as AmendmentsFile);
+    } catch {
+      // Offline fallback uses IndexedDB recentlyViewed + manualImports
+    } finally {
+      setLoading(false);
+      setRefreshing(false);
+    }
+  }, []);
 
-  // Load local IndexedDB private state & public datasets on mount
   useEffect(() => {
     void fetchDatasets(false);
     void Promise.all([
@@ -217,19 +239,24 @@ export function App() {
       loadProfiles(),
       loadRecentViews(),
       loadManualImports(),
-    ]).then(([states, profs, recents, imports]) => {
+      loadCrawlHistory(),
+      loadChatHistory(),
+    ]).then(([states, profs, recents, imports, crawls, chats]) => {
       setUserStates(states);
       setProfiles(profs);
       setRecentViews(recents);
       setManualImports(imports);
+      setCrawlHistory(crawls);
+      setChatHistory(chats);
     });
   }, [fetchDatasets]);
 
   const allTenders = useMemo(() => {
     const map = new Map<string, TenderRecord>();
     for (const t of publicTenders) map.set(t.id, t);
-    for (const imp of manualImports) map.set(imp.id, imp);
-    // Include offline cached recently viewed tenders if main list is empty while offline
+    for (const imp of manualImports) {
+      map.set(imp.id, { ...imp, syncState: imp.syncState ?? 'local-only' });
+    }
     if (map.size === 0) {
       for (const rv of recentViews) map.set(rv.snapshot.id, rv.snapshot);
     }
@@ -237,6 +264,11 @@ export function App() {
       (a, b) => (Date.parse(b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.publishedAt || a.firstSeenAt) || 0),
     );
   }, [publicTenders, manualImports, recentViews]);
+
+  const localUnsyncedCount = useMemo(
+    () => manualImports.filter((t) => t.syncState !== 'synced').length,
+    [manualImports],
+  );
 
   const activeProfile = useMemo(
     () => profiles.find((p) => p.isActive) ?? profiles[0] ?? null,
@@ -296,10 +328,42 @@ export function App() {
     [showToast],
   );
 
+  const handleAskGeminiAction = useCallback(
+    (targets: TenderRecord[]) => {
+      if (getStoredGeminiApiKey().trim().length > 0 && targets.length === 1) {
+        navigate(`gemini?tender=${encodeURIComponent(targets[0].id)}`);
+      } else {
+        setGeminiTarget(targets);
+      }
+    },
+    [navigate],
+  );
+
   const handleRefreshData = useCallback(() => {
     setRefreshing(true);
     void fetchDatasets(true).then(() => showToast('Checked GitHub Pages for latest synced tenders.'));
   }, [fetchDatasets, showToast]);
+
+  const handleSaveLocalRecords = useCallback(async (records: TenderRecord[]) => {
+    await saveManualImports(records);
+    setManualImports(await loadManualImports());
+  }, []);
+
+  const handleSaveCrawlRun = useCallback(async (run: CrawlRunTelemetry) => {
+    await saveCrawlRun(run);
+    setCrawlHistory(await loadCrawlHistory());
+  }, []);
+
+  const handleAddChatMessage = useCallback(async (msg: GeminiChatMessage) => {
+    await saveChatMessage(msg);
+    setChatHistory(await loadChatHistory());
+  }, []);
+
+  const handleClearChat = useCallback(async () => {
+    await clearChatHistory();
+    setChatHistory([]);
+    showToast('Local Gemini chat history cleared.');
+  }, [showToast]);
 
   const handleSaveProfile = useCallback(
     async (profile: BusinessProfile) => {
@@ -352,7 +416,10 @@ export function App() {
     setProfiles([]);
     setRecentViews([]);
     setManualImports([]);
+    setCrawlHistory([]);
+    setChatHistory([]);
     setPrefs(loadPreferences());
+    setKeyRevision((r) => r + 1);
   }, []);
 
   const savedCount = useMemo(
@@ -381,11 +448,14 @@ export function App() {
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
     { id: 'explore', label: 'All Tenders', icon: Compass, badge: allTenders.length || null },
+    { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
+    { id: 'gemini', label: 'Gemini Chat', icon: Sparkles, badge: null },
     { id: 'digests', label: 'Digests & Changes', icon: FileText, badge: digests.length || null },
     { id: 'saved', label: 'Shortlist', icon: BookmarkCheck, badge: savedCount || null },
     { id: 'calendar', label: 'Calendar', icon: Calendar, badge: null },
     { id: 'compare', label: 'Compare', icon: GitCompare, badge: compareIds.length || null },
-    { id: 'sync', label: 'Sync & Sources', icon: Activity, badge: null },
+    { id: 'sync', label: 'Source Health', icon: Activity, badge: null },
+    { id: 'ai-settings', label: 'AI & API Key', icon: KeyRound, badge: null },
     { id: 'settings', label: 'Settings', icon: Settings, badge: null },
   ];
 
@@ -393,14 +463,13 @@ export function App() {
 
   return (
     <div className="app-shell">
-      {/* Desktop Sidebar */}
       {!isPublicShare && (
         <aside className="desktop-sidebar" aria-label="Primary navigation">
           <div className="brand-header">
             <div className="brand-mark">T</div>
             <div>
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">Sri Lanka Procurement</div>
+              <div className="brand-subtitle">v1.1 · Sri Lanka</div>
             </div>
           </div>
 
@@ -426,23 +495,16 @@ export function App() {
           <div className="sidebar-footer">
             <button
               type="button"
-              className="btn btn-ai"
+              className="btn btn-primary"
               style={{ width: '100%' }}
-              disabled={allTenders.length === 0}
-              onClick={() =>
-                setGeminiTarget(
-                  currentTender
-                    ? [currentTender]
-                    : allTenders.filter((t) => t.status === 'active' || t.status === 'closing-soon').slice(0, 4),
-                )
-              }
+              onClick={() => navigate('crawl')}
             >
-              <Sparkles size={15} /> Ask Gemini AI Pro
+              <Radio size={15} /> Crawl PROMISe Now
             </button>
 
             <div className="sync-mini-card">
               <div className="sync-mini-row">
-                <span>Dataset Sync</span>
+                <span>Cloud Sync</span>
                 <strong>{formatRelativeTime(syncStatus?.lastSuccessfulAt)}</strong>
               </div>
               <div className="sync-mini-row" style={{ marginTop: 4 }}>
@@ -454,7 +516,6 @@ export function App() {
         </aside>
       )}
 
-      {/* Main Content Stage */}
       <div className="main-stage" style={isPublicShare ? { marginLeft: 0 } : undefined}>
         <header className="topbar">
           <div className="topbar-search">
@@ -474,6 +535,15 @@ export function App() {
           </div>
 
           <div className="topbar-actions">
+            <button
+              type="button"
+              className="btn btn-ghost btn-icon"
+              aria-label="Shortlisted tenders"
+              title="Shortlist"
+              onClick={() => navigate('saved')}
+            >
+              <BookmarkCheck size={17} />
+            </button>
             <button
               type="button"
               className="btn btn-ghost btn-icon"
@@ -506,7 +576,7 @@ export function App() {
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <WifiOff size={16} />
                 <span>
-                  <strong>Offline Mode:</strong> Viewing cached tenders & private local notes from this device.
+                  <strong>Offline Mode:</strong> Viewing cached tenders &amp; private local notes from this device.
                 </span>
               </div>
             </div>
@@ -542,6 +612,7 @@ export function App() {
               activeProfile={activeProfile}
               recentViews={recentViews}
               compareIds={compareIds}
+              localUnsyncedCount={localUnsyncedCount}
               refreshing={refreshing}
               onRefreshData={handleRefreshData}
               onNavigate={navigate}
@@ -549,7 +620,7 @@ export function App() {
               onToggleSave={handleToggleSave}
               onToggleCompare={handleToggleCompare}
               onShare={setShareTarget}
-              onAskGemini={setGeminiTarget}
+              onAskGemini={handleAskGeminiAction}
             />
           ) : route.page === 'explore' ? (
             <ExplorePage
@@ -566,7 +637,41 @@ export function App() {
               onToggleSave={handleToggleSave}
               onToggleCompare={handleToggleCompare}
               onShare={setShareTarget}
-              onAskGemini={setGeminiTarget}
+              onAskGemini={handleAskGeminiAction}
+              onCrawlPromise={() => navigate('crawl')}
+            />
+          ) : route.page === 'crawl' ? (
+            <CrawlPromisePage
+              existingTenders={allTenders}
+              localCrawledTenders={manualImports}
+              crawlHistory={crawlHistory}
+              autoImportClipboard={route.autoImportClipboard}
+              onSaveLocalRecords={handleSaveLocalRecords}
+              onSaveCrawlRun={handleSaveCrawlRun}
+              onOpenDashboard={() => navigate('dashboard')}
+              onOpenGeminiChat={() => navigate('gemini')}
+              onOpenAiSettings={() => navigate('ai-settings')}
+              onOpenImportModal={() => setShowImportModal(true)}
+              onToast={showToast}
+            />
+          ) : route.page === 'gemini' ? (
+            <GeminiChatPage
+              tenders={allTenders}
+              userStates={userStates}
+              activeProfile={activeProfile}
+              chatHistory={chatHistory}
+              focusedTenderId={route.focusedTenderId}
+              onAddChatMessage={handleAddChatMessage}
+              onClearChat={handleClearChat}
+              onOpenTender={handleOpenTender}
+              onOpenAiSettings={() => navigate('ai-settings')}
+              onOpenWebHandoff={setGeminiTarget}
+            />
+          ) : route.page === 'ai-settings' ? (
+            <AiSettingsPage
+              onOpenChat={() => navigate('gemini')}
+              onToast={showToast}
+              onKeyChanged={() => setKeyRevision((r) => r + 1)}
             />
           ) : route.page === 'digests' ? (
             <DigestsPage
@@ -585,7 +690,7 @@ export function App() {
               onToggleSave={handleToggleSave}
               onToggleCompare={handleToggleCompare}
               onShare={setShareTarget}
-              onAskGemini={setGeminiTarget}
+              onAskGemini={handleAskGeminiAction}
             />
           ) : route.page === 'calendar' ? (
             <CalendarPage tenders={allTenders} onOpenTender={handleOpenTender} />
@@ -597,15 +702,18 @@ export function App() {
               onRemoveCompare={handleToggleCompare}
               onClearCompare={() => setCompareIds([])}
               onOpenTender={handleOpenTender}
-              onAskGemini={setGeminiTarget}
+              onAskGemini={handleAskGeminiAction}
             />
           ) : route.page === 'sync' ? (
             <SyncHealthPage
               syncStatus={syncStatus}
               localImportCount={manualImports.length}
+              localUnsyncedCount={localUnsyncedCount}
+              crawlHistory={crawlHistory}
               refreshing={refreshing}
               onRefreshData={handleRefreshData}
               onOpenImportModal={() => setShowImportModal(true)}
+              onCrawlPromise={() => navigate('crawl')}
             />
           ) : route.page === 'settings' ? (
             <SettingsPage
@@ -624,6 +732,7 @@ export function App() {
               onExportBackup={exportWorkspaceBackup}
               onImportBackup={handleImportBackup}
               onClearAllPrivateData={handleClearPrivate}
+              onNavigate={navigate}
               onToast={showToast}
             />
           ) : currentTender ? (
@@ -639,7 +748,7 @@ export function App() {
               onUpdateUserState={handleUpdateUserState}
               onToggleCompare={handleToggleCompare}
               onShare={setShareTarget}
-              onAskGemini={(item) => setGeminiTarget([item])}
+              onAskGemini={(item) => handleAskGeminiAction([item])}
             />
           ) : (
             <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>
@@ -654,7 +763,7 @@ export function App() {
         </main>
       </div>
 
-      {/* Mobile iOS-style Bottom Tab Bar: Home, Explore, Gemini, Saved, Settings */}
+      {/* Mobile iOS-style Translucent Bottom Tab Bar: Home, Explore, Crawl, Gemini, Settings */}
       {!isPublicShare && (
         <nav className="mobile-tabbar" aria-label="Mobile navigation">
           <button
@@ -675,29 +784,23 @@ export function App() {
           </button>
           <button
             type="button"
-            className="mobile-tab"
-            onClick={() =>
-              setGeminiTarget(
-                currentTender
-                  ? [currentTender]
-                  : allTenders.filter((t) => t.status === 'active' || t.status === 'closing-soon').slice(0, 4),
-              )
-            }
+            className={`mobile-tab ${route.page === 'crawl' ? 'active' : ''}`}
+            onClick={() => navigate('crawl')}
+          >
+            <Radio size={20} color="var(--brand)" />
+            <span style={{ color: 'var(--brand)', fontWeight: 600 }}>Crawl</span>
+          </button>
+          <button
+            type="button"
+            className={`mobile-tab ${route.page === 'gemini' ? 'active' : ''}`}
+            onClick={() => navigate('gemini')}
           >
             <Sparkles size={20} color="var(--ai-accent)" />
             <span style={{ color: 'var(--ai-accent)' }}>Gemini</span>
           </button>
           <button
             type="button"
-            className={`mobile-tab ${route.page === 'saved' ? 'active' : ''}`}
-            onClick={() => navigate('saved')}
-          >
-            <BookmarkCheck size={20} />
-            <span>Saved</span>
-          </button>
-          <button
-            type="button"
-            className={`mobile-tab ${route.page === 'settings' ? 'active' : ''}`}
+            className={`mobile-tab ${route.page === 'settings' || route.page === 'ai-settings' ? 'active' : ''}`}
             onClick={() => navigate('settings')}
           >
             <Settings size={20} />
@@ -706,7 +809,6 @@ export function App() {
         </nav>
       )}
 
-      {/* Modals */}
       {geminiTarget && (
         <GeminiModal
           tenders={geminiTarget}
@@ -726,10 +828,7 @@ export function App() {
 
       {showImportModal && (
         <ImportPromiseModal
-          onImport={async (records) => {
-            await saveManualImports(records);
-            setManualImports(await loadManualImports());
-          }}
+          onImport={handleSaveLocalRecords}
           onClose={() => setShowImportModal(false)}
           onToast={showToast}
         />

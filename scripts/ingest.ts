@@ -14,6 +14,7 @@ import { fetchPromiseTenders } from './connectors/promise.ts';
 import { fetchTreasuryTenders } from './connectors/treasury.ts';
 import { fetchWorldBankSriLankaTenders } from './connectors/worldbank-lk.ts';
 import { buildGroundedSummary } from './lib/summarizer.ts';
+import { maybeEnrichWithCloudGemini } from './lib/geminiCloudSummarizer.ts';
 import {
   computeTenderStatus,
   detectAmendments,
@@ -256,6 +257,23 @@ async function main(): Promise<void> {
         isNew,
         ai,
       });
+    }
+
+    // Optional GitHub Actions GEMINI_API_KEY enrichment (delta-only; safely no-ops if secret absent)
+    if (!dryRun && pendingAiEnrichmentIds.length > 0 && process.env.GEMINI_API_KEY) {
+      const cloudAi = await maybeEnrichWithCloudGemini(
+        allTenders,
+        pendingAiEnrichmentIds,
+        aiSummariesCache,
+        nowIso,
+      );
+      if (cloudAi.enrichedCount > 0) {
+        aiSummarizedCount += cloudAi.enrichedCount;
+        console.log(`[Tender LK] Cloud Gemini summarized ${cloudAi.enrichedCount} new/changed tender(s).`);
+      }
+      if (cloudAi.stoppedReason) {
+        console.warn(`[Tender LK] Cloud Gemini stopped gracefully: ${cloudAi.stoppedReason}`);
+      }
     }
 
     // Sort newest published first, then closing soonest

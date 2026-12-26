@@ -33,6 +33,7 @@ interface ExplorePageProps {
   onToggleCompare: (id: string) => void;
   onShare: (tender: TenderRecord) => void;
   onAskGemini: (tenders: TenderRecord[]) => void;
+  onCrawlPromise: () => void;
 }
 
 export function ExplorePage({
@@ -50,6 +51,7 @@ export function ExplorePage({
   onToggleCompare,
   onShare,
   onAskGemini,
+  onCrawlPromise,
 }: ExplorePageProps) {
   const [statusFilter, setStatusFilter] = useState<string>('all');
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
@@ -180,6 +182,9 @@ export function ExplorePage({
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+          <button type="button" className="btn btn-primary btn-sm" onClick={onCrawlPromise}>
+            Crawl PROMISe Now
+          </button>
           <div className="segmented-control" role="group" aria-label="Layout switcher">
             <button
               type="button"

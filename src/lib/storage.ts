@@ -1,11 +1,19 @@
-import type { BusinessProfile, TenderRecord, UserTenderState } from '../types/tender';
+import type {
+  BusinessProfile,
+  CrawlRunTelemetry,
+  GeminiChatMessage,
+  TenderRecord,
+  UserTenderState,
+} from '../types/tender';
 
 const DB_NAME = 'tender-lk-private-v1';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 const STORE_USER_TENDERS = 'userTenders';
 const STORE_PROFILES = 'profiles';
 const STORE_RECENT = 'recentlyViewed';
 const STORE_IMPORTS = 'manualImports';
+const STORE_CRAWL_HISTORY = 'crawlHistory';
+const STORE_CHAT_HISTORY = 'chatHistory';
 
 export interface RecentViewEntry {
   tenderId: string;
@@ -42,6 +50,12 @@ function openDb(): Promise<IDBDatabase> {
       }
       if (!db.objectStoreNames.contains(STORE_IMPORTS)) {
         db.createObjectStore(STORE_IMPORTS, { keyPath: 'id' });
+      }
+      if (!db.objectStoreNames.contains(STORE_CRAWL_HISTORY)) {
+        db.createObjectStore(STORE_CRAWL_HISTORY, { keyPath: 'id' });
+      }
+      if (!db.objectStoreNames.contains(STORE_CHAT_HISTORY)) {
+        db.createObjectStore(STORE_CHAT_HISTORY, { keyPath: 'id' });
       }
     };
     req.onsuccess = () => resolve(req.result);
@@ -194,10 +208,50 @@ export async function importWorkspaceBackup(backup: LocalWorkspaceBackup): Promi
   }
 }
 
+export async function loadCrawlHistory(): Promise<CrawlRunTelemetry[]> {
+  const list = await getAll<CrawlRunTelemetry>(STORE_CRAWL_HISTORY);
+  return list.sort((a, b) => Date.parse(b.startedAt) - Date.parse(a.startedAt)).slice(0, 30);
+}
+
+export async function saveCrawlRun(run: CrawlRunTelemetry): Promise<void> {
+  await putOne(STORE_CRAWL_HISTORY, run);
+}
+
+export async function loadChatHistory(): Promise<GeminiChatMessage[]> {
+  const list = await getAll<GeminiChatMessage>(STORE_CHAT_HISTORY);
+  return list.sort((a, b) => Date.parse(a.createdAt) - Date.parse(b.createdAt)).slice(-60);
+}
+
+export async function saveChatMessage(msg: GeminiChatMessage): Promise<void> {
+  await putOne(STORE_CHAT_HISTORY, msg);
+}
+
+export async function clearChatHistory(): Promise<void> {
+  try {
+    const db = await openDb();
+    await new Promise<void>((resolve, reject) => {
+      const tx = db.transaction(STORE_CHAT_HISTORY, 'readwrite');
+      tx.objectStore(STORE_CHAT_HISTORY).clear();
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => reject(tx.error);
+    });
+  } catch {
+    // ignore
+  }
+}
+
 export async function clearAllPrivateData(): Promise<void> {
   try {
     const db = await openDb();
-    for (const store of [STORE_USER_TENDERS, STORE_PROFILES, STORE_RECENT, STORE_IMPORTS]) {
+    for (const store of [
+      STORE_USER_TENDERS,
+      STORE_PROFILES,
+      STORE_RECENT,
+      STORE_IMPORTS,
+      STORE_CRAWL_HISTORY,
+      STORE_CHAT_HISTORY,
+    ]) {
+      if (!db.objectStoreNames.contains(store)) continue;
       await new Promise<void>((resolve, reject) => {
         const tx = db.transaction(store, 'readwrite');
         tx.objectStore(store).clear();
@@ -210,6 +264,10 @@ export async function clearAllPrivateData(): Promise<void> {
   }
   try {
     localStorage.removeItem('tender-lk-prefs');
+    localStorage.removeItem('tender-lk-gemini-key-persist');
+    localStorage.removeItem('tender-lk-gemini-config');
+    sessionStorage.removeItem('tender-lk-gemini-key-session');
+    sessionStorage.removeItem('tender-lk-gh-token-session');
   } catch {
     // ignore
   }

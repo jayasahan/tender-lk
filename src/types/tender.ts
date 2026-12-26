@@ -97,7 +97,49 @@ export interface TenderRecord {
   isNew: boolean;
   isAmended: boolean;
   isFixture: boolean;
+  /** 'synced' = present in public GitHub dataset; 'local-only' = crawled/imported locally on device */
+  syncState?: 'synced' | 'local-only';
+  /** Execution channel that captured this record */
+  crawlChannel?: 'cloud-actions' | 'mobile-capacitor' | 'mobile-pwa' | 'ios-shortcut' | 'windows-local' | 'manual-import';
+  /** IDs of related tenders from other sources referring to the same procurement */
+  crossSourceMatchIds?: string[];
   ai: TenderAiInsight | null;
+}
+
+export type CrawlExecutionMethod =
+  | 'direct-pwa-cors'
+  | 'android-native-capacitor'
+  | 'ios-shortcut'
+  | 'windows-local'
+  | 'manual-fallback';
+
+export interface CrawlRunTelemetry {
+  id: string;
+  source: 'promise-lk';
+  method: CrawlExecutionMethod;
+  startedAt: string;
+  completedAt: string | null;
+  status: 'idle' | 'running' | 'success' | 'partial' | 'cancelled' | 'error';
+  pagesProcessed: number;
+  noticesDiscovered: number;
+  newRecords: number;
+  updatedRecords: number;
+  duplicateRecords: number;
+  attachmentsProcessed: number;
+  warnings: string[];
+  errors: string[];
+  syncStatus: 'local-only' | 'published-pr' | 'published-main' | 'not-synced';
+  pullRequestUrl?: string | null;
+}
+
+export interface GeminiChatMessage {
+  id: string;
+  role: 'user' | 'model';
+  text: string;
+  createdAt: string;
+  modelUsed?: string;
+  citedTenderIds?: string[];
+  tokenEstimate?: number;
 }
 
 export interface SourceHealth {

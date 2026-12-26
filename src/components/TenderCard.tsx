@@ -75,6 +75,11 @@ export function TenderCard({
               : tender.status.charAt(0).toUpperCase() + tender.status.slice(1)}
           </span>
           <span className="badge badge-muted">{sourceShortLabel(tender.sourceSystem)}</span>
+          {tender.syncState === 'local-only' && (
+            <span className="badge badge-ai" title="Collected locally on this device — not yet published to GitHub">
+              Local Only
+            </span>
+          )}
           {tender.isNew && <span className="badge badge-brand">New</span>}
           {tender.isAmended && <span className="badge badge-warn">Amended</span>}
         </div>

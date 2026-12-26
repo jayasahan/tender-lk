@@ -9,3 +9,8 @@ coverage/
 .ingest-lock
 tmp/
 *.tsbuildinfo
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+*.apk

@@ -456,70 +456,112 @@ export function ComparePage({
 export function SyncHealthPage({
   syncStatus,
   localImportCount,
+  localUnsyncedCount,
+  crawlHistory,
   refreshing,
   onRefreshData,
   onOpenImportModal,
+  onCrawlPromise,
 }: {
   syncStatus: SyncStatus | null;
   localImportCount: number;
+  localUnsyncedCount: number;
+  crawlHistory: import('../types/tender').CrawlRunTelemetry[];
   refreshing: boolean;
   onRefreshData: () => void;
   onOpenImportModal: () => void;
+  onCrawlPromise: () => void;
 }) {
+  const lastMobileCrawl = crawlHistory.find(
+    (c) => c.method === 'android-native-capacitor' || c.method === 'direct-pwa-cors' || c.method === 'ios-shortcut',
+  );
+  const lastWindowsCrawl = crawlHistory.find((c) => c.method === 'windows-local');
+
   return (
     <div>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Sync History & Source Health</h1>
+          <h1 className="page-title">Source Health &amp; Sync History</h1>
           <p className="page-subtitle">
-            Unattended Antigravity Cloud Automations running 3× daily at 08:00, 12:00, and 18:00 Asia/Colombo
+            Unified monitoring across cloud schedulers (08:00, 12:00, 18:00 LKT), mobile Sri Lanka crawling, and optional Windows crawling
           </p>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          <button type="button" className="btn" onClick={onRefreshData} disabled={refreshing}>
-            <RefreshCw size={15} /> {refreshing ? 'Checking…' : 'Reload Latest Dataset'}
+          <button type="button" className="btn btn-primary" onClick={onCrawlPromise}>
+            Crawl PROMISe Now
           </button>
-          <button type="button" className="btn btn-primary" onClick={onOpenImportModal}>
-            <Upload size={15} /> Import Local PROMISe Export
+          <button type="button" className="btn" onClick={onRefreshData} disabled={refreshing}>
+            <RefreshCw size={15} /> {refreshing ? 'Checking…' : 'Reload Cloud Dataset'}
+          </button>
+          <button type="button" className="btn" onClick={onOpenImportModal}>
+            <Upload size={15} /> Manual Fallback Import
           </button>
         </div>
+      </div>
+
+      {localUnsyncedCount > 0 && (
+        <div className="banner banner-info">
+          <span>
+            <strong>Local-Only Records Active:</strong> {localUnsyncedCount} locally collected PROMISe tender{localUnsyncedCount > 1 ? 's are' : ' is'} visible on this device and not yet published to GitHub.
+          </span>
+          <button type="button" className="btn btn-sm btn-primary" onClick={onCrawlPromise}>
+            Sync to GitHub PR
+          </button>
+        </div>
+      )}
+
+      <div className="banner banner-warn">
+        <span style={{ fontSize: 12.5 }}>
+          <strong>Coverage Disclosure:</strong> Cloud ingestion provides live Ministry of Finance Treasury and World Bank Sri Lanka notices. Comprehensive PROMISe (<code>promise.lk</code>) coverage requires executing <strong>Crawl PROMISe Now</strong> from a Sri Lankan mobile/Wi-Fi connection (Android APK, iOS Shortcut, or Windows Local Crawler).
+        </span>
       </div>
 
       {syncStatus && (
         <>
           <div className="kpi-grid" style={{ marginBottom: 18 }}>
             <div className="kpi-card">
-              <span className="kpi-label">Last Attempted Sync</span>
-              <span className="kpi-value" style={{ fontSize: 16 }}>
+              <span className="kpi-label">Last Cloud Attempt</span>
+              <span className="kpi-value" style={{ fontSize: 15 }}>
                 {formatColomboDateTime(syncStatus.lastAttemptedAt)}
               </span>
               <span className="kpi-meta">{formatRelativeTime(syncStatus.lastAttemptedAt)}</span>
             </div>
             <div className="kpi-card">
-              <span className="kpi-label">Last Successful Sync</span>
-              <span className="kpi-value" style={{ fontSize: 16, color: 'var(--brand)' }}>
+              <span className="kpi-label">Last Cloud Success</span>
+              <span className="kpi-value" style={{ fontSize: 15, color: 'var(--brand)' }}>
                 {formatColomboDateTime(syncStatus.lastSuccessfulAt)}
               </span>
-              <span className="kpi-meta">Preserves dataset during outages</span>
+              <span className="kpi-meta">Preserves dataset on outages</span>
             </div>
             <div className="kpi-card">
               <span className="kpi-label">Next Scheduled Run</span>
-              <span className="kpi-value" style={{ fontSize: 16 }}>
+              <span className="kpi-value" style={{ fontSize: 15 }}>
                 {formatColomboDateTime(syncStatus.nextScheduledColombo)}
               </span>
-              <span className="kpi-meta">Daily 08:00 · 12:00 · 18:00 LKT</span>
+              <span className="kpi-meta">08:00 · 12:00 · 18:00 LKT</span>
             </div>
             <div className="kpi-card">
-              <span className="kpi-label">Local PROMISe Imports</span>
+              <span className="kpi-label">Local Records</span>
               <span className="kpi-value">{localImportCount}</span>
-              <span className="kpi-meta">Private IndexedDB only</span>
+              <span className="kpi-meta">{localUnsyncedCount} unsynced local-only</span>
+            </div>
+            <div className="kpi-card">
+              <span className="kpi-label">Mobile Crawls</span>
+              <span className="kpi-value">{crawlHistory.length}</span>
+              <span className="kpi-meta">Recorded on this device</span>
+            </div>
+            <div className="kpi-card">
+              <span className="kpi-label">Active Cloud Notices</span>
+              <span className="kpi-value">{syncStatus.totals.active}</span>
+              <span className="kpi-meta">{syncStatus.totals.all} total indexed</span>
             </div>
           </div>
 
           <div className="section-heading">
-            <h2>Official Source Connectors</h2>
+            <h2>All 5 Procurement Source Channels</h2>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            {/* Cloud connectors: PROMISe Cloud, Treasury LK, World Bank LK */}
             {syncStatus.sources.map((s) => (
               <section key={s.sourceSystem} className="surface surface-padded">
                 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
@@ -529,10 +571,13 @@ export function SyncHealthPage({
                     ) : (
                       <ShieldAlert size={18} color="var(--status-warn)" />
                     )}
-                    <strong>{s.label}</strong>
+                    <strong>
+                      {s.sourceSystem === 'promise-lk' ? '1. PROMISe Cloud Connection (GitHub Actions)' : s.label}
+                    </strong>
                     <span className={`badge ${s.status === 'ok' ? 'badge-ok' : 'badge-warn'}`}>
                       {s.status.toUpperCase()}
                     </span>
+                    <span className="badge badge-muted">Cloud Runner</span>
                   </div>
                   <a href={s.officialUrl} target="_blank" rel="noopener noreferrer" style={{ fontSize: 12.5 }}>
                     {s.officialUrl} <ExternalLink size={12} />
@@ -551,10 +596,66 @@ export function SyncHealthPage({
                 </div>
               </section>
             ))}
+
+            {/* Channel 4: PROMISe Mobile Crawling */}
+            <section className="surface surface-padded">
+              <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  {lastMobileCrawl?.status === 'success' ? (
+                    <CheckCircle2 size={18} color="var(--status-ok)" />
+                  ) : (
+                    <Smartphone size={18} color="var(--brand)" />
+                  )}
+                  <strong>PROMISe Mobile Crawling (Sri Lanka Device Network)</strong>
+                  <span className={`badge ${lastMobileCrawl?.status === 'success' ? 'badge-ok' : 'badge-brand'}`}>
+                    {lastMobileCrawl ? lastMobileCrawl.status.toUpperCase() : 'READY ON DEMAND'}
+                  </span>
+                  <span className="badge badge-muted">
+                    {lastMobileCrawl?.method || 'Android APK / iOS Shortcut / PWA'}
+                  </span>
+                </div>
+                <button type="button" className="btn btn-sm btn-primary" onClick={onCrawlPromise}>
+                  Crawl Now
+                </button>
+              </div>
+              <p style={{ margin: '8px 0 4px', fontSize: 13.5, color: 'var(--text-secondary)' }}>
+                {lastMobileCrawl
+                  ? `Last mobile crawl discovered ${lastMobileCrawl.noticesDiscovered} notice(s) (${lastMobileCrawl.newRecords} new, ${lastMobileCrawl.updatedRecords} updated). Sync status: ${lastMobileCrawl.syncStatus}.`
+                  : 'No mobile crawl executed on this device yet. Tap Crawl Now on your Sri Lankan Wi-Fi or mobile network.'}
+              </p>
+              <div style={{ marginTop: 6, fontSize: 12, color: 'var(--text-tertiary)' }}>
+                Last attempt: {lastMobileCrawl ? formatColomboDateTime(lastMobileCrawl.startedAt) : 'Not yet run on this device'}
+              </div>
+            </section>
+
+            {/* Channel 5: PROMISe Windows Local Crawler */}
+            <section className="surface surface-padded">
+              <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                  <CheckCircle2 size={18} color="var(--text-tertiary)" />
+                  <strong>PROMISe Windows Local Crawler (Optional)</strong>
+                  <span className="badge badge-muted">
+                    {lastWindowsCrawl ? lastWindowsCrawl.status.toUpperCase() : 'OPTIONAL PACKAGE READY'}
+                  </span>
+                  <span className="badge badge-muted">PowerShell + Task Scheduler</span>
+                </div>
+                <a
+                  href="https://github.com/jayasahan/tender-lk/tree/main/scripts/windows"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ fontSize: 12.5 }}
+                >
+                  scripts/windows ↗
+                </a>
+              </div>
+              <p style={{ margin: '8px 0 4px', fontSize: 13.5, color: 'var(--text-secondary)' }}>
+                Optional Windows Sri Lanka desktop package supporting deterministic HTTP + optional Playwright fallback, PDF extraction, Sinhala/Tamil/English text, and 08:00/12:00/18:00 Task Scheduler sync. PC is never required for mobile crawling.
+              </p>
+            </section>
           </div>
 
           <div className="section-heading">
-            <h2>Recent Synchronization Runs</h2>
+            <h2>Recent Cloud Synchronization Runs</h2>
           </div>
           <div className="surface table-wrap">
             <table className="data-table">
@@ -615,6 +716,7 @@ export function SettingsPage({
   onExportBackup,
   onImportBackup,
   onClearAllPrivateData,
+  onNavigate,
   onToast,
 }: {
   profiles: BusinessProfile[];
@@ -628,6 +730,7 @@ export function SettingsPage({
   onExportBackup: () => Promise<LocalWorkspaceBackup>;
   onImportBackup: (b: LocalWorkspaceBackup) => Promise<void>;
   onClearAllPrivateData: () => Promise<void>;
+  onNavigate: (route: string) => void;
   onToast: (msg: string) => void;
 }) {
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -690,10 +793,18 @@ export function SettingsPage({
     <div>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Settings & Business Profiles</h1>
+          <h1 className="page-title">Settings &amp; Business Profiles</h1>
           <p className="page-subtitle">
             All profiles, saved tenders, and notes are stored strictly on your device (IndexedDB) — never sent to GitHub
           </p>
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <button type="button" className="btn btn-primary" onClick={() => onNavigate('crawl')}>
+            Crawl PROMISe Now
+          </button>
+          <button type="button" className="btn btn-ai" onClick={() => onNavigate('ai-settings')}>
+            <Sparkles size={14} /> Gemini API Key (BYOK)
+          </button>
         </div>
       </div>
 
