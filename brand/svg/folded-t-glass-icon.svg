@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tender LK App Icon">
+  <title>Tender LK</title>
+  <defs>
+    <linearGradient id="glass-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="52%" stop-color="#F7F9FC" />
+      <stop offset="100%" stop-color="#E4EEFA" />
+    </linearGradient>
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#87B9FF" stop-opacity="0.06" />
+    </linearGradient>
+    <filter id="mark-shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.8" stdDeviation="1.6" flood-color="#102A56" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <!-- Liquid Glass Pearl-Frosted Squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="14.5" fill="url(#glass-bg)" stroke="#C8D9F0" stroke-width="1.25" />
+  <rect x="3" y="3" width="58" height="58" rx="13.5" fill="url(#glass-sheen)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1" />
+  <!-- Centered Folded T Mark -->
+  <g transform="translate(6.4, 5.6) scale(0.8)" filter="url(#mark-shadow)">
+    <polygon points="25,23 34,23 34,56 25,56" fill="#102A56" />
+    <polygon points="34,23 39,23 39,56 34,56" fill="#3478F6" />
+    <polygon points="25,23 39,23 39,27 25,30" fill="#0B1E3D" />
+    <polygon points="9,10 42,10 42,23 9,23" fill="#3478F6" />
+    <polygon points="42,10 42,23 38,23" fill="#0B1E3D" />
+    <polygon points="42,10 55,23 42,23" fill="#87B9FF" />
+  </g>
+</svg>

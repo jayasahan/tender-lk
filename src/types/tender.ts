@@ -248,6 +248,11 @@ export interface TenderRecord {
   crawlChannel?: 'cloud-actions' | 'mobile-capacitor' | 'mobile-pwa' | 'ios-shortcut' | 'windows-local' | 'manual-import';
   /** IDs of related tenders from other sources referring to the same procurement */
   crossSourceMatchIds?: string[];
+  /** v1.6 verified closing-date provenance & extraction review metadata */
+  closingDateEvidence?: DateEvidence | null;
+  closingTimeExplicit?: boolean;
+  dateConflicts?: DateConflict[];
+  extractionReviewFlags?: ExtractionReviewFlag[];
   ai: TenderAiInsight | null;
 }
 
@@ -612,6 +617,13 @@ export interface SyncStatus {
   activeConnectorCount?: number;
   provincesWithLiveData?: number;
   districtsWithLiveData?: number;
+  deadlineMetrics?: {
+    submissionBearingTotal: number;
+    submissionBearingWithClosingAt: number;
+    submissionClosingRate: number;
+    dateConflictsCount: number;
+    reviewQueueCount: number;
+  };
   categories: Record<string, number>;
   sources: SourceHealth[];
   recentRuns: SyncRunEntry[];
@@ -689,7 +701,13 @@ export interface SupplierQuote {
   itemOrScope: string;
   amount: number | null;
   currency: string;
+  quantity?: number | null;
+  unit?: string;
+  deliveryCharge?: number | null;
+  additionalCosts?: number | null;
   leadTimeDays: number | null;
+  warranty?: string;
+  paymentTerms?: string;
   validityDate: string | null;
   notes: string;
   selected: boolean;
@@ -698,6 +716,25 @@ export interface SupplierQuote {
 export interface ReminderSetting {
   leadHours: 24 | 72 | 168;
   enabled: boolean;
+}
+
+export interface ChecklistItemOverride {
+  id: string;
+  label: string;
+  classification: 'verified-mandatory' | 'recommended';
+  evidenceNote?: string;
+  owner?: string;
+  completed: boolean;
+}
+
+export interface PrivateExtractionCorrection {
+  closingAt?: string | null;
+  title?: string | null;
+  referenceNumber?: string | null;
+  district?: string | null;
+  verifiedByUser: boolean;
+  note: string;
+  updatedAt: string;
 }
 
 export interface UserTenderState {
@@ -714,6 +751,15 @@ export interface UserTenderState {
   /** v1.5 private workflow extensions */
   supplierQuotes?: SupplierQuote[];
   reminderSettings?: ReminderSetting[];
+  /** v1.6 personal Tender Inbox, checklist overrides & private review corrections */
+  readAt?: string | null;
+  readContentHash?: string | null;
+  dismissed?: boolean;
+  dismissedAt?: string | null;
+  dismissedContentHash?: string | null;
+  acknowledgedAmendmentCount?: number;
+  manualChecklistItems?: ChecklistItemOverride[];
+  privateCorrection?: PrivateExtractionCorrection | null;
   updatedAt: string;
 }
 
@@ -925,4 +971,79 @@ export interface OpportunityDecisionBrief {
   promptVersion: string;
   fromCache?: boolean;
 }
+
+export type DateExtractionMethod =
+  | 'api-field'
+  | 'html-table'
+  | 'html-text'
+  | 'detail-page'
+  | 'pdf-text'
+  | 'pdf-ocr'
+  | 'sinhala-parse'
+  | 'tamil-parse'
+  | 'manual-private';
+
+export interface DateEvidence {
+  rawText: string;
+  sourceUrl: string;
+  documentId?: string | null;
+  pageNumber?: number | null;
+  method: DateExtractionMethod;
+  confidence: 'high' | 'medium' | 'low';
+  hasExplicitTime: boolean;
+  verifiedAt: string;
+}
+
+export interface DateConflict {
+  field: 'closingAt' | 'preBidMeetingAt' | 'siteVisitAt' | 'openingAt';
+  candidates: { value: string; rawText: string; source: string }[];
+  note: string;
+}
+
+export type ExtractionReviewFlag =
+  | 'missing-closing-date'
+  | 'unverified-closing-date'
+  | 'date-conflict'
+  | 'generic-title'
+  | 'missing-reference'
+  | 'low-confidence-ocr'
+  | 'uncertain-geography'
+  | 'potential-duplicate';
+
+export interface TimelineEvent {
+  id: string;
+  timestamp: string | null;
+  kind:
+    | 'plan'
+    | 'published'
+    | 'discovered'
+    | 'document'
+    | 'clarification'
+    | 'pre-bid'
+    | 'site-visit'
+    | 'amendment'
+    | 'extension'
+    | 'cancellation'
+    | 'closing'
+    | 'award';
+  origin: 'official' | 'observation';
+  title: string;
+  detail?: string;
+  previousValue?: string | null;
+  newValue?: string | null;
+  sourceLabel?: string;
+  sourceUrl?: string | null;
+}
+
+export type ShareBriefFormat = 'quick' | 'executive' | 'assistant' | 'technical' | 'comparison';
+
+export interface PersonalizationSignals {
+  enabled: boolean;
+  preferredCategories: Record<string, number>;
+  preferredInstitutions: Record<string, number>;
+  preferredDistricts: Record<string, number>;
+  dismissedCategories: Record<string, number>;
+  updatedAt: string;
+}
+
 

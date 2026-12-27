@@ -32,6 +32,12 @@ export interface AppearanceSettings {
   highContrast: boolean;
   /** Tracks whether the user intentionally chose a specific design system */
   explicitThemeChoice?: boolean;
+  /** Play the Folded T animated launch splash once per cold session */
+  animatedSplash?: boolean;
+  /** Enable subtle interface transitions and motion */
+  interfaceAnimations?: boolean;
+  /** Enable subtle 4-color Gemini AI interaction glow effects */
+  aiEffectsEnabled?: boolean;
 }
 
 export interface DesignSystemMeta {
@@ -72,6 +78,9 @@ export const DEFAULT_APPEARANCE: AppearanceSettings = {
   reducedTransparency: false,
   highContrast: false,
   explicitThemeChoice: false,
+  animatedSplash: true,
+  interfaceAnimations: true,
+  aiEffectsEnabled: true,
 };
 
 export const DESIGN_SYSTEMS: DesignSystemMeta[] = [
@@ -409,6 +418,15 @@ export function loadAppearanceSettings(): AppearanceSettings {
         : parsed.explicitThemeChoice !== undefined
           ? Boolean(parsed.explicitThemeChoice)
           : true,
+      ...(parsed.animatedSplash !== undefined
+        ? { animatedSplash: Boolean(parsed.animatedSplash) }
+        : {}),
+      ...(parsed.interfaceAnimations !== undefined
+        ? { interfaceAnimations: Boolean(parsed.interfaceAnimations) }
+        : {}),
+      ...(parsed.aiEffectsEnabled !== undefined
+        ? { aiEffectsEnabled: Boolean(parsed.aiEffectsEnabled) }
+        : {}),
     };
 
     if (isUnmodifiedV12Default) {
@@ -456,6 +474,8 @@ export function applyAppearanceToDocument(settings: AppearanceSettings): 'light'
   root.setAttribute('data-reduced-motion', String(settings.reducedMotion));
   root.setAttribute('data-reduced-transparency', String(settings.reducedTransparency));
   root.setAttribute('data-high-contrast', String(settings.highContrast));
+  root.setAttribute('data-interface-animations', String(settings.interfaceAnimations !== false));
+  root.setAttribute('data-ai-effects', String(settings.aiEffectsEnabled !== false));
 
   const preset = ACCENT_PRESETS.find((a) => a.id === settings.accentPreset);
   const overrideVars = [

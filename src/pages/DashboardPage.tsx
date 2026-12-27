@@ -1,11 +1,15 @@
+import { useMemo } from 'react';
 import {
   AlertTriangle,
   ArrowRight,
   Award,
   BookmarkCheck,
   Clock,
+  FileSearch,
+  Inbox,
   MapPin,
   Radar,
+  SlidersHorizontal,
   Sparkles,
   TrendingUp,
 } from 'lucide-react';
@@ -13,6 +17,7 @@ import type {
   BusinessProfile,
   ContractAward,
   DigestEntry,
+  PersonalizationSignals,
   PlannedProcurement,
   RelevanceEvaluation,
   SourceCoverageSnapshot,
@@ -23,6 +28,10 @@ import type {
 import type { RecentViewEntry } from '../lib/storage';
 import { formatColomboDateTime, formatRelativeTime } from '../lib/format';
 import { useAnimatedNumber } from '../lib/motion';
+import {
+  PERSONALIZATION_DISCLAIMER,
+  scoreTenderPersonalization,
+} from '../lib/personalization';
 import { TenderCard } from '../components/TenderCard';
 import { UniversalRefreshMenu } from '../components/UniversalRefreshMenu';
 
@@ -40,6 +49,10 @@ interface DashboardPageProps {
   compareIds: string[];
   localUnsyncedCount: number;
   refreshing: boolean;
+  unreadInboxCount?: number;
+  shortlistedAmendedCount?: number;
+  reviewQueueCount?: number;
+  personalizationSignals?: PersonalizationSignals | null;
   onRefreshData: () => void;
   onNavigate: (route: string) => void;
   onOpenTender: (id: string) => void;
@@ -64,6 +77,10 @@ export function DashboardPage({
   compareIds,
   localUnsyncedCount,
   refreshing,
+  unreadInboxCount = 0,
+  shortlistedAmendedCount,
+  reviewQueueCount,
+  personalizationSignals = null,
   onRefreshData,
   onNavigate,
   onOpenTender,
@@ -79,6 +96,35 @@ export function DashboardPage({
   const amendedTenders = tenders.filter((t) => t.isAmended);
   const supplierRegs = tenders.filter((t) => t.noticeType === 'supplier-registration');
   const savedTenders = tenders.filter((t) => userStates[t.id]?.saved);
+  const computedShortlistedAmended =
+    shortlistedAmendedCount ??
+    savedTenders.filter(
+      (t) => t.isAmended || t.status === 'amended' || (t.amendments?.length ?? 0) > 0,
+    ).length;
+  const computedReviewQueueCount =
+    reviewQueueCount ??
+    tenders.filter(
+      (t) =>
+        Array.isArray(t.extractionReviewFlags) &&
+        t.extractionReviewFlags.length > 0 &&
+        !userStates[t.id]?.privateCorrection?.verifiedByUser,
+    ).length;
+
+  const personalizedMatches = useMemo(() => {
+    if (!personalizationSignals?.enabled) return [];
+    const openCandidates = tenders.filter(
+      (t) => t.status === 'active' || t.status === 'closing-soon' || t.status === 'amended',
+    );
+    return openCandidates
+      .map((tender) => ({
+        tender,
+        result: scoreTenderPersonalization(tender, personalizationSignals),
+      }))
+      .filter((entry) => entry.result.score > 30)
+      .sort((a, b) => b.result.score - a.result.score)
+      .slice(0, 3);
+  }, [tenders, personalizationSignals]);
+
   const relevantTenders = activeProfile
     ? activeTenders
         .filter((t) => {
@@ -195,19 +241,31 @@ export function DashboardPage({
         </div>
       )}
 
-      {/* v1.5 Compact Local Daily Briefing (0 AI calls) */}
+      {/* v1.6 Compact Local Daily Briefing (0 AI calls, $0) */}
       <section
         className="surface surface-padded"
         aria-label="Daily Procurement Briefing"
         style={{ marginBottom: 16, display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}
       >
-        <div style={{ fontSize: 13, lineHeight: 1.5 }}>
+        <div style={{ fontSize: 13, lineHeight: 1.55 }}>
           <strong style={{ fontFamily: 'var(--font-display)' }}>Daily Briefing (Local):</strong>{' '}
+          <span><strong className="tabular-nums">{unreadInboxCount}</strong> unread in Inbox</span>
+          {' · '}
           <span><strong className="tabular-nums">{newTenders.length}</strong> new in 48h</span>
           {' · '}
           <span><strong className="tabular-nums">{closingSoon.length}</strong> closing ≤7d</span>
           {' · '}
           <span><strong className="tabular-nums">{amendedTenders.length}</strong> amended</span>
+          {computedShortlistedAmended > 0 && (
+            <>
+              {' · '}
+              <span style={{ color: 'var(--status-warn)', fontWeight: 600 }}>
+                <strong className="tabular-nums">{computedShortlistedAmended}</strong> shortlisted amended
+              </span>
+            </>
+          )}
+          {' · '}
+          <span><strong className="tabular-nums">{computedReviewQueueCount}</strong> in review queue</span>
           {activeProfile && (
             <>
               {' · '}
@@ -216,6 +274,12 @@ export function DashboardPage({
           )}
         </div>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button type="button" className="btn btn-sm btn-primary" onClick={() => onNavigate('inbox')}>
+            <Inbox size={13} /> Open Inbox{unreadInboxCount > 0 ? ` (${unreadInboxCount})` : ''}
+          </button>
+          <button type="button" className="btn btn-sm" onClick={() => onNavigate('review')}>
+            <FileSearch size={13} /> Review Queue{computedReviewQueueCount > 0 ? ` (${computedReviewQueueCount})` : ''}
+          </button>
           <button type="button" className="btn btn-sm" onClick={() => onNavigate('explore?status=open')}>
             Open Tenders ({activeTenders.length})
           </button>
@@ -335,6 +399,117 @@ export function DashboardPage({
             <button type="button" className="btn btn-sm" onClick={() => onNavigate('digests')}>
               All Digests <ArrowRight size={14} />
             </button>
+          </div>
+        </section>
+      )}
+
+      {/* v1.6 Recommended For You (Local Personalization — transparent, never hides notices) */}
+      {personalizedMatches.length > 0 && (
+        <section
+          className="surface surface-padded"
+          aria-label="Recommended For You"
+          style={{ marginTop: 18 }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: 10,
+              marginBottom: 10,
+            }}
+          >
+            <div>
+              <h2
+                style={{
+                  margin: 0,
+                  fontSize: 16,
+                  fontFamily: 'var(--font-display)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 7,
+                }}
+              >
+                <SlidersHorizontal size={15} color="var(--brand)" /> Recommended For You
+                <span className="badge badge-muted" style={{ fontSize: 10.5 }}>
+                  Local Personalization
+                </span>
+              </h2>
+              <p style={{ margin: '3px 0 0', fontSize: 12, color: 'var(--text-secondary)' }}>
+                {PERSONALIZATION_DISCLAIMER}
+              </p>
+            </div>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => onNavigate('explore')}
+            >
+              View All Unfiltered <ArrowRight size={13} />
+            </button>
+          </div>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gap: 10,
+            }}
+          >
+            {personalizedMatches.map(({ tender, result }) => (
+              <button
+                key={tender.id}
+                type="button"
+                className="interactive-row"
+                onClick={() => onOpenTender(tender.id)}
+                style={{
+                  flexDirection: 'column',
+                  alignItems: 'flex-start',
+                  gap: 6,
+                  padding: '12px 14px',
+                  border: '1px solid var(--border-hairline)',
+                  borderRadius: 'var(--radius-sm)',
+                  textAlign: 'left',
+                  background: 'var(--bg-canvas)',
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: 8,
+                    width: '100%',
+                  }}
+                >
+                  <span className="badge badge-brand tabular-nums" style={{ fontSize: 10.5 }}>
+                    Preference Match {result.score}/100
+                  </span>
+                  {tender.district && (
+                    <span className="badge badge-muted" style={{ fontSize: 10.5 }}>
+                      {tender.district}
+                    </span>
+                  )}
+                </div>
+                <div style={{ fontSize: 13.5, fontWeight: 700, lineHeight: 1.35 }}>
+                  {tender.title}
+                </div>
+                <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                  {tender.procuringEntity}
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5, marginTop: 2 }}>
+                  {result.reasons.slice(0, 2).map((reason) => (
+                    <span
+                      key={reason}
+                      className="badge badge-info"
+                      style={{ fontSize: 10.5, fontWeight: 500 }}
+                    >
+                      {reason}
+                    </span>
+                  ))}
+                </div>
+              </button>
+            ))}
           </div>
         </section>
       )}

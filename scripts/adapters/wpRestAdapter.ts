@@ -43,8 +43,15 @@ export function parseWpRestPosts(
   for (const post of posts) {
     if (!post?.id) continue;
     const title = normalizeWhitespace(stripHtml(post.title?.rendered || ''));
-    const rawContentHtml = post.content?.rendered || post.excerpt?.rendered || '';
-    const cleanedDesc = stripHtml(rawContentHtml);
+    const rawContentHtml = post.content?.rendered || '';
+    const rawExcerptHtml = post.excerpt?.rendered || '';
+    const combinedHtml = rawContentHtml && rawExcerptHtml && rawContentHtml !== rawExcerptHtml
+      ? `${rawContentHtml}\n${rawExcerptHtml}`
+      : (rawContentHtml || rawExcerptHtml);
+    const cleanedDesc = stripHtml(combinedHtml)
+      .replace(/\[\/?[a-z_]+(?:\s+[^\]]*)?\]/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
     if (!title || title.length < 6) continue;
 
     // Strict procurement keyword filter so campus news/events never pollute tender feed
@@ -52,34 +59,76 @@ export function parseWpRestPosts(
       continue;
     }
 
-    const $ = load(rawContentHtml);
+    const $ = load(combinedHtml);
     const attachments: TenderAttachment[] = [];
     const seenAtt = new Set<string>();
-    $('a[href]').each((idx, a) => {
-      const href = $(a).attr('href');
-      if (!href || (!/\.pdf(\?|$)/i.test(href) && !/drive\.google\.com/i.test(href))) return;
+    const addAttachmentCandidate = (rawHref: string | undefined, labelHint: string, idx: number) => {
+      if (!rawHref) return;
+      // Extract real PDF URL from Google Docs / PDF.js viewer query params if present
+      let candidateHref = rawHref.trim();
+      const embeddedPdfMatch = candidateHref.match(/[?&](?:url|file)=([^&]+)/i);
+      if (embeddedPdfMatch?.[1]) {
+        try {
+          const decoded = decodeURIComponent(embeddedPdfMatch[1]);
+          if (/^https?:\/\//i.test(decoded)) candidateHref = decoded;
+        } catch {
+          // keep original
+        }
+      }
+      if (
+        !/\.pdf(\?|$|#)/i.test(candidateHref) &&
+        !/\.docx?(\?|$|#)/i.test(candidateHref) &&
+        !/drive\.google\.com/i.test(candidateHref) &&
+        !/\/wp-content\/uploads\/[^"'\s]+\.(?:pdf|docx?|jpg|jpeg|png)/i.test(candidateHref)
+      ) {
+        return;
+      }
       try {
-        const absUrl = new URL(href, post.link || entry.listingUrl).toString();
+        const absUrl = new URL(candidateHref, post.link || entry.listingUrl).toString();
         if (!absUrl.startsWith('https://') || seenAtt.has(absUrl)) return;
         seenAtt.add(absUrl);
-        const label = normalizeWhitespace($(a).text()) || `Official Attachment ${idx + 1}`;
+        const label = normalizeWhitespace(labelHint) || `Official Attachment ${idx + 1}`;
         attachments.push({
-          id: `${entry.id}-att-${post.id}-${idx}`,
+          id: `${entry.id}-att-${post.id}-${attachments.length}`,
           title: label.slice(0, 120),
           url: absUrl,
-          mimeType: /\.pdf/i.test(absUrl) ? 'application/pdf' : null,
+          mimeType: /\.pdf(\?|$|#)/i.test(absUrl)
+            ? 'application/pdf'
+            : /\.docx?(\?|$|#)/i.test(absUrl)
+              ? 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+              : null,
           language: detectLanguages(label).join(', '),
           extractedExcerpt: null,
         });
       } catch {
         // ignore invalid href
       }
-    });
+    };
 
-    const combined = `${title}\n${cleanedDesc}`;
-    const facts = extractFactsFromNoticeText(combined);
-    const publishedAt = parseDateToIso(post.date_gmt || post.date || post.modified);
+    $('a[href]').each((idx, a) => {
+      addAttachmentCandidate($(a).attr('href'), $(a).text(), idx);
+    });
+    $('iframe[src], embed[src], object[data]').each((idx, el) => {
+      const src = $(el).attr('src') || $(el).attr('data');
+      addAttachmentCandidate(src, $(el).attr('title') || `Embedded Notice Document ${idx + 1}`, idx);
+    });
+    $('[data-url], [data-pdf], [data-src]').each((idx, el) => {
+      const src = $(el).attr('data-url') || $(el).attr('data-pdf') || $(el).attr('data-src');
+      addAttachmentCandidate(src, $(el).text() || `Embedded PDF ${idx + 1}`, idx);
+    });
+    // Catch bare PDF URLs inside WP PDF-Embedder shortcodes (e.g. [pdf-embedder url="https://...pdf"])
+    for (const scMatch of combinedHtml.matchAll(/url=["'](https:\/\/[^"'\s]+\.pdf(?:\?[^"'\s]*)?)["']/gi)) {
+      addAttachmentCandidate(scMatch[1], 'Embedded Official PDF', attachments.length);
+    }
+
     const sourceUrl = (post.link && post.link.startsWith('https://') ? post.link : entry.listingUrl);
+    const combined = `${title}\n${cleanedDesc}`;
+    const facts = extractFactsFromNoticeText(combined, {
+      sourceUrl,
+      method: 'html-text',
+      verifiedAt: nowIso,
+    });
+    const publishedAt = parseDateToIso(post.date_gmt || post.date || post.modified);
     const noticeType = detectNoticeType(title, cleanedDesc, null);
     const procGroup = inferProcurementGroup(null, title, cleanedDesc);
     const { category } = categorizeTender(title, combined, procGroup);
@@ -91,7 +140,7 @@ export function parseWpRestPosts(
       sourceDistrict: entry.district,
     });
     const languages = detectLanguages(`${title} ${cleanedDesc}`);
-    const status = computeTenderStatus(facts.closingAt, `${title} ${cleanedDesc.slice(0, 200)}`, now, publishedAt);
+    const status = computeTenderStatus(facts.closingAt, `${title} ${cleanedDesc.slice(0, 260)}`, now, publishedAt);
 
     if (noticeType === 'contract-award') {
       awards.push({
@@ -142,6 +191,9 @@ export function parseWpRestPosts(
       publishedAt,
       openingAt: facts.openingAt,
       closingAt: facts.closingAt,
+      closingTimeExplicit: facts.closingTimeExplicit,
+      closingDateEvidence: facts.closingDateEvidence,
+      dateConflicts: facts.dateConflicts.length > 0 ? facts.dateConflicts : undefined,
       procurementMethod: noticeType === 'supplier-registration' ? 'Supplier Registration' : null,
       procurementGroup: procGroup,
       status,

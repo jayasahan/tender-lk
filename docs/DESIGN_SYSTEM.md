@@ -65,3 +65,9 @@ All components consume semantic custom properties rather than hard-coded hex col
 3. Add the theme's `DesignSystemId` union member and `DesignSystemMeta` preview palette in [`src/lib/themeEngine.ts`](../src/lib/themeEngine.ts).
 4. Add the theme ID to the `valid` allowlist in [`public/theme-init.js`](../public/theme-init.js).
 5. Run `npm test` and verify Light/Dark contrast, Reduced Transparency, High Contrast, and zero horizontal overflow across `390×844`, `820×1180`, and `1440×900` (see [`UI_UX_GUIDELINES.md`](./UI_UX_GUIDELINES.md)).
+
+
+## v1.6.0 Update
+- **Brand & UX:** Official Folded T identity ([BRAND_GUIDELINES.md](BRAND_GUIDELINES.md)), animated paper-fold cold splash ([SPLASH_SCREEN.md](SPLASH_SCREEN.md)), subtle 4-color Gemini glow ([INTERACTION_DESIGN.md](INTERACTION_DESIGN.md)), and Vessa-inspired fluid shell ([UI_UX_GUIDELINES.md](UI_UX_GUIDELINES.md)).
+- **Procurement Intelligence & Productivity:** Multilingual EN/SI/TA deadline extraction with provenance ([DEADLINE_EXTRACTION.md](DEADLINE_EXTRACTION.md)), Extraction Review Queue (`#/review`, [DOCUMENT_REVIEW.md](DOCUMENT_REVIEW.md)), Personal Tender Inbox (`#/inbox`, [TENDER_INBOX.md](TENDER_INBOX.md)), Unified Workspace & Quote Matrix ([TENDER_WORKSPACE.md](TENDER_WORKSPACE.md)), 5-format privacy-first briefs ([SHARING_AND_BRIEFS.md](SHARING_AND_BRIEFS.md)), local explainable personalization ([PERSONALIZATION.md](PERSONALIZATION.md)), and Gemini Concise/Detailed modes with cancellation ([AI_QUALITY.md](AI_QUALITY.md)).
+- **Quality & Performance:** 12 lazy-loaded route chunks keeping initial JS at ~182.3 kB gzip (`<= 196 kB` budget), 117 passing automated tests across 23 files, zero additional recurring infrastructure cost ($0).

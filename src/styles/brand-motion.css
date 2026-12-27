@@ -1,0 +1,505 @@
+/* ==========================================================================
+   Tender LK v1.6.0 — Brand Motion, Folded T Splash & Subtle Gemini Glow
+   - GPU-composited transforms & opacity only
+   - Strict CSP safe (pure CSS custom properties + pseudo-elements)
+   - Full WCAG 2.2 AA guards: data-ai-effects, data-interface-animations,
+     data-reduced-motion, data-reduced-transparency, data-high-contrast,
+     and @media (prefers-reduced-motion: reduce)
+   ========================================================================== */
+
+:root {
+  /* Folded T Brand Tokens */
+  --brand-fold-navy: #102a56;
+  --brand-fold-blue: #3478f6;
+  --brand-fold-sky: #87b9ff;
+  --splash-bg-light: #f7f9fc;
+  --splash-bg-dark: #080c14;
+
+  /* Google-Inspired 4-Color Gemini Glow Tokens */
+  --gemini-blue: #4285f4;
+  --gemini-red: #ea4335;
+  --gemini-yellow: #fbbc05;
+  --gemini-green: #34a853;
+  --gemini-glow-opacity: 0.13;
+  --gemini-glow-opacity-pulse: 0.15;
+  --gemini-glow-blur: 14px;
+  --gemini-hover-in: 200ms;
+  --gemini-hover-out: 280ms;
+  --gemini-pulse-duration: 320ms;
+  --gemini-processing-cycle: 2.4s;
+}
+
+/* ==========================================================================
+   1. Animated Folded T Launch Splash Screen (0–1200ms)
+   ========================================================================== */
+
+.lk-splash-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--splash-bg-light);
+  color: #102a56;
+  cursor: pointer;
+  user-select: none;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+[data-theme='dark'] .lk-splash-overlay {
+  background: var(--splash-bg-dark);
+  color: #f1f5f9;
+}
+
+.lk-splash-overlay.is-exiting {
+  opacity: 0;
+  transform: translate3d(0, -6px, 0) scale(0.985);
+  pointer-events: none;
+}
+
+.lk-splash-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 36px 44px;
+}
+
+/* 0–200ms: Translucent paper sheet fades in */
+.lk-splash-paper {
+  position: absolute;
+  width: 148px;
+  height: 148px;
+  top: 10px;
+  border-radius: 30px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(232, 241, 255, 0.56) 100%
+  );
+  border: 1px solid rgba(52, 120, 246, 0.14);
+  box-shadow:
+    0 18px 42px -18px rgba(16, 42, 86, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  animation: lk-paper-in 200ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+[data-theme='dark'] .lk-splash-paper {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 34, 56, 0.86) 0%,
+    rgba(13, 21, 36, 0.64) 100%
+  );
+  border-color: rgba(135, 185, 255, 0.18);
+  box-shadow:
+    0 20px 48px -18px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(135, 185, 255, 0.18);
+}
+
+.lk-splash-svg {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+  filter: drop-shadow(0 8px 18px rgba(16, 42, 86, 0.14));
+}
+
+[data-theme='dark'] .lk-splash-svg {
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.45));
+}
+
+/* 200–650ms: Geometric layers fold along vertical/diagonal edges */
+.lk-fold-stem {
+  transform-origin: 59px 40px;
+  animation: lk-fold-stem-in 360ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+  will-change: opacity, transform;
+}
+
+.lk-fold-bar {
+  transform-origin: 60px 22px;
+  animation: lk-fold-bar-in 380ms cubic-bezier(0.22, 1, 0.36, 1) 260ms both;
+  will-change: opacity, transform;
+}
+
+.lk-fold-wing {
+  transform-origin: 70px 44px;
+  animation: lk-fold-wing-in 330ms cubic-bezier(0.22, 1, 0.36, 1) 320ms both;
+  will-change: opacity, transform;
+}
+
+/* 650–900ms: Subtle diagonal specular highlight sweep */
+.lk-specular-sweep {
+  opacity: 0;
+  animation: lk-specular-sweep 250ms cubic-bezier(0.25, 0.8, 0.25, 1) 650ms both;
+  will-change: opacity, transform;
+}
+
+.lk-splash-wordmark {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin-top: 8px;
+  animation: lk-wordmark-in 300ms cubic-bezier(0.22, 1, 0.36, 1) 520ms both;
+}
+
+.lk-splash-title {
+  font-family: var(--font-display, -apple-system, BlinkMacSystemFont, 'Inter', sans-serif);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: inherit;
+}
+
+.lk-splash-subtitle {
+  font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, 'Inter', sans-serif);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  opacity: 0.64;
+}
+
+@keyframes lk-paper-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes lk-fold-stem-in {
+  from {
+    opacity: 0;
+    transform: perspective(360px) rotateY(-58deg) translate3d(0, 8px, 0) scaleY(0.74);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(360px) rotateY(0deg) translate3d(0, 0, 0) scaleY(1);
+  }
+}
+
+@keyframes lk-fold-bar-in {
+  from {
+    opacity: 0;
+    transform: perspective(360px) rotateX(-64deg) translate3d(-6px, -6px, 0) scaleX(0.78);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(360px) rotateX(0deg) translate3d(0, 0, 0) scaleX(1);
+  }
+}
+
+@keyframes lk-fold-wing-in {
+  from {
+    opacity: 0;
+    transform: perspective(360px) rotate3d(1, -1, 0, 62deg) scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(360px) rotate3d(1, -1, 0, 0deg) scale(1);
+  }
+}
+
+@keyframes lk-specular-sweep {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px) skewX(-24deg);
+  }
+  25% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(185px) skewX(-24deg);
+  }
+}
+
+@keyframes lk-wordmark-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ==========================================================================
+   2. Subtle Google-Inspired 4-Color Gemini Glow Primitive (.ai-glow & .btn-ai)
+   ========================================================================== */
+
+.ai-glow,
+.btn-ai {
+  position: relative;
+  isolation: isolate;
+  --glow-x: 50%;
+  --glow-y: 50%;
+}
+
+.ai-glow-content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Variant tweaks for AiGlowButton */
+.ai-glow-primary {
+  background: var(--ai-accent);
+  border-color: var(--ai-accent);
+  color: var(--ai-on);
+}
+
+.ai-glow-primary:hover:not(:disabled) {
+  background: var(--ai-accent);
+  border-color: var(--ai-accent);
+  color: var(--ai-on);
+}
+
+.ai-glow-subtle {
+  background: var(--ai-soft);
+  border-color: var(--border-hairline);
+  color: var(--ai-accent);
+}
+
+/* Ambient blurred 4-color Gemini halo (10–15% opacity, 14px blur) */
+.ai-glow::before,
+.btn-ai::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  filter: blur(var(--gemini-glow-blur));
+  background:
+    radial-gradient(
+      92px circle at var(--glow-x) var(--glow-y),
+      var(--gemini-blue) 0%,
+      var(--gemini-red) 34%,
+      var(--gemini-yellow) 66%,
+      var(--gemini-green) 100%
+    );
+  transition: opacity var(--gemini-hover-out) ease-out;
+  will-change: opacity;
+}
+
+/* Subtle travelling edge ring (visible during processing or click pulse) */
+.ai-glow::after,
+.btn-ai::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  z-index: 0;
+  border-radius: inherit;
+  padding: 1.25px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    115deg,
+    var(--gemini-blue) 0%,
+    var(--gemini-red) 28%,
+    var(--gemini-yellow) 56%,
+    var(--gemini-green) 82%,
+    var(--gemini-blue) 100%
+  );
+  background-size: 240% 240%;
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  transition: opacity var(--gemini-hover-out) ease-out;
+}
+
+/* Hover / Focus-Visible Entrance (200ms in, 280ms out) */
+.ai-glow:hover:not(:disabled)::before,
+.ai-glow:focus-visible:not(:disabled)::before,
+.btn-ai:hover:not(:disabled)::before,
+.btn-ai:focus-visible:not(:disabled)::before {
+  opacity: var(--gemini-glow-opacity);
+  transition: opacity var(--gemini-hover-in) ease-out;
+}
+
+.ai-glow:hover:not(:disabled)::after,
+.ai-glow:focus-visible:not(:disabled)::after,
+.btn-ai:hover:not(:disabled)::after,
+.btn-ai:focus-visible:not(:disabled)::after {
+  opacity: 0.48;
+  transition: opacity var(--gemini-hover-in) ease-out;
+}
+
+/* Click Short Illumination Pulse (320ms) */
+.ai-glow.is-pulse:not(:disabled):not(.is-error)::before,
+.btn-ai.is-pulse:not(:disabled):not(.is-error)::before {
+  animation: lk-gemini-pulse var(--gemini-pulse-duration) cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ai-glow.is-pulse:not(:disabled):not(.is-error)::after,
+.btn-ai.is-pulse:not(:disabled):not(.is-error)::after {
+  animation: lk-gemini-edge-pulse var(--gemini-pulse-duration) cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes lk-gemini-pulse {
+  0% {
+    opacity: 0.10;
+  }
+  40% {
+    opacity: var(--gemini-glow-opacity-pulse);
+  }
+  100% {
+    opacity: var(--gemini-glow-opacity);
+  }
+}
+
+@keyframes lk-gemini-edge-pulse {
+  0% {
+    opacity: 0.35;
+  }
+  45% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0.42;
+  }
+}
+
+/* Processing Travelling Edge Cycle (2.4s) */
+.ai-glow.is-processing:not(.is-error)::before,
+.btn-ai.is-processing:not(.is-error)::before {
+  opacity: var(--gemini-glow-opacity);
+}
+
+.ai-glow.is-processing:not(.is-error)::after,
+.btn-ai.is-processing:not(.is-error)::after {
+  opacity: 0.78;
+  animation: lk-gemini-edge-travel var(--gemini-processing-cycle) linear infinite;
+}
+
+@keyframes lk-gemini-edge-travel {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Error State: Semantic Red Border & Stops Processing Animation */
+.ai-glow.is-error,
+.btn-ai.is-error {
+  border-color: var(--status-danger, var(--gemini-red)) !important;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--status-danger, var(--gemini-red)) 32%, transparent);
+}
+
+.ai-glow.is-error::before,
+.ai-glow.is-error::after,
+.btn-ai.is-error::before,
+.btn-ai.is-error::after {
+  opacity: 0 !important;
+  animation: none !important;
+}
+
+/* ==========================================================================
+   3. Accessibility & Preference Guards
+   ========================================================================== */
+
+/* Disable AI glow cleanly when any guard is active */
+[data-ai-effects='false'] .ai-glow::before,
+[data-ai-effects='false'] .ai-glow::after,
+[data-ai-effects='false'] .btn-ai::before,
+[data-ai-effects='false'] .btn-ai::after,
+[data-reduced-motion='true'] .ai-glow::before,
+[data-reduced-motion='true'] .ai-glow::after,
+[data-reduced-motion='true'] .btn-ai::before,
+[data-reduced-motion='true'] .btn-ai::after,
+[data-reduced-transparency='true'] .ai-glow::before,
+[data-reduced-transparency='true'] .ai-glow::after,
+[data-reduced-transparency='true'] .btn-ai::before,
+[data-reduced-transparency='true'] .btn-ai::after,
+[data-high-contrast='true'] .ai-glow::before,
+[data-high-contrast='true'] .ai-glow::after,
+[data-high-contrast='true'] .btn-ai::before,
+[data-high-contrast='true'] .btn-ai::after {
+  display: none !important;
+  opacity: 0 !important;
+  animation: none !important;
+  transition: none !important;
+  filter: none !important;
+}
+
+/* Disable interface animations when user toggles off Interface animations */
+[data-interface-animations='false'] .page-transition-stage,
+[data-interface-animations='false'] .popover-in,
+[data-interface-animations='false'] .is-flash,
+[data-interface-animations='false'] .modal-backdrop,
+[data-interface-animations='false'] .modal-card,
+[data-interface-animations='false'] .toast,
+[data-interface-animations='false'] .smooth-expand,
+[data-interface-animations='false'] .lk-splash-overlay,
+[data-interface-animations='false'] .lk-splash-paper,
+[data-interface-animations='false'] .lk-fold-stem,
+[data-interface-animations='false'] .lk-fold-bar,
+[data-interface-animations='false'] .lk-fold-wing,
+[data-interface-animations='false'] .lk-specular-sweep,
+[data-interface-animations='false'] .lk-splash-wordmark {
+  animation: none !important;
+  transition: none !important;
+}
+
+[data-reduced-motion='true'] .lk-splash-overlay,
+[data-reduced-motion='true'] .lk-splash-paper,
+[data-reduced-motion='true'] .lk-fold-stem,
+[data-reduced-motion='true'] .lk-fold-bar,
+[data-reduced-motion='true'] .lk-fold-wing,
+[data-reduced-motion='true'] .lk-specular-sweep,
+[data-reduced-motion='true'] .lk-splash-wordmark {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-glow::before,
+  .ai-glow::after,
+  .btn-ai::before,
+  .btn-ai::after {
+    display: none !important;
+    opacity: 0 !important;
+    animation: none !important;
+    transition: none !important;
+    filter: none !important;
+  }
+
+  .lk-splash-overlay,
+  .lk-splash-paper,
+  .lk-fold-stem,
+  .lk-fold-bar,
+  .lk-fold-wing,
+  .lk-specular-sweep,
+  .lk-splash-wordmark {
+    animation: none !important;
+    transition: none !important;
+  }
+}

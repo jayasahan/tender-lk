@@ -4,8 +4,8 @@
     "slot": "morning",
     "slotLabel": "Morning Digest (08:00 LKT)",
     "dateColombo": "2026-12-27",
-    "generatedAt": "2026-12-27T02:33:14.657Z",
-    "summary": "Aggregated 506 recent/active notices across 9/9 provinces & 39 active connectors (43 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 6 newly discovered).",
+    "generatedAt": "2026-12-27T04:24:57.986Z",
+    "summary": "Aggregated 491 recent/active notices across 9/9 provinces & 39 active connectors (42 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 6 newly discovered).",
     "newTenderIds": [
       "wb-OP00437475",
       "emb-tokyo-lk-c46514035c",
@@ -32,32 +32,16 @@
       "rda-gov-lk-2324"
     ],
     "amendedTenderIds": [
-      "treasury-208",
-      "treasury-207",
-      "treasury-204",
-      "treasury-203",
       "treasury-201",
-      "treasury-197",
-      "treasury-180",
       "treasury-198",
-      "treasury-196",
-      "treasury-195",
-      "treasury-194",
       "treasury-193",
-      "treasury-190",
-      "treasury-189",
-      "treasury-192",
-      "treasury-191",
-      "treasury-188",
-      "treasury-187",
-      "treasury-184",
-      "treasury-183"
+      "doa-gov-lk-ef79eda12a"
     ],
     "stats": {
-      "totalActive": 43,
+      "totalActive": 42,
       "newCount": 6,
       "closingSoonCount": 21,
-      "amendedCount": 23
+      "amendedCount": 110
     }
   },
   {

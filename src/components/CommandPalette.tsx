@@ -7,9 +7,11 @@ import {
   Compass,
   CornerDownLeft,
   Download,
+  FileSearch,
   FileText,
   GitCompare,
   Home,
+  Inbox,
   KeyRound,
   Map as MapIcon,
   MapPin,
@@ -22,9 +24,11 @@ import {
   Sparkles,
   Sun,
   X,
+  Zap,
 } from 'lucide-react';
 import type { TenderRecord } from '../types/tender';
 import { ALL_DISTRICT_NAMES, DISTRICT_TO_PROVINCE } from '../lib/sriLankaGeography';
+import { parseNaturalCommand } from '../lib/commandParser';
 
 export interface CommandPaletteProps {
   open: boolean;
@@ -39,7 +43,12 @@ export interface CommandPaletteProps {
 
 interface PaletteItem {
   id: string;
-  group: 'Navigation' | 'Tenders' | 'Sri Lanka Districts' | 'Quick Actions';
+  group:
+    | 'Smart Command'
+    | 'Navigation'
+    | 'Tenders'
+    | 'Sri Lanka Districts'
+    | 'Quick Actions';
   title: string;
   subtitle: string;
   hint?: string;
@@ -65,6 +74,14 @@ const NAV_COMMANDS: NavCommandDef[] = [
     shortcut: 'Overview',
     keywords: 'home overview summary briefing kpi',
     icon: <Home size={15} />,
+  },
+  {
+    id: 'inbox',
+    label: 'Tender Inbox',
+    description: 'Actionable triage for new, unread & amended tenders',
+    shortcut: 'Inbox',
+    keywords: 'inbox unread new triage notifications amended alerts',
+    icon: <Inbox size={15} />,
   },
   {
     id: 'explore',
@@ -131,6 +148,14 @@ const NAV_COMMANDS: NavCommandDef[] = [
     icon: <FileText size={15} />,
   },
   {
+    id: 'review',
+    label: 'Extraction Review',
+    description: 'Verify flagged dates, OCR extracts & save private corrections',
+    shortcut: 'Review',
+    keywords: 'review queue extraction flags date conflicts ocr verify corrections',
+    icon: <FileSearch size={15} />,
+  },
+  {
     id: 'gemini',
     label: 'Gemini AI',
     description: 'Private AI assistant for Sri Lankan bid analysis',
@@ -189,6 +214,7 @@ const NAV_COMMANDS: NavCommandDef[] = [
 ];
 
 const GROUP_ORDER: PaletteItem['group'][] = [
+  'Smart Command',
   'Navigation',
   'Tenders',
   'Sri Lanka Districts',
@@ -258,7 +284,25 @@ export function CommandPalette({
 
     const results: PaletteItem[] = [];
 
-    // 1. All 16 Navigation Views
+    // 0. Deterministic Local Smart Command (zero AI latency)
+    const parsed = parseNaturalCommand(query);
+    if (parsed) {
+      results.push({
+        id: `smart-${parsed.targetRoute}`,
+        group: 'Smart Command',
+        title: parsed.label,
+        subtitle: parsed.description,
+        hint: 'Smart',
+        keywords: '',
+        icon: <Zap size={15} />,
+        onSelect: () => {
+          onNavigate(parsed.targetRoute);
+          onClose();
+        },
+      });
+    }
+
+    // 1. All Navigation Views
     for (const nav of NAV_COMMANDS) {
       const hay = `${nav.label} ${nav.description} ${nav.shortcut} ${nav.keywords} ${nav.id}`.toLowerCase();
       if (matchesAll(hay)) {

@@ -1,10 +1,13 @@
 import crypto from 'node:crypto';
 import type {
+  DateConflict,
+  DateEvidence,
   ProcurementGroup,
   TenderAmendment,
   TenderRecord,
   TenderStatus,
 } from '../../src/types/tender.ts';
+import { decodeHtmlEntities, extractStructuredDates } from './dateExtractor.ts';
 
 export const ALLOWED_INGEST_HOSTS = new Set([
   'www.promise.lk',
@@ -90,20 +93,13 @@ export async function retryFetch(
 
 export function stripHtml(input: string | null | undefined): string {
   if (!input) return '';
-  return input
+  const noTags = input
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<\/(p|div|li|tr|h[1-6])>/gi, '\n')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&ldquo;|&rdquo;/gi, '"')
-    .replace(/&lsquo;|&rsquo;/gi, "'")
+    .replace(/<[^>]+>/g, ' ');
+  return decodeHtmlEntities(noTags)
     .replace(/\r\n/g, '\n')
     .replace(/[ \t]+/g, ' ')
     .replace(/\n{3,}/g, '\n\n')
@@ -111,7 +107,12 @@ export function stripHtml(input: string | null | undefined): string {
 }
 
 export function normalizeWhitespace(text: string): string {
-  return text.replace(/\s+/g, ' ').trim();
+  return decodeHtmlEntities(text).replace(/\s+/g, ' ').trim();
+}
+
+export function cleanText(text: string | null | undefined): string {
+  if (!text) return '';
+  return decodeHtmlEntities(text).replace(/\s+/g, ' ').trim();
 }
 
 /**
@@ -443,6 +444,9 @@ export function inferProcurementGroup(
 export interface ExtractedNoticeFacts {
   referenceNumber: string | null;
   closingAt: string | null;
+  closingTimeExplicit: boolean;
+  closingDateEvidence: DateEvidence | null;
+  dateConflicts: DateConflict[];
   openingAt: string | null;
   bidSecurity: string | null;
   documentFee: string | null;
@@ -457,8 +461,16 @@ export interface ExtractedNoticeFacts {
   requiredDocuments: string[];
 }
 
-export function extractFactsFromNoticeText(text: string): ExtractedNoticeFacts {
-  const normalized = text.replace(/\r\n/g, '\n');
+export function extractFactsFromNoticeText(
+  text: string,
+  options: {
+    sourceUrl?: string;
+    method?: import('../../src/types/tender.ts').DateExtractionMethod;
+    documentId?: string | null;
+    verifiedAt?: string;
+  } = {},
+): ExtractedNoticeFacts {
+  const normalized = decodeHtmlEntities(text).replace(/\r\n/g, '\n');
 
   // Reference number
   const refPatterns = [
@@ -480,48 +492,19 @@ export function extractFactsFromNoticeText(text: string): ExtractedNoticeFacts {
     }
   }
 
-  // Closing date / deadline
-  let closingAt: string | null = null;
-  const deadlinePatterns = [
-    /(?:closing\s*date(?:\s*(?:&|and)\s*time)?|deadline\s*(?:for\s*submission)?|submitted?\s*on\s*or\s*before|received?\s*on\s*or\s*before|bids?\s*must\s*be\s*delivered[^.\n]{0,60}?on\s*or\s*before|last\s*date\s*of\s*(?:bid\s*)?submission)\s*[:\-–]?\s*([^\n.;]{6,70})/i,
-    /(?:before|by)\s+(\d{1,2}[:.]\d{2}\s*(?:a\.?m\.?|p\.?m\.?|hrs?)?\s*(?:on\s*)?\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+\s+\d{4})/i,
-    /(?:before|by)\s+(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+\s+\d{4}(?:\s+(?:at|before)?\s*\d{1,2}[:.]\d{2}\s*(?:a\.?m\.?|p\.?m\.?|hrs?)?)?)/i,
-  ];
-  for (const pat of deadlinePatterns) {
-    const m = normalized.match(pat);
-    if (m && m[1]) {
-      const dateSegment = m[1]
-        .replace(/\b(at|on)\b/gi, ' ')
-        .replace(/(\d{1,2})\.(\d{2})\s*(a\.?m\.?|p\.?m\.?|hrs?)/gi, '$1:$2 $3')
-        .replace(/a\.m\./gi, 'AM')
-        .replace(/p\.m\./gi, 'PM');
-      // Try extracting date + time inside the captured phrase
-      const dateMatch = dateSegment.match(
-        /(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\s+\d{4}|\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?\s*,?\s*\d{4})/i,
-      );
-      if (dateMatch) {
-        const timeMatch = dateSegment.match(/(\d{1,2}:\d{2}\s*(?:AM|PM)?)/i);
-        const combined = timeMatch ? `${dateMatch[1]} ${timeMatch[1]}` : dateMatch[1];
-        const parsed = parseDateToIso(combined);
-        if (parsed) {
-          closingAt = parsed;
-          break;
-        }
-      }
-    }
-  }
-
-  // Opening date
-  let openingAt: string | null = null;
-  const openMatch = normalized.match(
-    /(?:bid\s*opening|opened\s*(?:publicly\s*)?on)\s*[:\-–]?\s*([^\n.;]{6,70})/i,
-  );
-  if (openMatch && openMatch[1]) {
-    const dm = openMatch[1].match(
-      /(\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\s+\d{4}|\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?\s*,?\s*\d{4})/i,
-    );
-    if (dm) openingAt = parseDateToIso(dm[1]);
-  }
+  // Multilingual contextual closing/opening date extraction
+  const structuredDates = extractStructuredDates({
+    text: normalized,
+    sourceUrl: options.sourceUrl ?? '',
+    method: options.method ?? 'html-text',
+    documentId: options.documentId ?? null,
+    verifiedAt: options.verifiedAt,
+  });
+  const closingAt = structuredDates.closingAt;
+  const closingTimeExplicit = structuredDates.closingTimeExplicit;
+  const closingDateEvidence = structuredDates.closingDateEvidence;
+  const dateConflicts = structuredDates.dateConflicts;
+  const openingAt = structuredDates.openingAt;
 
   // Bid security
   const bidSecMatch = normalized.match(
@@ -608,6 +591,9 @@ export function extractFactsFromNoticeText(text: string): ExtractedNoticeFacts {
   return {
     referenceNumber,
     closingAt,
+    closingTimeExplicit,
+    closingDateEvidence,
+    dateConflicts,
     openingAt,
     bidSecurity,
     documentFee,
@@ -786,13 +772,20 @@ export function computeTenderStatus(
     return 'awarded';
   }
   if (closingAt) {
-    const closeMs = Date.parse(closingAt);
+    // Date-only ISO (YYYY-MM-DD) has no explicit submission time; evaluate against end of Colombo day
+    const effectiveClosing = /^\d{4}-\d{2}-\d{2}$/.test(closingAt)
+      ? `${closingAt}T23:59:59+05:30`
+      : closingAt;
+    const closeMs = Date.parse(effectiveClosing);
     if (!Number.isNaN(closeMs)) {
       const diffMs = closeMs - now.getTime();
       if (diffMs < 0) return 'closed';
       if (diffMs <= 7 * 24 * 60 * 60 * 1000) return 'closing-soon';
       return 'active';
     }
+  }
+  if (/\b(?:notice\s+has\s+expired|procurement\s+notice\s+has\s+expired|^\s*closed\b)/i.test(lower)) {
+    return 'closed';
   }
   // Never assume active solely because closingAt is missing!
   if (publishedAt) {

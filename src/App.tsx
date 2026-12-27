@@ -7,9 +7,11 @@ import {
   Command,
   Compass,
   Download,
+  FileSearch,
   FileText,
   GitCompare,
   Home,
+  Inbox,
   KeyRound,
   Map as MapIcon,
   Moon,
@@ -38,6 +40,7 @@ import type {
   LogisticsProfile,
   PlannedDataset,
   PlannedProcurement,
+  PrivateExtractionCorrection,
   RelevanceEvaluation,
   SourceCoverageSnapshot,
   SyncStatus,
@@ -97,24 +100,24 @@ import { parsePromisePageUniversal } from './lib/crawlerCore';
 import { evaluateTenderRelevance } from './lib/relevance';
 import { formatRelativeTime } from './lib/format';
 import { getStoredGeminiApiKey } from './lib/geminiClient';
+import {
+  classifyInboxBuckets,
+  initializeInboxBaseline,
+  updateLastVisitAt,
+} from './lib/inboxEngine';
+import { buildPersonalizationSignals } from './lib/personalization';
+import type { GeminiChatScope } from './pages/GeminiChatPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { TenderDetailPage } from './pages/TenderDetailPage';
-import { CrawlPromisePage } from './pages/CrawlPromisePage';
-import { GeminiChatPage, type GeminiChatScope } from './pages/GeminiChatPage';
-import { AiSettingsPage } from './pages/AiSettingsPage';
-import { AppearanceSettingsPage } from './pages/AppearanceSettingsPage';
-import { DownloadsDevicesPage } from './pages/DownloadsDevicesPage';
-import { CalendarPage } from './pages/CalendarPage';
-import { ProcurementRadarPage } from './pages/ProcurementRadarPage';
-import { ContractAwardsPage } from './pages/ContractAwardsPage';
-import { SourceCoveragePage } from './pages/SourceCoveragePage';
 import {
   ComparePage,
   DigestsPage,
   SavedPage,
   SettingsPage,
 } from './pages/WorkspacePages';
+import { BrandLogo } from './components/BrandLogo';
+import { SplashScreen } from './components/SplashScreen';
 import { GeminiModal } from './components/GeminiModal';
 import { ShareModal } from './components/ShareModal';
 import { ImportPromiseModal } from './components/ImportPromiseModal';
@@ -125,10 +128,45 @@ import { SlidingTabs } from './components/SlidingTabs';
 
 const SIDEBAR_COLLAPSED_KEY = 'tender-lk-sidebar-collapsed';
 
+// Lazy-loaded secondary routes (keeps initial JS bundle well under 196 kB gzip)
 const GeographicMapPage = lazy(() => import('./pages/GeographicMapPage'));
+const CalendarPage = lazy(() =>
+  import('./pages/CalendarPage').then((m) => ({ default: m.CalendarPage })),
+);
+const AppearanceSettingsPage = lazy(() =>
+  import('./pages/AppearanceSettingsPage').then((m) => ({ default: m.AppearanceSettingsPage })),
+);
+const AiSettingsPage = lazy(() =>
+  import('./pages/AiSettingsPage').then((m) => ({ default: m.AiSettingsPage })),
+);
+const DownloadsDevicesPage = lazy(() =>
+  import('./pages/DownloadsDevicesPage').then((m) => ({ default: m.DownloadsDevicesPage })),
+);
+const SourceCoveragePage = lazy(() =>
+  import('./pages/SourceCoveragePage').then((m) => ({ default: m.SourceCoveragePage })),
+);
+const ProcurementRadarPage = lazy(() =>
+  import('./pages/ProcurementRadarPage').then((m) => ({ default: m.ProcurementRadarPage })),
+);
+const ContractAwardsPage = lazy(() =>
+  import('./pages/ContractAwardsPage').then((m) => ({ default: m.ContractAwardsPage })),
+);
+const CrawlPromisePage = lazy(() =>
+  import('./pages/CrawlPromisePage').then((m) => ({ default: m.CrawlPromisePage })),
+);
+const TenderInboxPage = lazy(() =>
+  import('./pages/TenderInboxPage').then((m) => ({ default: m.TenderInboxPage })),
+);
+const ExtractionReviewPage = lazy(() =>
+  import('./pages/ExtractionReviewPage').then((m) => ({ default: m.ExtractionReviewPage })),
+);
+const GeminiChatPage = lazy(() =>
+  import('./pages/GeminiChatPage').then((m) => ({ default: m.GeminiChatPage })),
+);
 
 type RouteState =
   | { page: 'dashboard' }
+  | { page: 'inbox' }
   | {
       page: 'explore';
       province?: string;
@@ -149,6 +187,7 @@ type RouteState =
   | { page: 'calendar' }
   | { page: 'compare' }
   | { page: 'coverage' }
+  | { page: 'review' }
   | { page: 'settings' }
   | { page: 'tender'; id: string; publicShare: boolean };
 
@@ -158,6 +197,7 @@ function parseHashRoute(): RouteState {
   const params = new URLSearchParams(queryPart || '');
 
   if (!pathPart || pathPart === 'dashboard') return { page: 'dashboard' };
+  if (pathPart === 'inbox') return { page: 'inbox' };
   if (pathPart === 'explore' || pathPart === 'tenders') {
     return {
       page: 'explore',
@@ -195,6 +235,7 @@ function parseHashRoute(): RouteState {
   if (pathPart === 'calendar') return { page: 'calendar' };
   if (pathPart === 'compare') return { page: 'compare' };
   if (pathPart === 'coverage' || pathPart === 'sync') return { page: 'coverage' };
+  if (pathPart === 'review' || pathPart === 'extraction-review') return { page: 'review' };
   if (pathPart === 'settings') return { page: 'settings' };
   if (pathPart.startsWith('tender/')) {
     return { page: 'tender', id: decodeURIComponent(pathPart.slice('tender/'.length)), publicShare: false };
@@ -245,9 +286,17 @@ export function App() {
   const [commandPaletteOpen, setCommandPaletteOpen] = useState(false);
   const [mobileMoreOpen, setMobileMoreOpen] = useState(false);
   const [, setKeyRevision] = useState(0);
+  const [personalizationRev, setPersonalizationRev] = useState(0);
+  const [lastVisitAt, setLastVisitAt] = useState<string | null>(
+    () => initializeInboxBaseline().lastVisitAt,
+  );
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const mobileMorePopoverRef = useRef<HTMLDivElement | null>(null);
   const mobileMoreBtnRef = useRef<HTMLButtonElement | null>(null);
+  const scrollPositionsRef = useRef<Record<string, number>>({});
+  const previousListPageRef = useRef<'dashboard' | 'explore' | 'inbox'>('explore');
+  const currentPageRef = useRef<RouteState['page']>(route.page);
+  currentPageRef.current = route.page;
 
   const [searchQuery, setSearchQuery] = useState('');
   const [compareIds, setCompareIds] = useState<string[]>([]);
@@ -272,6 +321,22 @@ export function App() {
     setTimeout(() => setToast((curr) => (curr === msg ? null : curr)), 3400);
   }, []);
 
+  const restoreOrResetScroll = useCallback((prevPage: RouteState['page'], nextPage: RouteState['page']) => {
+    if (
+      prevPage === 'tender' &&
+      (nextPage === 'explore' || nextPage === 'dashboard' || nextPage === 'inbox') &&
+      typeof scrollPositionsRef.current[nextPage] === 'number'
+    ) {
+      const savedY = scrollPositionsRef.current[nextPage];
+      delete scrollPositionsRef.current[nextPage];
+      window.requestAnimationFrame(() => {
+        window.scrollTo({ top: savedY, behavior: 'auto' });
+      });
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }, []);
+
   const navigate = useCallback(
     (target: string) => {
       setMobileMoreOpen(false);
@@ -280,13 +345,24 @@ export function App() {
       if (window.location.hash === nextHash) {
         return;
       }
+      const prevPage = currentPageRef.current;
+      const enteringTender = clean.startsWith('tender/') || clean.startsWith('share/');
+      if (
+        enteringTender &&
+        (prevPage === 'explore' || prevPage === 'dashboard' || prevPage === 'inbox')
+      ) {
+        scrollPositionsRef.current[prevPage] = window.scrollY;
+        previousListPageRef.current = prevPage;
+      }
       runViewTransition(() => {
         window.location.hash = nextHash;
-        setRoute(parseHashRoute());
-        window.scrollTo({ top: 0, behavior: 'auto' });
+        const nextRoute = parseHashRoute();
+        currentPageRef.current = nextRoute.page;
+        setRoute(nextRoute);
+        restoreOrResetScroll(prevPage, nextRoute.page);
       }, appearance.reducedMotion);
     },
-    [appearance.reducedMotion],
+    [appearance.reducedMotion, restoreOrResetScroll],
   );
 
   const handleUpdateAppearance = useCallback((patch: Partial<AppearanceSettings>) => {
@@ -364,8 +440,11 @@ export function App() {
 
   useEffect(() => {
     const onHash = () => {
-      setRoute(parseHashRoute());
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      const prevPage = currentPageRef.current;
+      const nextRoute = parseHashRoute();
+      currentPageRef.current = nextRoute.page;
+      setRoute(nextRoute);
+      restoreOrResetScroll(prevPage, nextRoute.page);
     };
     const onOnline = () => setOffline(false);
     const onOffline = () => setOffline(true);
@@ -390,7 +469,7 @@ export function App() {
       window.removeEventListener('beforeinstallprompt', onInstall);
       window.removeEventListener('tender-lk-sw-update', onSwUpdate);
     };
-  }, []);
+  }, [restoreOrResetScroll]);
 
   const fetchDatasets = useCallback(async (bustCache: boolean = false) => {
     const base = import.meta.env.BASE_URL || '/tender-lk/';
@@ -468,19 +547,35 @@ export function App() {
     return Array.from(map.values())
       .map((t) => {
         const ov = geoOverridesMap[t.id];
-        if (!ov) return t;
-        return {
-          ...t,
-          province: ov.province ?? t.province,
-          district: ov.district ?? t.district,
-          districts: ov.districts.length > 0 ? ov.districts : t.districts,
-          deliveryLocation: ov.deliveryLocation ?? t.deliveryLocation,
-        };
+        const pc = userStates[t.id]?.privateCorrection ?? null;
+        if (!ov && !pc) return t;
+        let merged = t;
+        if (ov) {
+          merged = {
+            ...merged,
+            province: ov.province ?? merged.province,
+            district: ov.district ?? merged.district,
+            districts: ov.districts.length > 0 ? ov.districts : merged.districts,
+            deliveryLocation: ov.deliveryLocation ?? merged.deliveryLocation,
+          };
+        }
+        if (pc) {
+          merged = {
+            ...merged,
+            closingAt: pc.closingAt ?? merged.closingAt,
+            title: pc.title?.trim() ? pc.title.trim() : merged.title,
+            referenceNumber: pc.referenceNumber?.trim()
+              ? pc.referenceNumber.trim()
+              : merged.referenceNumber,
+            district: pc.district?.trim() ? pc.district.trim() : merged.district,
+          };
+        }
+        return merged;
       })
       .sort(
         (a, b) => (Date.parse(b.publishedAt || b.firstSeenAt) || 0) - (Date.parse(a.publishedAt || a.firstSeenAt) || 0),
       );
-  }, [publicTenders, manualImports, recentViews, geoOverridesMap]);
+  }, [publicTenders, manualImports, recentViews, geoOverridesMap, userStates]);
 
   const handleSaveBidEconomics = useCallback(async (model: BidEconomicsModel) => {
     setBidEconomicsMap((prev) => ({ ...prev, [model.tenderId]: model }));
@@ -554,6 +649,38 @@ export function App() {
     return map;
   }, [allTenders, activeProfile]);
 
+  const inboxSummary = useMemo(
+    () => classifyInboxBuckets(allTenders, userStates, relevanceMap, lastVisitAt),
+    [allTenders, userStates, relevanceMap, lastVisitAt],
+  );
+
+  const reviewQueueCount = useMemo(
+    () =>
+      allTenders.filter(
+        (t) =>
+          Array.isArray(t.extractionReviewFlags) &&
+          t.extractionReviewFlags.length > 0 &&
+          !userStates[t.id]?.privateCorrection?.verifiedByUser,
+      ).length,
+    [allTenders, userStates],
+  );
+
+  const personalizationSignals = useMemo(
+    () => {
+      void personalizationRev;
+      return buildPersonalizationSignals(allTenders, userStates, watchedFilters, activeProfile);
+    },
+    [allTenders, userStates, watchedFilters, activeProfile, personalizationRev],
+  );
+
+  const comparisonTenders = useMemo(
+    () =>
+      compareIds
+        .map((id) => allTenders.find((t) => t.id === id))
+        .filter((t): t is TenderRecord => Boolean(t)),
+    [compareIds, allTenders],
+  );
+
   const handleOpenTender = useCallback(
     (id: string) => {
       const found = allTenders.find((t) => t.id === id);
@@ -569,6 +696,30 @@ export function App() {
     setUserStates((prev) => ({ ...prev, [next.tenderId]: next }));
     await saveUserTenderState(next);
   }, []);
+
+  const handleSavePrivateCorrection = useCallback(
+    async (tenderId: string, correction: PrivateExtractionCorrection | null) => {
+      const curr = userStates[tenderId] ?? defaultUserTenderState(tenderId);
+      const next: UserTenderState = {
+        ...curr,
+        privateCorrection: correction,
+        updatedAt: new Date().toISOString(),
+      };
+      await handleUpdateUserState(next);
+      showToast(
+        correction
+          ? 'Saved private extraction correction locally.'
+          : 'Cleared private extraction correction.',
+      );
+    },
+    [userStates, handleUpdateUserState, showToast],
+  );
+
+  const handleResetLastVisit = useCallback(() => {
+    const nextIso = updateLastVisitAt();
+    setLastVisitAt(nextIso);
+    showToast('Updated Inbox last-visit baseline to right now.');
+  }, [showToast]);
 
   const handleToggleSave = useCallback(
     (id: string) => {
@@ -758,6 +909,7 @@ export function App() {
         label: 'Discover',
         items: [
           { id: 'dashboard', label: 'Dashboard', icon: Home, badge: null },
+          { id: 'inbox', label: 'Tender Inbox', icon: Inbox, badge: inboxSummary.counts.unread || null },
           { id: 'explore', label: 'Explore', icon: Compass, badge: openTendersCount || null },
           { id: 'map', label: 'Sri Lanka Map', icon: MapIcon, badge: '25' },
           { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
@@ -779,6 +931,7 @@ export function App() {
           { id: 'gemini', label: 'Gemini AI', icon: Sparkles, badge: null },
           { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
           { id: 'coverage', label: 'Source Coverage', icon: Activity, badge: coverage?.stateCounts?.active || null },
+          { id: 'review', label: 'Extraction Review', icon: FileSearch, badge: reviewQueueCount || null },
         ],
       },
       {
@@ -792,6 +945,7 @@ export function App() {
       },
     ],
     [
+      inboxSummary.counts.unread,
       openTendersCount,
       plannedItems.length,
       awardItems.length,
@@ -800,11 +954,14 @@ export function App() {
       digests.length,
       localUnsyncedCount,
       coverage?.stateCounts?.active,
+      reviewQueueCount,
     ],
   );
 
   const mobileMoreItems = useMemo(
     () => [
+      { id: 'inbox', label: 'Tender Inbox', icon: Inbox, badge: inboxSummary.counts.unread || null },
+      { id: 'review', label: 'Extraction Review', icon: FileSearch, badge: reviewQueueCount || null },
       { id: 'radar', label: 'Procurement Radar', icon: Radar, badge: plannedItems.length || null },
       { id: 'awards', label: 'Contract Awards', icon: Award, badge: awardItems.length || null },
       { id: 'crawl', label: 'Crawl PROMISe', icon: Radio, badge: localUnsyncedCount || null },
@@ -819,6 +976,8 @@ export function App() {
       { id: 'settings', label: 'Settings', icon: Settings, badge: null },
     ],
     [
+      inboxSummary.counts.unread,
+      reviewQueueCount,
       plannedItems.length,
       awardItems.length,
       localUnsyncedCount,
@@ -843,6 +1002,7 @@ export function App() {
 
     if (
       route.page === 'dashboard' ||
+      route.page === 'inbox' ||
       route.page === 'explore' ||
       route.page === 'map' ||
       route.page === 'radar' ||
@@ -852,6 +1012,7 @@ export function App() {
         sectionLabel: 'Discovery',
         items: [
           { id: 'dashboard', label: 'Overview', testId: 'subnav-dashboard' },
+          { id: 'inbox', label: 'Inbox', badge: inboxSummary.counts.unread || undefined, testId: 'subnav-inbox' },
           { id: 'explore', label: 'Explore', badge: openTendersCount || undefined, testId: 'subnav-explore' },
           { id: 'map', label: 'Map', testId: 'subnav-map' },
           { id: 'radar', label: 'Radar', testId: 'subnav-radar' },
@@ -877,13 +1038,19 @@ export function App() {
       };
     }
 
-    if (route.page === 'gemini' || route.page === 'crawl' || route.page === 'coverage') {
+    if (
+      route.page === 'gemini' ||
+      route.page === 'crawl' ||
+      route.page === 'coverage' ||
+      route.page === 'review'
+    ) {
       return {
         sectionLabel: 'Intelligence',
         items: [
           { id: 'gemini', label: 'Gemini AI', testId: 'subnav-gemini' },
           { id: 'crawl', label: 'Crawl', testId: 'subnav-crawl' },
           { id: 'coverage', label: 'Sources', testId: 'subnav-coverage' },
+          { id: 'review', label: 'Review', badge: reviewQueueCount || undefined, testId: 'subnav-review' },
         ],
       };
     }
@@ -906,12 +1073,25 @@ export function App() {
     }
 
     return null;
-  }, [route.page, openTendersCount, savedCount, compareIds.length]);
+  }, [
+    route.page,
+    inboxSummary.counts.unread,
+    openTendersCount,
+    savedCount,
+    compareIds.length,
+    reviewQueueCount,
+  ]);
 
   const isMobileMoreRouteActive = mobileMoreItems.some((item) => item.id === route.page);
 
   return (
     <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
+      <SplashScreen
+        enabled={appearance.animatedSplash ?? true}
+        reducedMotion={appearance.reducedMotion}
+        ready={!loading}
+      />
+
       <a href="#main-content" className="skip-link">
         Skip to content
       </a>
@@ -919,10 +1099,10 @@ export function App() {
       {!isPublicShare && (
         <aside className="desktop-sidebar" aria-label="Primary navigation">
           <div className="brand-header">
-            <div className="brand-mark">T</div>
+            <BrandLogo variant="mark" size={32} decorative />
             <div className="brand-text-wrap">
               <div className="brand-title">Tender LK</div>
-              <div className="brand-subtitle">v1.5.0 · Sri Lanka</div>
+              <div className="brand-subtitle">v1.6.0 · Sri Lanka</div>
             </div>
           </div>
 
@@ -1001,7 +1181,7 @@ export function App() {
                 aria-label="Go to Tender LK Dashboard"
                 onClick={() => navigate('dashboard')}
               >
-                <span className="brand-mark brand-mark-sm" aria-hidden="true">T</span>
+                <BrandLogo variant="mark" size={28} decorative />
                 <span className="mobile-brand-title">Tender LK</span>
               </button>
             )}
@@ -1134,54 +1314,71 @@ export function App() {
             <LoadingSkeleton />
           ) : (
             <div key={route.page === 'tender' ? `tender-${route.id}` : route.page} className="page-transition-stage">
-              {route.page === 'dashboard' ? (
-                <DashboardPage
-                  tenders={allTenders}
-                  plannedItems={plannedItems}
-                  awardItems={awardItems}
-                  coverage={coverage}
-                  syncStatus={syncStatus}
-                  digests={digests}
-                  userStates={userStates}
-                  relevanceMap={relevanceMap}
-                  activeProfile={activeProfile}
-                  recentViews={recentViews}
-                  compareIds={compareIds}
-                  localUnsyncedCount={localUnsyncedCount}
-                  refreshing={refreshing}
-                  onRefreshData={handleRefreshData}
-                  onNavigate={navigate}
-                  onOpenTender={handleOpenTender}
-                  onToggleSave={handleToggleSave}
-                  onToggleCompare={handleToggleCompare}
-                  onShare={setShareTarget}
-                  onAskGemini={handleAskGeminiAction}
-                  onToast={showToast}
-                />
-              ) : route.page === 'explore' ? (
-                <ExplorePage
-                  tenders={allTenders}
-                  searchQuery={searchQuery}
-                  onSearchChange={setSearchQuery}
-                  viewMode={prefs.viewMode}
-                  onViewModeChange={(m) => handleUpdatePrefs({ ...prefs, viewMode: m })}
-                  initialProvince={route.province}
-                  initialDistrict={route.district}
-                  initialStatus={route.status}
-                  initialNoticeType={route.noticeType}
-                  userStates={userStates}
-                  relevanceMap={relevanceMap}
-                  activeProfile={activeProfile}
-                  compareIds={compareIds}
-                  onOpenTender={handleOpenTender}
-                  onToggleSave={handleToggleSave}
-                  onToggleCompare={handleToggleCompare}
-                  onShare={setShareTarget}
-                  onAskGemini={handleAskGeminiAction}
-                  onCrawlPromise={() => navigate('crawl')}
-                />
-              ) : route.page === 'map' ? (
-                <Suspense fallback={<LoadingSkeleton />}>
+              <Suspense fallback={<LoadingSkeleton />}>
+                {route.page === 'dashboard' ? (
+                  <DashboardPage
+                    tenders={allTenders}
+                    plannedItems={plannedItems}
+                    awardItems={awardItems}
+                    coverage={coverage}
+                    syncStatus={syncStatus}
+                    digests={digests}
+                    userStates={userStates}
+                    relevanceMap={relevanceMap}
+                    activeProfile={activeProfile}
+                    recentViews={recentViews}
+                    compareIds={compareIds}
+                    localUnsyncedCount={localUnsyncedCount}
+                    refreshing={refreshing}
+                    unreadInboxCount={inboxSummary.counts.unread}
+                    shortlistedAmendedCount={inboxSummary.counts['shortlisted-amended']}
+                    reviewQueueCount={reviewQueueCount}
+                    personalizationSignals={personalizationSignals}
+                    onRefreshData={handleRefreshData}
+                    onNavigate={navigate}
+                    onOpenTender={handleOpenTender}
+                    onToggleSave={handleToggleSave}
+                    onToggleCompare={handleToggleCompare}
+                    onShare={setShareTarget}
+                    onAskGemini={handleAskGeminiAction}
+                    onToast={showToast}
+                  />
+                ) : route.page === 'inbox' ? (
+                  <TenderInboxPage
+                    tenders={allTenders}
+                    userStates={userStates}
+                    relevanceMap={relevanceMap}
+                    lastVisitAt={lastVisitAt}
+                    onUpdateUserState={handleUpdateUserState}
+                    onOpenTender={handleOpenTender}
+                    onToggleSave={handleToggleSave}
+                    onShare={setShareTarget}
+                    onAskGemini={handleAskGeminiAction}
+                    onResetLastVisit={handleResetLastVisit}
+                  />
+                ) : route.page === 'explore' ? (
+                  <ExplorePage
+                    tenders={allTenders}
+                    searchQuery={searchQuery}
+                    onSearchChange={setSearchQuery}
+                    viewMode={prefs.viewMode}
+                    onViewModeChange={(m) => handleUpdatePrefs({ ...prefs, viewMode: m })}
+                    initialProvince={route.province}
+                    initialDistrict={route.district}
+                    initialStatus={route.status}
+                    initialNoticeType={route.noticeType}
+                    userStates={userStates}
+                    relevanceMap={relevanceMap}
+                    activeProfile={activeProfile}
+                    compareIds={compareIds}
+                    onOpenTender={handleOpenTender}
+                    onToggleSave={handleToggleSave}
+                    onToggleCompare={handleToggleCompare}
+                    onShare={setShareTarget}
+                    onAskGemini={handleAskGeminiAction}
+                    onCrawlPromise={() => navigate('crawl')}
+                  />
+                ) : route.page === 'map' ? (
                   <GeographicMapPage
                     tenders={allTenders}
                     plannedItems={plannedItems}
@@ -1207,203 +1404,216 @@ export function App() {
                     }}
                     onToast={showToast}
                   />
-                </Suspense>
-              ) : route.page === 'radar' ? (
-                <ProcurementRadarPage
-                  items={plannedItems}
-                  loading={loading}
-                  onAskGeminiPlan={(plan) => {
-                    setGeminiSeedPrompt(
-                      `Analyze planned procurement "${plan.title}" (${plan.procuringEntity}, FY ${plan.fiscalYear ?? 'N/A'}, ID: ${plan.id}) and suggest early preparation steps before the formal tender notice is issued.`,
-                    );
-                    navigate('gemini?scope=plans');
-                  }}
-                  onToast={showToast}
-                />
-              ) : route.page === 'awards' ? (
-                <ContractAwardsPage
-                  items={awardItems}
-                  loading={loading}
-                  onAskGeminiAward={(award) => {
-                    setGeminiSeedPrompt(
-                      `Analyze contract award "${award.title}" (${award.procuringEntity}, supplier: ${award.awardedSupplier ?? 'not disclosed'}, ID: ${award.id}) and summarize any procurement insights while noting missing fields.`,
-                    );
-                    navigate('gemini?scope=awards');
-                  }}
-                />
-              ) : route.page === 'crawl' ? (
-                <CrawlPromisePage
-                  existingTenders={allTenders}
-                  localCrawledTenders={manualImports}
-                  crawlHistory={crawlHistory}
-                  autoImportClipboard={route.autoImportClipboard}
-                  onSaveLocalRecords={handleSaveLocalRecords}
-                  onSaveCrawlRun={handleSaveCrawlRun}
-                  onOpenDashboard={() => navigate('dashboard')}
-                  onOpenGeminiChat={() => navigate('gemini')}
-                  onOpenAiSettings={() => navigate('ai-settings')}
-                  onOpenDownloads={() => navigate('downloads')}
-                  onOpenImportModal={() => setShowImportModal(true)}
-                  onToast={showToast}
-                />
-              ) : route.page === 'downloads' ? (
-                <DownloadsDevicesPage
-                  canInstallPwa={Boolean(installPrompt)}
-                  onInstallPwa={async () => {
-                    if (!installPrompt) return;
-                    await installPrompt.prompt();
-                    setInstallPrompt(null);
-                  }}
-                  onNavigate={navigate}
-                  onToast={showToast}
-                />
-              ) : route.page === 'gemini' ? (
-                <GeminiChatPage
-                  tenders={allTenders}
-                  plannedItems={plannedItems}
-                  awardItems={awardItems}
-                  userStates={userStates}
-                  activeProfile={activeProfile}
-                  logisticsProfile={logisticsProfile}
-                  chatHistory={chatHistory}
-                  initialScope={route.scope}
-                  initialDistrict={route.district}
-                  initialPrompt={geminiSeedPrompt}
-                  focusedTenderId={route.focusedTenderId}
-                  onAddChatMessage={handleAddChatMessage}
-                  onClearChat={handleClearChat}
-                  onOpenTender={handleOpenTender}
-                  onNavigate={navigate}
-                  onOpenAiSettings={() => navigate('ai-settings')}
-                  onOpenWebHandoff={setGeminiTarget}
-                />
-              ) : route.page === 'ai-settings' ? (
-                <AiSettingsPage
-                  onOpenChat={() => navigate('gemini')}
-                  onToast={showToast}
-                  onKeyChanged={() => setKeyRevision((r) => r + 1)}
-                />
-              ) : route.page === 'appearance' ? (
-                <AppearanceSettingsPage
-                  appearance={appearance}
-                  onUpdateAppearance={handleUpdateAppearance}
-                  onResetAppearance={handleResetAppearance}
-                  onNavigate={navigate}
-                />
-              ) : route.page === 'digests' ? (
-                <DigestsPage
-                  digests={digests}
-                  amendments={amendments}
-                  tenders={allTenders}
-                  onOpenTender={handleOpenTender}
-                />
-              ) : route.page === 'saved' ? (
-                <SavedPage
-                  tenders={allTenders}
-                  userStates={userStates}
-                  relevanceMap={relevanceMap}
-                  compareIds={compareIds}
-                  onOpenTender={handleOpenTender}
-                  onToggleSave={handleToggleSave}
-                  onToggleCompare={handleToggleCompare}
-                  onShare={setShareTarget}
-                  onAskGemini={handleAskGeminiAction}
-                />
-              ) : route.page === 'calendar' ? (
-                <CalendarPage
-                  tenders={allTenders}
-                  userStates={userStates}
-                  onOpenTender={handleOpenTender}
-                />
-              ) : route.page === 'compare' ? (
-                <ComparePage
-                  tenders={allTenders}
-                  compareIds={compareIds}
-                  relevanceMap={relevanceMap}
-                  onRemoveCompare={handleToggleCompare}
-                  onClearCompare={() => setCompareIds([])}
-                  onOpenTender={handleOpenTender}
-                  onAskGemini={handleAskGeminiAction}
-                />
-              ) : route.page === 'coverage' ? (
-                <SourceCoveragePage
-                  syncStatus={syncStatus}
-                  coverage={coverage}
-                  localImportCount={manualImports.length}
-                  localUnsyncedCount={localUnsyncedCount}
-                  crawlHistory={crawlHistory}
-                  refreshing={refreshing}
-                  onRefreshData={handleRefreshData}
-                  onOpenImportModal={() => setShowImportModal(true)}
-                  onCrawlPromise={() => navigate('crawl')}
-                  onExploreProvince={(prov, dist) => {
-                    const qs = new URLSearchParams();
-                    if (prov) qs.set('province', prov);
-                    if (dist) qs.set('district', dist);
-                    navigate(`explore?${qs.toString()}`);
-                  }}
-                  onToast={showToast}
-                />
-              ) : route.page === 'settings' ? (
-                <SettingsPage
-                  profiles={profiles}
-                  prefs={prefs}
-                  appearance={appearance}
-                  syncStatus={syncStatus}
-                  localUnsyncedCount={localUnsyncedCount}
-                  canInstallPwa={Boolean(installPrompt)}
-                  onInstallPwa={async () => {
-                    if (!installPrompt) return;
-                    await installPrompt.prompt();
-                    setInstallPrompt(null);
-                  }}
-                  onSaveProfile={handleSaveProfile}
-                  onDeleteProfile={handleDeleteProfile}
-                  onSelectActiveProfile={handleSelectActiveProfile}
-                  onUpdateAppearance={handleUpdateAppearance}
-                  onExportBackup={exportWorkspaceBackup}
-                  onImportBackup={handleImportBackup}
-                  onClearAllPrivateData={handleClearPrivate}
-                  onNavigate={navigate}
-                  onToast={showToast}
-                />
-              ) : currentTender ? (
-                <TenderDetailPage
-                  tender={currentTender}
-                  relatedTenders={relatedTenders}
-                  userState={userStates[currentTender.id] ?? defaultUserTenderState(currentTender.id)}
-                  relevance={relevanceMap[currentTender.id] ?? null}
-                  comparing={compareIds.includes(currentTender.id)}
-                  publicShareMode={route.publicShare}
-                  activeProfile={activeProfile}
-                  bidEconomics={bidEconomicsMap[currentTender.id] ?? null}
-                  logisticsProfile={logisticsProfile}
-                  geoOverride={geoOverridesMap[currentTender.id] ?? null}
-                  onBack={() => navigate('explore')}
-                  onOpenTender={handleOpenTender}
-                  onUpdateUserState={handleUpdateUserState}
-                  onSaveBidEconomics={handleSaveBidEconomics}
-                  onSaveGeoOverride={handleSaveGeoOverride}
-                  onDeleteGeoOverride={handleDeleteGeoOverride}
-                  onOpenMapDistrict={(dist) => navigate(`map?district=${encodeURIComponent(dist)}`)}
-                  onToggleCompare={handleToggleCompare}
-                  onShare={setShareTarget}
-                  onAskGemini={(item) => handleAskGeminiAction([item])}
-                  onAskGeminiPrompt={(item, promptText) => {
-                    setGeminiSeedPrompt(promptText);
-                    navigate(`gemini?tender=${encodeURIComponent(item.id)}`);
-                  }}
-                />
-              ) : (
-                <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>
-                  <p style={{ margin: '0 0 12px', color: 'var(--text-secondary)' }}>
-                    Tender record not found in the current dataset.
-                  </p>
-                  <button type="button" className="btn btn-primary" onClick={() => navigate('explore')}>
-                    Browse All Tenders
-                  </button>
-                </div>
-              )}
+                ) : route.page === 'radar' ? (
+                  <ProcurementRadarPage
+                    items={plannedItems}
+                    loading={loading}
+                    onAskGeminiPlan={(plan) => {
+                      setGeminiSeedPrompt(
+                        `Analyze planned procurement "${plan.title}" (${plan.procuringEntity}, FY ${plan.fiscalYear ?? 'N/A'}, ID: ${plan.id}) and suggest early preparation steps before the formal tender notice is issued.`,
+                      );
+                      navigate('gemini?scope=plans');
+                    }}
+                    onToast={showToast}
+                  />
+                ) : route.page === 'awards' ? (
+                  <ContractAwardsPage
+                    items={awardItems}
+                    loading={loading}
+                    onAskGeminiAward={(award) => {
+                      setGeminiSeedPrompt(
+                        `Analyze contract award "${award.title}" (${award.procuringEntity}, supplier: ${award.awardedSupplier ?? 'not disclosed'}, ID: ${award.id}) and summarize any procurement insights while noting missing fields.`,
+                      );
+                      navigate('gemini?scope=awards');
+                    }}
+                  />
+                ) : route.page === 'crawl' ? (
+                  <CrawlPromisePage
+                    existingTenders={allTenders}
+                    localCrawledTenders={manualImports}
+                    crawlHistory={crawlHistory}
+                    autoImportClipboard={route.autoImportClipboard}
+                    onSaveLocalRecords={handleSaveLocalRecords}
+                    onSaveCrawlRun={handleSaveCrawlRun}
+                    onOpenDashboard={() => navigate('dashboard')}
+                    onOpenGeminiChat={() => navigate('gemini')}
+                    onOpenAiSettings={() => navigate('ai-settings')}
+                    onOpenDownloads={() => navigate('downloads')}
+                    onOpenImportModal={() => setShowImportModal(true)}
+                    onToast={showToast}
+                  />
+                ) : route.page === 'downloads' ? (
+                  <DownloadsDevicesPage
+                    canInstallPwa={Boolean(installPrompt)}
+                    onInstallPwa={async () => {
+                      if (!installPrompt) return;
+                      await installPrompt.prompt();
+                      setInstallPrompt(null);
+                    }}
+                    onNavigate={navigate}
+                    onToast={showToast}
+                  />
+                ) : route.page === 'gemini' ? (
+                  <GeminiChatPage
+                    tenders={allTenders}
+                    plannedItems={plannedItems}
+                    awardItems={awardItems}
+                    userStates={userStates}
+                    activeProfile={activeProfile}
+                    logisticsProfile={logisticsProfile}
+                    chatHistory={chatHistory}
+                    initialScope={route.scope}
+                    initialDistrict={route.district}
+                    initialPrompt={geminiSeedPrompt}
+                    focusedTenderId={route.focusedTenderId}
+                    onAddChatMessage={handleAddChatMessage}
+                    onClearChat={handleClearChat}
+                    onOpenTender={handleOpenTender}
+                    onToggleSave={handleToggleSave}
+                    onNavigate={navigate}
+                    onOpenAiSettings={() => navigate('ai-settings')}
+                    onOpenWebHandoff={setGeminiTarget}
+                  />
+                ) : route.page === 'ai-settings' ? (
+                  <AiSettingsPage
+                    onOpenChat={() => navigate('gemini')}
+                    onToast={showToast}
+                    onKeyChanged={() => setKeyRevision((r) => r + 1)}
+                  />
+                ) : route.page === 'appearance' ? (
+                  <AppearanceSettingsPage
+                    appearance={appearance}
+                    onUpdateAppearance={handleUpdateAppearance}
+                    onResetAppearance={handleResetAppearance}
+                    onNavigate={navigate}
+                  />
+                ) : route.page === 'digests' ? (
+                  <DigestsPage
+                    digests={digests}
+                    amendments={amendments}
+                    tenders={allTenders}
+                    onOpenTender={handleOpenTender}
+                  />
+                ) : route.page === 'saved' ? (
+                  <SavedPage
+                    tenders={allTenders}
+                    userStates={userStates}
+                    relevanceMap={relevanceMap}
+                    compareIds={compareIds}
+                    onOpenTender={handleOpenTender}
+                    onToggleSave={handleToggleSave}
+                    onToggleCompare={handleToggleCompare}
+                    onShare={setShareTarget}
+                    onAskGemini={handleAskGeminiAction}
+                    onUpdateUserState={handleUpdateUserState}
+                  />
+                ) : route.page === 'calendar' ? (
+                  <CalendarPage
+                    tenders={allTenders}
+                    userStates={userStates}
+                    onOpenTender={handleOpenTender}
+                  />
+                ) : route.page === 'compare' ? (
+                  <ComparePage
+                    tenders={allTenders}
+                    compareIds={compareIds}
+                    relevanceMap={relevanceMap}
+                    onRemoveCompare={handleToggleCompare}
+                    onClearCompare={() => setCompareIds([])}
+                    onOpenTender={handleOpenTender}
+                    onAskGemini={handleAskGeminiAction}
+                  />
+                ) : route.page === 'coverage' ? (
+                  <SourceCoveragePage
+                    syncStatus={syncStatus}
+                    coverage={coverage}
+                    localImportCount={manualImports.length}
+                    localUnsyncedCount={localUnsyncedCount}
+                    crawlHistory={crawlHistory}
+                    refreshing={refreshing}
+                    onRefreshData={handleRefreshData}
+                    onOpenImportModal={() => setShowImportModal(true)}
+                    onCrawlPromise={() => navigate('crawl')}
+                    onExploreProvince={(prov, dist) => {
+                      const qs = new URLSearchParams();
+                      if (prov) qs.set('province', prov);
+                      if (dist) qs.set('district', dist);
+                      navigate(`explore?${qs.toString()}`);
+                    }}
+                    onToast={showToast}
+                  />
+                ) : route.page === 'review' ? (
+                  <ExtractionReviewPage
+                    tenders={allTenders}
+                    userStates={userStates}
+                    relevanceMap={relevanceMap}
+                    onOpenTender={handleOpenTender}
+                    onSavePrivateCorrection={handleSavePrivateCorrection}
+                  />
+                ) : route.page === 'settings' ? (
+                  <SettingsPage
+                    profiles={profiles}
+                    prefs={prefs}
+                    appearance={appearance}
+                    syncStatus={syncStatus}
+                    localUnsyncedCount={localUnsyncedCount}
+                    canInstallPwa={Boolean(installPrompt)}
+                    onInstallPwa={async () => {
+                      if (!installPrompt) return;
+                      await installPrompt.prompt();
+                      setInstallPrompt(null);
+                    }}
+                    onSaveProfile={handleSaveProfile}
+                    onDeleteProfile={handleDeleteProfile}
+                    onSelectActiveProfile={handleSelectActiveProfile}
+                    onUpdateAppearance={handleUpdateAppearance}
+                    onExportBackup={exportWorkspaceBackup}
+                    onImportBackup={handleImportBackup}
+                    onClearAllPrivateData={handleClearPrivate}
+                    onPersonalizationChange={() => setPersonalizationRev((r) => r + 1)}
+                    onNavigate={navigate}
+                    onToast={showToast}
+                  />
+                ) : currentTender ? (
+                  <TenderDetailPage
+                    tender={currentTender}
+                    relatedTenders={relatedTenders}
+                    plannedItems={plannedItems}
+                    awardItems={awardItems}
+                    userState={userStates[currentTender.id] ?? defaultUserTenderState(currentTender.id)}
+                    relevance={relevanceMap[currentTender.id] ?? null}
+                    comparing={compareIds.includes(currentTender.id)}
+                    publicShareMode={route.publicShare}
+                    activeProfile={activeProfile}
+                    bidEconomics={bidEconomicsMap[currentTender.id] ?? null}
+                    logisticsProfile={logisticsProfile}
+                    geoOverride={geoOverridesMap[currentTender.id] ?? null}
+                    onBack={() => navigate(previousListPageRef.current)}
+                    onOpenTender={handleOpenTender}
+                    onUpdateUserState={handleUpdateUserState}
+                    onSaveBidEconomics={handleSaveBidEconomics}
+                    onSaveGeoOverride={handleSaveGeoOverride}
+                    onDeleteGeoOverride={handleDeleteGeoOverride}
+                    onOpenMapDistrict={(dist) => navigate(`map?district=${encodeURIComponent(dist)}`)}
+                    onToggleCompare={handleToggleCompare}
+                    onShare={setShareTarget}
+                    onAskGemini={(item) => handleAskGeminiAction([item])}
+                    onAskGeminiPrompt={(item, promptText) => {
+                      setGeminiSeedPrompt(promptText);
+                      navigate(`gemini?tender=${encodeURIComponent(item.id)}`);
+                    }}
+                  />
+                ) : (
+                  <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>
+                    <p style={{ margin: '0 0 12px', color: 'var(--text-secondary)' }}>
+                      Tender record not found in the current dataset.
+                    </p>
+                    <button type="button" className="btn btn-primary" onClick={() => navigate('explore')}>
+                      Browse All Tenders
+                    </button>
+                  </div>
+                )}
+              </Suspense>
             </div>
           )}
         </main>
@@ -1516,6 +1726,8 @@ export function App() {
       {shareTarget && (
         <ShareModal
           tender={shareTarget}
+          userState={userStates[shareTarget.id] ?? null}
+          comparisonTenders={comparisonTenders}
           onClose={() => setShareTarget(null)}
           onToast={showToast}
         />

@@ -118,18 +118,23 @@ export function parseHtmlListPage(
     seenUrls.add(absUrl);
     title = title.slice(0, 200);
 
+    const isPdf = /\.pdf(\?|$)/i.test(absUrl);
+    const isDocx = /\.docx?(\?|$)/i.test(absUrl);
+    const sourceUrl = isPdf || isDocx ? entry.listingUrl : absUrl;
     const combined = `${title}\n${contextText.slice(0, 1200)}`;
-    const facts = extractFactsFromNoticeText(combined);
+    const facts = extractFactsFromNoticeText(combined, {
+      sourceUrl,
+      method: 'html-text',
+      verifiedAt: nowIso,
+    });
     const dateMatch = contextText.match(/\b(\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/.]\d{1,2}[-/.]\d{4}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4})\b/i);
     const urlYearMatch = absUrl.match(/\/(202[0-7])\/(\d{2})\//);
     const publishedAt = urlYearMatch
       ? parseDateToIso(`${urlYearMatch[1]}-${urlYearMatch[2]}-01`)
-      : dateMatch && !/closing/i.test(contextText.slice(Math.max(0, (dateMatch.index ?? 0) - 20), dateMatch.index ?? 0))
+      : dateMatch && !/closing|deadline|before|until|due/i.test(contextText.slice(Math.max(0, (dateMatch.index ?? 0) - 25), dateMatch.index ?? 0))
         ? parseDateToIso(dateMatch[1])
         : null;
 
-    const isPdf = /\.pdf(\?|$)/i.test(absUrl);
-    const isDocx = /\.docx?(\?|$)/i.test(absUrl);
     const attachments: TenderAttachment[] = isPdf || isDocx
       ? [
           {
@@ -154,8 +159,7 @@ export function parseHtmlListPage(
       sourceDistrict: entry.district,
     });
     const languages = detectLanguages(`${anchorText} ${title} ${contextText}`);
-    const status = computeTenderStatus(facts.closingAt, `${title} ${contextText.slice(0, 160)}`, now, publishedAt);
-    const sourceUrl = isPdf || isDocx ? entry.listingUrl : absUrl;
+    const status = computeTenderStatus(facts.closingAt, `${title} ${contextText.slice(0, 200)}`, now, publishedAt);
 
     if (noticeType === 'contract-award') {
       awards.push({
@@ -209,6 +213,9 @@ export function parseHtmlListPage(
       publishedAt,
       openingAt: facts.openingAt,
       closingAt: facts.closingAt,
+      closingTimeExplicit: facts.closingTimeExplicit,
+      closingDateEvidence: facts.closingDateEvidence,
+      dateConflicts: facts.dateConflicts.length > 0 ? facts.dateConflicts : undefined,
       procurementMethod: noticeType === 'supplier-registration' ? 'Supplier Registration' : null,
       procurementGroup: procGroup,
       status,
@@ -271,13 +278,22 @@ export function parseHtmlListPage(
 }
 
 export const htmlListAdapter: SourceAdapterFn = async (entry, ctx) => {
-  const res = await safeFetch(entry.listingUrl, {
+  let res = await safeFetch(entry.listingUrl, {
     timeoutMs: 18000,
     maxRetries: 2,
     crawlDelayMs: entry.crawlDelaySec * 1000,
     allowedHosts: ctx.allowedHosts,
     cacheEntry: ctx.httpCache[entry.id],
   });
+
+  if (!res.ok && !res.notModified && /304/i.test(res.errorMessage || '')) {
+    res = await safeFetch(entry.listingUrl, {
+      timeoutMs: 18000,
+      maxRetries: 1,
+      crawlDelayMs: entry.crawlDelaySec * 1000,
+      allowedHosts: ctx.allowedHosts,
+    });
+  }
 
   if (res.notModified) {
     return {

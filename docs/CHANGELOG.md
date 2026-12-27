@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.6.0 — 2026-12-27 (Brand Identity, Fluid UX, Procurement Intelligence & Productivity)
+- **Original Folded T Brand Identity (`brand/`, `scripts/generate-brand-assets.py`, `BrandLogo.tsx`):** Canonical vector marks (full-color, small favicon, wordmark, lockup, mono black/white, dark, glass) and 45 deterministic raster/ICO/PWA/Android/desktop/OG assets.
+- **Animated Launch Splash & Gemini Glow (`SplashScreen.tsx`, `AiGlowButton.tsx`, `brand-motion.css`):** Multi-layer SVG paper-fold cold-launch animation (cold-launch only, skips deep links, `1450ms` failsafe) and subtle 4-color pointer-reactive glow on AI actions with Settings → Appearance → Motion controls (`animatedSplash`, `interfaceAnimations`, `aiEffectsEnabled`).
+- **Multilingual Deadline Extraction & Review (`scripts/lib/dateExtractor.ts`, `#/review`):** English/Sinhala/Tamil contextual date parsing with `DateEvidence`, `closingTimeExplicit` (no silent midnight coercion), `dateConflicts`, HTML entity cleanup (`0` raw-HTML titles), and Extraction Review Queue with private local corrections.
+- **Personal Tender Inbox (`#/inbox`), Chronological Timeline & NL Spotlight (`⌘K`):** First-launch baseline, read/unread/dismissed state, material amendment resurfacing, bulk actions with Undo, official-vs-observation Tender Timeline, and deterministic local NL command parsing (`"IT tenders in Galle"`, `"Closing this week"`, `"Show amendments"`).
+- **Unified Workspace, Evidence Checklist, Quote Matrix & 5-Format Sharing Briefs:** 10-stage workspace filters with real task/checklist progress, evidence-based document checklist, currency-safe supplier quote comparison with one-click handoff to `<BidEconomicsPanel />`, local explainable personalization, and Quick/Executive/Assistant/Technical/Comparison briefs with privacy previews.
+- **Gemini v1.6 & Performance:** Concise/Detailed executive modes, `AbortController` cancellation, confirmation-gated follow-up chips, and 12 lazy-loaded routes keeping initial JS (`~182 kB` gzip) comfortably under the `196 kB` ceiling.
+- **Quality:** 117 passing automated tests across 23 files, `tender-lk-v1.6.0` service worker, and 12 new v1.6 docs + synced documentation kit.
+
 ## v1.5.0 — 2026-12-26 (Geographic Intelligence, Stronger Data Collection & Meaningful AI)
 - **Data collection:** 222 registered sources, **39 active connectors** (38 returning data). New adapters: `rda-json` (official RDA JSON endpoint), `doa-drive-ocr` (cached Drive OCR), `ceb-bounded` (280 KB prefix, honours Crawl-delay 30), `embassy-table` (Tokyo, Canberra, Doha). Bounded PDF enrichment (≤15 uncached PDFs per run) with a 260-entry LRU extract cache.
 - **Results vs v1.4.0:** 346 → 491 primary tenders, 7 → 43 open, 22/25 → 25/25 districts, Colombo share 64% → 25% (national bodies no longer fall back to their Colombo head office), `closingAt` 24% → 30%. A full run takes 89.1 s.

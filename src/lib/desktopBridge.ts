@@ -70,7 +70,7 @@ declare global {
   }
 }
 
-export const CURRENT_APP_VERSION = '1.5.0';
+export const CURRENT_APP_VERSION = '1.6.0';
 export const GITHUB_REPO_SLUG = 'jayasahan/tender-lk';
 export const GITHUB_RELEASES_API_URL = `https://api.github.com/repos/${GITHUB_REPO_SLUG}/releases/latest`;
 export const GITHUB_RELEASES_WEB_URL = `https://github.com/${GITHUB_REPO_SLUG}/releases/latest`;

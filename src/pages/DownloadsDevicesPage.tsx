@@ -34,6 +34,7 @@ import {
   IOS_SHORTCUT_STEPS,
 } from '../lib/mobileCrawler';
 import { formatColomboDate } from '../lib/format';
+import { BrandLogo } from '../components/BrandLogo';
 
 interface DownloadsDevicesPageProps {
   canInstallPwa: boolean;
@@ -106,10 +107,14 @@ export function DownloadsDevicesPage({
     <div>
       <div className="page-header">
         <div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 6 }}>
+            <BrandLogo variant="wordmark" size={28} />
+            <span className="badge badge-brand">v1.6 Folded T Icons · PWA, Android &amp; Desktop</span>
+          </div>
           <div className="page-eyebrow">01 // Cross-Platform Installation &amp; Releases</div>
           <h1 className="page-title">Downloads &amp; Devices</h1>
           <p className="page-subtitle">
-            The <strong>cloud-hosted Tender LK PWA</strong> is the primary nationwide experience (requires zero installation and runs while your computer is off). Optional local crawlers below remain available solely for direct Sri Lankan network access to <code>promise.lk</code>.
+            The <strong>cloud-hosted Tender LK PWA</strong> is the primary nationwide experience (requires zero installation and runs while your computer is off). Official <strong>v1.6 Folded T brand icons</strong> are integrated across PWA manifests, Android adaptive launchers, and Windows/macOS desktop resources. Optional local crawlers below remain available solely for direct Sri Lankan network access to <code>promise.lk</code>.
           </p>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>

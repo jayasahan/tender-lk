@@ -1,11 +1,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { load } from 'cheerio';
 import type {
   AmendmentsFile,
   AwardsDataset,
   ContractAward,
+  DateConflict,
+  DateEvidence,
   DigestEntry,
   DistrictCoverageRow,
+  ExtractionReviewFlag,
   PlannedDataset,
   PlannedProcurement,
   ProvinceCoverageRow,
@@ -18,6 +22,7 @@ import type {
   SyncRunEntry,
   SyncStatus,
   TenderAiInsight,
+  TenderAttachment,
   TenderRecord,
   TendersDataset,
 } from '../src/types/tender.ts';
@@ -38,6 +43,7 @@ import {
   updateCircuitOnFailure,
   updateCircuitOnSuccess,
 } from './lib/circuitBreaker.ts';
+import { decodeHtmlEntities, extractStructuredDates } from './lib/dateExtractor.ts';
 import { deduplicateAcrossSources } from './lib/deduplicator.ts';
 import {
   getCachedDocument,
@@ -50,17 +56,18 @@ import {
   fetchAndExtractDocument,
 } from './lib/documentIntelligence.ts';
 import { maybeEnrichWithCloudGemini } from './lib/geminiCloudSummarizer.ts';
-import { buildAllowedHostSet, type HttpCacheEntry } from './lib/httpClient.ts';
+import { buildAllowedHostSet, safeFetch, type HttpCacheEntry } from './lib/httpClient.ts';
 import { classifySourceStatus, computeSourceQuality } from './lib/sourceQuality.ts';
 import { buildGroundedSummary } from './lib/summarizer.ts';
 import {
   computeTenderStatus,
+  detectLanguages,
   detectNoticeType,
-  extractCriticalDates,
   extractFactsFromNoticeText,
   getColomboParts,
   getCurrentColomboSlot,
   getNextScheduledColomboIso,
+  normalizeWhitespace,
 } from './lib/utils.ts';
 
 const ROOT_DIR = process.cwd();
@@ -157,6 +164,109 @@ function loadArchivedTenders(): TenderRecord[] {
     }
   }
   return archived;
+}
+
+const NON_SUBMISSION_NOTICE_TYPES = new Set([
+  'contract-award',
+  'planned-procurement',
+  'cancellation',
+  'general-notice',
+]);
+
+function isSubmissionBearing(record: TenderRecord): boolean {
+  const nt = record.noticeType ?? 'tender-ifb';
+  if (NON_SUBMISSION_NOTICE_TYPES.has(nt)) return false;
+  if (record.status === 'awarded' || record.status === 'cancelled') return false;
+  return true;
+}
+
+function extractDetailPageInfo(
+  html: string,
+  pageUrl: string,
+): { text: string; pdfLinks: { url: string; title: string }[] } {
+  const $ = load(html);
+  const pdfLinks: { url: string; title: string }[] = [];
+  const seen = new Set<string>();
+
+  const addPdf = (rawHref: string | undefined, label: string) => {
+    if (!rawHref) return;
+    let candidate = rawHref.trim();
+    const embedded = candidate.match(/[?&](?:url|file)=([^&]+)/i);
+    if (embedded?.[1]) {
+      try {
+        const decoded = decodeURIComponent(embedded[1]);
+        if (/^https?:\/\//i.test(decoded)) candidate = decoded;
+      } catch {
+        // ignore
+      }
+    }
+    if (!/\.pdf(\?|$|#)/i.test(candidate) && !/drive\.google\.com\/file\//i.test(candidate)) {
+      return;
+    }
+    try {
+      const abs = new URL(candidate, pageUrl).toString();
+      if (!abs.startsWith('https://') || seen.has(abs)) return;
+      seen.add(abs);
+      pdfLinks.push({ url: abs, title: normalizeWhitespace(label).slice(0, 110) || 'Official Notice PDF' });
+    } catch {
+      // ignore invalid URL
+    }
+  };
+
+  $('a[href]').each((_, a) => addPdf($(a).attr('href'), $(a).text()));
+  $('iframe[src], embed[src], object[data]').each((_, el) =>
+    addPdf($(el).attr('src') || $(el).attr('data'), $(el).attr('title') || 'Embedded PDF'),
+  );
+  $('[data-url], [data-pdf], [data-src]').each((_, el) =>
+    addPdf($(el).attr('data-url') || $(el).attr('data-pdf') || $(el).attr('data-src'), $(el).text()),
+  );
+
+  $('script, style, noscript, nav, header, footer, aside, .sidebar, .menu, .breadcrumb').remove();
+  const mainContainer = $('article, main, .entry-content, .post-content, .page-content, #content, .content').first();
+  const rawText = (mainContainer.length > 0 ? mainContainer.text() : $('body').text()) || '';
+  const text = decodeHtmlEntities(rawText)
+    .replace(/\[\/?[a-z_]+(?:\s+[^\]]*)?\]/gi, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+  return { text: text.slice(0, 8000), pdfLinks: pdfLinks.slice(0, 6) };
+}
+
+function computeExtractionReviewFlags(record: TenderRecord): ExtractionReviewFlag[] {
+  const flags: ExtractionReviewFlag[] = [];
+  const subBearing = isSubmissionBearing(record);
+
+  if (subBearing && !record.closingAt) {
+    flags.push('missing-closing-date');
+  }
+  if (record.closingAt && (!record.closingDateEvidence || record.closingDateEvidence.confidence === 'low')) {
+    flags.push('unverified-closing-date');
+  }
+  if ((record.dateConflicts?.length ?? 0) > 0) {
+    flags.push('date-conflict');
+  }
+  if (
+    record.title.trim().length < 18 ||
+    /^(?:page\s+\d+|tender\s+notice|invitation\s+for\s+bids?|procurement\s+notice|notice\s*\d*|download|advertisement)$/i.test(
+      record.title.trim(),
+    )
+  ) {
+    flags.push('generic-title');
+  }
+  if (subBearing && !record.referenceNumber) {
+    flags.push('missing-reference');
+  }
+  if (record.ocrUsed && record.extractionConfidence === 'low') {
+    flags.push('low-confidence-ocr');
+  }
+  if (!record.district || record.geoConfidence === 'unknown' || record.geoConfidence === 'inferred-district') {
+    flags.push('uncertain-geography');
+  }
+  if ((record.potentialDuplicateIds?.length ?? 0) > 0) {
+    flags.push('potential-duplicate');
+  }
+  return flags;
 }
 
 function buildCoverageSnapshot(params: {
@@ -644,22 +754,231 @@ async function main(): Promise<void> {
       }
     }
 
-    // Refresh time-sensitive statuses, rich geography (fixing Colombo HQ fallback), and critical dates
+    // Refresh time-sensitive statuses, rich geography, detail-page/PDF closing dates, and critical dates
     const registryById = new Map(registry.map((r) => [r.id, r]));
     const docCache = loadDocumentCache(ROOT_DIR);
     let docCacheDirty = false;
+    let freshDetailFetches = 0;
     let freshPdfFetches = 0;
-    const maxFreshPdfs = skipPdf ? 0 : 15;
-    const refreshedAll: TenderRecord[] = [];
+    const maxFreshDetailPages = 25;
+    const maxFreshPdfs = skipPdf ? 0 : 25;
 
-    for (const record of mergedMap.values()) {
+    // Prioritize submission-bearing records missing closingAt (newest first) for bounded enrichment budgets
+    const orderedRecords = Array.from(mergedMap.values()).sort((a, b) => {
+      const aNeed = isSubmissionBearing(a) && !a.closingAt ? 0 : 1;
+      const bNeed = isSubmissionBearing(b) && !b.closingAt ? 0 : 1;
+      if (aNeed !== bNeed) return aNeed - bNeed;
+      const aTime = Date.parse(a.publishedAt || a.firstSeenAt) || 0;
+      const bTime = Date.parse(b.publishedAt || b.firstSeenAt) || 0;
+      return bTime - aTime;
+    });
+
+    const refreshedAll = await runWithConcurrency(orderedRecords, 4, async (record): Promise<TenderRecord> => {
       const regEntry = registryById.get(record.sourceSystem);
-      let enrichedRecord = record;
+      const cleanedTitle = decodeHtmlEntities(record.title).replace(/\s+/g, ' ').trim();
+      const cleanedDescription = decodeHtmlEntities(record.description)
+        .replace(/\[\/?[a-z_]+(?:\s+[^\]]*)?\]/gi, ' ')
+        .replace(/[ \t]+/g, ' ')
+        .trim();
 
-      // Bounded PDF fact enrichment for records missing closingAt or rich text (cached by URL)
+      let enrichedRecord: TenderRecord = {
+        ...record,
+        title: cleanedTitle,
+        description: cleanedDescription,
+        noticeType:
+          record.noticeType ??
+          detectNoticeType(cleanedTitle, cleanedDescription, record.procurementMethod),
+      };
+
+      const subBearing = isSubmissionBearing(enrichedRecord);
+
+      // Re-run multilingual dateExtractor on existing title+description if closingAt is still missing
+      if (!enrichedRecord.closingAt) {
+        const inlineDates = extractStructuredDates({
+          text: `${enrichedRecord.title}\n${enrichedRecord.description}`,
+          sourceUrl: enrichedRecord.sourceUrl,
+          method: 'html-text',
+          verifiedAt: nowIso,
+          existingOpeningAt: enrichedRecord.openingAt,
+          existingPublishedAt: enrichedRecord.publishedAt,
+        });
+        if (inlineDates.closingAt) {
+          enrichedRecord = {
+            ...enrichedRecord,
+            closingAt: inlineDates.closingAt,
+            closingTimeExplicit: inlineDates.closingTimeExplicit,
+            closingDateEvidence: inlineDates.closingDateEvidence,
+            openingAt: enrichedRecord.openingAt || inlineDates.openingAt,
+            dateConflicts:
+              inlineDates.dateConflicts.length > 0
+                ? inlineDates.dateConflicts
+                : enrichedRecord.dateConflicts,
+          };
+        }
+      }
+
+      // Stage A: Bounded detail-page HTML enrichment for submission-bearing records missing closingAt
+      const isDistinctDetailPage =
+        Boolean(enrichedRecord.sourceUrl) &&
+        enrichedRecord.sourceUrl.startsWith('https://') &&
+        !/\.(?:pdf|docx?|xlsx?|zip)(\?|$)/i.test(enrichedRecord.sourceUrl) &&
+        enrichedRecord.sourceUrl !== regEntry?.listingUrl &&
+        enrichedRecord.sourceUrl !== regEntry?.officialWebsite;
+
+      if (
+        subBearing &&
+        !enrichedRecord.closingAt &&
+        isDistinctDetailPage &&
+        Date.now() - startedMs < budgetMs - 45000
+      ) {
+        const detailCacheKey = `detail:${enrichedRecord.sourceUrl}`;
+        let cachedDetail = getCachedDocument(docCache, detailCacheKey, nowIso);
+        if (!cachedDetail && freshDetailFetches < maxFreshDetailPages) {
+          freshDetailFetches++;
+          try {
+            const detailRes = await safeFetch(enrichedRecord.sourceUrl, {
+              timeoutMs: 12000,
+              maxRetries: 1,
+              crawlDelayMs: 650,
+              maxBytes: 1500 * 1024,
+              allowedHosts,
+            });
+            if (detailRes.ok && detailRes.bodyText.length >= 120) {
+              const parsedDetail = extractDetailPageInfo(detailRes.bodyText, enrichedRecord.sourceUrl);
+              const serializedLinks =
+                parsedDetail.pdfLinks.length > 0
+                  ? `PDF_LINKS:${JSON.stringify(parsedDetail.pdfLinks)}\n`
+                  : '';
+              setCachedDocument(docCache, detailCacheKey, {
+                url: enrichedRecord.sourceUrl,
+                sha256: '',
+                text: `${serializedLinks}${parsedDetail.text}`.slice(0, 8000),
+                method: 'html-structured',
+                languages: detectLanguages(parsedDetail.text),
+                confidence: parsedDetail.text.length >= 180 ? 'high' : 'medium',
+                ocrUsed: false,
+                pageCount: 1,
+                extractedAt: nowIso,
+              });
+              docCacheDirty = true;
+              cachedDetail = docCache.entries[detailCacheKey];
+            } else {
+              setCachedDocument(docCache, detailCacheKey, {
+                url: enrichedRecord.sourceUrl,
+                sha256: '',
+                text: '',
+                method: 'html-structured',
+                languages: ['English'],
+                confidence: 'low',
+                ocrUsed: false,
+                pageCount: 0,
+                extractedAt: nowIso,
+                failed: true,
+                errorMessage: detailRes.errorMessage || `HTTP ${detailRes.status}`,
+              });
+              docCacheDirty = true;
+            }
+          } catch (err) {
+            setCachedDocument(docCache, detailCacheKey, {
+              url: enrichedRecord.sourceUrl,
+              sha256: '',
+              text: '',
+              method: 'html-structured',
+              languages: ['English'],
+              confidence: 'low',
+              ocrUsed: false,
+              pageCount: 0,
+              extractedAt: nowIso,
+              failed: true,
+              errorMessage: err instanceof Error ? err.message : String(err),
+            });
+            docCacheDirty = true;
+          }
+        }
+
+        if (cachedDetail && !cachedDetail.failed && cachedDetail.text.length >= 60) {
+          let detailText = cachedDetail.text;
+          let discoveredPdfs: { url: string; title: string }[] = [];
+          if (detailText.startsWith('PDF_LINKS:')) {
+            const nl = detailText.indexOf('\n');
+            if (nl > 10) {
+              try {
+                discoveredPdfs = JSON.parse(detailText.slice(10, nl)) as { url: string; title: string }[];
+              } catch {
+                discoveredPdfs = [];
+              }
+              detailText = detailText.slice(nl + 1);
+            }
+          }
+
+          // Attach any newly discovered PDFs from the detail page
+          if (discoveredPdfs.length > 0) {
+            const existingAttUrls = new Set(enrichedRecord.attachments.map((a) => a.url));
+            const newAtts: TenderAttachment[] = [];
+            for (const p of discoveredPdfs) {
+              if (existingAttUrls.has(p.url)) continue;
+              existingAttUrls.add(p.url);
+              newAtts.push({
+                id: `${enrichedRecord.id}-detail-pdf-${newAtts.length}`,
+                title: p.title,
+                url: p.url,
+                mimeType: /\.pdf(\?|$|#)/i.test(p.url) ? 'application/pdf' : null,
+                language: detectLanguages(p.title).join(', '),
+                extractedExcerpt: null,
+              });
+            }
+            if (newAtts.length > 0) {
+              enrichedRecord = {
+                ...enrichedRecord,
+                attachments: [...enrichedRecord.attachments, ...newAtts],
+              };
+            }
+          }
+
+          const detailFacts = extractFactsFromNoticeText(`${enrichedRecord.title}\n${detailText}`, {
+            sourceUrl: enrichedRecord.sourceUrl,
+            method: 'detail-page',
+            verifiedAt: nowIso,
+          });
+          enrichedRecord = {
+            ...enrichedRecord,
+            closingAt: enrichedRecord.closingAt || detailFacts.closingAt,
+            closingTimeExplicit: enrichedRecord.closingAt
+              ? enrichedRecord.closingTimeExplicit
+              : detailFacts.closingTimeExplicit,
+            closingDateEvidence:
+              enrichedRecord.closingDateEvidence || detailFacts.closingDateEvidence,
+            dateConflicts:
+              detailFacts.dateConflicts.length > 0
+                ? detailFacts.dateConflicts
+                : enrichedRecord.dateConflicts,
+            openingAt: enrichedRecord.openingAt || detailFacts.openingAt,
+            referenceNumber: enrichedRecord.referenceNumber || detailFacts.referenceNumber,
+            bidSecurity: enrichedRecord.bidSecurity || detailFacts.bidSecurity,
+            documentFee: enrichedRecord.documentFee || detailFacts.documentFee,
+            fundingSource: enrichedRecord.fundingSource || detailFacts.fundingSource,
+            submissionRequirements:
+              enrichedRecord.submissionRequirements || detailFacts.submissionRequirements,
+            eligibilityCriteria:
+              enrichedRecord.eligibilityCriteria.length > 0
+                ? enrichedRecord.eligibilityCriteria
+                : detailFacts.eligibilityCriteria,
+            requiredDocuments:
+              enrichedRecord.requiredDocuments.length > 0
+                ? enrichedRecord.requiredDocuments
+                : detailFacts.requiredDocuments,
+            description:
+              enrichedRecord.description.length < 240 && detailText.length > enrichedRecord.description.length
+                ? detailText.slice(0, 2200)
+                : enrichedRecord.description,
+          };
+        }
+      }
+
+      // Stage B: Bounded PDF fact & closing-date enrichment (cached by URL)
       if (!enrichedRecord.closingAt && enrichedRecord.attachments.length > 0 && Date.now() - startedMs < budgetMs - 30000) {
         const pdfAtt = enrichedRecord.attachments.find(
-          (a) => a.url.startsWith('https://') && (/\.pdf(\?|$)/i.test(a.url) || a.mimeType === 'application/pdf'),
+          (a) => a.url.startsWith('https://') && (/\.pdf(\?|$|#)/i.test(a.url) || a.mimeType === 'application/pdf'),
         );
         if (pdfAtt) {
           let cached = getCachedDocument(docCache, pdfAtt.url, nowIso);
@@ -669,9 +988,9 @@ async function main(): Promise<void> {
               const extracted = await fetchAndExtractDocument(pdfAtt.url, {
                 allowedHosts,
                 maxBytes: 4 * 1024 * 1024,
-                maxPages: 3,
+                maxPages: 4,
                 enableOcr: !skipOcr && adapterCtx.maxOcrDocsRemaining.count > 0,
-                crawlDelayMs: 900,
+                crawlDelayMs: 700,
               });
               if (extracted && extracted.text.length >= 60) {
                 if (extracted.ocrUsed && adapterCtx.maxOcrDocsRemaining.count > 0) {
@@ -725,10 +1044,25 @@ async function main(): Promise<void> {
           }
 
           if (cached && !cached.failed && cached.text.length >= 60) {
-            const pdfFacts = extractFactsFromNoticeText(`${enrichedRecord.title}\n${cached.text}`);
+            const pdfMethod = cached.ocrUsed ? 'pdf-ocr' : 'pdf-text';
+            const pdfFacts = extractFactsFromNoticeText(`${enrichedRecord.title}\n${cached.text}`, {
+              sourceUrl: pdfAtt.url,
+              method: pdfMethod,
+              documentId: pdfAtt.id,
+              verifiedAt: cached.extractedAt || nowIso,
+            });
             enrichedRecord = {
               ...enrichedRecord,
               closingAt: enrichedRecord.closingAt || pdfFacts.closingAt,
+              closingTimeExplicit: enrichedRecord.closingAt
+                ? enrichedRecord.closingTimeExplicit
+                : pdfFacts.closingTimeExplicit,
+              closingDateEvidence:
+                enrichedRecord.closingDateEvidence || pdfFacts.closingDateEvidence,
+              dateConflicts:
+                pdfFacts.dateConflicts.length > 0
+                  ? pdfFacts.dateConflicts
+                  : enrichedRecord.dateConflicts,
               openingAt: enrichedRecord.openingAt || pdfFacts.openingAt,
               referenceNumber: enrichedRecord.referenceNumber || pdfFacts.referenceNumber,
               bidSecurity: enrichedRecord.bidSecurity || pdfFacts.bidSecurity,
@@ -758,6 +1092,47 @@ async function main(): Promise<void> {
         }
       }
 
+      // Stage C: Backfill honest closingDateEvidence & closingTimeExplicit for records that already had closingAt
+      if (enrichedRecord.closingAt && !enrichedRecord.closingDateEvidence) {
+        const hasExplicit =
+          /T\d{2}:\d{2}/.test(enrichedRecord.closingAt) &&
+          !/T00:00:00(?:\.000)?Z$/.test(enrichedRecord.closingAt);
+        const inferredMethod =
+          enrichedRecord.extractionMethod === 'api-json'
+            ? 'api-field'
+            : enrichedRecord.extractionMethod === 'pdf-text'
+              ? 'pdf-text'
+              : enrichedRecord.extractionMethod === 'ocr-tesseract'
+                ? 'pdf-ocr'
+                : 'html-table';
+        const fallbackEvidence: DateEvidence = {
+          rawText: enrichedRecord.closingAt,
+          sourceUrl: enrichedRecord.sourceUrl,
+          documentId: null,
+          pageNumber: null,
+          method: inferredMethod,
+          confidence: inferredMethod === 'api-field' || inferredMethod === 'html-table' ? 'high' : 'medium',
+          hasExplicitTime: hasExplicit,
+          verifiedAt: nowIso,
+        };
+        enrichedRecord = {
+          ...enrichedRecord,
+          closingDateEvidence: fallbackEvidence,
+          closingTimeExplicit: enrichedRecord.closingTimeExplicit ?? hasExplicit,
+        };
+      } else if (enrichedRecord.closingAt && enrichedRecord.closingTimeExplicit === undefined) {
+        enrichedRecord = {
+          ...enrichedRecord,
+          closingTimeExplicit: Boolean(enrichedRecord.closingDateEvidence?.hasExplicitTime),
+        };
+      } else if (!enrichedRecord.closingAt) {
+        enrichedRecord = {
+          ...enrichedRecord,
+          closingTimeExplicit: false,
+          closingDateEvidence: null,
+        };
+      }
+
       const geo = extractRichGeography({
         title: enrichedRecord.title,
         description: enrichedRecord.description,
@@ -766,26 +1141,34 @@ async function main(): Promise<void> {
         sourceDistrict: regEntry?.district ?? null,
       });
 
-      const criticalDates = extractCriticalDates(
-        `${enrichedRecord.title}\n${enrichedRecord.description}`,
-        enrichedRecord.closingAt,
-        enrichedRecord.openingAt,
-        enrichedRecord.publishedAt,
-      );
+      const structuredAll = extractStructuredDates({
+        text: `${enrichedRecord.title}\n${enrichedRecord.description}`,
+        sourceUrl: enrichedRecord.sourceUrl,
+        method: enrichedRecord.closingDateEvidence?.method ?? 'html-text',
+        verifiedAt: nowIso,
+        existingClosingAt: enrichedRecord.closingAt,
+        existingOpeningAt: enrichedRecord.openingAt,
+        existingPublishedAt: enrichedRecord.publishedAt,
+      });
+      const criticalDates = structuredAll.criticalDates;
+      const mergedDateConflicts: DateConflict[] =
+        enrichedRecord.dateConflicts && enrichedRecord.dateConflicts.length > 0
+          ? enrichedRecord.dateConflicts
+          : structuredAll.dateConflicts;
 
       const refreshedStatus =
         enrichedRecord.status === 'awarded' || enrichedRecord.status === 'cancelled'
           ? enrichedRecord.status
           : computeTenderStatus(
               enrichedRecord.closingAt,
-              `${enrichedRecord.procurementMethod ?? ''} ${enrichedRecord.title}`,
+              `${enrichedRecord.procurementMethod ?? ''} ${enrichedRecord.title} ${enrichedRecord.description.slice(0, 180)}`,
               now,
               enrichedRecord.publishedAt,
             );
       const firstSeenMs = Date.parse(enrichedRecord.firstSeenAt);
       const isNew = !Number.isNaN(firstSeenMs) && now.getTime() - firstSeenMs <= 48 * 60 * 60 * 1000;
 
-      refreshedAll.push({
+      return {
         ...enrichedRecord,
         status: refreshedStatus,
         isNew,
@@ -803,10 +1186,11 @@ async function main(): Promise<void> {
         location: geo.projectLocation || (geo.district ? `${geo.district}, Sri Lanka` : geo.province === 'National / All Island' ? 'All Island, Sri Lanka' : 'Sri Lanka'),
         criticalDates,
         hasMandatorySiteVisit: criticalDates.hasMandatorySiteVisit,
+        dateConflicts: mergedDateConflicts.length > 0 ? mergedDateConflicts : undefined,
         noticeType: enrichedRecord.noticeType ?? detectNoticeType(enrichedRecord.title, enrichedRecord.description, enrichedRecord.procurementMethod),
         ai: enrichedRecord.ai ?? buildGroundedSummary(enrichedRecord, nowIso),
-      });
-    }
+      };
+    });
 
     if (docCacheDirty && !dryRun) {
       saveDocumentCache(docCache, ROOT_DIR);
@@ -814,7 +1198,10 @@ async function main(): Promise<void> {
 
     // Cross-source & multilingual deduplication
     const dedupResult = deduplicateAcrossSources(refreshedAll, nowIso);
-    const allTenders = dedupResult.deduplicated;
+    const allTenders = dedupResult.deduplicated.map((t) => ({
+      ...t,
+      extractionReviewFlags: computeExtractionReviewFlags(t),
+    }));
 
     // Optional delta-only Cloud Gemini enrichment
     if (!dryRun && pendingAiEnrichmentIds.length > 0 && process.env.GEMINI_API_KEY) {
@@ -941,8 +1328,27 @@ async function main(): Promise<void> {
       })),
     };
 
+    // Compute v1.6 verified closing-date completeness & review-queue metrics
+    const submissionBearingPrimary = primaryTenders.filter(isSubmissionBearing);
+    const submissionBearingWithClosingAt = submissionBearingPrimary.filter((t) => Boolean(t.closingAt)).length;
+    const submissionClosingRate =
+      submissionBearingPrimary.length > 0
+        ? Number((submissionBearingWithClosingAt / submissionBearingPrimary.length).toFixed(4))
+        : 0;
+    const dateConflictsCount = primaryTenders.filter((t) => (t.dateConflicts?.length ?? 0) > 0).length;
+    const reviewQueueCount = primaryTenders.filter((t) =>
+      (t.extractionReviewFlags ?? []).some(
+        (f) =>
+          f === 'missing-closing-date' ||
+          f === 'date-conflict' ||
+          f === 'low-confidence-ocr' ||
+          f === 'generic-title' ||
+          f === 'unverified-closing-date',
+      ),
+    ).length;
+
     const nextSyncStatus: SyncStatus = {
-      schemaVersion: '1.5.0',
+      schemaVersion: '1.6.0',
       timezone: 'Asia/Colombo',
       lastAttemptedAt: nowIso,
       lastSuccessfulAt:
@@ -966,6 +1372,13 @@ async function main(): Promise<void> {
       activeConnectorCount,
       provincesWithLiveData: coverageSnapshot.provincesWithLiveData,
       districtsWithLiveData: coverageSnapshot.districtsWithLiveData,
+      deadlineMetrics: {
+        submissionBearingTotal: submissionBearingPrimary.length,
+        submissionBearingWithClosingAt,
+        submissionClosingRate,
+        dateConflictsCount,
+        reviewQueueCount,
+      },
       categories,
       sources: sourceHealthList,
       recentRuns: [runEntry, ...(previousSync?.recentRuns ?? [])].slice(0, 30),
@@ -999,7 +1412,7 @@ async function main(): Promise<void> {
     };
 
     const nextDataset: TendersDataset = {
-      schemaVersion: '1.5.0',
+      schemaVersion: '1.6.0',
       generatedAt: nowIso,
       sourceNotice:
         'Aggregated nationwide from verified public Sri Lankan government, provincial, university, SOE, and multilateral procurement sources. Official source notices remain authoritative.',

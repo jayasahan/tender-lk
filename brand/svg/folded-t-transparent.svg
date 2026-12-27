@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tender LK — Transparent Symbol">
+  <title>Tender LK</title>
+  <!-- Canonical Folded T primary symbol on transparent background -->
+  <polygon points="25,23 34,23 34,56 25,56" fill="#102A56" />
+  <polygon points="34,23 39,23 39,56 34,56" fill="#3478F6" />
+  <polygon points="25,23 39,23 39,27 25,30" fill="#0B1E3D" />
+  <polygon points="9,10 42,10 42,23 9,23" fill="#3478F6" />
+  <polygon points="42,10 42,23 38,23" fill="#0B1E3D" />
+  <polygon points="42,10 55,23 42,23" fill="#87B9FF" />
+</svg>

@@ -422,6 +422,69 @@ export function AppearanceSettingsPage({
         </div>
       </div>
 
+      {/* Section 04: Motion & AI Interaction Effects */}
+      <div className="surface surface-padded" style={{ marginTop: 18 }}>
+        <div className="section-heading" style={{ marginTop: 0 }}>
+          <h2>
+            <span className="section-index">04</span> Motion &amp; AI Interaction Effects
+          </h2>
+          <span className="badge">GPU-Composited · WCAG Safe</span>
+        </div>
+
+        <div className="toggle-row">
+          <div>
+            <div style={{ fontWeight: 600, fontSize: 13.5 }}>Animated launch screen</div>
+            <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              Plays the 1.2s Folded T paper-fold launch sequence once per cold session (skipped on deep links &amp; reduced motion)
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            aria-label="Animated launch screen"
+            data-testid="toggle-animated-splash"
+            checked={appearance.animatedSplash !== false}
+            onChange={(e) => onUpdateAppearance({ animatedSplash: e.target.checked })}
+            style={{ width: 20, height: 20, accentColor: 'var(--brand)' }}
+          />
+        </div>
+
+        <div className="toggle-row">
+          <div>
+            <div style={{ fontWeight: 600, fontSize: 13.5 }}>Interface animations</div>
+            <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              Enables subtle page-settle transitions, popovers, and smooth panel disclosures
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            aria-label="Interface animations"
+            data-testid="toggle-interface-animations"
+            checked={appearance.interfaceAnimations !== false}
+            onChange={(e) => onUpdateAppearance({ interfaceAnimations: e.target.checked })}
+            style={{ width: 20, height: 20, accentColor: 'var(--brand)' }}
+          />
+        </div>
+
+        <div className="toggle-row">
+          <div>
+            <div style={{ fontWeight: 600, fontSize: 13.5, display: 'flex', alignItems: 'center', gap: 6 }}>
+              <Sparkles size={14} /> AI interaction effects
+            </div>
+            <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              Adds a subtle 4-color Gemini ambient glow and processing edge on AI action buttons (auto-disabled under Reduced Motion, Reduced Transparency, or High Contrast)
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            aria-label="AI interaction effects"
+            data-testid="toggle-ai-effects"
+            checked={appearance.aiEffectsEnabled !== false}
+            onChange={(e) => onUpdateAppearance({ aiEffectsEnabled: e.target.checked })}
+            style={{ width: 20, height: 20, accentColor: 'var(--brand)' }}
+          />
+        </div>
+      </div>
+
       {/* Disclosure & Local Storage Guarantee */}
       <div className="banner banner-info" style={{ marginTop: 18 }}>
         <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tender LK">
+  <title>Tender LK</title>
+  <!-- High-contrast Pearl White squircle for 16px/32px light & dark tab legibility -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#F7F9FC" stroke="#C9D9F0" stroke-width="2" />
+  <!-- Simplified bold Folded T geometry -->
+  <polygon points="24,25 40,25 40,54 24,54" fill="#102A56" />
+  <polygon points="24,25 40,25 40,29 24,32" fill="#0B1E3D" />
+  <polygon points="11,12 40,12 40,25 11,25" fill="#3478F6" />
+  <polygon points="40,12 40,25 36,25" fill="#0B1E3D" />
+  <polygon points="40,12 53,25 40,25" fill="#87B9FF" />
+</svg>

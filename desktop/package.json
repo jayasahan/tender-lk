@@ -31,6 +31,8 @@
       "main.cjs",
       "preload.cjs",
       "scheduler.cjs",
+      "icon.png",
+      "icon.ico",
       "web/**/*",
       "assets/**/*"
     ],
@@ -56,7 +58,7 @@
           "arch": ["x64"]
         }
       ],
-      "icon": "assets/icon.png",
+      "icon": "icon.ico",
       "signAndEditExecutable": false,
       "verifyUpdateCodeSignature": false
     },
@@ -80,7 +82,7 @@
     },
     "mac": {
       "category": "public.app-category.business",
-      "icon": "assets/icon.png",
+      "icon": "icon.png",
       "identity": null,
       "target": [
         {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-27T02:33:14.657Z",
+  "generatedAt": "2026-12-27T04:24:57.986Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2024).",
   "count": 14,
   "tenders": [
@@ -39,14 +39,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/11/Desktop-Tender.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -80,8 +80,8 @@
       "isFixture": false,
       "contentHash": "283ff2247a23e8f2",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -145,7 +145,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "generic-title",
+        "missing-reference"
+      ]
     },
     {
       "id": "sjp-ac-lk-08c34cf723",
@@ -182,14 +189,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/10/New-Building-Stage-V_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -223,8 +230,8 @@
       "isFixture": false,
       "contentHash": "804d5a6a4bfc51ab",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -288,7 +295,10 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     },
     {
       "id": "treasury-100",
@@ -332,8 +342,8 @@
       "isFixture": false,
       "contentHash": "21199808454df4d9",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -392,7 +402,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -421,7 +431,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-98",
@@ -482,8 +497,8 @@
       "isFixture": false,
       "contentHash": "6d30c8dfbf95aaad",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -544,7 +559,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [
@@ -575,7 +590,10 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     },
     {
       "id": "treasury-97",
@@ -628,8 +646,8 @@
       "isFixture": false,
       "contentHash": "17bc09ac3ebd6d3c",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -689,7 +707,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -718,7 +736,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-96",
@@ -771,8 +796,8 @@
       "isFixture": false,
       "contentHash": "5ac186be37f941a3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -832,7 +857,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -861,7 +886,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-89",
@@ -870,9 +902,9 @@
       "sourceLabel": "Ministry of Finance Sri Lanka",
       "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
       "referenceNumber": null,
-      "title": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) &ndash; Towing Type for Use Within Bandaranaike International Airport&ndash; GSE-ICB-08-2023",
+      "title": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) – Towing Type for Use Within Bandaranaike International Airport– GSE-ICB-08-2023",
       "procuringEntity": "SriLanakan Air Lines Ltd.",
-      "description": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) &ndash; Towing Type for Use Within Bandaranaike International Airport&ndash; GSE-ICB-08-2023 \n\n Tender for supply & delivery of 05 Self-Propelled Passenger Steps (With Canopy) for use within Bandaranaike International Airport- GSE-ICB-09-2023",
+      "description": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) – Towing Type for Use Within Bandaranaike International Airport– GSE-ICB-08-2023 \n\n Tender for supply & delivery of 05 Self-Propelled Passenger Steps (With Canopy) for use within Bandaranaike International Airport- GSE-ICB-09-2023",
       "publishedAt": "2024-03-21T21:42:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -912,10 +944,10 @@
         }
       ],
       "isFixture": false,
-      "contentHash": "18980c161002ab35",
+      "contentHash": "d5e3b8593959c8dc",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -925,11 +957,18 @@
           "previousValue": "active",
           "newValue": "unknown",
           "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        },
+        {
+          "detectedAt": "2026-12-26T21:05:26.054Z",
+          "field": "title",
+          "previousValue": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) &ndash; Towing Type for Use Within Bandaranaike International Airport&ndash; GSE-ICB-08-2023",
+          "newValue": "Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) – Towing Type for Use Within Bandaranaike International Airport– GSE-ICB-08-2023",
+          "summary": "Tender title changed from \"Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) &ndash; Towing Type for Use Within Bandaranaike International Airport&ndash; GSE-ICB-08-2023\" to \"Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) – Towing Type for Use Within Bandaranaike International Airport– GSE-ICB-08-2023\"."
         }
       ],
       "ai": {
-        "plainEnglishSummary": "SriLanakan Air Lines Ltd. invites bids for \"Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) &ndash; Towing Type for Use Within Bandaranaike International Airport&ndash; GSE-ICB-08-2023\" (ID: 89) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: SriLanakan Air Lines Ltd. (Transport, Aviation & Fleet, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Gampaha, Sri Lanka. Official Documents Available: Notice.",
+        "plainEnglishSummary": "SriLanakan Air Lines Ltd. invites bids for \"Tender for Supply & Delivery Of 08 Ground Power Unit (180KVA-2x90 KVA & 28V) – Towing Type for Use Within Bandaranaike International Airport– GSE-ICB-08-2023\" (ID: 89) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: SriLanakan Air Lines Ltd. (Transport, Aviation & Fleet, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Gampaha, Sri Lanka. Official Documents Available: Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
           "Estimated Contract Value: Not disclosed in published notice",
@@ -956,9 +995,9 @@
           "Ministry of Finance Sri Lanka — ID: 89 (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Notice (https://www.treasury.gov.lk/api/file/18081c58-c7d4-4024-859c-d031aa82a211)"
         ],
-        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedAt": "2026-12-26T21:05:26.054Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "18980c161002ab35"
+        "sourceContentHash": "d5e3b8593959c8dc"
       },
       "noticeType": "tender-ifb",
       "province": "Western",
@@ -975,7 +1014,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [
@@ -1006,150 +1045,13 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "sjp-ac-lk-f7aee330e1",
-      "sourceId": "f7aee330e1",
-      "sourceSystem": "sjp-ac-lk",
-      "sourceLabel": "USJ",
-      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-      "referenceNumber": null,
-      "title": "pre bid meeting minutes for suppliers laptops fmsc",
-      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
-      "description": "pre bid meeting minutes for suppliers laptops fmsc — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
-      "publishedAt": "2024-03-01T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Mixed / Unspecified",
-      "status": "closed",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "Colombo, Western",
-      "district": "Colombo",
-      "province": "Western",
-      "projectLocation": "Colombo, Western",
-      "officeLocation": "Colombo, Western",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "sjp-ac-lk",
-          "sourceLabel": "USJ",
-          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "sjp-ac-lk",
-          "sourceLabel": "USJ",
-          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "sjp-ac-lk-att-16-f7aee330e1",
-          "title": "pre bid meeting minutes for suppliers laptops fmsc",
-          "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "fd4e176fda7c8883",
-      "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"pre bid meeting minutes for suppliers laptops fmsc\" (ID: f7aee330e1). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: pre bid meeting minutes for suppliers laptops fmsc.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "USJ — ID: f7aee330e1 (https://www.sjp.ac.lk/tenders-notices/)",
-          "Official Attachment: pre bid meeting minutes for suppliers laptops fmsc (https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf)"
-        ],
-        "generatedAt": "2026-12-26T15:36:18.208Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "fd4e176fda7c8883"
-      },
-      "districts": [
-        "Colombo"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-locality",
-      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2024-03-01T08:30:00.000Z",
-            "rawText": "2024-03-01",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference"
+      ]
     },
     {
       "id": "sjp-ac-lk-954c11df7b",
@@ -1186,14 +1088,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/tender-doc-for-laptop.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -1227,8 +1129,8 @@
       "isFixture": false,
       "contentHash": "f9281e5d14952a08",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1292,7 +1194,159 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference"
+      ]
+    },
+    {
+      "id": "sjp-ac-lk-f7aee330e1",
+      "sourceId": "f7aee330e1",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "pre bid meeting minutes for suppliers laptops fmsc",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "pre bid meeting minutes for suppliers laptops fmsc — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "publishedAt": "2024-03-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Western",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": "Colombo, Western",
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-16-f7aee330e1",
+          "title": "pre bid meeting minutes for suppliers laptops fmsc",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "fd4e176fda7c8883",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"pre bid meeting minutes for suppliers laptops fmsc\" (ID: f7aee330e1). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: pre bid meeting minutes for suppliers laptops fmsc.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: f7aee330e1 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: pre bid meeting minutes for suppliers laptops fmsc (https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "fd4e176fda7c8883"
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2024-03-01T08:30:00.000Z",
+            "rawText": "2024-03-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     },
     {
       "id": "treasury-87",
@@ -1353,8 +1407,8 @@
       "isFixture": false,
       "contentHash": "9cc02a36ae8ffaf1",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1415,7 +1469,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -1444,150 +1498,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "sjp-ac-lk-c357b994a2",
-      "sourceId": "c357b994a2",
-      "sourceSystem": "sjp-ac-lk",
-      "sourceLabel": "USJ",
-      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-      "referenceNumber": null,
-      "title": "Download the Report",
-      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
-      "description": "Download the Report — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
-      "publishedAt": "2024-02-01T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Mixed / Unspecified",
-      "status": "closed",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "Colombo, Western",
-      "district": "Colombo",
-      "province": "Western",
-      "projectLocation": "Colombo, Western",
-      "officeLocation": "Colombo, Western",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "sjp-ac-lk",
-          "sourceLabel": "USJ",
-          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "sjp-ac-lk",
-          "sourceLabel": "USJ",
-          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "sjp-ac-lk-att-18-c357b994a2",
-          "title": "Download the Report",
-          "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "649dc2f774675649",
-      "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Download the Report\" (ID: c357b994a2). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Download the Report.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "USJ — ID: c357b994a2 (https://www.sjp.ac.lk/tenders-notices/)",
-          "Official Attachment: Download the Report (https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf)"
-        ],
-        "generatedAt": "2026-12-26T15:36:18.208Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "649dc2f774675649"
-      },
-      "districts": [
-        "Colombo"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-locality",
-      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2024-02-01T08:30:00.000Z",
-            "rawText": "2024-02-01",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "sjp-ac-lk-960d35c4b7",
@@ -1624,14 +1540,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/IFB-SJP-SD-NCB-2024-002-EXAM-MNG.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -1665,8 +1581,8 @@
       "isFixture": false,
       "contentHash": "7036fb051e6fe899",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1730,7 +1646,159 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference"
+      ]
+    },
+    {
+      "id": "sjp-ac-lk-c357b994a2",
+      "sourceId": "c357b994a2",
+      "sourceSystem": "sjp-ac-lk",
+      "sourceLabel": "USJ",
+      "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+      "referenceNumber": null,
+      "title": "Download the Report",
+      "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
+      "description": "Download the Report — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "publishedAt": "2024-02-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Colombo, Western",
+      "district": "Colombo",
+      "province": "Western",
+      "projectLocation": "Colombo, Western",
+      "officeLocation": "Colombo, Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        },
+        {
+          "sourceId": "sjp-ac-lk",
+          "sourceLabel": "USJ",
+          "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "University of Sri Jayewardenepura — Tenders & Notices",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "sjp-ac-lk-att-18-c357b994a2",
+          "title": "Download the Report",
+          "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "649dc2f774675649",
+      "firstSeenAt": "2026-12-26T15:36:18.208Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "University of Sri Jayewardenepura — Tenders & Notices invites bids for \"Download the Report\" (ID: c357b994a2). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: University of Sri Jayewardenepura — Tenders & Notices (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Download the Report.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "USJ — ID: c357b994a2 (https://www.sjp.ac.lk/tenders-notices/)",
+          "Official Attachment: Download the Report (https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf)"
+        ],
+        "generatedAt": "2026-12-26T15:36:18.208Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "649dc2f774675649"
+      },
+      "districts": [
+        "Colombo"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "verified-locality",
+      "geoEvidence": "Notice body: Locality \"Sri Jayewardenepura\" -> Colombo",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2024-02-01T08:30:00.000Z",
+            "rawText": "2024-02-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     },
     {
       "id": "treasury-86",
@@ -1791,8 +1859,8 @@
       "isFixture": false,
       "contentHash": "26e3e756663eba81",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1853,7 +1921,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -1882,7 +1950,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "sjp-ac-lk-e7458966b0",
@@ -1919,14 +1994,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/01/pre-bid-meeting-minutes_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -1960,8 +2035,8 @@
       "isFixture": false,
       "contentHash": "587c19547b1b149e",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -2025,7 +2100,10 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     }
   ]
 }

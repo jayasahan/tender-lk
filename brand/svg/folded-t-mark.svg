@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Tender LK — The Folded T">
+  <title>Tender LK — The Folded T</title>
+  <!-- Vertical stem: primary Midnight Blue plane -->
+  <polygon points="25,23 34,23 34,56 25,56" fill="#102A56" />
+  <!-- Vertical stem: lit Sapphire planar face -->
+  <polygon points="34,23 39,23 39,56 34,56" fill="#3478F6" />
+  <!-- Center-bar fold crease shadow -->
+  <polygon points="25,23 39,23 39,27 25,30" fill="#0B1E3D" />
+  <!-- Top horizontal bar: Sapphire main plane -->
+  <polygon points="9,10 42,10 42,23 9,23" fill="#3478F6" />
+  <!-- Flap cast shadow crease on top bar -->
+  <polygon points="42,10 42,23 38,23" fill="#0B1E3D" />
+  <!-- Top-right diagonal origami folded flap: Light Blue Highlight -->
+  <polygon points="42,10 55,23 42,23" fill="#87B9FF" />
+</svg>

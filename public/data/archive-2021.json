@@ -1,161 +1,9 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-27T02:33:14.657Z",
+  "generatedAt": "2026-12-27T04:24:57.986Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2021).",
   "count": 6,
   "tenders": [
-    {
-      "id": "health-nw-lk-a6be3562d8",
-      "sourceId": "a6be3562d8",
-      "sourceSystem": "health-nw-lk",
-      "sourceLabel": "PDHS NWP",
-      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
-      "referenceNumber": null,
-      "title": "Supply, Installation and Maintenance of Medical Equipment 2021",
-      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
-      "description": "Supply, Installation and Maintenance of Medical Equipment 2021 — Published by PDHS North Western Province.",
-      "publishedAt": "2021-01-01T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Goods",
-      "status": "closed",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Western Province",
-      "district": null,
-      "province": "Western",
-      "projectLocation": "Western Province",
-      "officeLocation": "Kurunegala, North Western",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "html-structured",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "health-nw-lk",
-          "sourceLabel": "PDHS NWP",
-          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "PDHS North Western Province — Tenders & Advertisements",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "health-nw-lk-att-13.-0",
-          "title": "Sinhala",
-          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/paper%20notic%20new.pdf",
-          "mimeType": "application/pdf",
-          "language": "Sinhala",
-          "extractedExcerpt": null
-        },
-        {
-          "id": "health-nw-lk-att-13.-1",
-          "title": "Tamil",
-          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
-          "mimeType": null,
-          "language": "Tamil",
-          "extractedExcerpt": null
-        },
-        {
-          "id": "health-nw-lk-att-13.-2",
-          "title": "English",
-          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
-          "mimeType": null,
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "661f75fa561bedec",
-      "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Supply, Installation and Maintenance of Medical Equipment 2021\" (ID: a6be3562d8). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "PDHS NWP — ID: a6be3562d8 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
-          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/paper%20notic%20new.pdf)",
-          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
-          "Official Attachment: English (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)"
-        ],
-        "generatedAt": "2026-12-26T15:25:34.003Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "661f75fa561bedec"
-      },
-      "districts": [],
-      "locationScope": "province",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Province mentioned in notice text: Western",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2021-01-01T08:30:00.000Z",
-            "rawText": "2021-01-01",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
     {
       "id": "health-nw-lk-c45d38f0be",
       "sourceId": "c45d38f0be",
@@ -191,7 +39,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -241,8 +89,8 @@
       "isFixture": false,
       "contentHash": "a2673adb244f9cef",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -306,159 +154,13 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "health-nw-lk-5c88632bce",
-      "sourceId": "5c88632bce",
-      "sourceSystem": "health-nw-lk",
-      "sourceLabel": "PDHS NWP",
-      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
-      "referenceNumber": "tice 2021-08-13",
-      "title": "Procurement Notice 2021-08-13",
-      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
-      "description": "Procurement Notice 2021-08-13 — Published by PDHS North Western Province.",
-      "publishedAt": "2021-01-01T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Mixed / Unspecified",
-      "status": "closed",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "Western Province",
-      "district": null,
-      "province": "Western",
-      "projectLocation": "Western Province",
-      "officeLocation": "Kurunegala, North Western",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "html-structured",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "health-nw-lk",
-          "sourceLabel": "PDHS NWP",
-          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "PDHS North Western Province — Tenders & Advertisements",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "health-nw-lk-att-15.-0",
-          "title": "Sinhala",
-          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Notice%202021-08-13.jpg",
-          "mimeType": null,
-          "language": "Sinhala",
-          "extractedExcerpt": null
-        },
-        {
-          "id": "health-nw-lk-att-15.-1",
-          "title": "Tamil",
-          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
-          "mimeType": null,
-          "language": "Tamil",
-          "extractedExcerpt": null
-        },
-        {
-          "id": "health-nw-lk-att-15.-2",
-          "title": "English",
-          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
-          "mimeType": null,
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "9c48ef70f6785736",
-      "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Procurement Notice 2021-08-13\" (Ref: tice 2021-08-13). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "PDHS NWP — Ref: tice 2021-08-13 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
-          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Notice%202021-08-13.jpg)",
-          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
-          "Official Attachment: English (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)"
-        ],
-        "generatedAt": "2026-12-26T15:25:34.003Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "9c48ef70f6785736"
-      },
-      "districts": [],
-      "locationScope": "province",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Province mentioned in notice text: Western",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2021-01-01T08:30:00.000Z",
-            "rawText": "2021-01-01",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "health-nw-lk-0c813fe2f9",
@@ -495,7 +197,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -545,8 +247,8 @@
       "isFixture": false,
       "contentHash": "a738037f1f1e46d7",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -610,7 +312,328 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
+    },
+    {
+      "id": "health-nw-lk-a6be3562d8",
+      "sourceId": "a6be3562d8",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": null,
+      "title": "Supply, Installation and Maintenance of Medical Equipment 2021",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Supply, Installation and Maintenance of Medical Equipment 2021 — Published by PDHS North Western Province.",
+      "publishedAt": "2021-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Goods",
+      "status": "closed",
+      "category": "Medical & Pharmaceuticals",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": null,
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-13.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/paper%20notic%20new.pdf",
+          "mimeType": "application/pdf",
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-13.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-13.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "661f75fa561bedec",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Supply, Installation and Maintenance of Medical Equipment 2021\" (ID: a6be3562d8). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (Medical & Pharmaceuticals, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — ID: a6be3562d8 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/paper%20notic%20new.pdf)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "661f75fa561bedec"
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Western",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2021-01-01T08:30:00.000Z",
+            "rawText": "2021-01-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
+    },
+    {
+      "id": "health-nw-lk-5c88632bce",
+      "sourceId": "5c88632bce",
+      "sourceSystem": "health-nw-lk",
+      "sourceLabel": "PDHS NWP",
+      "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+      "referenceNumber": "tice 2021-08-13",
+      "title": "Procurement Notice 2021-08-13",
+      "procuringEntity": "PDHS North Western Province — Tenders & Advertisements",
+      "description": "Procurement Notice 2021-08-13 — Published by PDHS North Western Province.",
+      "publishedAt": "2021-01-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Western Province",
+      "district": null,
+      "province": "Western",
+      "projectLocation": "Western Province",
+      "officeLocation": "Kurunegala, North Western",
+      "noticeType": "general-notice",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "html-structured",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "health-nw-lk",
+          "sourceLabel": "PDHS NWP",
+          "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
+          "language": "English",
+          "seenAt": "2026-12-27T04:24:57.986Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "PDHS North Western Province — Tenders & Advertisements",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "health-nw-lk-att-15.-0",
+          "title": "Sinhala",
+          "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Notice%202021-08-13.jpg",
+          "mimeType": null,
+          "language": "Sinhala",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-15.-1",
+          "title": "Tamil",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "Tamil",
+          "extractedExcerpt": null
+        },
+        {
+          "id": "health-nw-lk-att-15.-2",
+          "title": "English",
+          "url": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#",
+          "mimeType": null,
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "9c48ef70f6785736",
+      "firstSeenAt": "2026-12-26T15:25:34.003Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "PDHS North Western Province — Tenders & Advertisements invites bids for \"Procurement Notice 2021-08-13\" (Ref: tice 2021-08-13). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: PDHS North Western Province — Tenders & Advertisements (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Kurunegala, Sri Lanka. Official Documents Available: Sinhala, Tamil, English.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "PDHS NWP — Ref: tice 2021-08-13 (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php)",
+          "Official Attachment: Sinhala (https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Notice%202021-08-13.jpg)",
+          "Official Attachment: Tamil (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)",
+          "Official Attachment: English (https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php#)"
+        ],
+        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "9c48ef70f6785736"
+      },
+      "districts": [],
+      "locationScope": "province",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Province mentioned in notice text: Western",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2021-01-01T08:30:00.000Z",
+            "rawText": "2021-01-01",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "health-nw-lk-fafe8f37cf",
@@ -647,7 +670,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -697,8 +720,8 @@
       "isFixture": false,
       "contentHash": "b28aac05d0e09baa",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -762,7 +785,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "health-nw-lk-30099e56dc",
@@ -799,7 +827,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -849,8 +877,8 @@
       "isFixture": false,
       "contentHash": "ec8a46c101c0967e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -914,7 +942,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     }
   ]
 }

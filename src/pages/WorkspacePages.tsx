@@ -1,10 +1,12 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   Bell,
+  BookmarkCheck,
   CheckCircle2,
   CloudUpload,
   Download,
   ExternalLink,
+  FolderOpen,
   GitCompare,
   Info,
   KeyRound,
@@ -12,7 +14,10 @@ import {
   Plus,
   Radio,
   RefreshCw,
+  RotateCcw,
+  Share2,
   ShieldAlert,
+  SlidersHorizontal,
   Smartphone,
   Sparkles,
   Trash2,
@@ -26,8 +31,16 @@ import type {
   SyncStatus,
   TenderRecord,
   UserTenderState,
+  WorkflowStage,
 } from '../types/tender';
-import type { LocalWorkspaceBackup, UiPreferences } from '../lib/storage';
+import {
+  defaultUserTenderState,
+  normalizeWorkflowStage,
+  WORKFLOW_STAGES,
+  type CanonicalWorkflowStage,
+  type LocalWorkspaceBackup,
+  type UiPreferences,
+} from '../lib/storage';
 import {
   DESIGN_SYSTEMS,
   type AppearanceSettings,
@@ -36,13 +49,41 @@ import { detectPlatformCapability } from '../lib/mobileCrawler';
 import { buildSafeDiagnosticsExport, CURRENT_APP_VERSION } from '../lib/desktopBridge';
 import { getStoredGeminiApiKey } from '../lib/geminiClient';
 import {
+  loadPersonalizationConfig,
+  PERSONALIZATION_DISCLAIMER,
+  resetPersonalization,
+  savePersonalizationConfig,
+} from '../lib/personalization';
+import {
+  formatColomboDate,
   formatColomboDateTime,
+  formatCountdown,
   formatCurrency,
   formatRelativeTime,
 } from '../lib/format';
-import { statusBadgeClass, TenderCard } from '../components/TenderCard';
+import { sourceShortLabel, statusBadgeClass } from '../components/TenderCard';
+import { BrandLogo } from '../components/BrandLogo';
 
-/* 1. Saved / Shortlist Page */
+function computePrepProgress(tender: TenderRecord, state: UserTenderState | undefined) {
+  const docs = tender.requiredDocuments ?? [];
+  const manualItems = state?.manualChecklistItems ?? [];
+  const tasks = state?.tasks ?? [];
+
+  let completedDocs = 0;
+  for (const doc of docs) {
+    if (state?.checklistCompleted?.[doc]) completedDocs += 1;
+  }
+  const completedManual = manualItems.filter((item) => item.completed).length;
+  const completedTasks = tasks.filter((task) => task.done).length;
+
+  const total = docs.length + manualItems.length + tasks.length;
+  const completed = completedDocs + completedManual + completedTasks;
+  const percent = total > 0 ? Math.round((completed / total) * 100) : 0;
+
+  return { completed, total, percent };
+}
+
+/* 1. Unified Tender Workspace (Saved / Shortlist Page) */
 export function SavedPage({
   tenders,
   userStates,
@@ -53,6 +94,7 @@ export function SavedPage({
   onToggleCompare,
   onShare,
   onAskGemini,
+  onUpdateUserState,
 }: {
   tenders: TenderRecord[];
   userStates: Record<string, UserTenderState>;
@@ -63,50 +105,341 @@ export function SavedPage({
   onToggleCompare: (id: string) => void;
   onShare: (tender: TenderRecord) => void;
   onAskGemini: (tenders: TenderRecord[]) => void;
+  onUpdateUserState?: (next: UserTenderState) => void | Promise<void>;
 }) {
-  const saved = tenders.filter((t) => userStates[t.id]?.saved);
+  const [stageFilter, setStageFilter] = useState<CanonicalWorkflowStage | 'all'>('all');
+
+  const saved = useMemo(
+    () => tenders.filter((t) => userStates[t.id]?.saved),
+    [tenders, userStates],
+  );
+
+  const stageCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: saved.length };
+    for (const s of WORKFLOW_STAGES) counts[s.id] = 0;
+    for (const t of saved) {
+      const normalized = normalizeWorkflowStage(userStates[t.id]?.stage);
+      counts[normalized] = (counts[normalized] ?? 0) + 1;
+    }
+    return counts;
+  }, [saved, userStates]);
+
+  const visibleSaved = useMemo(() => {
+    if (stageFilter === 'all') return saved;
+    return saved.filter(
+      (t) => normalizeWorkflowStage(userStates[t.id]?.stage) === stageFilter,
+    );
+  }, [saved, stageFilter, userStates]);
+
+  const handleStageChange = (tenderId: string, nextStage: WorkflowStage) => {
+    if (!onUpdateUserState) return;
+    const prev = userStates[tenderId] ?? defaultUserTenderState(tenderId);
+    void onUpdateUserState({
+      ...prev,
+      saved: true,
+      stage: nextStage,
+      updatedAt: new Date().toISOString(),
+    });
+  };
+
   return (
     <div>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Shortlist & Saved Tenders</h1>
+          <h1 className="page-title">Unified Tender Workspace</h1>
           <p className="page-subtitle">
-            {saved.length} saved opportunity{saved.length === 1 ? '' : 's'} stored privately in your browser&apos;s IndexedDB
+            <span className="tabular-nums">{saved.length}</span> saved opportunity
+            {saved.length === 1 ? '' : 's'} tracked privately in your browser&apos;s IndexedDB across all 10 workflow stages
           </p>
         </div>
         {saved.length > 0 && (
           <button
             type="button"
             className="btn btn-ai"
-            onClick={() => onAskGemini(saved.slice(0, 5))}
+            onClick={() => onAskGemini(visibleSaved.length > 0 ? visibleSaved.slice(0, 5) : saved.slice(0, 5))}
           >
             <Sparkles size={15} /> Analyze Shortlist in Gemini
           </button>
         )}
       </div>
 
+      {/* 10-Stage Workflow Filter Pills */}
+      {saved.length > 0 && (
+        <div
+          className="surface surface-padded"
+          style={{ marginBottom: 16 }}
+        >
+          <div
+            role="group"
+            aria-label="Filter saved tenders by workflow stage"
+            style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}
+          >
+            <button
+              type="button"
+              className={`btn btn-sm ${stageFilter === 'all' ? 'btn-primary' : 'btn-ghost'}`}
+              aria-pressed={stageFilter === 'all'}
+              onClick={() => setStageFilter('all')}
+            >
+              All <span className="tabular-nums">({stageCounts.all})</span>
+            </button>
+            {WORKFLOW_STAGES.map((stage) => (
+              <button
+                key={stage.id}
+                type="button"
+                className={`btn btn-sm ${stageFilter === stage.id ? 'btn-primary' : 'btn-ghost'}`}
+                aria-pressed={stageFilter === stage.id}
+                onClick={() => setStageFilter(stage.id)}
+              >
+                {stage.label}{' '}
+                <span className="tabular-nums">({stageCounts[stage.id] ?? 0})</span>
+              </button>
+            ))}
+          </div>
+          <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', marginTop: 8 }}>
+            Preparation progress bars track your local document checklist and follow-up tasks only — not official eligibility or qualification.
+          </div>
+        </div>
+      )}
+
       {saved.length === 0 ? (
         <div className="surface surface-padded" style={{ textAlign: 'center', padding: 40 }}>
           <p style={{ margin: 0, color: 'var(--text-secondary)' }}>
-            Bookmark any tender to track its bid/no-bid decision, private notes, document checklist, and follow-up tasks here.
+            Bookmark any tender to track its workflow stage, bid/no-bid decision, private notes, document checklist, supplier quotes, and follow-up tasks here.
           </p>
         </div>
+      ) : visibleSaved.length === 0 ? (
+        <div className="surface surface-padded" style={{ textAlign: 'center', padding: 36 }}>
+          <p style={{ margin: '0 0 10px', color: 'var(--text-secondary)' }}>
+            No saved tenders are currently in the <strong>{WORKFLOW_STAGES.find((s) => s.id === stageFilter)?.label}</strong> stage.
+          </p>
+          <button type="button" className="btn btn-sm" onClick={() => setStageFilter('all')}>
+            Show All Saved ({saved.length})
+          </button>
+        </div>
       ) : (
-        <div className="tender-grid">
-          {saved.map((t) => (
-            <TenderCard
-              key={t.id}
-              tender={t}
-              saved
-              comparing={compareIds.includes(t.id)}
-              relevance={relevanceMap[t.id] ?? null}
-              onOpen={onOpenTender}
-              onToggleSave={onToggleSave}
-              onToggleCompare={onToggleCompare}
-              onShare={onShare}
-              onAskGemini={(item) => onAskGemini([item])}
-            />
-          ))}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          {visibleSaved.map((t) => {
+            const state = userStates[t.id] ?? defaultUserTenderState(t.id);
+            const normalizedStage = normalizeWorkflowStage(state.stage);
+            const progress = computePrepProgress(t, state);
+            const countdown = formatCountdown(t.closingAt, t.status);
+            const relevance = relevanceMap[t.id] ?? null;
+            const comparing = compareIds.includes(t.id);
+
+            return (
+              <article
+                key={t.id}
+                className="surface surface-padded"
+                aria-label={`Workspace item: ${t.title}`}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    alignItems: 'center',
+                    gap: 6,
+                    marginBottom: 8,
+                  }}
+                >
+                  <span className={statusBadgeClass(t.status)}>
+                    {t.status === 'closing-soon'
+                      ? 'Closing Soon'
+                      : t.status.charAt(0).toUpperCase() + t.status.slice(1)}
+                  </span>
+                  <span className="badge badge-muted">
+                    {sourceShortLabel(t.sourceSystem, t.sourceLabel)}
+                  </span>
+                  {t.district && <span className="badge badge-muted">{t.district}</span>}
+                  {relevance && (
+                    <span
+                      className={
+                        relevance.recommendation === 'Pursue'
+                          ? 'badge badge-ok'
+                          : relevance.recommendation === 'Investigate'
+                            ? 'badge badge-info'
+                            : 'badge badge-muted'
+                      }
+                    >
+                      Fit {relevance.score} · {relevance.recommendation}
+                    </span>
+                  )}
+                  <span
+                    className="tabular-nums"
+                    style={{
+                      marginLeft: 'auto',
+                      fontSize: 12,
+                      fontWeight: countdown.urgency === 'urgent' ? 700 : 500,
+                      color:
+                        countdown.urgency === 'urgent'
+                          ? 'var(--status-danger)'
+                          : 'var(--text-secondary)',
+                    }}
+                  >
+                    {countdown.label}
+                  </span>
+                </div>
+
+                <div
+                  style={{
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    justifyContent: 'space-between',
+                    alignItems: 'flex-start',
+                    gap: 12,
+                    marginBottom: 10,
+                  }}
+                >
+                  <div style={{ flex: 1, minWidth: 220 }}>
+                    <button
+                      type="button"
+                      onClick={() => onOpenTender(t.id)}
+                      style={{
+                        border: 'none',
+                        background: 'transparent',
+                        padding: 0,
+                        textAlign: 'left',
+                        fontSize: 16,
+                        fontWeight: 700,
+                        color: 'var(--text-primary)',
+                        lineHeight: 1.35,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {t.title}
+                    </button>
+                    <div
+                      style={{
+                        fontSize: 12.5,
+                        color: 'var(--text-secondary)',
+                        marginTop: 4,
+                        display: 'flex',
+                        flexWrap: 'wrap',
+                        gap: '4px 12px',
+                      }}
+                    >
+                      <span>{t.procuringEntity}</span>
+                      {t.referenceNumber && <span className="tabular-nums">Ref: {t.referenceNumber}</span>}
+                      {t.closingAt && (
+                        <span className="tabular-nums">Closes: {formatColomboDate(t.closingAt)}</span>
+                      )}
+                      {state.assignee && <span>Owner: {state.assignee}</span>}
+                    </div>
+                  </div>
+
+                  {/* Workflow Stage Selector */}
+                  <label style={{ display: 'flex', flexDirection: 'column', gap: 4, minWidth: 185 }}>
+                    <span style={{ fontSize: 11, fontWeight: 600, color: 'var(--text-secondary)' }}>
+                      Workflow Stage
+                    </span>
+                    <select
+                      className="field-select"
+                      aria-label={`Workflow stage for ${t.title}`}
+                      value={normalizedStage}
+                      disabled={!onUpdateUserState}
+                      onChange={(e) => handleStageChange(t.id, e.target.value as WorkflowStage)}
+                    >
+                      {WORKFLOW_STAGES.map((s) => (
+                        <option key={s.id} value={s.id}>
+                          {s.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+
+                {/* Checklist + Task Preparation Progress Bar */}
+                <div
+                  style={{
+                    padding: '8px 10px',
+                    borderRadius: 'var(--radius-sm)',
+                    background: 'var(--bg-canvas)',
+                    border: '1px solid var(--border-hairline)',
+                    marginBottom: 12,
+                  }}
+                >
+                  <div
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      gap: 8,
+                      fontSize: 12,
+                      marginBottom: 5,
+                    }}
+                  >
+                    <span className="tabular-nums" style={{ fontWeight: 600 }}>
+                      {progress.completed} of {progress.total} prep items completed
+                    </span>
+                    <span style={{ fontSize: 11, color: 'var(--text-secondary)' }}>
+                      Tracks preparation tasks only — not official eligibility
+                    </span>
+                  </div>
+                  <div
+                    role="progressbar"
+                    aria-label={`Preparation progress for ${t.title}`}
+                    aria-valuenow={progress.percent}
+                    aria-valuemin={0}
+                    aria-valuemax={100}
+                    style={{
+                      height: 6,
+                      borderRadius: 999,
+                      background: 'var(--border-hairline)',
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: `${progress.percent}%`,
+                        height: '100%',
+                        borderRadius: 999,
+                        background: progress.percent === 100 ? 'var(--status-ok)' : 'var(--brand)',
+                        transition: 'width 200ms var(--ease-fluid, ease)',
+                      }}
+                    />
+                  </div>
+                </div>
+
+                {/* Quick Workspace Actions */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm"
+                    onClick={() => onOpenTender(t.id)}
+                  >
+                    <FolderOpen size={14} /> Open Workspace
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    onClick={() => onShare(t)}
+                  >
+                    <Share2 size={14} /> Share Brief
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-ai btn-sm"
+                    onClick={() => onAskGemini([t])}
+                  >
+                    <Sparkles size={14} /> Ask Gemini
+                  </button>
+                  <button
+                    type="button"
+                    className={`btn btn-sm ${comparing ? 'btn-primary' : 'btn-ghost'}`}
+                    onClick={() => onToggleCompare(t.id)}
+                  >
+                    <GitCompare size={14} /> {comparing ? 'Comparing' : 'Compare'}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-ghost btn-sm"
+                    onClick={() => onToggleSave(t.id)}
+                  >
+                    <BookmarkCheck size={14} /> Remove
+                  </button>
+                </div>
+              </article>
+            );
+          })}
         </div>
       )}
     </div>
@@ -644,6 +977,7 @@ export function SettingsPage({
   onExportBackup,
   onImportBackup,
   onClearAllPrivateData,
+  onPersonalizationChange,
   onNavigate,
   onToast,
 }: {
@@ -661,6 +995,7 @@ export function SettingsPage({
   onExportBackup: () => Promise<LocalWorkspaceBackup>;
   onImportBackup: (b: LocalWorkspaceBackup) => Promise<void>;
   onClearAllPrivateData: () => Promise<void>;
+  onPersonalizationChange?: () => void;
   onNavigate: (route: string) => void;
   onToast: (msg: string) => void;
 }) {
@@ -675,6 +1010,9 @@ export function SettingsPage({
   const [certs, setCerts] = useState('ISO 9001, Business Registration');
   const [resources, setResources] = useState('');
   const [excluded, setExcluded] = useState('');
+  const [personalizationEnabled, setPersonalizationEnabled] = useState<boolean>(
+    () => loadPersonalizationConfig().enabled,
+  );
   const [notifClosingDays, setNotifClosingDays] = useState<number>(() => {
     try {
       return Number(localStorage.getItem('tender-lk-notif-days')) || 7;
@@ -1048,6 +1386,75 @@ export function SettingsPage({
         </div>
       </section>
 
+      {/* Local Personalization Card */}
+      <section className="surface surface-padded" style={{ marginBottom: 20 }}>
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: 10,
+            marginBottom: 8,
+          }}
+        >
+          <h2
+            style={{
+              margin: 0,
+              fontSize: 16,
+              fontFamily: 'var(--font-display)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 8,
+            }}
+          >
+            <SlidersHorizontal size={16} color="var(--brand)" /> Local Personalization
+          </h2>
+          <span className={`badge ${personalizationEnabled ? 'badge-ok' : 'badge-muted'}`}>
+            {personalizationEnabled ? 'Enabled (On-Device)' : 'Disabled'}
+          </span>
+        </div>
+        <p style={{ margin: '0 0 12px', fontSize: 12.5, color: 'var(--text-secondary)' }}>
+          {PERSONALIZATION_DISCLAIMER}
+        </p>
+        <div className="toggle-row" style={{ marginBottom: 12 }}>
+          <div>
+            <div style={{ fontSize: 13, fontWeight: 600 }}>Enable Local Preference Matching</div>
+            <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+              Highlight explainable matches in Dashboard based on your saved tenders, watched districts, and active profile.
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            aria-label="Enable Local Preference Matching"
+            checked={personalizationEnabled}
+            onChange={(e) => {
+              const next = savePersonalizationConfig({ enabled: e.target.checked });
+              setPersonalizationEnabled(next.enabled);
+              onPersonalizationChange?.();
+              onToast(
+                next.enabled
+                  ? 'Enabled local preference matching.'
+                  : 'Disabled local preference matching — all tenders shown without weighting.',
+              );
+            }}
+            style={{ width: 19, height: 19, accentColor: 'var(--brand)' }}
+          />
+        </div>
+        <button
+          type="button"
+          className="btn btn-sm"
+          onClick={() => {
+            const fresh = resetPersonalization();
+            setPersonalizationEnabled(fresh.enabled);
+            onPersonalizationChange?.();
+            onToast('Reset local personalization preference history.');
+          }}
+        >
+          <RotateCcw size={14} /> Reset Preference History
+        </button>
+      </section>
+
       {/* Section 07: Privacy & Local Data + Section 08: About & Diagnostics */}
       <div className="two-col-grid">
         <section className="surface surface-padded">
@@ -1100,8 +1507,12 @@ export function SettingsPage({
           <h2 style={{ margin: '0 0 10px', fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
             <Info size={16} /> <span className="section-index">08</span> About &amp; Diagnostics
           </h2>
+          <div style={{ marginBottom: 12, display: 'flex', alignItems: 'center', gap: 10 }}>
+            <BrandLogo variant="wordmark" size={28} />
+            <span className="badge badge-brand">v1.6.0</span>
+          </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5, color: 'var(--text-secondary)' }}>
-            <div><strong>Version:</strong> Tender LK v{CURRENT_APP_VERSION} (Zero-Cost Architecture)</div>
+            <div><strong>Version:</strong> Tender LK v1.6.0 (Zero-Cost Architecture)</div>
             <div><strong>Active Design System:</strong> {activeThemeMeta.name} ({appearance.colorMode} · {appearance.glassIntensity} glass · {appearance.density})</div>
             <div><strong>Runtime Platform:</strong> {capability.platformLabel}</div>
             <div><strong>Service Worker:</strong> {typeof navigator !== 'undefined' && 'serviceWorker' in navigator ? `Supported (v${CURRENT_APP_VERSION} cache)` : 'Unavailable'}</div>

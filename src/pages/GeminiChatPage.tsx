@@ -1,11 +1,17 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Bookmark,
+  BookmarkCheck,
+  Check,
   ExternalLink,
+  FileText,
   KeyRound,
   Send,
   ShieldCheck,
   Sparkles,
+  Square,
   Trash2,
+  X,
 } from 'lucide-react';
 import type {
   BusinessProfile,
@@ -21,9 +27,13 @@ import {
   chatWithGeminiGrounded,
   GeminiApiError,
   getStoredGeminiApiKey,
+  isGeminiAbortError,
   loadGeminiSettings,
   saveGeminiSettings,
+  type GeminiResponseMode,
 } from '../lib/geminiClient';
+import { AiGlowButton } from '../components/AiGlowButton';
+import { SlidingTabs } from '../components/SlidingTabs';
 
 export type GeminiChatScope = 'all' | 'local-promise' | 'saved' | 'single' | 'plans' | 'awards';
 
@@ -42,6 +52,7 @@ interface GeminiChatPageProps {
   onAddChatMessage: (msg: GeminiChatMessage) => Promise<void>;
   onClearChat: () => Promise<void>;
   onOpenTender: (id: string) => void;
+  onToggleSave?: (id: string) => void;
   onNavigate?: (route: string) => void;
   onOpenAiSettings: () => void;
   onOpenWebHandoff: (tenders: TenderRecord[]) => void;
@@ -69,6 +80,7 @@ export function GeminiChatPage({
   onAddChatMessage,
   onClearChat,
   onOpenTender,
+  onToggleSave,
   onNavigate,
   onOpenAiSettings,
   onOpenWebHandoff,
@@ -78,11 +90,24 @@ export function GeminiChatPage({
   );
   const [districtFilter, setDistrictFilter] = useState<string>(initialDistrict || '');
   const [selectedTenderId, setSelectedTenderId] = useState<string>(focusedTenderId || tenders[0]?.id || '');
+  const [responseMode, setResponseMode] = useState<GeminiResponseMode>('concise');
   const [input, setInput] = useState(initialPrompt || '');
   const [sending, setSending] = useState(false);
   const [streamingText, setStreamingText] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [cancelledNotice, setCancelledNotice] = useState<string | null>(null);
+  const [pendingAction, setPendingAction] = useState<{
+    kind: 'shortlist' | 'open-detail' | 'open-notice';
+    tender: TenderRecord;
+  } | null>(null);
   const [settings, setSettings] = useState(loadGeminiSettings);
+  const abortControllerRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    return () => {
+      abortControllerRef.current?.abort();
+    };
+  }, []);
 
   useEffect(() => {
     if (focusedTenderId) {
@@ -124,10 +149,55 @@ export function GeminiChatPage({
     return `${candidateTenders.length} notices`;
   }, [scope, plannedItems.length, awardItems.length, candidateTenders.length]);
 
+  const latestModelMessage = useMemo(() => {
+    for (let i = chatHistory.length - 1; i >= 0; i -= 1) {
+      if (chatHistory[i].role === 'model') return chatHistory[i];
+    }
+    return null;
+  }, [chatHistory]);
+
+  const contextualTender = useMemo<TenderRecord | null>(() => {
+    if (focusedTenderId && tenderById.has(focusedTenderId)) {
+      return tenderById.get(focusedTenderId) ?? null;
+    }
+    if (scope === 'single' && selectedTenderId && tenderById.has(selectedTenderId)) {
+      return tenderById.get(selectedTenderId) ?? null;
+    }
+    if (latestModelMessage?.citedTenderIds?.length) {
+      for (const cid of latestModelMessage.citedTenderIds) {
+        const match = tenderById.get(cid);
+        if (match) return match;
+      }
+    }
+    return null;
+  }, [focusedTenderId, scope, selectedTenderId, latestModelMessage, tenderById]);
+
+  const handleCancelRequest = () => {
+    if (abortControllerRef.current) {
+      abortControllerRef.current.abort();
+      abortControllerRef.current = null;
+    }
+  };
+
+  const handleConfirmPendingAction = () => {
+    if (!pendingAction) return;
+    const { kind, tender: target } = pendingAction;
+    setPendingAction(null);
+    if (kind === 'shortlist' && onToggleSave) {
+      onToggleSave(target.id);
+    } else if (kind === 'open-detail') {
+      onOpenTender(target.id);
+    } else if (kind === 'open-notice') {
+      window.open(target.sourceUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
+
   const handleSend = async (promptOverride?: string) => {
     const q = (promptOverride ?? input).trim();
     if (!q || sending) return;
     setError(null);
+    setCancelledNotice(null);
+    setPendingAction(null);
 
     if (!hasKey) {
       setError('No Google AI Studio API key configured. Add your free key in AI Settings or use Gemini AI Pro Web Handoff below.');
@@ -144,6 +214,9 @@ export function GeminiChatPage({
     if (!promptOverride) setInput('');
     setSending(true);
     setStreamingText('');
+
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
 
     try {
       const res = await chatWithGeminiGrounded({
@@ -163,6 +236,8 @@ export function GeminiChatPage({
         includeNotes: settings.includePrivateNotesConsent,
         includeLogistics: settings.includeLogisticsConsent,
         maxOutputTokens: settings.maxOutputTokens,
+        responseMode,
+        signal: controller.signal,
         onChunk: (accumulated) => setStreamingText(accumulated),
       });
 
@@ -177,8 +252,13 @@ export function GeminiChatPage({
       };
       await onAddChatMessage(modelMsg);
     } catch (err) {
-      setError(err instanceof GeminiApiError ? err.message : String(err));
+      if (isGeminiAbortError(err)) {
+        setCancelledNotice('Request cancelled. You can adjust your prompt or response mode and try again.');
+      } else {
+        setError(err instanceof GeminiApiError ? err.message : String(err));
+      }
     } finally {
+      abortControllerRef.current = null;
       setSending(false);
       setStreamingText('');
     }
@@ -285,6 +365,16 @@ export function GeminiChatPage({
         </div>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', fontSize: 12.5 }}>
+          <SlidingTabs<GeminiResponseMode>
+            ariaLabel="Gemini response mode"
+            variant="compact"
+            activeId={responseMode}
+            onChange={(mode) => setResponseMode(mode)}
+            items={[
+              { id: 'concise', label: 'Concise', testId: 'gemini-mode-concise' },
+              { id: 'detailed', label: 'Detailed', testId: 'gemini-mode-detailed' },
+            ]}
+          />
           {activeProfile && (
             <label style={{ display: 'inline-flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}>
               <input
@@ -422,6 +512,107 @@ export function GeminiChatPage({
           </div>
         )}
 
+        {/* Confirmation-Gated Contextual Follow-Up Actions */}
+        {contextualTender && !sending && (
+          <div
+            data-testid="gemini-contextual-actions"
+            style={{
+              padding: '10px 12px',
+              borderRadius: 'var(--radius-sm)',
+              border: '1px solid var(--border-hairline)',
+              background: 'var(--bg-canvas)',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 8,
+            }}
+          >
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+              <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+                Contextual Follow-Up Actions for <strong>{contextualTender.referenceNumber || contextualTender.title.slice(0, 48)}</strong>:
+              </span>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                {onToggleSave && (
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    onClick={() => setPendingAction({ kind: 'shortlist', tender: contextualTender })}
+                  >
+                    {userStates[contextualTender.id]?.saved ? (
+                      <BookmarkCheck size={13} />
+                    ) : (
+                      <Bookmark size={13} />
+                    )}
+                    {userStates[contextualTender.id]?.saved ? 'Shortlisted' : 'Shortlist tender'}
+                  </button>
+                )}
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => setPendingAction({ kind: 'open-detail', tender: contextualTender })}
+                >
+                  <FileText size={13} /> Open tender details
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => setPendingAction({ kind: 'open-notice', tender: contextualTender })}
+                >
+                  <ExternalLink size={13} /> Open official notice
+                </button>
+              </div>
+            </div>
+
+            {pendingAction && (
+              <div
+                role="region"
+                aria-label="Confirm follow-up action"
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                  paddingTop: 8,
+                  borderTop: '1px solid var(--border-hairline)',
+                  fontSize: 12.5,
+                }}
+              >
+                <span>
+                  {pendingAction.kind === 'shortlist'
+                    ? userStates[pendingAction.tender.id]?.saved
+                      ? `Remove "${pendingAction.tender.title.slice(0, 52)}" from your local shortlist?`
+                      : `Add "${pendingAction.tender.title.slice(0, 52)}" to your local shortlist?`
+                    : pendingAction.kind === 'open-detail'
+                      ? `Open Tender Details for "${pendingAction.tender.title.slice(0, 52)}"?`
+                      : `Open external official notice (${pendingAction.tender.sourceLabel}) in a new tab?`}
+                </span>
+                <div style={{ display: 'flex', gap: 6 }}>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-primary"
+                    onClick={handleConfirmPendingAction}
+                  >
+                    <Check size={13} /> Confirm
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-sm btn-ghost"
+                    onClick={() => setPendingAction(null)}
+                  >
+                    <X size={13} /> Cancel
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
+        {cancelledNotice && !error && (
+          <div className="banner banner-info" style={{ marginBottom: 0, fontSize: 12.5 }}>
+            {cancelledNotice}
+          </div>
+        )}
+
         {error && (
           <div className="banner banner-warn" style={{ marginBottom: 0 }}>
             {error}
@@ -443,15 +634,27 @@ export function GeminiChatPage({
             onChange={(e) => setInput(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && !e.shiftKey && handleSend()}
           />
-          <button
-            type="button"
-            className="btn btn-primary"
+          {sending && (
+            <button
+              type="button"
+              className="btn"
+              style={{ height: 42 }}
+              onClick={handleCancelRequest}
+              data-testid="gemini-cancel-request"
+            >
+              <Square size={13} /> Cancel Request
+            </button>
+          )}
+          <AiGlowButton
+            variant="primary"
+            processing={sending}
+            error={Boolean(error)}
             style={{ height: 42 }}
             disabled={sending || !input.trim()}
             onClick={() => handleSend()}
           >
             <Send size={15} /> {sending ? 'Analyzing…' : 'Send'}
-          </button>
+          </AiGlowButton>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 11.5, color: 'var(--text-tertiary)' }}>

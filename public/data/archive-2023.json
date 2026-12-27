@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-27T02:33:14.657Z",
+  "generatedAt": "2026-12-27T04:24:57.986Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2023).",
   "count": 11,
   "tenders": [
@@ -55,8 +55,8 @@
       "isFixture": false,
       "contentHash": "5f79afd8be141ec0",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -116,7 +116,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [
@@ -147,7 +147,13 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference"
+      ]
     },
     {
       "id": "sjp-ac-lk-f7b90c2517",
@@ -184,14 +190,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/11/Paper-Add-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -225,8 +231,8 @@
       "isFixture": false,
       "contentHash": "c7e2db5791b7afc5",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -290,7 +296,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "generic-title"
+      ]
     },
     {
       "id": "treasury-82",
@@ -301,7 +312,7 @@
       "referenceNumber": null,
       "title": "Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023",
       "procuringEntity": "Sri Lankan Airlines Ltd",
-      "description": "Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023 \n\n Tender for supply and delivery of 03 Self Propelled Conveyor Belt Loaders with canopy&ndash; GSE-ICB-05-2023",
+      "description": "Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023 \n\n Tender for supply and delivery of 03 Self Propelled Conveyor Belt Loaders with canopy– GSE-ICB-05-2023",
       "publishedAt": "2023-10-31T08:28:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -341,10 +352,10 @@
         }
       ],
       "isFixture": false,
-      "contentHash": "f041112c62727e91",
+      "contentHash": "787e3ca87bc26acf",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -358,7 +369,7 @@
       ],
       "ai": {
         "plainEnglishSummary": "Sri Lankan Airlines Ltd invites bids for \"Tender for supply and delivery of 01 Joint Container Pallet Loaders - GSE-ICB-04-2023\" (ID: 82) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Procurement Notice.",
+        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (General Public Procurement, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Procurement Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
           "Estimated Contract Value: Not disclosed in published notice",
@@ -385,9 +396,9 @@
           "Ministry of Finance Sri Lanka — ID: 82 (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/f87fe68c-4316-4a98-a9ab-b9a431ef35c7)"
         ],
-        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedAt": "2026-12-26T21:05:26.054Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "f041112c62727e91"
+        "sourceContentHash": "787e3ca87bc26acf"
       },
       "noticeType": "tender-ifb",
       "province": "National / All Island",
@@ -404,7 +415,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -433,7 +444,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-80",
@@ -442,9 +460,9 @@
       "sourceLabel": "Ministry of Finance Sri Lanka",
       "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
       "referenceNumber": null,
-      "title": "Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023",
+      "title": "Tender for supply and delivery of 50 Container Dollies – GSE-ICB-02-2023",
       "procuringEntity": "Sri Lankan Airlines Ltd",
-      "description": "Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023 \n\n Tender for supply and delivery of 50 Covered Baggage Trollies - GSE-ICB-03-2023",
+      "description": "Tender for supply and delivery of 50 Container Dollies – GSE-ICB-02-2023 \n\n Tender for supply and delivery of 50 Covered Baggage Trollies - GSE-ICB-03-2023",
       "publishedAt": "2023-10-17T04:22:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -484,10 +502,10 @@
         }
       ],
       "isFixture": false,
-      "contentHash": "8f6cde52be5c2f43",
+      "contentHash": "8b260837f14233ee",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -497,11 +515,18 @@
           "previousValue": "active",
           "newValue": "unknown",
           "summary": "Procurement status updated from \"active\" to \"unknown\"."
+        },
+        {
+          "detectedAt": "2026-12-26T21:05:26.054Z",
+          "field": "title",
+          "previousValue": "Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023",
+          "newValue": "Tender for supply and delivery of 50 Container Dollies – GSE-ICB-02-2023",
+          "summary": "Tender title changed from \"Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023\" to \"Tender for supply and delivery of 50 Container Dollies – GSE-ICB-02-2023\"."
         }
       ],
       "ai": {
-        "plainEnglishSummary": "Sri Lankan Airlines Ltd invites bids for \"Tender for supply and delivery of 50 Container Dollies &ndash; GSE-ICB-02-2023\" (ID: 80) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (Transport, Aviation & Fleet, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Procurement Notice.",
+        "plainEnglishSummary": "Sri Lankan Airlines Ltd invites bids for \"Tender for supply and delivery of 50 Container Dollies – GSE-ICB-02-2023\" (ID: 80) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Sri Lankan Airlines Ltd (Transport, Aviation & Fleet, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Procurement Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
           "Estimated Contract Value: Not disclosed in published notice",
@@ -528,9 +553,9 @@
           "Ministry of Finance Sri Lanka — ID: 80 (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/bf425c8c-57b2-493b-a5be-b091f462229f)"
         ],
-        "generatedAt": "2026-12-26T15:25:34.003Z",
+        "generatedAt": "2026-12-26T21:05:26.054Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "8f6cde52be5c2f43"
+        "sourceContentHash": "8b260837f14233ee"
       },
       "noticeType": "tender-ifb",
       "province": "National / All Island",
@@ -547,7 +572,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -576,7 +601,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "sjp-ac-lk-178bfb4b70",
@@ -613,14 +645,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/download-advertisement-sinhala.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -654,8 +686,8 @@
       "isFixture": false,
       "contentHash": "e4d3c98f309f0de9",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -719,7 +751,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "sjp-ac-lk-898a5f84c7",
@@ -756,14 +793,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Advertisement-%E2%80%93-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -797,8 +834,8 @@
       "isFixture": false,
       "contentHash": "10f09a42833b2b59",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -862,7 +899,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "sjp-ac-lk-2c1979edd4",
@@ -899,14 +941,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2023/10/Download-Application-English.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -940,8 +982,8 @@
       "isFixture": false,
       "contentHash": "51ca281ca7837da7",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1005,7 +1047,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-79",
@@ -1058,8 +1105,8 @@
       "isFixture": false,
       "contentHash": "e7820752e6a7701e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1119,7 +1166,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -1148,7 +1195,12 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "treasury-78",
@@ -1162,7 +1214,7 @@
       "description": "PFD Ref. ProcuNotice20230425001 \n\n Sale of Heavy Mineral Sands \n\n International Competitive Bidding \n\n Tender Reference No: LMS/MKT/TDR/23/02 \n\n \n\n \n\n Bid Submission Deadline: 03/05/2023 at 10.00 am​",
       "publishedAt": "2023-04-25T01:29:00.000Z",
       "openingAt": null,
-      "closingAt": "2023-05-03T08:30:00.000Z",
+      "closingAt": "2023-05-03T04:30:00.000Z",
       "procurementMethod": "International Competitive Bidding (ICB)",
       "procurementGroup": "Mixed / Unspecified",
       "status": "closed",
@@ -1199,16 +1251,24 @@
         }
       ],
       "isFixture": false,
-      "contentHash": "ce859c7bff854e2f",
+      "contentHash": "dded8486301354a6",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
-      "isAmended": false,
-      "amendments": [],
+      "isAmended": true,
+      "amendments": [
+        {
+          "detectedAt": "2026-12-26T21:05:26.054Z",
+          "field": "closingAt",
+          "previousValue": "2023-05-03T08:30:00.000Z",
+          "newValue": "2023-05-03T04:30:00.000Z",
+          "summary": "Closing deadline changed from \"2023-05-03T08:30:00.000Z\" to \"2023-05-03T04:30:00.000Z\"."
+        }
+      ],
       "ai": {
-        "plainEnglishSummary": "Ministry of Industries invites bids for \"PFD Ref. ProcuNotice20230425001\" (Ref: LMS/MKT/TDR/23/02) via International Competitive Bidding (ICB). Submissions close on 03 May 2023, 02:00 pm LKT.",
-        "executiveSummary": "Procuring Entity: Ministry of Industries (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Submissions close on 03 May 2023, 02:00 pm LKT. Official Documents Available: Notice.",
+        "plainEnglishSummary": "Ministry of Industries invites bids for \"PFD Ref. ProcuNotice20230425001\" (Ref: LMS/MKT/TDR/23/02) via International Competitive Bidding (ICB). Submissions close on 03 May 2023, 10:00 am LKT.",
+        "executiveSummary": "Procuring Entity: Ministry of Industries (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Submissions close on 03 May 2023, 10:00 am LKT. Official Documents Available: Notice.",
         "keyCommercialRequirements": [
           "Procurement Method: International Competitive Bidding (ICB)",
           "Estimated Contract Value: Not disclosed in published notice",
@@ -1232,9 +1292,9 @@
           "Ministry of Finance Sri Lanka — Ref: LMS/MKT/TDR/23/02 (https://www.treasury.gov.lk/procurement/procurement-notices)",
           "Official Attachment: Notice (https://www.treasury.gov.lk/api/file/00e4cb95-2323-4e6e-a65c-cf76b8d47ae8)"
         ],
-        "generatedAt": "2026-12-26T08:27:58.310Z",
+        "generatedAt": "2026-12-26T21:05:26.054Z",
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "ce859c7bff854e2f"
+        "sourceContentHash": "dded8486301354a6"
       },
       "noticeType": "tender-ifb",
       "province": "National / All Island",
@@ -1251,7 +1311,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "districts": [],
@@ -1266,7 +1326,7 @@
         "siteVisitAt": null,
         "clarificationDeadlineAt": null,
         "documentSaleEndAt": null,
-        "bidClosingAt": "2023-05-03T08:30:00.000Z",
+        "bidClosingAt": "2023-05-03T04:30:00.000Z",
         "bidOpeningAt": null,
         "validityDays": null,
         "hasMandatorySiteVisit": null,
@@ -1281,13 +1341,27 @@
           {
             "kind": "bid-closing",
             "label": "Bid Closing Deadline",
-            "date": "2023-05-03T08:30:00.000Z",
-            "rawText": "2023-05-03T08:30:00.000Z",
+            "date": "2023-05-03T04:30:00.000Z",
+            "rawText": "o: LMS/MKT/TDR/23/02 Bid Submission Deadline: 03/05/2023 at 10.00 am​",
             "mandatory": true
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": true,
+      "closingDateEvidence": {
+        "rawText": "o: LMS/MKT/TDR/23/02 Bid Submission Deadline: 03/05/2023 at 10.00 am​",
+        "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
+        "documentId": null,
+        "pageNumber": null,
+        "method": "html-text",
+        "confidence": "high",
+        "hasExplicitTime": true,
+        "verifiedAt": "2026-12-27T04:24:57.986Z"
+      },
+      "extractionReviewFlags": [
+        "uncertain-geography"
+      ]
     },
     {
       "id": "health-nw-lk-67fc02b3ff",
@@ -1324,7 +1398,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -1374,8 +1448,8 @@
       "isFixture": false,
       "contentHash": "1f957d2dfe88acc6",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1439,7 +1513,14 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": [
+        "missing-closing-date",
+        "missing-reference",
+        "uncertain-geography"
+      ]
     },
     {
       "id": "health-nw-lk-2fdc75ccfa",
@@ -1476,7 +1557,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
       "fundingSource": null,
@@ -1526,8 +1607,8 @@
       "isFixture": false,
       "contentHash": "1e1f67d8918b0d7f",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-27T04:24:57.986Z",
+      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1594,7 +1675,10 @@
           }
         ]
       },
-      "hasMandatorySiteVisit": null
+      "hasMandatorySiteVisit": null,
+      "closingTimeExplicit": false,
+      "closingDateEvidence": null,
+      "extractionReviewFlags": []
     }
   ]
 }

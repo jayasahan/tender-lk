@@ -1,7 +1,8 @@
 import crypto from 'node:crypto';
 import { load } from 'cheerio';
-import type { ContractAward, TenderAttachment, TenderRecord } from '../../src/types/tender.ts';
+import type { ContractAward, DateEvidence, TenderAttachment, TenderRecord } from '../../src/types/tender.ts';
 import { extractProjectVsOfficeLocation } from '../../src/lib/sriLankaGeography.ts';
+import { parseSingleDateWithTime } from '../lib/dateExtractor.ts';
 import { safeFetch } from '../lib/httpClient.ts';
 import {
   categorizeTender,
@@ -28,6 +29,8 @@ function buildRecordFromRow(params: {
   referenceNumber: string | null;
   publishedAt: string | null;
   closingAt: string | null;
+  closingRawText?: string | null;
+  closingTimeExplicit?: boolean;
   sourceUrl: string;
   attachments: TenderAttachment[];
   now: Date;
@@ -37,9 +40,29 @@ function buildRecordFromRow(params: {
   const cleanTitle = normalizeWhitespace(title).slice(0, 210);
   const cleanDesc = normalizeWhitespace(description).slice(0, 2400) || cleanTitle;
   const combined = `${cleanTitle}\n${cleanDesc}`;
-  const facts = extractFactsFromNoticeText(combined);
+  const facts = extractFactsFromNoticeText(combined, {
+    sourceUrl: params.sourceUrl,
+    method: 'html-text',
+    verifiedAt: nowIso,
+  });
   const ref = params.referenceNumber || facts.referenceNumber;
+  const hasTableClosing = Boolean(params.closingAt);
   const closingAt = params.closingAt || facts.closingAt;
+  const closingTimeExplicit = hasTableClosing
+    ? Boolean(params.closingTimeExplicit)
+    : facts.closingTimeExplicit;
+  const closingDateEvidence: DateEvidence | null = hasTableClosing
+    ? {
+        rawText: (params.closingRawText || params.closingAt || '').slice(0, 160),
+        sourceUrl: params.sourceUrl,
+        documentId: null,
+        pageNumber: null,
+        method: 'html-table',
+        confidence: 'high',
+        hasExplicitTime: Boolean(params.closingTimeExplicit),
+        verifiedAt: nowIso,
+      }
+    : facts.closingDateEvidence;
   const publishedAt = params.publishedAt;
   const noticeType = detectNoticeType(cleanTitle, cleanDesc, null);
   const procGroup = inferProcurementGroup(null, cleanTitle, cleanDesc);
@@ -104,6 +127,9 @@ function buildRecordFromRow(params: {
     publishedAt,
     openingAt: facts.openingAt,
     closingAt,
+    closingTimeExplicit,
+    closingDateEvidence,
+    dateConflicts: facts.dateConflicts.length > 0 ? facts.dateConflicts : undefined,
     procurementMethod: noticeType === 'supplier-registration' ? 'Supplier Registration' : null,
     procurementGroup: procGroup,
     status,
@@ -212,6 +238,7 @@ export function parseStructuredTableHtml(
         : [];
       const title = refNo && rawTitle === 'Tender Notice' && desc ? `${refNo}: ${desc.slice(0, 120)}` : `${rawTitle} — ${desc.slice(0, 90)}`;
       if (title.length < 8) return;
+      const parsedClose = parseSingleDateWithTime(closingRaw);
       push(
         buildRecordFromRow({
           entry,
@@ -220,7 +247,9 @@ export function parseStructuredTableHtml(
           description: desc || title,
           referenceNumber: refNo,
           publishedAt: null,
-          closingAt: parseDateToIso(closingRaw),
+          closingAt: parsedClose?.iso ?? null,
+          closingRawText: closingRaw || null,
+          closingTimeExplicit: parsedClose?.hasExplicitTime ?? false,
           sourceUrl: entry.listingUrl,
           attachments,
           now,
@@ -255,6 +284,7 @@ export function parseStructuredTableHtml(
           });
         }
       });
+      const parsedClose = parseSingleDateWithTime(closeRaw);
       push(
         buildRecordFromRow({
           entry: { ...entry, name: dept ? `${dept} (${entry.shortLabel})` : entry.name },
@@ -263,7 +293,9 @@ export function parseStructuredTableHtml(
           description: `${title} — Published by ${dept || entry.name} (Eastern Provincial Council).`,
           referenceNumber: null,
           publishedAt: parseDateToIso(pubRaw),
-          closingAt: parseDateToIso(closeRaw),
+          closingAt: parsedClose?.iso ?? null,
+          closingRawText: closeRaw || null,
+          closingTimeExplicit: parsedClose?.hasExplicitTime ?? false,
           sourceUrl: entry.officialWebsite || entry.listingUrl,
           attachments: atts,
           now,
@@ -425,14 +457,20 @@ export function parseStructuredTableHtml(
     const publishedAt = dm ? parseDateToIso(dm[1]) : null;
     const title = dm ? dm[2] : text;
     let closingAt: string | null = null;
+    let closingRawText: string | null = null;
+    let closingTimeExplicit = false;
     const tds = $(tr).find('td');
     if (tds.length >= 2) {
       tds.each((ti, td) => {
         if (ti === 0 || closingAt) return;
         const cellText = normalizeWhitespace($(td).text());
-        if (cellText.length >= 6 && cellText.length <= 45) {
-          const parsed = parseDateToIso(cellText);
-          if (parsed) closingAt = parsed;
+        if (cellText.length >= 6 && cellText.length <= 55) {
+          const parsed = parseSingleDateWithTime(cellText);
+          if (parsed) {
+            closingAt = parsed.iso;
+            closingRawText = cellText;
+            closingTimeExplicit = parsed.hasExplicitTime;
+          }
         }
       });
     }
@@ -446,6 +484,8 @@ export function parseStructuredTableHtml(
         referenceNumber: null,
         publishedAt,
         closingAt,
+        closingRawText,
+        closingTimeExplicit,
         sourceUrl: entry.listingUrl,
         attachments: [
           {

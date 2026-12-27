@@ -209,15 +209,40 @@ function main(): void {
     infraCount = infraData.facilities.length;
   }
 
-  // Compute v1.5 quality stats
+  // Compute v1.6 quality stats
+  const nonSubmissionTypes = new Set([
+    'contract-award',
+    'planned-procurement',
+    'cancellation',
+    'general-notice',
+  ]);
+  const submissionBearing = dataset.tenders.filter(
+    (t) =>
+      !nonSubmissionTypes.has(t.noticeType ?? 'tender-ifb') &&
+      t.status !== 'awarded' &&
+      t.status !== 'cancelled',
+  );
+  const subWithClosing = submissionBearing.filter((t) => Boolean(t.closingAt)).length;
+  const subClosingPct =
+    submissionBearing.length > 0
+      ? Math.round((subWithClosing / submissionBearing.length) * 100)
+      : 0;
+  const rawHtmlEntityTitles = dataset.tenders.filter((t) =>
+    /&(?:#\d+|#x[0-9a-f]+|amp|ndash|mdash|nbsp|quot);/i.test(t.title),
+  ).length;
+  if (rawHtmlEntityTitles > 0) {
+    throw new Error(`Found ${rawHtmlEntityTitles} tender title(s) with undecoded HTML entities`);
+  }
+
   const missingClosing = dataset.tenders.filter((t) => !t.closingAt).length;
   const colomboCount = dataset.tenders.filter((t) => t.district === 'Colombo').length;
   const activeCount = dataset.tenders.filter((t) => t.status === 'active' || t.status === 'closing-soon').length;
   const closingRatePct = dataset.count > 0 ? Math.round(((dataset.count - missingClosing) / dataset.count) * 100) : 0;
   const colomboPct = dataset.count > 0 ? Math.round((colomboCount / dataset.count) * 100) : 0;
+  const reviewQueueCount = syncStatus.deadlineMetrics?.reviewQueueCount ?? 0;
 
   console.log(
-    `[Validate v1.5] OK — ${registryCount} registry sources, ${dataset.count} live tenders (${activeCount} open), ${archiveCount} archived, ${planned.count} planned, ${awards.count} awards, closingAt=${closingRatePct}%, Colombo=${colomboPct}%, map=${mapDistricts} districts, infra=${infraCount} facilities, 0 fixtures, 0 secrets.`,
+    `[Validate v1.6] OK — ${registryCount} registry sources, ${dataset.count} live tenders (${activeCount} open), ${archiveCount} archived, ${planned.count} planned, ${awards.count} awards, subClosingAt=${subWithClosing}/${submissionBearing.length} (${subClosingPct}%), overallClosingAt=${closingRatePct}%, reviewQueue=${reviewQueueCount}, Colombo=${colomboPct}%, map=${mapDistricts} districts, infra=${infraCount} facilities, 0 raw-HTML titles, 0 fixtures, 0 secrets.`,
   );
 }
 

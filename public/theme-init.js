@@ -61,9 +61,19 @@
     root.setAttribute('data-reduced-motion', String(Boolean(parsed && parsed.reducedMotion)));
     root.setAttribute('data-reduced-transparency', String(Boolean(parsed && parsed.reducedTransparency)));
     root.setAttribute('data-high-contrast', String(Boolean(parsed && parsed.highContrast)));
+    root.setAttribute(
+      'data-interface-animations',
+      String(!(parsed && parsed.interfaceAnimations === false)),
+    );
+    root.setAttribute(
+      'data-ai-effects',
+      String(!(parsed && parsed.aiEffectsEnabled === false)),
+    );
   } catch (_e) {
     document.documentElement.setAttribute('data-design-system', 'apple-liquid-glass');
     document.documentElement.setAttribute('data-theme', 'light');
     document.documentElement.setAttribute('data-glass-intensity', 'enhanced');
+    document.documentElement.setAttribute('data-interface-animations', 'true');
+    document.documentElement.setAttribute('data-ai-effects', 'true');
   }
 })();

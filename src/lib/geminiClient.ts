@@ -202,9 +202,18 @@ function recordUsage(delta: Partial<GeminiUsageStats>): GeminiUsageStats {
   return next;
 }
 
+export type GeminiResponseMode = 'concise' | 'detailed';
+
 export class GeminiApiError extends Error {
   status: number;
-  code: 'INVALID_KEY' | 'QUOTA_EXCEEDED' | 'MODEL_NOT_FOUND' | 'NETWORK' | 'BUDGET_EXCEEDED' | 'UNKNOWN';
+  code:
+    | 'INVALID_KEY'
+    | 'QUOTA_EXCEEDED'
+    | 'MODEL_NOT_FOUND'
+    | 'NETWORK'
+    | 'BUDGET_EXCEEDED'
+    | 'ABORTED'
+    | 'UNKNOWN';
   constructor(
     message: string,
     status: number,
@@ -214,6 +223,14 @@ export class GeminiApiError extends Error {
     this.status = status;
     this.code = code;
   }
+}
+
+export function isGeminiAbortError(err: unknown): boolean {
+  if (err instanceof GeminiApiError && err.code === 'ABORTED') return true;
+  if (typeof DOMException !== 'undefined' && err instanceof DOMException && err.name === 'AbortError') {
+    return true;
+  }
+  return err instanceof Error && err.name === 'AbortError';
 }
 
 function mapHttpError(status: number, rawMessage: string): GeminiApiError {
@@ -324,6 +341,7 @@ export async function callGeminiGenerateContent(params: {
   contents: { role: 'user' | 'model'; parts: { text: string }[] }[];
   maxOutputTokens: number;
   responseMimeType?: 'application/json' | 'text/plain';
+  signal?: AbortSignal;
 }): Promise<{ text: string; inputTokens: number; outputTokens: number }> {
   const key = params.apiKey.trim();
   if (!key) throw new GeminiApiError('Configure your Google AI Studio API key in AI Settings first.', 400, 'INVALID_KEY');
@@ -359,8 +377,12 @@ export async function callGeminiGenerateContent(params: {
         'x-goog-api-key': key,
       },
       body: JSON.stringify(body),
+      signal: params.signal,
     });
   } catch (err) {
+    if (isGeminiAbortError(err)) {
+      throw new GeminiApiError('Request cancelled by user.', 0, 'ABORTED');
+    }
     throw new GeminiApiError(
       `Network error contacting Gemini API: ${err instanceof Error ? err.message : String(err)}`,
       0,
@@ -616,9 +638,12 @@ export async function chatWithGeminiGrounded(params: {
   includeNotes: boolean;
   includeLogistics?: boolean;
   maxOutputTokens: number;
+  responseMode?: GeminiResponseMode;
+  signal?: AbortSignal;
   onChunk?: (accumulatedText: string) => void;
 }): Promise<{ replyText: string; citedTenderIds: string[]; retrievedCount: number; tokenEstimate: number }> {
   const scope = params.scope ?? 'all';
+  const responseMode: GeminiResponseMode = params.responseMode ?? 'concise';
   const bm25 = rankTendersBm25(params.candidateTenders, params.question, {
     limit: 8,
     preferActive: true,
@@ -664,6 +689,11 @@ export async function chatWithGeminiGrounded(params: {
       : '';
   const contextBlock = `${statsBlock}\n\n${groundedBlock}${logisticsBlock}`;
 
+  const modeGuidance =
+    responseMode === 'detailed'
+      ? 'MODE: DETAILED — Provide thorough commercial, technical, eligibility, timeline, and logistics risk analysis under each heading while remaining grounded strictly in verified evidence.'
+      : 'MODE: CONCISE — Deliver crisp, scannable bullet points (1–3 bullets per section) optimized for fast executive bid/no-bid triage.';
+
   const systemInstruction = [
     'You are Tender LK Gemini Procurement Intelligence, a rigorous Sri Lankan public procurement advisor.',
     'STRICT RULES:',
@@ -671,7 +701,14 @@ export async function chatWithGeminiGrounded(params: {
     '2. Cite exact record IDs in brackets like [ID: treasury-208], [ID: epms-plan-...], or [ID: wb-award-...] for every material factual claim.',
     '3. Clearly distinguish SOURCE-CONFIRMED facts from GENERAL SRI LANKAN PROCUREMENT GUIDANCE. For totals, counts and regional distributions use ONLY <LOCAL_VERIFIED_STATS>; never estimate them.',
     '4. NEVER invent contract values, award suppliers, deadlines, bid securities, CIDA grades, eligibility thresholds, or win probabilities. Explicitly state when information is missing from published notices or that contract awards coverage is incomplete.',
-    '5. Keep answers structured, concise, actionable, and executive-ready.',
+    '5. Structure every substantive executive procurement response using these exact sections (omit only if genuinely N/A for a trivial greeting):',
+    '   - **Conclusion**',
+    '   - **Supporting Evidence**',
+    '   - **Uncertainties**',
+    '   - **Important Risks**',
+    '   - **Recommended Next Action**',
+    '   - **Official Citations**',
+    `6. ${modeGuidance}`,
   ].join('\n');
 
   const recentTurns = params.history.slice(-6).map((m) => ({
@@ -681,6 +718,11 @@ export async function chatWithGeminiGrounded(params: {
 
   const userTurnText = `${contextBlock}\n\nUSER QUESTION:\n${params.question}`;
   const contents = [...recentTurns, { role: 'user' as const, parts: [{ text: userTurnText }] }];
+
+  const effectiveMaxOutputTokens =
+    responseMode === 'concise'
+      ? Math.min(params.maxOutputTokens, 950)
+      : Math.min(2048, Math.max(params.maxOutputTokens, 1400));
 
   let replyText = '';
   let inputTokens = 0;
@@ -703,7 +745,7 @@ export async function chatWithGeminiGrounded(params: {
       systemInstruction: { parts: [{ text: systemInstruction }] },
       generationConfig: {
         temperature: 0.2,
-        maxOutputTokens: Math.min(2048, Math.max(128, params.maxOutputTokens)),
+        maxOutputTokens: Math.min(2048, Math.max(128, effectiveMaxOutputTokens)),
       },
     };
 
@@ -718,9 +760,13 @@ export async function chatWithGeminiGrounded(params: {
             'x-goog-api-key': key,
           },
           body: JSON.stringify(bodyPayload),
+          signal: params.signal,
         },
       );
     } catch (err) {
+      if (isGeminiAbortError(err)) {
+        throw new GeminiApiError('Request cancelled by user.', 0, 'ABORTED');
+      }
       throw new GeminiApiError(
         `Network error contacting Gemini API: ${err instanceof Error ? err.message : String(err)}`,
         0,
@@ -744,39 +790,51 @@ export async function chatWithGeminiGrounded(params: {
       const decoder = new TextDecoder();
       let buffer = '';
 
-      while (true) {
-        const { done, value } = await reader.read();
-        if (done) break;
-        buffer += decoder.decode(value, { stream: true });
-        const lines = buffer.split('\n');
-        buffer = lines.pop() ?? '';
+      try {
+        while (true) {
+          if (params.signal?.aborted) {
+            await reader.cancel().catch(() => undefined);
+            throw new GeminiApiError('Request cancelled by user.', 0, 'ABORTED');
+          }
+          const { done, value } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+          const lines = buffer.split('\n');
+          buffer = lines.pop() ?? '';
 
-        for (const rawLine of lines) {
-          const line = rawLine.trim();
-          if (!line.startsWith('data:')) continue;
-          const jsonStr = line.slice(5).trim();
-          if (!jsonStr || jsonStr === '[DONE]') continue;
-          try {
-            const chunk = JSON.parse(jsonStr) as {
-              candidates?: { content?: { parts?: { text?: string }[] } }[];
-              usageMetadata?: { promptTokenCount?: number; candidatesTokenCount?: number };
-            };
-            const piece =
-              chunk.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
-            if (piece) {
-              replyText += piece;
-              params.onChunk(replyText);
+          for (const rawLine of lines) {
+            const line = rawLine.trim();
+            if (!line.startsWith('data:')) continue;
+            const jsonStr = line.slice(5).trim();
+            if (!jsonStr || jsonStr === '[DONE]') continue;
+            try {
+              const chunk = JSON.parse(jsonStr) as {
+                candidates?: { content?: { parts?: { text?: string }[] } }[];
+                usageMetadata?: { promptTokenCount?: number; candidatesTokenCount?: number };
+              };
+              const piece =
+                chunk.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+              if (piece) {
+                replyText += piece;
+                params.onChunk(replyText);
+              }
+              if (chunk.usageMetadata?.promptTokenCount) {
+                inputTokens = chunk.usageMetadata.promptTokenCount;
+              }
+              if (chunk.usageMetadata?.candidatesTokenCount) {
+                outputTokens = chunk.usageMetadata.candidatesTokenCount;
+              }
+            } catch {
+              // ignore partial SSE framing chunk
             }
-            if (chunk.usageMetadata?.promptTokenCount) {
-              inputTokens = chunk.usageMetadata.promptTokenCount;
-            }
-            if (chunk.usageMetadata?.candidatesTokenCount) {
-              outputTokens = chunk.usageMetadata.candidatesTokenCount;
-            }
-          } catch {
-            // ignore partial SSE framing chunk
           }
         }
+      } catch (err) {
+        if (isGeminiAbortError(err)) {
+          await reader.cancel().catch(() => undefined);
+          throw new GeminiApiError('Request cancelled by user.', 0, 'ABORTED');
+        }
+        throw err;
       }
       recordUsage({
         requestsToday: 1,
@@ -790,7 +848,8 @@ export async function chatWithGeminiGrounded(params: {
         model: params.model,
         systemInstruction,
         contents,
-        maxOutputTokens: params.maxOutputTokens,
+        maxOutputTokens: effectiveMaxOutputTokens,
+        signal: params.signal,
       });
       replyText = fallback.text;
       inputTokens = fallback.inputTokens;
@@ -803,7 +862,8 @@ export async function chatWithGeminiGrounded(params: {
       model: params.model,
       systemInstruction,
       contents,
-      maxOutputTokens: params.maxOutputTokens,
+      maxOutputTokens: effectiveMaxOutputTokens,
+      signal: params.signal,
     });
     replyText = result.text;
     inputTokens = result.inputTokens;
@@ -930,6 +990,7 @@ export async function generateOpportunityDecisionBrief(params: {
   logisticsProfile?: LogisticsProfile | null;
   settings?: GeminiSettings;
   forceRefresh?: boolean;
+  signal?: AbortSignal;
 }): Promise<OpportunityDecisionBrief> {
   const s = params.settings ?? loadGeminiSettings();
   const profilePart =
@@ -1021,6 +1082,7 @@ export async function generateOpportunityDecisionBrief(params: {
       contents: [{ role: 'user', parts: [{ text: promptLines.join('\n') }] }],
       maxOutputTokens: 1000,
       responseMimeType: 'application/json',
+      signal: params.signal,
     });
 
     const parsed = JSON.parse(res.text) as Partial<OpportunityDecisionBrief>;

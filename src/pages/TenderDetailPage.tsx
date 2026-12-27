@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -6,7 +6,7 @@ import {
   Bookmark,
   BookmarkCheck,
   Calendar,
-  CheckSquare,
+  Clock,
   ExternalLink,
   FileText,
   GitCompare,
@@ -23,9 +23,12 @@ import {
 import type {
   BidEconomicsModel,
   BusinessProfile,
+  ChecklistItemOverride,
+  ContractAward,
   FollowUpTask,
   LogisticsProfile,
   OpportunityDecisionBrief,
+  PlannedProcurement,
   RelevanceEvaluation,
   SupplierQuote,
   TenderRecord,
@@ -40,6 +43,7 @@ import {
 } from '../lib/format';
 import { ALL_DISTRICT_NAMES, DISTRICT_TO_PROVINCE } from '../lib/sriLankaGeography';
 import { downloadTenderIcs } from '../lib/icsExport';
+import { createDefaultBidEconomicsModel } from '../lib/bidEconomics';
 import {
   generateOpportunityDecisionBrief,
   GeminiApiError,
@@ -47,12 +51,19 @@ import {
   loadGeminiSettings,
 } from '../lib/geminiClient';
 import { normalizeWorkflowStage, WORKFLOW_STAGES } from '../lib/storage';
+import { buildTenderTimeline } from '../lib/timelineEngine';
+import { AiGlowButton } from '../components/AiGlowButton';
 import { BidEconomicsPanel } from '../components/BidEconomicsPanel';
+import { BrandLogo } from '../components/BrandLogo';
+import { DocumentChecklistPanel } from '../components/DocumentChecklistPanel';
+import { SupplierQuoteMatrix } from '../components/SupplierQuoteMatrix';
 import { statusBadgeClass } from '../components/TenderCard';
 
 interface TenderDetailPageProps {
   tender: TenderRecord;
   relatedTenders: TenderRecord[];
+  plannedItems?: PlannedProcurement[];
+  awardItems?: ContractAward[];
   userState: UserTenderState;
   relevance: RelevanceEvaluation | null;
   comparing: boolean;
@@ -77,6 +88,8 @@ interface TenderDetailPageProps {
 export function TenderDetailPage({
   tender,
   relatedTenders,
+  plannedItems,
+  awardItems,
   userState,
   relevance,
   comparing,
@@ -107,10 +120,13 @@ export function TenderDetailPage({
   const [geoDraftDist, setGeoDraftDist] = useState(geoOverride?.district ?? tender.district ?? 'Colombo');
   const [geoDraftDelivery, setGeoDraftDelivery] = useState(geoOverride?.deliveryLocation ?? tender.deliveryLocation ?? '');
   const [geoDraftEvidence, setGeoDraftEvidence] = useState(geoOverride?.evidence ?? '');
-  const [quoteSupplier, setQuoteSupplier] = useState('');
-  const [quoteAmount, setQuoteAmount] = useState('');
-  const [quoteLeadDays, setQuoteLeadDays] = useState('');
+  const [appliedQuoteNotice, setAppliedQuoteNotice] = useState<string | null>(null);
   const countdown = formatCountdown(tender.closingAt, tender.status);
+
+  const timelineEvents = useMemo(
+    () => buildTenderTimeline(tender, plannedItems, awardItems),
+    [tender, plannedItems, awardItems],
+  );
 
   const handleAnalyseOpportunity = async (forceRefresh = false) => {
     const key = getStoredGeminiApiKey();
@@ -141,26 +157,67 @@ export function TenderDetailPage({
     }
   };
 
-  const handleAddQuote = () => {
-    if (!quoteSupplier.trim()) return;
-    const nextQuote: SupplierQuote = {
-      id: `q-${Date.now()}`,
-      supplierName: quoteSupplier.trim(),
-      itemOrScope: tender.title.slice(0, 60),
-      amount: quoteAmount === '' ? null : Number(quoteAmount),
-      currency: 'LKR',
-      leadTimeDays: quoteLeadDays === '' ? null : Number(quoteLeadDays),
-      validityDate: null,
-      notes: '',
-      selected: false,
+  const handleApplyQuoteToEconomics = (quote: SupplierQuote, total: number) => {
+    if (!onSaveBidEconomics) return;
+    const baseModel =
+      bidEconomics ??
+      createDefaultBidEconomicsModel(
+        tender.id,
+        quote.currency || tender.estimatedValue.currency || 'LKR',
+      );
+    const activeScenario =
+      baseModel.scenarios.find((s) => s.id === baseModel.activeScenarioId) ??
+      baseModel.scenarios[0];
+
+    const hasSupplyItem = activeScenario.costItems.some(
+      (item) => item.id === 'c-supply' || item.category === 'supply',
+    );
+    const noteText = `Applied from ${quote.supplierName} (${quote.itemOrScope})`;
+    const nextCostItems = hasSupplyItem
+      ? activeScenario.costItems.map((item) =>
+          item.id === 'c-supply' || item.category === 'supply'
+            ? { ...item, amount: total, notes: noteText }
+            : item,
+        )
+      : [
+          {
+            id: `c-supply-${Date.now()}`,
+            label: `Supplier Quote — ${quote.supplierName}`,
+            amount: total,
+            category: 'supply' as const,
+            notes: noteText,
+          },
+          ...activeScenario.costItems,
+        ];
+
+    const nextModel: BidEconomicsModel = {
+      ...baseModel,
+      scenarios: baseModel.scenarios.map((sc) =>
+        sc.id === activeScenario.id ? { ...sc, costItems: nextCostItems } : sc,
+      ),
+      updatedAt: new Date().toISOString(),
     };
+    onSaveBidEconomics(nextModel);
+    setAppliedQuoteNotice(
+      `Applied ${quote.supplierName} (${formatCurrency(total, quote.currency || activeScenario.currency)}) to "${activeScenario.name}" supply cost.`,
+    );
+  };
+
+  const handleToggleChecklistItem = (itemId: string, completed: boolean) => {
     onUpdateUserState({
       ...userState,
-      supplierQuotes: [...(userState.supplierQuotes ?? []), nextQuote],
+      checklistCompleted: {
+        ...userState.checklistCompleted,
+        [itemId]: completed,
+      },
     });
-    setQuoteSupplier('');
-    setQuoteAmount('');
-    setQuoteLeadDays('');
+  };
+
+  const handleUpdateManualChecklistItems = (items: ChecklistItemOverride[]) => {
+    onUpdateUserState({
+      ...userState,
+      manualChecklistItems: items,
+    });
   };
 
   const addTask = () => {
@@ -179,6 +236,36 @@ export function TenderDetailPage({
 
   return (
     <div>
+      <style>{`
+        .tlk-print-brand-header {
+          display: none;
+        }
+        @media print {
+          .tlk-print-brand-header {
+            display: flex !important;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+            border-bottom: 2px solid #102A56;
+          }
+        }
+      `}</style>
+
+      {/* Print-Only Official Folded T Brand Header */}
+      <header className="tlk-print-brand-header" data-testid="print-brand-header">
+        <BrandLogo variant="lockup" size={32} />
+        <div style={{ textAlign: 'right', fontSize: 11, color: '#475467' }}>
+          <div style={{ fontWeight: 700, color: '#102A56', fontSize: 12 }}>Official Tender Brief</div>
+          <div>
+            Source: {tender.sourceLabel}
+            {tender.referenceNumber ? ` · Ref: ${tender.referenceNumber}` : ''}
+          </div>
+          <div>Verified {formatColomboDateTime(tender.lastVerifiedAt)} (LKT)</div>
+        </div>
+      </header>
+
       {publicShareMode && (
         <div className="banner banner-ok no-print">
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -219,9 +306,9 @@ export function TenderDetailPage({
               >
                 <GitCompare size={15} /> {comparing ? 'Comparing' : 'Compare'}
               </button>
-              <button type="button" className="btn btn-ai" onClick={() => onAskGemini(tender)}>
+              <AiGlowButton variant="subtle" onClick={() => onAskGemini(tender)}>
                 <Sparkles size={15} /> Ask Gemini
-              </button>
+              </AiGlowButton>
             </>
           )}
           <button type="button" className="btn" onClick={() => onShare(tender)}>
@@ -276,6 +363,33 @@ export function TenderDetailPage({
           )}
         </p>
 
+        {tender.dateConflicts && tender.dateConflicts.length > 0 && (
+          <div
+            className="banner banner-warn"
+            role="alert"
+            data-testid="date-conflicts-banner"
+            style={{ marginTop: 14, marginBottom: 0 }}
+          >
+            <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8, fontSize: 12.5 }}>
+              <AlertTriangle size={16} style={{ flexShrink: 0, marginTop: 2 }} />
+              <div>
+                <strong>Date Conflict Detected — Verify Official Notice:</strong>
+                <ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>
+                  {tender.dateConflicts.map((conflict, idx) => (
+                    <li key={`${conflict.field}-${idx}`} style={{ marginBottom: 3 }}>
+                      <strong>{conflict.field}:</strong>{' '}
+                      {conflict.candidates
+                        .map((cand) => `${cand.value} ("${cand.rawText}" — ${cand.source})`)
+                        .join(' vs ')}
+                      {conflict.note ? ` · ${conflict.note}` : ''}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        )}
+
         {tender.fieldConflicts && tender.fieldConflicts.length > 0 && (
           <div className="banner banner-warn" style={{ marginTop: 14, marginBottom: 0 }}>
             <div style={{ fontSize: 12.5 }}>
@@ -306,6 +420,19 @@ export function TenderDetailPage({
             <div style={{ fontSize: 12, color: countdown.urgency === 'urgent' ? 'var(--status-danger)' : 'var(--text-secondary)', marginTop: 2 }}>
               {countdown.label}
             </div>
+            {tender.closingAt && tender.closingTimeExplicit === false && (
+              <div
+                data-testid="closing-date-only-notice"
+                style={{
+                  marginTop: 5,
+                  fontSize: 11.5,
+                  color: 'var(--status-warn)',
+                  fontWeight: 600,
+                }}
+              >
+                Date only — submission time not stated in notice
+              </div>
+            )}
           </div>
 
           <div className="fact-box">
@@ -338,6 +465,56 @@ export function TenderDetailPage({
             </div>
           </div>
         </div>
+
+        {tender.closingDateEvidence && (
+          <div
+            data-testid="closing-date-evidence"
+            style={{
+              marginTop: 12,
+              padding: '9px 12px',
+              borderRadius: 'var(--radius-sm)',
+              border: '1px solid var(--border-hairline)',
+              background: 'var(--bg-canvas)',
+              fontSize: 12,
+              color: 'var(--text-secondary)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              gap: 8,
+            }}
+          >
+            <strong style={{ color: 'var(--text-primary)' }}>Closing Date Provenance:</strong>
+            <span className="badge badge-muted">Method: {tender.closingDateEvidence.method}</span>
+            <span
+              className={`badge ${
+                tender.closingDateEvidence.confidence === 'high'
+                  ? 'badge-ok'
+                  : tender.closingDateEvidence.confidence === 'medium'
+                    ? 'badge-warn'
+                    : 'badge-danger'
+              }`}
+            >
+              Confidence: {tender.closingDateEvidence.confidence}
+            </span>
+            {tender.closingDateEvidence.pageNumber !== undefined &&
+              tender.closingDateEvidence.pageNumber !== null && (
+                <span className="badge badge-muted">Page {tender.closingDateEvidence.pageNumber}</span>
+              )}
+            <span>
+              Raw extract: <code>&ldquo;{tender.closingDateEvidence.rawText}&rdquo;</code>
+            </span>
+            {tender.closingDateEvidence.sourceUrl && (
+              <a
+                href={tender.closingDateEvidence.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ marginLeft: 'auto', fontSize: 11.5 }}
+              >
+                Verify Source ↗
+              </a>
+            )}
+          </div>
+        )}
       </section>
 
       <div className={publicShareMode ? '' : 'detail-grid'}>
@@ -605,14 +782,15 @@ export function TenderDetailPage({
                       <RefreshCw size={13} /> Refresh
                     </button>
                   )}
-                  <button
-                    type="button"
-                    className="btn btn-sm btn-ai"
+                  <AiGlowButton
+                    variant="sm"
+                    processing={briefLoading}
+                    error={Boolean(briefError)}
                     disabled={briefLoading}
                     onClick={() => void handleAnalyseOpportunity(false)}
                   >
-                    <Sparkles size={13} /> {briefLoading ? 'Analyzing…' : 'Analyse Opportunity'}
-                  </button>
+                    <Sparkles size={13} /> {briefLoading ? 'Generating…' : 'Generate Decision Brief'}
+                  </AiGlowButton>
                 </div>
               </div>
               {briefError && <div className="banner banner-warn" style={{ fontSize: 12.5 }}>{briefError}</div>}
@@ -683,6 +861,9 @@ export function TenderDetailPage({
             ) : (
               <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginBottom: 10 }}>
                 Closing: <strong>{tender.closingAt ? formatColomboDateTime(tender.closingAt) : 'Not published'}</strong>
+                {tender.closingAt && tender.closingTimeExplicit === false && (
+                  <> · <span style={{ color: 'var(--status-warn)', fontWeight: 600 }}>Date only — submission time not stated in notice</span></>
+                )}
                 {tender.openingAt ? ` · Opening: ${formatColomboDateTime(tender.openingAt)}` : ''}
               </div>
             )}
@@ -723,6 +904,96 @@ export function TenderDetailPage({
                   );
                 })}
               </div>
+            )}
+          </section>
+
+          {/* v1.6 Chronological Tender Timeline (Official vs App Observation) */}
+          <section className="surface surface-padded" data-testid="tender-timeline-section">
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+              <h2 style={{ margin: 0, fontSize: 16, fontFamily: 'var(--font-display)', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Clock size={16} color="var(--brand)" /> Chronological Tender Timeline
+              </h2>
+              <span style={{ fontSize: 11.5, color: 'var(--text-tertiary)' }}>
+                {timelineEvents.length} verified event{timelineEvents.length === 1 ? '' : 's'}
+              </span>
+            </div>
+
+            {timelineEvents.length === 0 ? (
+              <p style={{ margin: 0, fontSize: 13, color: 'var(--text-secondary)' }}>
+                No verified timeline milestones have been published for this notice yet.
+              </p>
+            ) : (
+              <ol
+                style={{
+                  listStyle: 'none',
+                  margin: 0,
+                  padding: '0 0 0 16px',
+                  borderLeft: '2px solid var(--border-hairline)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 12,
+                }}
+              >
+                {timelineEvents.map((ev) => (
+                  <li key={ev.id} style={{ position: 'relative' }}>
+                    <span
+                      aria-hidden="true"
+                      style={{
+                        position: 'absolute',
+                        left: -22,
+                        top: 5,
+                        width: 10,
+                        height: 10,
+                        borderRadius: '50%',
+                        background: ev.origin === 'official' ? 'var(--brand)' : 'var(--text-tertiary)',
+                        border: '2px solid var(--bg-surface)',
+                      }}
+                    />
+                    <div
+                      style={{
+                        padding: '9px 12px',
+                        borderRadius: 'var(--radius-sm)',
+                        background: 'var(--bg-canvas)',
+                        border: '1px solid var(--border-hairline)',
+                      }}
+                    >
+                      <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 6 }}>
+                        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+                          <strong style={{ fontSize: 13 }}>{ev.title}</strong>
+                          <span
+                            className={`badge ${ev.origin === 'official' ? 'badge-ok' : 'badge-muted'}`}
+                            style={{ fontSize: 10.5 }}
+                          >
+                            {ev.origin === 'official' ? 'Official' : 'App Observation'}
+                          </span>
+                        </div>
+                        <span style={{ fontSize: 11.5, color: 'var(--text-secondary)', whiteSpace: 'nowrap' }}>
+                          {ev.timestamp ? formatColomboDateTime(ev.timestamp) : 'Date not published'}
+                        </span>
+                      </div>
+                      {ev.detail && (
+                        <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 4 }}>
+                          {ev.detail}
+                        </div>
+                      )}
+                      {(ev.previousValue !== undefined || ev.newValue !== undefined) && (
+                        <div style={{ fontSize: 12, marginTop: 4, fontFamily: 'var(--font-mono)' }}>
+                          <span style={{ color: 'var(--text-secondary)' }}>{ev.previousValue ?? '—'}</span>
+                          {' → '}
+                          <span style={{ color: 'var(--status-warn)', fontWeight: 600 }}>{ev.newValue ?? '—'}</span>
+                        </div>
+                      )}
+                      {ev.sourceUrl && (
+                        <div style={{ marginTop: 5, fontSize: 11.5 }}>
+                          <a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">
+                            {ev.sourceLabel || 'Official Source'} ↗
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ol>
             )}
           </section>
 
@@ -806,9 +1077,9 @@ export function TenderDetailPage({
                 Amendments &amp; Provenance History
               </h2>
               {tender.amendments.length > 0 && onAskGeminiPrompt && !publicShareMode && (
-                <button
-                  type="button"
-                  className="btn btn-sm btn-ai no-print"
+                <AiGlowButton
+                  variant="sm"
+                  className="no-print"
                   onClick={() =>
                     onAskGeminiPrompt(
                       tender,
@@ -817,7 +1088,7 @@ export function TenderDetailPage({
                   }
                 >
                   <Sparkles size={13} /> Explain Impact
-                </button>
+                </AiGlowButton>
               )}
             </div>
             {tender.amendments.length === 0 ? (
@@ -853,6 +1124,28 @@ export function TenderDetailPage({
             </div>
           </section>
 
+          {/* v1.6 Private Supplier Quotation Matrix (wired to Bid Profitability Calculator) */}
+          {!publicShareMode && (
+            <div className="no-print">
+              <SupplierQuoteMatrix
+                quotes={userState.supplierQuotes ?? []}
+                defaultCurrency={tender.estimatedValue.currency || 'LKR'}
+                onChange={(nextQuotes) =>
+                  onUpdateUserState({
+                    ...userState,
+                    supplierQuotes: nextQuotes,
+                  })
+                }
+                onApplyToEconomics={onSaveBidEconomics ? handleApplyQuoteToEconomics : undefined}
+              />
+              {appliedQuoteNotice && (
+                <div className="banner banner-ok" style={{ marginTop: 10, marginBottom: 0, fontSize: 12.5 }}>
+                  {appliedQuoteNotice}
+                </div>
+              )}
+            </div>
+          )}
+
           {/* v1.5 Private Bid Profitability & Cashflow Calculator */}
           {!publicShareMode && onSaveBidEconomics && (
             <div className="no-print">
@@ -861,6 +1154,19 @@ export function TenderDetailPage({
                 defaultCurrency={tender.estimatedValue.currency || 'LKR'}
                 model={bidEconomics}
                 onSaveModel={onSaveBidEconomics}
+              />
+            </div>
+          )}
+
+          {/* v1.6 Document Readiness Checklist (Source Mandatory vs Recommended vs Manual) */}
+          {!publicShareMode && (
+            <div className="no-print">
+              <DocumentChecklistPanel
+                tender={tender}
+                checklistCompleted={userState.checklistCompleted}
+                manualItems={userState.manualChecklistItems ?? []}
+                onToggleItem={handleToggleChecklistItem}
+                onUpdateManualItems={handleUpdateManualChecklistItems}
               />
             </div>
           )}
@@ -990,119 +1296,6 @@ export function TenderDetailPage({
                     onUpdateUserState({ ...userState, notes: e.target.value })
                   }
                 />
-              </div>
-            </section>
-
-            {/* v1.5 Private Supplier Quotes Comparison */}
-            <section className="surface surface-padded">
-              <h3 style={{ margin: '0 0 8px', fontSize: 14 }}>Supplier Quotes (Private)</h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 6, marginBottom: 8 }}>
-                {(userState.supplierQuotes ?? []).length === 0 ? (
-                  <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>No quotes recorded yet.</div>
-                ) : (
-                  (userState.supplierQuotes ?? []).map((q) => (
-                    <div
-                      key={q.id}
-                      style={{
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'center',
-                        gap: 6,
-                        fontSize: 12,
-                        padding: '6px 8px',
-                        borderRadius: 'var(--radius-sm)',
-                        background: q.selected ? 'var(--brand-soft)' : 'var(--bg-canvas)',
-                        border: '1px solid var(--border-hairline)',
-                      }}
-                    >
-                      <label style={{ display: 'flex', alignItems: 'center', gap: 6, cursor: 'pointer', flex: 1 }}>
-                        <input
-                          type="checkbox"
-                          checked={q.selected}
-                          onChange={() =>
-                            onUpdateUserState({
-                              ...userState,
-                              supplierQuotes: (userState.supplierQuotes ?? []).map((x) =>
-                                x.id === q.id ? { ...x, selected: !x.selected } : x,
-                              ),
-                            })
-                          }
-                        />
-                        <span>
-                          <strong>{q.supplierName}</strong>
-                          {q.amount !== null ? ` · ${formatCurrency(q.amount, q.currency)}` : ''}
-                          {q.leadTimeDays !== null ? ` · ${q.leadTimeDays}d` : ''}
-                        </span>
-                      </label>
-                      <button
-                        type="button"
-                        className="btn btn-ghost btn-icon btn-sm"
-                        aria-label={`Remove quote from ${q.supplierName}`}
-                        onClick={() =>
-                          onUpdateUserState({
-                            ...userState,
-                            supplierQuotes: (userState.supplierQuotes ?? []).filter((x) => x.id !== q.id),
-                          })
-                        }
-                      >
-                        <Trash2 size={12} />
-                      </button>
-                    </div>
-                  ))
-                )}
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                <input type="text" className="field-input" placeholder="Supplier name" value={quoteSupplier} onChange={(e) => setQuoteSupplier(e.target.value)} />
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 80px', gap: 6 }}>
-                  <input type="number" min={0} className="field-input" placeholder="LKR amount" value={quoteAmount} onChange={(e) => setQuoteAmount(e.target.value)} />
-                  <input type="number" min={0} className="field-input" placeholder="Days" value={quoteLeadDays} onChange={(e) => setQuoteLeadDays(e.target.value)} />
-                </div>
-                <button type="button" className="btn btn-sm" onClick={handleAddQuote}>
-                  <Plus size={13} /> Add Quote
-                </button>
-              </div>
-            </section>
-
-            {/* Document Preparation Checklist */}
-            <section className="surface surface-padded">
-              <h3 style={{ margin: '0 0 10px', fontSize: 14, display: 'flex', alignItems: 'center', gap: 6 }}>
-                <CheckSquare size={15} /> Document Preparation
-              </h3>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-                {(tender.ai?.documentChecklist ?? tender.requiredDocuments).map((doc, idx) => {
-                  const key = `doc-${idx}`;
-                  const checked = Boolean(userState.checklistCompleted[key]);
-                  return (
-                    <label
-                      key={key}
-                      style={{
-                        display: 'flex',
-                        alignItems: 'flex-start',
-                        gap: 8,
-                        fontSize: 13,
-                        cursor: 'pointer',
-                        textDecoration: checked ? 'line-through' : 'none',
-                        color: checked ? 'var(--text-tertiary)' : 'var(--text-primary)',
-                      }}
-                    >
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        style={{ marginTop: 3 }}
-                        onChange={() =>
-                          onUpdateUserState({
-                            ...userState,
-                            checklistCompleted: {
-                              ...userState.checklistCompleted,
-                              [key]: !checked,
-                            },
-                          })
-                        }
-                      />
-                      <span>{doc}</span>
-                    </label>
-                  );
-                })}
               </div>
             </section>
 

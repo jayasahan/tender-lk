@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'tender-lk-v1.5.1-fluid';
+const CACHE_VERSION = 'tender-lk-v1.6.0';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
@@ -7,6 +7,7 @@ const SHELL_ASSETS = [
   './index.html',
   './theme-init.js',
   './manifest.webmanifest',
+  './favicon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
