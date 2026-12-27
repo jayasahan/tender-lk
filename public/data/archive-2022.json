@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-27T06:37:42.999Z",
+  "generatedAt": "2026-12-27T12:37:15.413Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2022).",
   "count": 6,
   "tenders": [
@@ -39,14 +39,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/4.-Catagories-List-Sinhala.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -80,8 +80,8 @@
       "isFixture": false,
       "contentHash": "a51f8f58174217b1",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -187,14 +187,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2022/12/3.-Catagories-List-English.-1.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -228,8 +228,8 @@
       "isFixture": false,
       "contentHash": "25f5380af2be0f8e",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -335,7 +335,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -385,8 +385,8 @@
       "isFixture": false,
       "contentHash": "1bc8c70f2df1999c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -494,7 +494,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -544,8 +544,8 @@
       "isFixture": false,
       "contentHash": "e4772b2b37d44e0d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -651,7 +651,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -701,8 +701,8 @@
       "isFixture": false,
       "contentHash": "9ee2261a27928619",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -808,7 +808,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-27T06:37:42.999Z"
+          "seenAt": "2026-12-27T12:37:15.413Z"
         }
       ],
       "fundingSource": null,
@@ -858,8 +858,8 @@
       "isFixture": false,
       "contentHash": "fba6a98704a192fe",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-27T06:37:42.999Z",
-      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
+      "lastSeenAt": "2026-12-27T12:37:15.413Z",
+      "lastVerifiedAt": "2026-12-27T12:37:15.413Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
