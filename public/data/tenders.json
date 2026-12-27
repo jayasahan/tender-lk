@@ -15281,7 +15281,7 @@
           "sourceLabel": "SL Embassy Tokyo",
           "sourceUrl": "https://www.emb-tokyo.gov.lk/en/tender-notice",
           "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
+          "seenAt": "2026-12-26T16:54:33.213Z"
         }
       ],
       "fundingSource": null,
@@ -15315,8 +15315,8 @@
       "isFixture": false,
       "contentHash": "cdddc909f32054c4",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
+      "lastSeenAt": "2026-12-26T16:54:33.213Z",
+      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -16367,7 +16367,7 @@
       "referenceNumber": null,
       "title": "• Guideline for Procurement of Work, Goods & Services - Department Circular 04/2024 ()",
       "procuringEntity": "Department of Irrigation — Procurement Notices",
-      "description": "• Guideline for Procurement of Work, Goods & Services - Department Circular 04/2024 (Download)\n\n[Extracted from official PDF]: Department Circular - 02/2025 * My No : DI/CTPT/CT/Circulars/004/2023 Contract Branch Irrigation Department Colombo-07. 02/06/2025. To All, Add DGI/Add DG/CFO DI (HO/Region/Zonal/IT!)/DM PD/DPD/CRE Chief Accountant DIE/RE/ME Guideline for Procurement of Works, Goods & Services This circular is issued based on the Procurement Guideline 2024 and Procurement Manual 2024 issued by the National Procurement Commission. The Department Circulars No. 04/2024, 01/2023, and subsequent amendments made to it, and all other previous Departmental Circulars and letters issued about this matter are repealed. 3. Limits of Approving and Sanctioning of the Total Cost Estimates (TCE) (Relevant reference for Procurement Guidelines 4.2.D) TCE shall be approved and sanctioned by under mentioned authorized officers before commencing Procurement activities. 1.1 Procurement of Civil and other works/Goods or services except mechanical items Director General of Irrigation upto Rs. 400 million Additional Director General of Irrigation upto Rs. 300 million Director of Irrigation(HO/ Zonal/ ITI/Region) ] upto Rs. 100 million Project Director in Foreign/Local Funded Projects — Deputy Director (Umaoya D/S Dev. Project) Chief Resident Engineer upto Rs 20 million Divisional Irrigation Engineer (Approving only) upto Rs. 2million 1.2 Procurement of Mechanical works/Goods or services A. Fabrication of Radial Gates, ",
+      "description": "• Guideline for Procurement of Work, Goods & Services - Department Circular 04/2024 (Download)",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -16376,10 +16376,10 @@
       "status": "unknown",
       "category": "General Public Procurement",
       "cpvCodes": [],
-      "location": "Colombo, Western",
-      "district": "Colombo",
-      "province": "Western",
-      "projectLocation": "Colombo, Western",
+      "location": "All Island, Sri Lanka",
+      "district": null,
+      "province": "National / All Island",
+      "projectLocation": null,
       "officeLocation": "Colombo, Western",
       "noticeType": "tender-ifb",
       "languages": [
@@ -16403,7 +16403,7 @@
           "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
-      "fundingSource": "Government of Sri Lanka (GOSL)",
+      "fundingSource": null,
       "estimatedValue": {
         "amount": null,
         "currency": null,
@@ -16428,9 +16428,7 @@
           "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Guideline_for_Procurement_of_Works001.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "Department Circular - 02/2025 * My No : DI/CTPT/CT/Circulars/004/2023 Contract Branch Irrigation Department Colombo-07. 02/06/2025. To All, Add DGI/Add DG/CFO DI (HO/Region/Zonal/IT!)/DM PD/DPD/CRE Chief Accountant DIE/RE/ME Guideline for Procurement of Works, Goods & Services This circular is issued based on the Procurement Guideline 2024 and Procurement Manual 2024 issued by the National Procurement Commission. The Department Circulars No. 04/2024, 01/2023, and subsequent amendments made to it",
-          "ocrUsed": true,
-          "extractionMethod": "ocr-tesseract"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -16473,12 +16471,10 @@
         "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
         "sourceContentHash": "d39688fe073fcac7"
       },
-      "districts": [
-        "Colombo"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Colombo\"",
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
       "deliveryLocation": null,
       "submissionLocation": null,
       "siteVisitLocation": null,
@@ -16572,9 +16568,7 @@
           "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Plan.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "௩. 01 9554 න Lo கலு (7 இட 7 LY RECEIVED ve (043!) |] & Also, please adhere to the instruction given in the circular No. 08/2019. regarding the electronic Wey i 19 SEP 2023 procurement as well (Copy attached) | ்‌ H ட, = Please take necessary approval before awarding the contract from the relevant authorities as වාරිමාර්ග අමාන්‍යාංශය வா Branch ‘stipulated in above referred letter. But the procurement committee decisions need not to be Je | ~ . submitted for my concurrence before awarding. However",
-          "ocrUsed": true,
-          "extractionMethod": "ocr-tesseract"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -20422,7 +20416,7 @@
       "referenceNumber": null,
       "title": "Page 33 Duplicate",
       "procuringEntity": "Colombo Municipal Council — Tender Notices",
-      "description": "Page 33 Duplicate — Official procurement document published by Colombo Municipal Council — Tender Notices.\n\n[Extracted from official PDF]: Page 33 of 81 DUPLICATE Page 33 of 81 Section VI. Schedule of Requirements 1. List of Goods and Delivery Schedule [The Purchaser shall fill in this table, with the exception of the column “Bidder’s offered Delivery date” to be filled by the Bidder] Line Item N° Description of Goods Quantity unit Delivery Location Delivery Date 1 Earliest Delivery Date Latest Delivery Date Bidder’s offered Delivery date [to be provided by the bidder] After issuing PO 01- Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System One Unit Member’s room of CMC Within 90 days after the request by relevant officer (SK, TO, Engineer) in any day through email, fax, WhatsApp, SMS within the purchase order quantity. Within 90 days after the request by relevant officer (SK, TO, Engineer) through email, fax, WhatsApp, SMS within the purchase order quantity. Within ........ days after the request by relevant officer (SK, TO, Engineer) through email, fax, WhatsApp, SMS within the purchase order quantity. 1 applicable only if delivery is considered for evaluation. If not only one column “Delivery Date” duly filled by the Purchaser is required 2 Refer ITB 17.3 and list accordingly",
+      "description": "Page 33 Duplicate — Official procurement document published by Colombo Municipal Council — Tender Notices.",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -20483,9 +20477,7 @@
           "url": "https://www.colombo.mc.gov.lk/postimages/files/Page%2033-%20Duplicate.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "Page 33 of 81 DUPLICATE Page 33 of 81 Section VI. Schedule of Requirements 1. List of Goods and Delivery Schedule [The Purchaser shall fill in this table, with the exception of the column “Bidder’s offered Delivery date” to be filled by the Bidder] Line Item N° Description of Goods Quantity unit Delivery Location Delivery Date 1 Earliest Delivery Date Latest Delivery Date Bidder’s offered Delivery date [to be provided by the bidder] After issuing PO 01- Supply, Installation, Testing, Commissioni",
-          "ocrUsed": false,
-          "extractionMethod": "pdf-text"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -20534,7 +20526,7 @@
       "locationScope": "district",
       "geoConfidence": "verified-district",
       "geoEvidence": "Notice body: District name \"Colombo\"",
-      "deliveryLocation": "Delivery Date 1 Earliest Delivery Date Latest Delivery Date Bidder’s offered Delivery date [to be provided by",
+      "deliveryLocation": null,
       "submissionLocation": null,
       "siteVisitLocation": null,
       "criticalDates": {
@@ -20564,7 +20556,7 @@
       "referenceNumber": null,
       "title": "Page 50 Dulpicate",
       "procuringEntity": "Colombo Municipal Council — Tender Notices",
-      "description": "Page 50 Dulpicate — Official procurement document published by Colombo Municipal Council — Tender Notices.\n\n[Extracted from official PDF]: Page 50 of 81 DUPLICATE Page 50 of 81  Labour charges.  Emergency call-out charges.  Spare-parts policy.  Refrigerant charging policy.  Response time.  Warranty/service conditions. 18.0 CONTRACTOR'S RESPONSIBILITY The contractor shall verify all dimensions, site conditions, equipment locations and installation requirements before commencing work. All equipment shall be capable of being installed in the locations indicated on the drawings. The contractor shall coordinate all AC works with architectural, structural, electrical, plumbing, fire- protection and other services. Any discrepancies between the drawings, specifications and actual site conditions shall be brought to the Engineer's attention before installation. No additional cost shall be accepted for items reasonably required to provide a complete and functional system where such items are within the contractor's normal scope of work. 19.0 BIDDER TECHNICAL COMPLIANCE SCHEDULE The bidder shall complete the following schedule and submit supporting manufacturer's documentation. No. Requirement Bidder's Offer / Details Comply / Not Comply Remarks 1 CIDA Grade EM1 or equivalent – MVAC 2 Minimum 5 years similar experience 3 Manufacturer minimum 15 years experience 4 Approved country of origin/manufacture 5 Indian origin/manufacture 6 VRV/VRF system 7 4-way cassette indoor units 8 Outdoor design temperature 35°C DB 9 Maxi",
+      "description": "Page 50 Dulpicate — Official procurement document published by Colombo Municipal Council — Tender Notices.",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -20600,7 +20592,7 @@
           "seenAt": "2026-12-27T04:24:57.986Z"
         }
       ],
-      "fundingSource": "World Bank (IBRD/IDA)",
+      "fundingSource": null,
       "estimatedValue": {
         "amount": null,
         "currency": null,
@@ -20617,9 +20609,7 @@
         "address": null
       },
       "submissionRequirements": null,
-      "requiredDocuments": [
-        "CIDA / ICTAD Registration Certificate"
-      ],
+      "requiredDocuments": [],
       "attachments": [
         {
           "id": "cmc-lk-att-5-39461ca564",
@@ -20627,9 +20617,7 @@
           "url": "https://www.colombo.mc.gov.lk/postimages/files/Page%2050-%20Dulpicate.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "Page 50 of 81 DUPLICATE Page 50 of 81  Labour charges.  Emergency call-out charges.  Spare-parts policy.  Refrigerant charging policy.  Response time.  Warranty/service conditions. 18.0 CONTRACTOR'S RESPONSIBILITY The contractor shall verify all dimensions, site conditions, equipment locations and installation requirements before commencing work. All equipment shall be capable of being installed in the locations indicated on the drawings. The contractor shall coordinate all AC works with a",
-          "ocrUsed": false,
-          "extractionMethod": "pdf-text"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -20705,10 +20693,10 @@
       "sourceSystem": "cmc-lk",
       "sourceLabel": "Colombo MC",
       "sourceUrl": "https://www.colombo.mc.gov.lk/tender-notices.php",
-      "referenceNumber": "CPD/ 21/ 2681 / 2026 Bid Opening Date -29.12.2",
+      "referenceNumber": null,
       "title": "Paper Notice",
       "procuringEntity": "Colombo Municipal Council — Tender Notices",
-      "description": "Paper Notice — Official procurement document published by Colombo Municipal Council — Tender Notices.\n\n[Extracted from official PDF]: COLOMBO MUNICIPAL COUNCIL INVITATION FOR BIDS Pre Bid meeting Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. Bid No- CPD/ 21/ 2681 / 2026 Bid Opening Date -29.12.2026 This regards the above bid which was published in the newspaper, Daily News, Dinamina and Thinakaran on 09 th of December 2026. A Pre Bid Meeting is this regard will be held on 18 th December 2026 at 10.00 a.m at Town Hall Building Office Colombo Municipal Council. All other information in the previously published notice remains unchanged. A.D.S ROHANA MUNICIPAL COMMISSIONER(A.D) COLOMBO MUNICIPAL COUNCIL",
+      "description": "Paper Notice — Official procurement document published by Colombo Municipal Council — Tender Notices.",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -20769,9 +20757,7 @@
           "url": "https://www.colombo.mc.gov.lk/postimages/files/Paper%20Notice(23).pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "COLOMBO MUNICIPAL COUNCIL INVITATION FOR BIDS Pre Bid meeting Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. Bid No- CPD/ 21/ 2681 / 2026 Bid Opening Date -29.12.2026 This regards the above bid which was published in the newspaper, Daily News, Dinamina and Thinakaran on 09 th of December 2026. A Pre Bid Meeting is this regard will be held on 18 th December 2026 at 10.00 a.m at Town Hall Building Office Colombo Municipal Council. All ",
-          "ocrUsed": false,
-          "extractionMethod": "pdf-text"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -20847,10 +20833,10 @@
       "sourceSystem": "cmc-lk",
       "sourceLabel": "Colombo MC",
       "sourceUrl": "https://www.colombo.mc.gov.lk/tender-notices.php",
-      "referenceNumber": "CPD/21/2681/2026 BID OPENING DATE AND TIME",
+      "referenceNumber": null,
       "title": "CPD 21 2681 2026 ORIGINAL",
       "procuringEntity": "Colombo Municipal Council — Tender Notices",
-      "description": "CPD 21 2681 2026 ORIGINAL — Official procurement document published by Colombo Municipal Council — Tender Notices.\n\n[Extracted from official PDF]: Page 1 of 81 ORIGINAL Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - ..................... MT’s Receipt No : ............................. ....................... Issuing Officer Date: -....................... PART II (To be filled by the Bidder) 1. Name of the Bidder: - ...................................................................... 2. Business Address: - ....................................................................... ........................................................................ 3. Telephone Numbers: - ........................................................................ 4. Fax Numbers: - ....................................................................... 5. Email Address : - ....................................................................... 6. VAT Registration No: - ........................................................................ 7. Bid Security No/ Receipt No - ......................................................",
+      "description": "CPD 21 2681 2026 ORIGINAL — Official procurement document published by Colombo Municipal Council — Tender Notices.",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -20903,10 +20889,7 @@
         "address": null
       },
       "submissionRequirements": null,
-      "requiredDocuments": [
-        "Bid Security / Bid Bond",
-        "Tax / VAT Registration Certificate"
-      ],
+      "requiredDocuments": [],
       "attachments": [
         {
           "id": "cmc-lk-att-8-95ac380b11",
@@ -20914,9 +20897,7 @@
           "url": "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20ORIGINAL.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "Page 1 of 81 ORIGINAL Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - ........",
-          "ocrUsed": false,
-          "extractionMethod": "pdf-text"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -20990,10 +20971,10 @@
       "sourceSystem": "cmc-lk",
       "sourceLabel": "Colombo MC",
       "sourceUrl": "https://www.colombo.mc.gov.lk/tender-notices.php",
-      "referenceNumber": "CPD/21/2681/2026 BID OPENING DATE AND TIME",
+      "referenceNumber": null,
       "title": "CPD 21 2681 2026 DUPLICATE",
       "procuringEntity": "Colombo Municipal Council — Tender Notices",
-      "description": "CPD 21 2681 2026 DUPLICATE — Official procurement document published by Colombo Municipal Council — Tender Notices.\n\n[Extracted from official PDF]: Page 1 of 81 DUPLICATE Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - ..................... MT’s Receipt No : ............................. ....................... Issuing Officer Date: -....................... PART II (To be filled by the Bidder) 1. Name of the Bidder: - ...................................................................... 2. Business Address: - ....................................................................... ........................................................................ 3. Telephone Numbers: - ........................................................................ 4. Fax Numbers: - ....................................................................... 5. Email Address : - ....................................................................... 6. VAT Registration No: - ........................................................................ 7. Bid Security No/ Receipt No - .....................................................",
+      "description": "CPD 21 2681 2026 DUPLICATE — Official procurement document published by Colombo Municipal Council — Tender Notices.",
       "publishedAt": null,
       "openingAt": null,
       "closingAt": null,
@@ -21046,10 +21027,7 @@
         "address": null
       },
       "submissionRequirements": null,
-      "requiredDocuments": [
-        "Bid Security / Bid Bond",
-        "Tax / VAT Registration Certificate"
-      ],
+      "requiredDocuments": [],
       "attachments": [
         {
           "id": "cmc-lk-att-9-75a3b8e487",
@@ -21057,9 +21035,7 @@
           "url": "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20DUPLICATE.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": "Page 1 of 81 DUPLICATE Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - .......",
-          "ocrUsed": false,
-          "extractionMethod": "pdf-text"
+          "extractedExcerpt": null
         }
       ],
       "isFixture": false,
@@ -35085,721 +35061,6 @@
       "extractionReviewFlags": []
     },
     {
-      "id": "eastern-univ-cfafa85739",
-      "sourceId": "cfafa85739",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "Architectural & Mechanical Professorial.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 22, 2026 Construction of Professorial Unit for the Faculty of Health Care Sciences (FHCS), Eastern University, Sri Lanka at Teaching Hospital Batticaloa Architectural & Mechanical Professorial.pdf (14.31 MB) , Electrical Professorial.pdf (7.13 MB) , Plumbing Professorial.pdf (1.46 MB) , bid-doc.pdf (2.81 MB) , Structural Professorial-1.pdf (801.21 KB) , Structural Professorial.pdf (6.48 MB)",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Batticaloa, Eastern",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": "Batticaloa, Eastern",
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Architectural%20%26%20Mechanical%20Professorial.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-0-cfafa85739",
-          "title": "Architectural & Mechanical Professorial.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Architectural%20%26%20Mechanical%20Professorial.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "f036a6a79b52fe90",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Architectural & Mechanical Professorial.pdf\" (ID: cfafa85739). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Architectural & Mechanical Professorial.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: cfafa85739 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: Architectural & Mechanical Professorial.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Architectural%20%26%20Mechanical%20Professorial.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "f036a6a79b52fe90"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Batticaloa\"",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-22T08:30:00.000Z",
-            "rawText": "2026-12-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "eastern-univ-2a33105ed2",
-      "sourceId": "2a33105ed2",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "Electrical Professorial.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 22, 2026 Construction of Professorial Unit for the Faculty of Health Care Sciences (FHCS), Eastern University, Sri Lanka at Teaching Hospital Batticaloa Architectural & Mechanical Professorial.pdf (14.31 MB) , Electrical Professorial.pdf (7.13 MB) , Plumbing Professorial.pdf (1.46 MB) , bid-doc.pdf (2.81 MB) , Structural Professorial-1.pdf (801.21 KB) , Structural Professorial.pdf (6.48 MB)",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Batticaloa, Eastern",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": "Batticaloa, Eastern",
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Electrical%20Professorial.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-1-2a33105ed2",
-          "title": "Electrical Professorial.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Electrical%20Professorial.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "d5dcf366263a1cd1",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Electrical Professorial.pdf\" (ID: 2a33105ed2). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Electrical Professorial.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: 2a33105ed2 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: Electrical Professorial.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Electrical%20Professorial.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "d5dcf366263a1cd1"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Batticaloa\"",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-22T08:30:00.000Z",
-            "rawText": "2026-12-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "eastern-univ-9628516e38",
-      "sourceId": "9628516e38",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "Plumbing Professorial.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 22, 2026 Construction of Professorial Unit for the Faculty of Health Care Sciences (FHCS), Eastern University, Sri Lanka at Teaching Hospital Batticaloa Architectural & Mechanical Professorial.pdf (14.31 MB) , Electrical Professorial.pdf (7.13 MB) , Plumbing Professorial.pdf (1.46 MB) , bid-doc.pdf (2.81 MB) , Structural Professorial-1.pdf (801.21 KB) , Structural Professorial.pdf (6.48 MB)",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Batticaloa, Eastern",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": "Batticaloa, Eastern",
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Plumbing%20Professorial.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-2-9628516e38",
-          "title": "Plumbing Professorial.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Plumbing%20Professorial.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "24c2cbe2450b3e6f",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Plumbing Professorial.pdf\" (ID: 9628516e38). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Plumbing Professorial.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: 9628516e38 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: Plumbing Professorial.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Plumbing%20Professorial.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "24c2cbe2450b3e6f"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Batticaloa\"",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-22T08:30:00.000Z",
-            "rawText": "2026-12-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "eastern-univ-a8112f6425",
-      "sourceId": "a8112f6425",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "Structural Professorial-1.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 22, 2026 Construction of Professorial Unit for the Faculty of Health Care Sciences (FHCS), Eastern University, Sri Lanka at Teaching Hospital Batticaloa Architectural & Mechanical Professorial.pdf (14.31 MB) , Electrical Professorial.pdf (7.13 MB) , Plumbing Professorial.pdf (1.46 MB) , bid-doc.pdf (2.81 MB) , Structural Professorial-1.pdf (801.21 KB) , Structural Professorial.pdf (6.48 MB)",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Batticaloa, Eastern",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": "Batticaloa, Eastern",
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial-1.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-4-a8112f6425",
-          "title": "Structural Professorial-1.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial-1.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "b8a101c556820986",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Structural Professorial-1.pdf\" (ID: a8112f6425). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Structural Professorial-1.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: a8112f6425 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: Structural Professorial-1.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial-1.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "b8a101c556820986"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Batticaloa\"",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-22T08:30:00.000Z",
-            "rawText": "2026-12-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "eastern-univ-eeb2ac548e",
-      "sourceId": "eeb2ac548e",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "Structural Professorial.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 22, 2026 Construction of Professorial Unit for the Faculty of Health Care Sciences (FHCS), Eastern University, Sri Lanka at Teaching Hospital Batticaloa Architectural & Mechanical Professorial.pdf (14.31 MB) , Electrical Professorial.pdf (7.13 MB) , Plumbing Professorial.pdf (1.46 MB) , bid-doc.pdf (2.81 MB) , Structural Professorial-1.pdf (801.21 KB) , Structural Professorial.pdf (6.48 MB)",
-      "publishedAt": "2026-12-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Medical & Pharmaceuticals",
-      "cpvCodes": [],
-      "location": "Batticaloa, Eastern",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": "Batticaloa, Eastern",
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-5-eeb2ac548e",
-          "title": "Structural Professorial.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "c8726b51b4d0df89",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Structural Professorial.pdf\" (ID: eeb2ac548e). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Structural Professorial.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: eeb2ac548e (https://www.esn.ac.lk/bid)",
-          "Official Attachment: Structural Professorial.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/Structural%20Professorial.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "c8726b51b4d0df89"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "verified-district",
-      "geoEvidence": "Notice body: District name \"Batticaloa\"",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-22T08:30:00.000Z",
-            "rawText": "2026-12-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
       "id": "eastern-univ-695e068609",
       "sourceId": "695e068609",
       "sourceSystem": "eastern-univ",
@@ -49614,149 +48875,6 @@
         "missing-reference",
         "uncertain-geography"
       ]
-    },
-    {
-      "id": "eastern-univ-2ecfae85f3",
-      "sourceId": "2ecfae85f3",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "2026-11-28 - Bidding Document.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Dec 02, 2026 Supply, Installation and Commissioning of CCTV Surveillance Systems 2026-11-28 - Bidding Document.pdf (1.02 MB)",
-      "publishedAt": "2026-12-02T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Goods",
-      "status": "unknown",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "Batticaloa, Sri Lanka",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": null,
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "tender-ifb",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-6-2ecfae85f3",
-          "title": "2026-11-28 - Bidding Document.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "52e08bd23e9915ce",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-11-28 - Bidding Document.pdf\" (ID: 2ecfae85f3). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-11-28 - Bidding Document.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: 2ecfae85f3 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: 2026-11-28 - Bidding Document.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "52e08bd23e9915ce"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-12-02T08:30:00.000Z",
-            "rawText": "2026-12-02",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
     },
     {
       "id": "eastern-univ-577bbf5d3a",
@@ -65127,292 +64245,6 @@
       ]
     },
     {
-      "id": "eastern-univ-3aa3a72786",
-      "sourceId": "3aa3a72786",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Sep 24, 2026 Rehabilitation and Improvement to Buildings and other structures at Eastern University, Sri Lanka23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf (321.82 KB) , 23.09.2026 Bid Doc - Poulty Unit.pdf (514.87 KB)",
-      "publishedAt": "2026-09-24T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Construction & Civil Works",
-      "cpvCodes": [],
-      "location": "Batticaloa, Sri Lanka",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": null,
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Boundary%20Wall%20Old%20Premises.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-8-3aa3a72786",
-          "title": "23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Boundary%20Wall%20Old%20Premises.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "be81457c3d94172f",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf\" (ID: 3aa3a72786). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: 3aa3a72786 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: 23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Boundary%20Wall%20Old%20Premises.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "be81457c3d94172f"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-09-24T08:30:00.000Z",
-            "rawText": "2026-09-24",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
-      "id": "eastern-univ-bf8771a816",
-      "sourceId": "bf8771a816",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "23.09.2026 Bid Doc - Poulty Unit.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Sep 24, 2026 Rehabilitation and Improvement to Buildings and other structures at Eastern University, Sri Lanka23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf (321.82 KB) , 23.09.2026 Bid Doc - Poulty Unit.pdf (514.87 KB)",
-      "publishedAt": "2026-09-24T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Works",
-      "status": "unknown",
-      "category": "Construction & Civil Works",
-      "cpvCodes": [],
-      "location": "Batticaloa, Sri Lanka",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": null,
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Poulty%20Unit.pdf",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-9-bf8771a816",
-          "title": "23.09.2026 Bid Doc - Poulty Unit.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Poulty%20Unit.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "b8416ced753d011e",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"23.09.2026 Bid Doc - Poulty Unit.pdf\" (ID: bf8771a816). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 23.09.2026 Bid Doc - Poulty Unit.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: bf8771a816 (https://www.esn.ac.lk/bid)",
-          "Official Attachment: 23.09.2026 Bid Doc - Poulty Unit.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Poulty%20Unit.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "b8416ced753d011e"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-09-24T08:30:00.000Z",
-            "rawText": "2026-09-24",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
       "id": "eastern-univ-82dc299f0c",
       "sourceId": "82dc299f0c",
       "sourceSystem": "eastern-univ",
@@ -66172,150 +65004,6 @@
       "extractionReviewFlags": [
         "uncertain-geography"
       ]
-    },
-    {
-      "id": "eastern-univ-453e75968c",
-      "sourceId": "453e75968c",
-      "sourceSystem": "eastern-univ",
-      "sourceLabel": "EUSL",
-      "sourceUrl": "https://www.esn.ac.lk/bid",
-      "referenceNumber": null,
-      "title": "photocopyService.pdf",
-      "procuringEntity": "Eastern University, Sri Lanka",
-      "description": "Sep 22, 2026 தனியார் போட்டோ பிரதி சேவைphotocopyService.pdf (130.03 KB)",
-      "publishedAt": "2026-09-22T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Mixed / Unspecified",
-      "status": "unknown",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "Batticaloa, Sri Lanka",
-      "district": "Batticaloa",
-      "province": "Eastern",
-      "projectLocation": null,
-      "officeLocation": "Batticaloa, Eastern",
-      "noticeType": "general-notice",
-      "languages": [
-        "Tamil",
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/photocopyService.pdf",
-          "language": "Tamil, English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        },
-        {
-          "sourceId": "eastern-univ",
-          "sourceLabel": "EUSL",
-          "sourceUrl": "https://www.esn.ac.lk/bid",
-          "language": "Tamil, English",
-          "seenAt": "2026-12-27T02:33:14.657Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Eastern University, Sri Lanka",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "eastern-univ-att-10-453e75968c",
-          "title": "photocopyService.pdf",
-          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-09/photocopyService.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "f93ce73d1259e687",
-      "firstSeenAt": "2026-12-27T01:03:19.880Z",
-      "lastSeenAt": "2026-12-27T02:33:14.657Z",
-      "lastVerifiedAt": "2026-12-27T02:33:14.657Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"photocopyService.pdf\" (ID: 453e75968c). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: photocopyService.pdf.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "EUSL — ID: 453e75968c (https://www.esn.ac.lk/bid)",
-          "Official Attachment: photocopyService.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-09/photocopyService.pdf)"
-        ],
-        "generatedAt": "2026-12-27T01:03:19.880Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "f93ce73d1259e687"
-      },
-      "districts": [
-        "Batticaloa"
-      ],
-      "locationScope": "district",
-      "geoConfidence": "inferred-district",
-      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-09-22T08:30:00.000Z",
-            "rawText": "2026-09-22",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
     },
     {
       "id": "eastern-univ-b0a42c3112",
