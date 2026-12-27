@@ -124,14 +124,15 @@
   },
   "treasury-203": {
     "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Bid Number: MOF/NCB/20/92/2026\" (Ref: MOF/NCB/20/92/2026) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Bid Invitation.pdf, Bidding Document .pdf.",
+    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Bid Invitation.pdf, Bidding Document .pdf.",
     "keyCommercialRequirements": [
       "Procurement Method: National Competitive Bidding (NCB)",
-      "Published Value / Price: LKR 10 million",
+      "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
       "Download and inspect complete official Bidding Document / RFP",
@@ -143,6 +144,7 @@
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
       "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
       "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
     ],
     "citations": [
@@ -150,9 +152,9 @@
       "Official Attachment: Bid Invitation.pdf (https://www.treasury.gov.lk/api/file/23e6310e-d19d-4cc8-a27b-b71ff5d92977)",
       "Official Attachment: Bidding Document .pdf (https://www.treasury.gov.lk/api/file/f8b32c58-e860-4bf5-a1ab-de3f7e3b37cb)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-27T06:37:42.999Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "c955158daecac2cb"
+    "sourceContentHash": "6893b0fbff2288be"
   },
   "treasury-201": {
     "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Procurement of 175 Nos. Brand New 2WD Four-Wheel Tractors — Ministry of Finance, Planning and Economic Development\" (Ref: MOF/NCB/18/71-III/2026) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -222,10 +224,10 @@
     "sourceContentHash": "9f2a83aa73d2e121"
   },
   "treasury-197": {
-    "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Procurement Extension Notice — Ministry of Finance, Planning and Economic Development\" (ID: 197) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Extension Notice (Tractors).pdf, Extension Notice (Gully Emptiers, Tractors, Tippers, Double Cabs).pdf, Addendum 01 - Gully Emptiers.pdf, Addendum 01 - Tippers.pdf, Addendum 01 - Double Cabs.pdf.",
+    "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Procurement Extension Notice — Ministry of Finance, Planning and Economic Development\" (ID: 197) via Procurement Extension Notice. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Extension Notice (Tractors).pdf, Extension Notice (Gully Emptiers, Tractors, Tippers, Double Cabs).pdf, Addendum 01 - Gully Emptiers.pdf, Addendum 01 - Tippers.pdf, Addendum 01 - Double Cabs.pdf.",
     "keyCommercialRequirements": [
-      "Procurement Method: National Competitive Bidding (NCB)",
+      "Procurement Method: Procurement Extension Notice",
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
@@ -234,7 +236,11 @@
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
-      "Bid Security / Bid Bond"
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
     ],
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
@@ -248,20 +254,21 @@
       "Official Attachment: Extension Notice (Gully Emptiers, Tractors, Tippers, Double Cabs).pdf (https://www.treasury.gov.lk/api/file/32fcb7af-9dad-418a-8709-13a25ad60c24)",
       "Official Attachment: Addendum 01 - Gully Emptiers.pdf (https://www.treasury.gov.lk/api/file/02e34180-881b-4909-8cd3-3bbe65d8718e)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-27T06:37:42.999Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "6b3268753e271a0d"
+    "sourceContentHash": "0e45b17f5060cb8f"
   },
   "treasury-196": {
-    "plainEnglishSummary": "MINISTRY OF YOUTH AFFAIRS AND SPORTS invites bids for \"CONTRACT NO: MOYS/PCM/SNSCA/TRACK/2026/03/R\" (Ref: MOYS/PCM/SNSCA/TRACK/2026/03/R) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: MINISTRY OF YOUTH AFFAIRS AND SPORTS (ICT & Digital Systems, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Funding Source: Government of Sri Lanka (GOSL). Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Invitation for Bids Advertisement (1).pdf.",
+    "plainEnglishSummary": "MINISTRY OF YOUTH AFFAIRS AND SPORTS invites bids for \"CONTRACT NO: MOYS/PCM/SNSCA/TRACK/2026/03/R\" (Ref: MOYS/PCM/SNSCA/TRACK/2026/03/R) via INVITATION FOR BIDS (IFB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: MINISTRY OF YOUTH AFFAIRS AND SPORTS (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Invitation for Bids Advertisement (1).pdf.",
     "keyCommercialRequirements": [
-      "Procurement Method: International Competitive Bidding (ICB)",
+      "Procurement Method: INVITATION FOR BIDS (IFB)",
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
       "Download and inspect complete official Bidding Document / RFP",
@@ -273,15 +280,16 @@
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
       "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
       "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
     ],
     "citations": [
       "Ministry of Finance Sri Lanka — Ref: MOYS/PCM/SNSCA/TRACK/2026/03/R (https://www.treasury.gov.lk/procurement/procurement-notices)",
       "Official Attachment: Invitation for Bids Advertisement (1).pdf (https://www.treasury.gov.lk/api/file/84acf7d0-c7fc-4325-bbe3-be8e769a0c01)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-27T06:37:42.999Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "d8d40abca96f3401"
+    "sourceContentHash": "683c9e2579e2957f"
   },
   "treasury-195": {
     "plainEnglishSummary": "MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT invites bids for \"CONTRACT NO - MOF/NCB/12/82/2026\" (Ref: MOF/NCB/12/82/2026) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -715,12 +723,11 @@
   },
   "treasury-180": {
     "plainEnglishSummary": "NATIONAL INSURANCE TRUST FUND BOARD invites bids for \"PROCUREMENT OF THE RETROCESSION PROGRAMME TO COVER 30% COMPULSORY REINSURANCE CESSION FOR THE PERIOD FROM 15/12/2026 to 14/12/2027\" (ID: 180) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: NATIONAL INSURANCE TRUST FUND BOARD (ICT & Digital Systems, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Adverticement.pdf, Bid Document 2026.pdf, Adverticement -New.pdf, FInal corrct Addendum - 01 IFRS.pdf.",
+    "executiveSummary": "Procuring Entity: NATIONAL INSURANCE TRUST FUND BOARD (Security, Insurance & General Services, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Adverticement.pdf, Bid Document 2026.pdf, Adverticement -New.pdf, FInal corrct Addendum - 01 IFRS.pdf.",
     "keyCommercialRequirements": [
       "Procurement Method: International Competitive Bidding (ICB)",
       "Estimated Contract Value: Not disclosed in published notice",
-      "Bid Security: Verify exact amount/validity in official bidding document",
-      "Document Fee: LKR 100,000"
+      "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
       "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
@@ -745,9 +752,9 @@
       "Official Attachment: Bid Document 2026.pdf (https://www.treasury.gov.lk/api/file/f70e9fad-d73f-462d-bf27-e33df35f3717)",
       "Official Attachment: Adverticement -New.pdf (https://www.treasury.gov.lk/api/file/47e46efb-d9b2-4c38-9e7a-efa80b2e23c5)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-27T06:37:42.999Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "b953ad1ca5c38971"
+    "sourceContentHash": "ee084d70e2bfef88"
   },
   "treasury-179": {
     "plainEnglishSummary": "Department of Management Services invites bids for \"Contract No: DMS/AD/02/Vehicle Ope. Lea. /2026\" (Ref: DMS/AD/02/Vehicle Ope. Lea. /2026) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-27T04:24:57.986Z",
+  "generatedAt": "2026-12-27T06:37:42.999Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2024).",
   "count": 14,
   "tenders": [
@@ -39,14 +39,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/11/Desktop-Tender.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -80,8 +80,8 @@
       "isFixture": false,
       "contentHash": "283ff2247a23e8f2",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -189,14 +189,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/10/New-Building-Stage-V_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -230,8 +230,8 @@
       "isFixture": false,
       "contentHash": "804d5a6a4bfc51ab",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -342,8 +342,8 @@
       "isFixture": false,
       "contentHash": "21199808454df4d9",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -402,7 +402,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [],
@@ -497,8 +497,8 @@
       "isFixture": false,
       "contentHash": "6d30c8dfbf95aaad",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -559,7 +559,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [
@@ -646,8 +646,8 @@
       "isFixture": false,
       "contentHash": "17bc09ac3ebd6d3c",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -707,7 +707,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [],
@@ -796,8 +796,8 @@
       "isFixture": false,
       "contentHash": "5ac186be37f941a3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -857,7 +857,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [],
@@ -946,8 +946,8 @@
       "isFixture": false,
       "contentHash": "d5e3b8593959c8dc",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1014,7 +1014,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [
@@ -1088,14 +1088,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/tender-doc-for-laptop.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -1129,8 +1129,8 @@
       "isFixture": false,
       "contentHash": "f9281e5d14952a08",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1237,14 +1237,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -1278,8 +1278,8 @@
       "isFixture": false,
       "contentHash": "fd4e176fda7c8883",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1407,8 +1407,8 @@
       "isFixture": false,
       "contentHash": "9cc02a36ae8ffaf1",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1469,7 +1469,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [],
@@ -1540,14 +1540,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/IFB-SJP-SD-NCB-2024-002-EXAM-MNG.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -1581,8 +1581,8 @@
       "isFixture": false,
       "contentHash": "7036fb051e6fe899",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1689,14 +1689,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -1730,8 +1730,8 @@
       "isFixture": false,
       "contentHash": "649dc2f774675649",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1859,8 +1859,8 @@
       "isFixture": false,
       "contentHash": "26e3e756663eba81",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1921,7 +1921,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "districts": [],
@@ -1994,14 +1994,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/01/pre-bid-meeting-minutes_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-27T04:24:57.986Z"
+          "seenAt": "2026-12-27T06:37:42.999Z"
         }
       ],
       "fundingSource": null,
@@ -2035,8 +2035,8 @@
       "isFixture": false,
       "contentHash": "587c19547b1b149e",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-27T04:24:57.986Z",
-      "lastVerifiedAt": "2026-12-27T04:24:57.986Z",
+      "lastSeenAt": "2026-12-27T06:37:42.999Z",
+      "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],

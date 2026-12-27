@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "updatedAt": "2026-12-27T04:24:57.986Z",
+  "updatedAt": "2026-12-27T06:37:42.999Z",
   "entries": {
     "gdrive:1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG": {
       "url": "https://drive.google.com/file/d/1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG/view",
@@ -77,7 +77,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf",
@@ -93,7 +93,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf",
@@ -107,7 +107,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf",
@@ -135,7 +135,7 @@
       "ocrUsed": false,
       "pageCount": 6,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf",
@@ -151,7 +151,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf",
@@ -165,7 +165,7 @@
       "ocrUsed": false,
       "pageCount": 7,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf",
@@ -179,7 +179,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf",
@@ -195,7 +195,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf",
@@ -211,7 +211,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf",
@@ -227,7 +227,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf",
@@ -243,7 +243,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf",
@@ -273,7 +273,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf",
@@ -289,7 +289,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view": {
       "url": "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view",
@@ -305,7 +305,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.ceb.lk/front_img/tender_pdf": {
       "url": "https://www.ceb.lk/front_img/tender_pdf",
@@ -321,7 +321,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf",
@@ -336,7 +336,7 @@
       "ocrUsed": false,
       "pageCount": 12,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf",
@@ -352,7 +352,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf",
@@ -367,7 +367,7 @@
       "ocrUsed": false,
       "pageCount": 9,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf",
@@ -382,7 +382,7 @@
       "ocrUsed": false,
       "pageCount": 11,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf",
@@ -438,7 +438,7 @@
       "ocrUsed": false,
       "pageCount": 46,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf": {
       "url": "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf",
@@ -466,7 +466,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf",
@@ -480,7 +480,7 @@
       "ocrUsed": false,
       "pageCount": 128,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf",
@@ -495,7 +495,7 @@
       "ocrUsed": false,
       "pageCount": 10,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf",
@@ -509,7 +509,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "gdrive:1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7": {
       "url": "https://drive.google.com/file/d/1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7/view",
@@ -584,7 +584,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf",
@@ -598,7 +598,7 @@
       "ocrUsed": false,
       "pageCount": 79,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf",
@@ -612,7 +612,7 @@
       "ocrUsed": false,
       "pageCount": 78,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf",
@@ -626,7 +626,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf",
@@ -641,7 +641,7 @@
       "ocrUsed": false,
       "pageCount": 3,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf",
@@ -655,7 +655,7 @@
       "ocrUsed": false,
       "pageCount": 41,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf",
@@ -669,7 +669,7 @@
       "ocrUsed": false,
       "pageCount": 42,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf",
@@ -683,7 +683,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf",
@@ -697,7 +697,7 @@
       "ocrUsed": false,
       "pageCount": 50,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf",
@@ -711,7 +711,7 @@
       "ocrUsed": false,
       "pageCount": 130,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf",
@@ -725,7 +725,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf",
@@ -739,7 +739,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf",
@@ -753,7 +753,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf",
@@ -768,7 +768,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf",
@@ -782,7 +782,7 @@
       "ocrUsed": false,
       "pageCount": 114,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "gdrive:1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j": {
       "url": "https://drive.google.com/file/d/1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j/view",
@@ -859,7 +859,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-student-canteen-2026/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-student-canteen-2026/",
@@ -873,7 +873,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/ucsc-common-canteen/": {
       "url": "https://ucsc.cmb.ac.lk/ucsc-common-canteen/",
@@ -887,7 +887,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-canteen_b-2026/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-canteen_b-2026/",
@@ -901,7 +901,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-canteen-2024/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-for-ucsc-canteen-2024/",
@@ -915,7 +915,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/supply-delivery-installation-testing-maintenance-of-booklet-making-system-for-examination-division-at-ucsc/": {
       "url": "https://ucsc.cmb.ac.lk/supply-delivery-installation-testing-maintenance-of-booklet-making-system-for-examination-division-at-ucsc/",
@@ -929,7 +929,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/procurement-notice-supply-delivery-and-testing-of-pen-display-tablets-for-university-of-colombo-school-of-computing-tender-noucsc-g-ncb-dir-2021-010/": {
       "url": "https://ucsc.cmb.ac.lk/procurement-notice-supply-delivery-and-testing-of-pen-display-tablets-for-university-of-colombo-school-of-computing-tender-noucsc-g-ncb-dir-2021-010/",
@@ -943,7 +943,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-ucsc-canteen-2/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-ucsc-canteen-2/",
@@ -957,7 +957,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/procurement-notice-supply-delivery-installation-and-commissioning-and-testing-of-core-switch-servers-management-switches-data-protection-server-and-upgrade-vmware-cloud-for-network-operating-center/": {
       "url": "https://ucsc.cmb.ac.lk/procurement-notice-supply-delivery-installation-and-commissioning-and-testing-of-core-switch-servers-management-switches-data-protection-server-and-upgrade-vmware-cloud-for-network-operating-center/",
@@ -971,7 +971,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/supply-delivery-testing-of-pen-display-tablets-for-ucsc/": {
       "url": "https://ucsc.cmb.ac.lk/supply-delivery-testing-of-pen-display-tablets-for-ucsc/",
@@ -985,7 +985,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-ucsc-canteen/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-ucsc-canteen/",
@@ -999,7 +999,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/extension-notice-ceylon-petroleum-storage-terminals-ltd-procurement-of-integrity-assessment-of-02-no-s-18-dia-product-pipelines-from-spbm-to-muthurajawela-terminal-sri-lanka-by-in/": {
       "url": "https://www.slhcaust.org/extension-notice-ceylon-petroleum-storage-terminals-ltd-procurement-of-integrity-assessment-of-02-no-s-18-dia-product-pipelines-from-spbm-to-muthurajawela-terminal-sri-lanka-by-in/",
@@ -1013,7 +1013,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ucsc.cmb.ac.lk/tender-notice-sale/": {
       "url": "https://ucsc.cmb.ac.lk/tender-notice-sale/",
@@ -1027,7 +1027,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/tender-notice-commercial-explosive-fire-arms-and-ammunition-procurement-unit-cefap/": {
       "url": "https://www.slhcaust.org/tender-notice-commercial-explosive-fire-arms-and-ammunition-procurement-unit-cefap/",
@@ -1041,7 +1041,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/extension-notice-ceylon-petroleum-storage-terminals-ltd-supply-of-3-diameter-rtw-hoses-dry-disconnected-couplings-with-accessories-tender-ref-no-kpr-20a-2025/": {
       "url": "https://www.slhcaust.org/extension-notice-ceylon-petroleum-storage-terminals-ltd-supply-of-3-diameter-rtw-hoses-dry-disconnected-couplings-with-accessories-tender-ref-no-kpr-20a-2025/",
@@ -1055,7 +1055,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/invitation-for-bids-ifb-ceylon-petroleum-storage-terminals-limited-supply-of-02-nos-swivel-end-type-cylindrical-buoys-tender/": {
       "url": "https://www.slhcaust.org/invitation-for-bids-ifb-ceylon-petroleum-storage-terminals-limited-supply-of-02-nos-swivel-end-type-cylindrical-buoys-tender/",
@@ -1069,7 +1069,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/invitation-for-bids-sri-lanka-ports-authority-procurement-of-15-no-s-hybrid-straddle-carriers-for-the-east-container-terminal-of-the-port-of-colombo-procurement-no-ces-ep-05-pt-6706-mp-external/": {
       "url": "https://www.slhcaust.org/invitation-for-bids-sri-lanka-ports-authority-procurement-of-15-no-s-hybrid-straddle-carriers-for-the-east-container-terminal-of-the-port-of-colombo-procurement-no-ces-ep-05-pt-6706-mp-external/",
@@ -1083,7 +1083,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/procurement-notice-sri-lankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-delivery-of-05-apron-buses-large-economy-class-for-use-at-bandaranaike-international-airpo/": {
       "url": "https://www.slhcaust.org/procurement-notice-sri-lankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-delivery-of-05-apron-buses-large-economy-class-for-use-at-bandaranaike-international-airpo/",
@@ -1097,7 +1097,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/invitations-for-bids-ifb-ceylon-petroleum-storage-terminals-ltd-supply-of-3-diameter-rtw-hoses-and-dry-disconnected-couplings-with-accessories-tender-ref-no-kpr-20a-2025/": {
       "url": "https://www.slhcaust.org/invitations-for-bids-ifb-ceylon-petroleum-storage-terminals-ltd-supply-of-3-diameter-rtw-hoses-and-dry-disconnected-couplings-with-accessories-tender-ref-no-kpr-20a-2025/",
@@ -1111,7 +1111,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/invitation-for-bids-ifb-ceylon-petroleum-storage-terminals-ltd-tender-reference-no-s-kpr-30-2025-kpr-31-2025/": {
       "url": "https://www.slhcaust.org/invitation-for-bids-ifb-ceylon-petroleum-storage-terminals-ltd-tender-reference-no-s-kpr-30-2025-kpr-31-2025/",
@@ -1125,7 +1125,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/procurement-notice-srilankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-delivery-of-fifty-50-container-dollies-for-use-at-bandaranaike-international-airport/": {
       "url": "https://www.slhcaust.org/procurement-notice-srilankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-delivery-of-fifty-50-container-dollies-for-use-at-bandaranaike-international-airport/",
@@ -1139,7 +1139,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/addendum-notice-ceylon-petroleum-storage-terminals-ltd-supply-of-magnetic-flux-leakage-mfl-tank-floor-scanner-tender-reference-no-kpr-30-2025/": {
       "url": "https://www.slhcaust.org/addendum-notice-ceylon-petroleum-storage-terminals-ltd-supply-of-magnetic-flux-leakage-mfl-tank-floor-scanner-tender-reference-no-kpr-30-2025/",
@@ -1153,7 +1153,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/sri-lankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-and-delivery-of-05-apron-buses-large-economy-class-for-use-at-bandaranaike-international-airport-reference-no-gse/": {
       "url": "https://www.slhcaust.org/sri-lankan-airlines-ltd-invitation-for-submission-of-bids-for-the-tender-for-supply-and-delivery-of-05-apron-buses-large-economy-class-for-use-at-bandaranaike-international-airport-reference-no-gse/",
@@ -1167,7 +1167,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.slhcaust.org/coal-lightering-service-for-lakvijaya-power-plant-sri-lanka-from-mid-september-2025-to-mid-may-2027-season-2025-2026-and-season-2026-2027-bid-no-lcc-24-lt-1-r1/": {
       "url": "https://www.slhcaust.org/coal-lightering-service-for-lakvijaya-power-plant-sri-lanka-from-mid-september-2025-to-mid-may-2027-season-2025-2026-and-season-2026-2027-bid-no-lcc-24-lt-1-r1/",
@@ -1181,7 +1181,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.slhcaust.org/wp-content/uploads/2025/02/Lanka-Coal-Bid-No.-LCC24LT1-R1.pdf": {
       "url": "https://www.slhcaust.org/wp-content/uploads/2025/02/Lanka-Coal-Bid-No.-LCC24LT1-R1.pdf",
@@ -1197,7 +1197,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-polonnaruwa-matale-ampara-and-hambantota-districts-through-tender-procedure-lot-number-04-tender-number-pmb-2026-np-004/": {
       "url": "https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-polonnaruwa-matale-ampara-and-hambantota-districts-through-tender-procedure-lot-number-04-tender-number-pmb-2026-np-004/",
@@ -1211,7 +1211,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Cafeteria_Eng_20260310.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Cafeteria_Eng_20260310.pdf",
@@ -1227,7 +1227,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-anuradhapura-matale-puttalam-gampaha-and-kurunegala-districts-through-tender-procedure-lot-number-03-tender-number-pm/": {
       "url": "https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-anuradhapura-matale-puttalam-gampaha-and-kurunegala-districts-through-tender-procedure-lot-number-03-tender-number-pm/",
@@ -1241,7 +1241,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Gamapolawela_Raja_Ela_Scheme_2026-03-05__ENG.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Gamapolawela_Raja_Ela_Scheme_2026-03-05__ENG.pdf",
@@ -1271,7 +1271,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Guideline_for_Procurement_of_Works001.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Guideline_for_Procurement_of_Works001.pdf",
@@ -1287,7 +1287,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Plan.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Plan.pdf",
@@ -1303,7 +1303,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20for%20Agriculture%20Drones.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20for%20Agriculture%20Drones.pdf",
@@ -1317,7 +1317,7 @@
       "ocrUsed": false,
       "pageCount": 78,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RD%2053.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RD%2053.pdf",
@@ -1331,7 +1331,7 @@
       "ocrUsed": false,
       "pageCount": 117,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026.pdf",
@@ -1345,7 +1345,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026%20Duplicate.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026%20Duplicate.pdf",
@@ -1359,7 +1359,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Gully%20Bowser%20&%20Gully%20Sucker%20-%20CPD-%2004-452-2026%20Original.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Gully%20Bowser%20&%20Gully%20Sucker%20-%20CPD-%2004-452-2026%20Original.pdf",
@@ -1373,7 +1373,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027-Advertisment.pdf": {
       "url": "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027-Advertisment.pdf",
@@ -1387,7 +1387,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Gully%20Bowser%20&%20Gully%20Sucker%20-%20CPD-%2004-452-2026%20Duplicate.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Gully%20Bowser%20&%20Gully%20Sucker%20-%20CPD-%2004-452-2026%20Duplicate.pdf",
@@ -1401,7 +1401,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Garbage%20Compactor%20-%20CPD-%2004-1462-2026%20Original.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Garbage%20Compactor%20-%20CPD-%2004-1462-2026%20Original.pdf",
@@ -1415,7 +1415,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Garbage%20Compactor%20-%20CPD-%2004-1462-2026%20Duplicate.pdf": {
       "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20Garbage%20Compactor%20-%20CPD-%2004-1462-2026%20Duplicate.pdf",
@@ -1429,7 +1429,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/bid-document-for-surgical-items-dpc-14-02-2025.pdf": {
       "url": "https://www.spc.lk/pub/bid-document-for-surgical-items-dpc-14-02-2025.pdf",
@@ -1445,7 +1445,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027Application.pdf": {
       "url": "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027Application.pdf",
@@ -1459,7 +1459,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-26T21:05:26.054Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.cecb.lk/media-file/10580/CB-PO-NCB-2026-07.pdf": {
       "url": "https://www.cecb.lk/media-file/10580/CB-PO-NCB-2026-07.pdf",
@@ -1475,7 +1475,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/ICB_LICB-27-01-2026.pdf": {
       "url": "https://www.spc.lk/pub/ICB_LICB-27-01-2026.pdf",
@@ -1491,7 +1491,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/NEW-MPC-GLOBAL-TENDER-BOOK-ON-11-06-2024-final.pdf": {
       "url": "https://www.spc.lk/pub/NEW-MPC-GLOBAL-TENDER-BOOK-ON-11-06-2024-final.pdf",
@@ -1507,7 +1507,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/NCB_LNCB-21-01-2026.pdf": {
       "url": "https://www.spc.lk/pub/NCB_LNCB-21-01-2026.pdf",
@@ -1523,7 +1523,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/ICB-29-01-2026.pdf": {
       "url": "https://www.spc.lk/pub/ICB-29-01-2026.pdf",
@@ -1539,7 +1539,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/LNCB-Final-05-02-2026.pdf": {
       "url": "https://www.spc.lk/pub/LNCB-Final-05-02-2026.pdf",
@@ -1555,7 +1555,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/NCB-Final-05-02-2026.pdf": {
       "url": "https://www.spc.lk/pub/NCB-Final-05-02-2026.pdf",
@@ -1571,7 +1571,7 @@
       "extractedAt": "2026-12-26T21:05:26.054Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-batticaloa-trincomalee-kilinochchi-vavuniya-mullativu-and-mannar-districts-through-tender-procedure-lot-number-02-tende/": {
       "url": "https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-batticaloa-trincomalee-kilinochchi-vavuniya-mullativu-and-mannar-districts-through-tender-procedure-lot-number-02-tende/",
@@ -1585,7 +1585,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-ampara-hambantota-monaragala-and-ratnapura-districts-through-competitive-bidding-process-lot-01-tender-number-pmb-2026-n/": {
       "url": "https://agrimin.gov.lk/sale-of-15000-metric-tons-of-paddy-owned-by-the-paddy-marketing-board-in-ampara-hambantota-monaragala-and-ratnapura-districts-through-competitive-bidding-process-lot-01-tender-number-pmb-2026-n/",
@@ -1599,7 +1599,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://jfn.ac.lk/supply-installation-and-testing-of-cctv-surveillance-system-for-the-main-premises-hostels/": {
       "url": "https://jfn.ac.lk/supply-installation-and-testing-of-cctv-surveillance-system-for-the-main-premises-hostels/",
@@ -1613,7 +1613,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://jfn.ac.lk/procurement-ff-three-wheeler-uj-f-ncb-004-2026/": {
       "url": "https://jfn.ac.lk/procurement-ff-three-wheeler-uj-f-ncb-004-2026/",
@@ -1671,7 +1671,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://jfn.ac.lk/wp-content/uploads/2026/10/Photoluminescene-Spectrometer.pdf": {
       "url": "https://jfn.ac.lk/wp-content/uploads/2026/10/Photoluminescene-Spectrometer.pdf",
@@ -1727,7 +1727,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://jfn.ac.lk/invitation-for-bids-design-construction-and-commissioning-of-four-storied-hostel-building/": {
       "url": "https://jfn.ac.lk/invitation-for-bids-design-construction-and-commissioning-of-four-storied-hostel-building/",
@@ -1825,7 +1825,7 @@
       "ocrUsed": false,
       "pageCount": 116,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-canteen-services-help-zone-building/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-canteen-services-help-zone-building/",
@@ -1839,7 +1839,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://jfn.ac.lk/bid-procurement-of-board-room-furniture-for-senate-house-university-of-jaffna/": {
       "url": "https://jfn.ac.lk/bid-procurement-of-board-room-furniture-for-senate-house-university-of-jaffna/",
@@ -1867,7 +1867,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-renting-leasing-of-residences-buildings-for-hostel-purposes/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-renting-leasing-of-residences-buildings-for-hostel-purposes/",
@@ -1881,7 +1881,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-cwp-we2-12-2025-48-fim/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-cwp-we2-12-2025-48-fim/",
@@ -1895,7 +1895,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-fom-do-ucfm-ncb-2026-01/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-fom-do-ucfm-ncb-2026-01/",
@@ -1909,7 +1909,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/registration-of-suppliers/": {
       "url": "https://cmb.ac.lk/registration-of-suppliers/",
@@ -1923,7 +1923,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-photographic-coverage-2027/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-photographic-coverage-2027/",
@@ -1937,7 +1937,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-uoc-cwp-11-2025-47-fom-bh3/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-uoc-cwp-11-2025-47-fom-bh3/",
@@ -1951,7 +1951,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-faculty-of-graduate-studies-and-faculty-of-management-finance/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-faculty-of-graduate-studies-and-faculty-of-management-finance/",
@@ -1965,7 +1965,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-db-fgs-ncb-2026-01/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-db-fgs-ncb-2026-01/",
@@ -1979,7 +1979,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://np.gov.lk/pdf/2026/Irrigation/IFB%202026-13.pdf": {
       "url": "https://np.gov.lk/pdf/2026/Irrigation/IFB%202026-13.pdf",
@@ -2007,7 +2007,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.np.gov.lk/pdf/2026/Bids/Education/C14/tamil.pdf": {
       "url": "https://www.np.gov.lk/pdf/2026/Bids/Education/C14/tamil.pdf",
@@ -2023,7 +2023,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.np.gov.lk/pdf/2026/Bids/Education/sports/2026-02.pdf": {
       "url": "https://www.np.gov.lk/pdf/2026/Bids/Education/sports/2026-02.pdf",
@@ -2039,7 +2039,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.spc.lk/pub/LICB-29-01-2026.pdf": {
       "url": "https://www.spc.lk/pub/LICB-29-01-2026.pdf",
@@ -2055,7 +2055,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://np.gov.lk/pdf/2026/Irrigation/IFB%202026-12%202026.pdf": {
       "url": "https://np.gov.lk/pdf/2026/Irrigation/IFB%202026-12%202026.pdf",
@@ -2125,7 +2125,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_5_12142026124901.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_5_12142026124901.pdf",
@@ -2141,7 +2141,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/24_1_10_12142026124641.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/24_1_10_12142026124641.pdf",
@@ -2157,7 +2157,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G5_1_12142026130000.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G5_1_12142026130000.pdf",
@@ -2173,7 +2173,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G5_3_12142026125125.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G5_3_12142026125125.pdf",
@@ -2189,7 +2189,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1AF-Procurement-of-Adult-Manual-Blood-Pressure-Apparatus-and-Child-Manual-Blood-Pressure-Apparatus-for-Suwaseriya-Ambulances-1.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1AF-Procurement-of-Adult-Manual-Blood-Pressure-Apparatus-and-Child-Manual-Blood-Pressure-Apparatus-for-Suwaseriya-Ambulances-1.pdf",
@@ -2205,7 +2205,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.2AF-Procurement-of-BVM-Full-set-Adult-with-reservoir-bag-and-BVM-Full-set-pediatric-with-reservoir-bag-for-Suwaseriya-Ambulances.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.2AF-Procurement-of-BVM-Full-set-Adult-with-reservoir-bag-and-BVM-Full-set-pediatric-with-reservoir-bag-for-Suwaseriya-Ambulances.pdf",
@@ -2221,7 +2221,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.1AF-Procurement-of-Glucometer-and-Stethoscope-for-Suwaseriya-Ambulances.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.1AF-Procurement-of-Glucometer-and-Stethoscope-for-Suwaseriya-Ambulances.pdf",
@@ -2237,7 +2237,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.6-AF-Procurement-of-Ambulance-Autoloader-Stretcher-with-Stretcher-Mattress-Aluminum-Alloy-Scoop-Stretcher-and-Spinal-Board-with-Head-Immobilizer-and-Straps-for-Suwaseriya-Ambulances.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24.1.6-AF-Procurement-of-Ambulance-Autoloader-Stretcher-with-Stretcher-Mattress-Aluminum-Alloy-Scoop-Stretcher-and-Spinal-Board-with-Head-Immobilizer-and-Straps-for-Suwaseriya-Ambulances.pdf",
@@ -2253,7 +2253,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/d13391cf-a5b2-4119-8646-f71c2d062c8d": {
       "url": "https://www.treasury.gov.lk/api/file/d13391cf-a5b2-4119-8646-f71c2d062c8d",
@@ -2267,7 +2267,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G5.2AF-Procurement-of-Ambulance-Autoloader-Stretcher-with-Stretcher-Mattress-Aluminum-Alloy-Scoop-Stretcher-and-Spinal-Board-with-Head-Immobilizer-and-Straps-for-Suwaseriya-Ambulances.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G5.2AF-Procurement-of-Ambulance-Autoloader-Stretcher-with-Stretcher-Mattress-Aluminum-Alloy-Scoop-Stretcher-and-Spinal-Board-with-Head-Immobilizer-and-Straps-for-Suwaseriya-Ambulances.pdf",
@@ -2283,7 +2283,7 @@
       "extractedAt": "2026-12-27T04:19:39.052Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_8_26_2026.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_8_26_2026.pdf",
@@ -2297,7 +2297,7 @@
       "ocrUsed": true,
       "pageCount": 22,
       "extractedAt": "2026-12-27T04:19:39.052Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-pgim/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-pgim/",
@@ -2311,7 +2311,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/calling-quotations-for-providing-the-service-of-fruit-juice-bar/": {
       "url": "https://cmb.ac.lk/calling-quotations-for-providing-the-service-of-fruit-juice-bar/",
@@ -2325,7 +2325,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-uoc-cwp-04-2024-fmf-lh-30/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-uoc-cwp-04-2024-fmf-lh-30/",
@@ -2339,7 +2339,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-leasing-out-spaces-faculty-of-medicine/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-leasing-out-spaces-faculty-of-medicine/",
@@ -2353,7 +2353,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/invitation-for-bids-fom-ac-gf-ncb-2025-03/": {
       "url": "https://cmb.ac.lk/invitation-for-bids-fom-ac-gf-ncb-2025-03/",
@@ -2367,7 +2367,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://cmb.ac.lk/calling-quotations-for-providing-the-service-of-the-pastry-shop/": {
       "url": "https://cmb.ac.lk/calling-quotations-for-providing-the-service-of-the-pastry-shop/",
@@ -2381,7 +2381,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://ou.ac.lk/procurement-notice/": {
       "url": "https://ou.ac.lk/procurement-notice/",
@@ -2397,7 +2397,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.cecb.lk/renting-or-leasing-a-suitable-building-or-house-to-conduct-office-activities-and-provide-staff-accommodation-copy/": {
       "url": "https://www.cecb.lk/renting-or-leasing-a-suitable-building-or-house-to-conduct-office-activities-and-provide-staff-accommodation-copy/",
@@ -2411,7 +2411,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://www.cecb.lk/cecb-secures-first-international-consultancy-assignment-in-timor-leste/": {
       "url": "https://www.cecb.lk/cecb-secures-first-international-consultancy-assignment-in-timor-leste/",
@@ -2425,7 +2425,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-national-competitive-bidding-jaffna-thiruvalluvar-cultural-centre-trust/": {
       "url": "https://np.gov.lk/invitation-for-bid-national-competitive-bidding-jaffna-thiruvalluvar-cultural-centre-trust/",
@@ -2439,7 +2439,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-2026-30-department-of-health-services-northern-province/": {
       "url": "https://np.gov.lk/invitation-for-bid-2026-30-department-of-health-services-northern-province/",
@@ -2453,7 +2453,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-ifb-2026_04-ministry-of-health-indigenous-medicine-and-probation-and-child-care-services-northern-province/": {
       "url": "https://np.gov.lk/invitation-for-bids-ifb-2026_04-ministry-of-health-indigenous-medicine-and-probation-and-child-care-services-northern-province/",
@@ -2467,7 +2467,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-ifb-security-service-for-chief-secretarys-complex-2027/": {
       "url": "https://np.gov.lk/invitation-for-bids-ifb-security-service-for-chief-secretarys-complex-2027/",
@@ -2481,7 +2481,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-jica-funded-rural-infrastructure-development-project-in-emerging-regions-ridep-loan-no-sl-p116/": {
       "url": "https://np.gov.lk/invitation-for-bids-jica-funded-rural-infrastructure-development-project-in-emerging-regions-ridep-loan-no-sl-p116/",
@@ -2495,7 +2495,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-ifb-provincial-department-of-motor-traffic-northern-province/": {
       "url": "https://np.gov.lk/invitation-for-bids-ifb-provincial-department-of-motor-traffic-northern-province/",
@@ -2509,7 +2509,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-2026-24ifb-procurement-of-medical-equipment-provincial-department-of-health-services-np/": {
       "url": "https://np.gov.lk/invitation-for-bids-2026-24ifb-procurement-of-medical-equipment-provincial-department-of-health-services-np/",
@@ -2523,7 +2523,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-ifb-2026-03-department-of-probation-and-childcare-services-np/": {
       "url": "https://np.gov.lk/invitation-for-bid-ifb-2026-03-department-of-probation-and-childcare-services-np/",
@@ -2537,7 +2537,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-ifb-2026-22-provincial-department-of-health-services-northern-province/": {
       "url": "https://np.gov.lk/invitation-for-bid-ifb-2026-22-provincial-department-of-health-services-northern-province/",
@@ -2551,7 +2551,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bids-ifb-procurement-for-supply-of-a-camera-and-a-video-camera-ministry-of-education-cultural-affairs-sports-youth-affairs-northern-province/": {
       "url": "https://np.gov.lk/invitation-for-bids-ifb-procurement-for-supply-of-a-camera-and-a-video-camera-ministry-of-education-cultural-affairs-sports-youth-affairs-northern-province/",
@@ -2565,7 +2565,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-ifb-2026-10-department-of-irrigation-northern-provincial-council/": {
       "url": "https://np.gov.lk/invitation-for-bid-ifb-2026-10-department-of-irrigation-northern-provincial-council/",
@@ -2593,7 +2593,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://np.gov.lk/pdf/2026/Bids/Irrigation/IFB%202026-10.pdf": {
       "url": "https://np.gov.lk/pdf/2026/Bids/Irrigation/IFB%202026-10.pdf",
@@ -2621,7 +2621,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/addendum-invitation-for-bid-2026-08-provincial-department-of-health-services-np/": {
       "url": "https://np.gov.lk/addendum-invitation-for-bid-2026-08-provincial-department-of-health-services-np/",
@@ -2635,7 +2635,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-2026-01-ministry-of-health-np/": {
       "url": "https://np.gov.lk/invitation-for-bid-2026-01-ministry-of-health-np/",
@@ -2649,7 +2649,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "detail:https://np.gov.lk/invitation-for-bid-ifb-2026-05-valikamam-south-pradeshiya-sabha-council-fund/": {
       "url": "https://np.gov.lk/invitation-for-bid-ifb-2026-05-valikamam-south-pradeshiya-sabha-council-fund/",
@@ -2663,7 +2663,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf": {
       "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf",
@@ -2679,7 +2679,7 @@
       "extractedAt": "2026-12-27T04:24:57.986Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G_33_3_Ad.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G_33_3_Ad.pdf",
@@ -2693,7 +2693,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_9_27_2_26.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G24_1_9_27_2_26.pdf",
@@ -2708,7 +2708,7 @@
       "ocrUsed": true,
       "pageCount": 22,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/12/G37.1-IFB-with-extension.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/12/G37.1-IFB-with-extension.pdf",
@@ -2736,7 +2736,7 @@
       "ocrUsed": true,
       "pageCount": 22,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf": {
       "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf",
@@ -2752,7 +2752,7 @@
       "extractedAt": "2026-12-27T04:24:57.986Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/11/G18_RFQG.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/11/G18_RFQG.pdf",
@@ -2768,7 +2768,7 @@
       "extractedAt": "2026-12-27T04:24:57.986Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/11/PDF359.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/11/PDF359.pdf",
@@ -2798,7 +2798,7 @@
       "ocrUsed": false,
       "pageCount": 82,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/23e6310e-d19d-4cc8-a27b-b71ff5d92977": {
       "url": "https://www.treasury.gov.lk/api/file/23e6310e-d19d-4cc8-a27b-b71ff5d92977",
@@ -2812,7 +2812,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/5ae07d2a-dd87-45ff-b2cb-94fcc081940c": {
       "url": "https://www.treasury.gov.lk/api/file/5ae07d2a-dd87-45ff-b2cb-94fcc081940c",
@@ -2826,7 +2826,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/e83beaa2-f266-40b9-b471-4d25a89efcfa": {
       "url": "https://www.treasury.gov.lk/api/file/e83beaa2-f266-40b9-b471-4d25a89efcfa",
@@ -2840,7 +2840,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/11/IFB_G33_3_AF.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/11/IFB_G33_3_AF.pdf",
@@ -2854,7 +2854,7 @@
       "ocrUsed": false,
       "pageCount": 5,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/84acf7d0-c7fc-4325-bbe3-be8e769a0c01": {
       "url": "https://www.treasury.gov.lk/api/file/84acf7d0-c7fc-4325-bbe3-be8e769a0c01",
@@ -2868,7 +2868,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/10/IFB-2026_04-_Indian-Assisted-Health-Projects_NP.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/10/IFB-2026_04-_Indian-Assisted-Health-Projects_NP.pdf",
@@ -2911,7 +2911,7 @@
       "ocrUsed": true,
       "pageCount": 5,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/10/PDF743.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/10/PDF743.pdf",
@@ -2927,7 +2927,7 @@
       "ocrUsed": true,
       "pageCount": 5,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/21604847-7d5f-4298-a818-7b089fc93ba9": {
       "url": "https://www.treasury.gov.lk/api/file/21604847-7d5f-4298-a818-7b089fc93ba9",
@@ -2943,7 +2943,7 @@
       "extractedAt": "2026-12-27T04:24:57.986Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/2b954025-d196-4719-b6d4-6a4b357d24fa": {
       "url": "https://www.treasury.gov.lk/api/file/2b954025-d196-4719-b6d4-6a4b357d24fa",
@@ -2957,7 +2957,7 @@
       "ocrUsed": false,
       "pageCount": 35,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/10/Batch133.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/10/Batch133.pdf",
@@ -2985,7 +2985,7 @@
       "ocrUsed": false,
       "pageCount": 35,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.health.gov.lk/wp-content/uploads/2026/10/G_36_4_1_0022026110607.pdf": {
       "url": "https://www.health.gov.lk/wp-content/uploads/2026/10/G_36_4_1_0022026110607.pdf",
@@ -3001,7 +3001,7 @@
       "extractedAt": "2026-12-27T04:24:57.986Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     },
     "https://www.treasury.gov.lk/api/file/64c21d9c-c9a3-4ab7-aef7-919642b6326e": {
       "url": "https://www.treasury.gov.lk/api/file/64c21d9c-c9a3-4ab7-aef7-919642b6326e",
@@ -3015,7 +3015,456 @@
       "ocrUsed": false,
       "pageCount": 40,
       "extractedAt": "2026-12-27T04:24:57.986Z",
-      "lastUsedAt": "2026-12-27T04:24:57.986Z"
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "detail:https://www.emb-doha.gov.lk/posts/6b2e364f99c5bd05eb8f3d78": {
+      "url": "https://www.emb-doha.gov.lk/posts/6b2e364f99c5bd05eb8f3d78",
+      "sha256": "",
+      "text": "PDF_LINKS:[{\"url\":\"https://drive.google.com/file/d/14H9Rt2uGgEmTT4QaguhTltvZuVRSQxSk/preview\",\"title\":\"googledrive\"}]\nSri Lanka Ports AuthorityProcurementPrintInvitation for Expressions of Interest (EOI)- Sri Lanka Ports Authority",
+      "method": "html-structured",
+      "languages": [
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "detail:https://www.emb-doha.gov.lk/posts/6b27be6e762f835eba5d90b5": {
+      "url": "https://www.emb-doha.gov.lk/posts/6b27be6e762f835eba5d90b5",
+      "sha256": "",
+      "text": "Electricity Generation Lanka Private Limited (EGL)ProcurementPrintInvites for Bids (IFB) - Electricity Generation Lanka Private Limited (EGL)",
+      "method": "html-structured",
+      "languages": [
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "detail:https://www.emb-doha.gov.lk/posts/6b2b71b899c5bd05eb2c4121": {
+      "url": "https://www.emb-doha.gov.lk/posts/6b2b71b899c5bd05eb2c4121",
+      "sha256": "",
+      "text": "PDF_LINKS:[{\"url\":\"https://drive.google.com/file/d/1tAw18oVHQyQBpzry5WbNauRgVSz_OLR1/preview\",\"title\":\"googledrive\"},{\"url\":\"https://drive.google.com/file/d/1G8sOgNskTKtF8FFe699BcS2WsQuRLlad/preview\",\"title\":\"googledrive\"}]\nIssuance of Clarification & Addendum - Ceylon Petroleum CorporationProcurementPrintInvitation for Bids - Ceylon Petroleum CorporationMarine Breakaway Couplings with Floats (B/88/2026)02 Nos. 18\" Mooring Hawser with Thimbles for Crude Oil SPBM (B/87/2026) Answers to Clarifications",
+      "method": "html-structured",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "detail:https://www.emb-doha.gov.lk/posts/6b277589762f835eba522aa2": {
+      "url": "https://www.emb-doha.gov.lk/posts/6b277589762f835eba522aa2",
+      "sha256": "",
+      "text": "PDF_LINKS:[{\"url\":\"https://drive.google.com/file/d/1y1wVL_iujUbZWGlAPdA6qau3jAiEb3GI/preview\",\"title\":\"googledrive\"}]\nNational Insurance Trust FundProcurementPrintInvitation for Bids (IFB)- National Insurance Trust Fund",
+      "method": "html-structured",
+      "languages": [
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/8e8fcc92-89c6-4800-a624-b922d461d54e": {
+      "url": "https://www.treasury.gov.lk/api/file/8e8fcc92-89c6-4800-a624-b922d461d54e",
+      "sha256": "b5c653443707e4626230",
+      "text": "Ministry of Finance, Planning and Economic Development PROCUREMENT DOCUMENT (National Competitive Bidding Procedure) Procurement of 100 Nos. Brand New 4000L Gully Emptier IFB No: MOF/NCB/18/71-I/2026 Volume I Chairman Standing High Level Procurement Committee Ministry of Finance, Planning and Economic Development Lotus Road Colombo 01 October 2026 1 Section I. Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS), issues these Bidding Documents for the supply of Goods and Related Services incidental thereto as specified in Section V, Schedule of Requirements. The name and identification number of this procurement are specified in the BDS. The name, identification, and number of lots (individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bidding Documents: (a) The term “in writing” means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; (b) if the context so requires, “singular” means “plural” and vice versa; and (c) “Day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the bidders is drawn to the following guidelines of the Procurement Guidelines published by National Procurement Agency: ▪ Parties associated with Procurement Actions, namely, suppliers/contractors and officials shall ensure that they maintain strict confidentiality throughout the process; ▪ Officials shall refrain from receiving any personal gain from any Procurement Action. No gifts or inducement shall be accepted. Suppliers/contractors are liable to be disqualified from the bidding process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the objectivity of an official. 3.2 The Purchaser requires the bidders, suppliers, contractors, and consultants to observe the highest standard of ethics during the procurement and execution of such contracts. In pursuit of this policy: (a) “Corrupt practice” means the offering, giving, receiving, or soliciting, directly or indirectly, of anything of value to influence the action of a public 2 official in the procurement process or in contract execution; (b) “fraudulent practice” means a misrepresentation or omission of facts in order to influence a procurement process or the execution of a contract; (c) “collusive practice” means a scheme or arrangement between two or more bidders, with or without the knowledge of the Purchaser to establish bid prices at artificial, noncompetitive levels; and (d) “coercive practice” means harming or threatening to harm, directly or indirectly, persons or their property to influence their participation in the procurement process or affect the execution of a contract. 3.3 If the Purchaser found any unethical practices as stipulated under ITB Clause 3.2, the Purchaser will reject a bid, if it is found that a Bidder directly or through an agent, engaged in corrupt, fraudulent, collusive or coercive practices in competing for the Contract in question. 4. Eligible Bidders 4.1 All bidders shall possess legal rights to supply the Goods under this contract. 4.2 A Bidder shall not have a conflict of interest. All bidders found to have conflict of interest shall be disqualified. Bidders may be considered to have a conflict of interest with one or more parties in this bidding process, if they: (a) are or have been associated in the past, with a firm or any of its affiliates which have been engaged by the Purchaser to provide consulting services for the preparation of the design, specifications, and other documents to be used for the procurement of the goods to be purchased under these Bidding Documents ; or (b) submit more than one bid in this bidding process. However, this does not limit the participation of subcontractors in more than one bid. 4.3 A Bidder that is under a declaration of ineligibility by the National Procurement Agency (NPA), at the date of submission of bids or at the date of contract award, shall be disqualified. The list of debarred firms is available at the Website of NPA, www.npa.gov.lk . 4.4 Foreign Bidder may submit a bid only if so stated in the in the BDS. 3 5. Eligible Goods and Related Services 6. Sections of Bidding Documents All goods supplied under this contract shall be complied with applicable standards stipulated by the Sri Lanka Standards Institute (SLSI). In the absence of such standards, the Goods supplied shall be complied to other internationally accepted standards. Contents of Bidding Documents 6.1 The Bidding Documents consist of 2 Volumes, which include all the sections indicated below, and should be read in conjunction with any addendum issued in accordance with ITB Clause 8. Volume 1 • Section I. Instructions to Bidders (ITB) • Section VI. Conditions of Contract (CC) • Section VIII. Contract Forms Volume 2 • Section II. Bidding Data Sheet (BDS) • Section III. Evaluation and Qualification Criteria • Section IV. Bidding Forms • Section V. Schedule of Requirements • Section VII. Contract Data • Invitation For Bid",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 35,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "detail:https://www.emb-doha.gov.lk/posts/6b27be6b762f835eba5d903d": {
+      "url": "https://www.emb-doha.gov.lk/posts/6b27be6b762f835eba5d903d",
+      "sha256": "",
+      "text": "PDF_LINKS:[{\"url\":\"https://drive.google.com/file/d/1S7cGmqmC7l55BmWHDS-mJOiO89E-kBJv/preview\",\"title\":\"googledrive\"}]\nMinistry of Transport, Highways & Urban DevelopmentProcurementPrintInvites for Submission of Expression of Interest- Ministry of Transport, Highways & Urban Development",
+      "method": "html-structured",
+      "languages": [
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/0d86f4bb-679d-4826-9682-c102b0398b2a": {
+      "url": "https://www.treasury.gov.lk/api/file/0d86f4bb-679d-4826-9682-c102b0398b2a",
+      "sha256": "a7e0e00dd4e7d88b2b91",
+      "text": "Ministry of Finance, Planning and Economic Development PROCUREMENT DOCUMENT (National Competitive Bidding Procedure) Procurement of 100 Nos. All in one Computers and 30 Nos. Laptops IFB No: MOF/NCB/22/95/2026 Volume I Secretary, Ministry of Finance, Planning and Economic Development, Lotus road, Colombo 01. September 2026 1 Section I. Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS), issues these Bidding Documents for the supply of Goods and Related Services incidental thereto as specified in Section V, Schedule of Requirements. The name and identification number of this procurement are specified in the BDS. The name, identification, and number of lots (individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bidding Documents: (a) The term “in writing” means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; (b) if the context so requires, “singular” means “plural” and vice versa; and (c) “Day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the bidders is drawn to the following guidelines of the Procurement Guidelines published by National Procurement Agency: ▪ Parties associated with Procurement Actions, namely, suppliers/contractors and officials shall ensure that they maintain strict confidentiality throughout the process; ▪ Officials shall refrain from receiving any personal gain from any Procurement Action. No gifts or inducement shall be accepted. Suppliers/contractors are liable to be disqualified from the bidding process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the objectivity of an official. 3.2 The Purchaser requires the bidders, suppliers, contractors, and consultants to observe the highest standard of ethics during the procurement and execution of such contracts. In pursuit of this policy: (a) “Corrupt practice” means the offering, giving, receiving, or soliciting, directly or indirectly, of anything of value to influence the action of a public 2 official in the procurement process or in contract execution; (b) “fraudulent practice” means a misrepresentation or omission of facts in order to influence a procurement process or the execution of a contract; (c) “collusive practice” means a scheme or arrangement between two or more bidders, with or without the knowledge of the Purchaser to establish bid prices at artificial, noncompetitive levels; and (d) “coercive practice” means harming or threatening to harm, directly or indirectly, persons or their property to influence their participation in the procurement process or affect the execution of a contract. 3.3 If the Purchaser found any unethical practices as stipulated under ITB Clause 3.2, the Purchaser will reject a bid, if it is found that a Bidder directly or through an agent, engaged in corrupt, fraudulent, collusive or coercive practices in competing for the Contract in question. 4. Eligible Bidders 4.1 All bidders shall possess legal rights to supply the Goods under this contract. 4.2 A Bidder shall not have a conflict of interest. All bidders found to have conflict of interest shall be disqualified. Bidders may be considered to have a conflict of interest with one or more parties in this bidding process, if they: (a) are or have been associated in the past, with a firm or any of its affiliates which have been engaged by the Purchaser to provide consulting services for the preparation of the design, specifications, and other documents to be used for the procurement of the goods to be purchased under these Bidding Documents ; or (b) submit more than one bid in this bidding process. However, this does not limit the participation of subcontractors in more than one bid. 4.3 A Bidder that is under a declaration of ineligibility by the National Procurement Agency (NPA), at the date of submission of bids or at the date of contract award, shall be disqualified. The list of debarred firms is available at the Website of NPA, www.npa.gov.lk . 4.4 Foreign Bidder may submit a bid only if so stated in the in the BDS. 3 5. Eligible Goods and Related Services 6. Sections of Bidding Documents All goods supplied under this contract shall be complied with applicable standards stipulated by the Sri Lanka Standards Institute (SLSI). In the absence of such standards, the Goods supplied shall be complied to other internationally accepted standards. Contents of Bidding Documents 6.1 The Bidding Documents consist of 2 Volumes, which include all the sections indicated below, and should be read in conjunction with any addendum issued in accordance with ITB Clause 8. Volume 1  Section I. Instructions to Bidders (ITB)  Section VI. Conditions of Contract (CC)  Section VIII. Contract Forms Volume 2  Section II. Bidding Data Sheet (BDS)  Section III. Evaluation and Qualification Criteria  Section IV. Bidding Forms  Section V. Schedule of Requirements  Section VII. Contract Data  Invitation For Bid",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 35,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/26ca4246-f009-4064-b9b8-ec97a3564f88": {
+      "url": "https://www.treasury.gov.lk/api/file/26ca4246-f009-4064-b9b8-ec97a3564f88",
+      "sha256": "072d4c21b7ffa144478d",
+      "text": "Ministry of Finance, Planning and Economic Development PROCUREMENT DOCUMENT (National Competitive Bidding Procedure) Procurement of 160 Nos. Brand New Tippers IFB No: MOF/NCB/18/71 - IV/2026 Volume I Chairman Standing High Level Procurement Committee Ministry of Finance, Planning and Economic Development Lotus Road Colombo 01 September 2026 1 Section I. Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS), issues these Bidding Documents for the supply of Goods and Related Services incidental thereto as specified in Section V, Schedule of Requirements. The name and identification number of this procurement are specified in the BDS. The name, identification, and number of lots (individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bidding Documents: (a) The term “in writing” means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; (b) if the context so requires, “singular” means “plural” and vice versa; and (c) “Day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the bidders is drawn to the following guidelines of the Procurement Guidelines published by National Procurement Agency: ▪ Parties associated with Procurement Actions, namely, suppliers/contractors and officials shall ensure that they maintain strict confidentiality throughout the process; ▪ Officials shall refrain from receiving any personal gain from any Procurement Action. No gifts or inducement shall be accepted. Suppliers/contractors are liable to be disqualified from the bidding process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the objectivity of an official. 3.2 The Purchaser requires the bidders, suppliers, contractors, and consultants to observe the highest standard of ethics during the procurement and execution of such contracts. In pursuit of this policy: (a) “Corrupt practice” means the offering, giving, receiving, or soliciting, directly or indirectly, of anything of value to influence the action of a public 2 official in the procurement process or in contract execution; (b) “fraudulent practice” means a misrepresentation or omission of facts in order to influence a procurement process or the execution of a contract; (c) “collusive practice” means a scheme or arrangement between two or more bidders, with or without the knowledge of the Purchaser to establish bid prices at artificial, noncompetitive levels; and (d) “coercive practice” means harming or threatening to harm, directly or indirectly, persons or their property to influence their participation in the procurement process or affect the execution of a contract. 3.3 If the Purchaser found any unethical practices as stipulated under ITB Clause 3.2, the Purchaser will reject a bid, if it is found that a Bidder directly or through an agent, engaged in corrupt, fraudulent, collusive or coercive practices in competing for the Contract in question. 4. Eligible Bidders 4.1 All bidders shall possess legal rights to supply the Goods under this contract. 4.2 A Bidder shall not have a conflict of interest. All bidders found to have conflict of interest shall be disqualified. Bidders may be considered to have a conflict of interest with one or more parties in this bidding process, if they: (a) are or have been associated in the past, with a firm or any of its affiliates which have been engaged by the Purchaser to provide consulting services for the preparation of the design, specifications, and other documents to be used for the procurement of the goods to be purchased under these Bidding Documents ; or (b) submit more than one bid in this bidding process. However, this does not limit the participation of subcontractors in more than one bid. 4.3 A Bidder that is under a declaration of ineligibility by the National Procurement Agency (NPA), at the date of submission of bids or at the date of contract award, shall be disqualified. The list of debarred firms is available at the Website of NPA, www.npa.gov.lk . 4.4 Foreign Bidder may submit a bid only if so stated in the in the BDS. 3 5. Eligible Goods and Related Services 6. Sections of Bidding Documents All goods supplied under this contract shall be complied with applicable standards stipulated by the Sri Lanka Standards Institute (SLSI). In the absence of such standards, the Goods supplied shall be complied to other internationally accepted standards. Contents of Bidding Documents 6.1 The Bidding Documents consist of 2 Volumes, which include all the sections indicated below, and should be read in conjunction with any addendum issued in accordance with ITB Clause 8. Volume 1  Section I. Instructions to Bidders (ITB)  Section VI. Conditions of Contract (CC)  Section VIII. Contract Forms Volume 2  Section II. Bidding Data Sheet (BDS)  Section III. Evaluation and Qualification Criteria  Section IV. Bidding Forms  Section V. Schedule of Requirements  Section VII. Contract Data  Invitation For Bid",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 35,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.health.gov.lk/wp-content/uploads/2026/09/Supply-of-Cleaning-Service-2027-2029-pdf-ADDENDUM.pdf": {
+      "url": "https://www.health.gov.lk/wp-content/uploads/2026/09/Supply-of-Cleaning-Service-2027-2029-pdf-ADDENDUM.pdf",
+      "sha256": "f3d8ba278492215aa2c2",
+      "text": "වංශ඾ෝධිත ඇමුණුම -01 ශවෞඛ්‍ය ශ නනම ධය මම තය ං඾ය න තික තරඟක රී ඼ංසු කැ඲වීම යටශේ ශරෝශල් වශ ශවෞඛ්‍ය යයතන ව඲ශ ිරිසිදු ිරරීශ ශව ලය වැඳයීම - 2027-2029 මනු මංකය වංශ඾ෝධනය ලන ශකොටව,ිරටුල ශ මනු මංකය වංශ඾ෝධන 01. I ශකොටව. ඼ංසුකරුලන් ව඲ශ ලන උඳශදව් (ITB) ිරටු මංක 5හි ITB 13.1 “඼ංසු ඉදිිසඳේ කරන්න විිදන් ඼ංසු ඉදිිසඳේ ිරරීශ ශඳෝර්මය ලන III ශකොටශව ඇතුෂේ ඼ංසු මයු ඳත්‍රය ශ මශනුතේ යකතති ඳත්‍ර ා විත කර ඉදිිසඳේ කෂ යුතුය.ශමම ශඳෝර්මය එහි යකතතිශේ ිරිදඳු ශලනවක් ශනොමැතිල ව පූර්ණ කෂ යුතු මතර,යශේ඾ක ිරළිගනු ශනො඼ැශේ.මල඾ය ිදයුමම ශතොරතුරු වැඳයීම මනිල ර්යය ශේ.” ශ඼ව වංශ඾ෝධනය ිරරීම. 02. ිරටු මංක 18 හි II ශකොටව-඼ංසු දේත ඳත්‍රික ල (BDS) 33.4-4 ඳැශැදිලි ිරරීම - ශරෝශල් කමිටුල යන්ශනන් මදශව් ලන්ශන් ශරෝශල් මධයක්඿ විිදන් ඳේ කරනු ඼ැබූ ර නය නි඼ධ රීන්ශගන් වමන්විත කමිටුලිර. 03. IV ශකොටව - මල඾යත උඳශල්ඛ්‍නය ිරටු මංක 40 හි ිරිසිදු ිරරීශ ශව ලය වැඳයීම - ඼ංසු ඇගයීම (ඇමුණුම IV) ම තතක ශේ ඼ංසු ඇගයීම ශලනුලට Check List යන්න ඇතුෂේ ිරරීමටේ තුන් ලන තීරශේ ඼ංසුකරු 1 යන්න ඉලේ ිරරීම ශ඼ව වංශ඾ෝධනය ිරරීම. 04. V ශකොටව - ශකොන්ත්‍ර ේතුශේ ශකොන්ශේිද ිරටු මංක 56 හි 4.6.1 “ශරෝශ඼/යයතනශේ ශව ල මල඾යත ලයට මනුල ශව ලකයන් වැඳයීම ශකොන්ත්‍ර ේකරුශව ලගමකමක් ලන මතර මල඾යත උඳශල්ඛ්‍නශේ (IV ශකොටව) මංක 3 ඼ැයිව්තුල මනුල ගණනය කර ශ්‍රම ිරිසලැය ශකොන්ත්‍ර ේකරු විිදන් ඉදිිසඳේ කෂ යුතු මතර මලම දදනික ව ම නය ශ්‍රම ිරිසලැය ප්‍රම ණයට මුවශලන් ශ්‍රම ිරිසලැය ව඲ශන් කරමින් ඉදිිසඳේ කරන ඼ංසු ප්‍රතිා ර ේමක ශනොලන ඼ංසු ශව වෂක කටයුතු කරනු ඼ැශේ.” ශ඼ව වංශ඾ෝධනය ිරරීම. 05. ඼ංසු දැන්වීම ඇතුළු ශරෝශල් න මය ව඲ශන් ලන මශනුතේ ව්ථ නයන්හි “දඹුල්඼ මූලික ශරෝශ඼ වශ මහියංගනය මූලික ශරෝශ඼ “ ශ඼ව වංශ඾ෝධනය ිරරීම. 01. දඹුල්඼ මූලික ශරෝශශල් ඼ංසු ලියවිල්ශල් IV ශකොටව - මල඾යත උඳශල්ඛ්‍නශයහි ිරටු මංක 33 හි ිරිසිදු ිරිසශ ශව ල ල වැඳයීම ව඲ශ ඳිසක්඿කයන්/ශව ලකයන් ශයදවිය යුතු යක රය (ඇමුණුම I) ලගුශලහි ක කරුලන්ශව එකතුල 19 ක් වශ ලැඩ ඳරීක්඿කයින් වංඛ්‍ය ල 1ක් ශ඼ව වංශ඾ෝධනය කර මි඼ ගණන් ඉදිිසඳේ කෂ යුතුය. 02. ම තශල් දිව්ත්‍රික් මශ ශරෝශශල් ිරටු මංක 25,33 හි 39හි යකතති ඼ංසු ලියවිල්ශල් ඳශත ඳිසදි වංශ඾ෝධනය ලන බල. (ඇමුණුම A) ඼ංසු ලියවිල්ශල් ව඲ශන්ල ඇති යක රය වංශ඾ෝධනය විය යුතු යක රය ලැඩ ඳරීක්඿කයන් වංඛ්‍ය ල 03 03 ක කරුලන් වංඛ්‍ය ල 87 77 ලැඩ ඳරීක්඿කයන් ව඲ශ ව ම නය මතික ඼ ඳැය ගණන 93879 3231 ලැඩ ඳරීක්඿කයන් ව඲ශ විශ඾ ඿ මතික ඼ ඳැය ගණන 1386 54 ක කරුලන් ව඲ශ ව ම නය මතික ඼ ඳැය ගණන 3231 82929 ක කරුලන් ව඲ශ විශ඾ ඿ මතික ඼ ඳැය ගණන 54 1386 03. දිව ශරෝශ඼-ක඲ න ඼ංසු ලියවිල්ශල් III ශකොටව - ිරිසිදු ිරරීශ ශව ල ල ව඲ශ ඼ංසුකරුලන් විිදන් ඉදිිසඳේ කරනු ඼බන ල ර්ෂික ිරිසලැය ශල්ඛ්‍නයහි (ිරටු මංක 25) ක කරුලන් වංඛ්‍ය ල - 28 ක් වශ ලැඩ ඳරීක්඿කයන් වංඛ්‍ය ල - 4 ක් ශ඼ව වංශ඾ෝධනය කර මි඼ ගණන් ඉදිිසඳේ කෂ යුතුය. (ඇමුණුම B) 04. මහියංගනය මූලික ශරෝශශල් ිරිසිදු ිරරීශ ශව ලය වැඳයීම ව බන්ධශයන් ලන ශකොන්ත්‍ර ේ ක ඼ මාම ල 2027.07.01 ිදට 2029.12.31 දක්ල ශේ. ඇමුණුම -A ම තශල් දිව්ත්‍රික් මශ ශරෝශ඼ 2. ිරිසිදු ිරරීශ ශව ල ල ව඲ශ ඼ංසුකරුලන් විිදන් ඉදිිසඳේ කරනු ඼බන ල ර්ෂික ිරිසලැය ශල්ඛ්‍නය 1. දිනකට ඳැය 09 බැගින් ලර්඿යක (දින 365) ක ඼යක් ව඲ශ ශව ලශේ ශයදවිය යුතු ශව ලක වංඛ්‍ය ල 1.1 ලැඩ ඳරීක්඿කයන් වංඛ්‍ය ල 03 1.2 ක කරුලන් වංඛ්‍ය ල 77 2. ශව ලශේ ශයදවිය යුතු මතික ඼ ඳැය ගණන 2.1 ලැඩ ඳරීක්඿කයන් ව඲ශ ව ම නය මතික ඼ ඳැය ගණන 3231 2.2 ලැඩ ඳරීක්඿කයන් ව඲ශ විශ඾ ඿ මතික ඼ ඳැය ගණන 54 2.3 ක කරුලන් ව඲ශ ව ම නය මතික ඼ ඳැය ගණන 82929 2.4 ක කරුලන් ව඲ශ විශ඾ ඿ මතික ඼ ඳැය ගණන 1386 3. දදනික ව ම නය ශ්‍රම ිරිසලැය රුිරයල් (ලැට් රහිත) 3.1 ලැඩ ඳරීක්඿කශයුත ව඲ශ මලම දදනික ව ම නය ශ්‍රම ිරිසලැය 3.2 ක කරුශලුත ව඲ශ මලම දදනික ව ම නය ශ්‍රම ිරිසලැය 4. මතික ඼ ව඲ශ ලන ිරිසලැය රුිරයල් (ලැට් රහිත) 4.1 ලැඩ ඳරීක්඿කශයුත ව඲ශ ව ම නය මතික ඼ ඳැයක් ව඲ශ ිරිසලැය 4.2 ලැඩ ඳරීක්඿කශයුත ව඲ශ විශ඾ ඿ මතික ඼ ඳැයක් ව඲ශ ිරිසලැය 4.3 ක කරුශලුත ව඲ශ ව ම නය මතික ඼ ඳැයක් ව඲ශ ිරිසලැය 4.4 ක කරුශලුත ව඲ශ විශ඾ ඿ මතික ඼ ඳැයක් ව඲ශ ිරිසලැය 5. ව ම නය ල ර්ෂික මුළු ශ්‍රම ිරිසලැය රුිරයල් (ලැට් රහිත) 5.1 නියමිත ඳරීක්඿කයින් ව඲ශ ව පූර්ණ ල ර්ෂික ශ්‍රම ිරිසලැය 5.2 නියමිත ක කරුලන් ව඲ශ ව පූර්ණ ල ර්ෂික ශ්‍රම ිරිසලැය 5.3 ඳරීක්඿කයින් ව඲ශ ව ම නය මතික ඼ ිරිසලැය 5.4 ඳරීක්඿කයින් ව඲ශ විශ඾ ඿ මතික ඼ ිරිසලැය 5.5 ක කරුලන් ව඲ශ ව ම නය මතික ඼ ිරිසලැය 5.6 ක කරුලන් ව඲ශ විශ඾ ඿ මතික ඼ ිරිසලැය ලැටුප් වශ මතික ඼ ව඲ශ මුළු වියදම 6. ශලනේ ශඳොු ක ර්යය ිරිසලැය ව඲ශ ල ර්ෂික ිරිසලැය I ශව ලක නඩේතුල ව඲ශ ලන ිරිසලැය (ශ්‍රම ිරිසලැය ශැර) II ල ර්ෂිකල වැඳයිය යුතු උඳකරණ ිරිසලැය III ඼ ාය (මනිල ර්යශයන් ඇතු඼ේ කෂ යුතුය.) IV ිරිසිදු ිරරීශ කටයුතු ව඲ශ ා විත කරනු ඼බන යන්ශත්‍රෝඳකරණ ව඲ශ ලන ඉන්ධන ිරිසලැය ශඳොු ක ර්යය ිරිසලැය ව඲ශ මුළු එකතුල ශඳොු ක ර්ය ිරිසලැය මුළු ශ්‍රම ිරිසලැශයන් ප්‍රති඾තයක් ශ඼ව 07. ල ර්ෂික මුළු ිරිසලැය (ඉ඼ක්කශමන්) - (ඉශත 05+06) ව පූර්ණ ලර්඿ තුනක (03) ක ඼ය ව඲ශ මුළු ිරිසලැය (ඉ඼ක්කශමන්) (07*3) ව පූර්ණ ලර්඿ තුනක (03) ක ඼ය ව඲ශ මුළු ිරිසලැය (මුතශරන්) ය ිරිද ලට්ටමක් ඼බ ශේ න ඒ ිරළිබ඲ විව්තර විව්තරය ප්‍රම ණය ................................................................... ඼ංසුකරුශව මේවන (රබර් මුද්‍ර ල තබන්න)",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 7,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.health.gov.lk/wp-content/uploads/2026/09/Batch106.pdf": {
+      "url": "https://www.health.gov.lk/wp-content/uploads/2026/09/Batch106.pdf",
+      "sha256": "d5d92013110494f714a4",
+      "text": "Request for Quotation for Goods (RFQG) Document Procurement of General Furniture, Computer Tables and Chairs to establish a Computer Training lab for MSD - G 36.4 (AF) Health System Enhancement Project — Additional Financing Contract reference: HSEP(AF)/PMU/PRO/G36.4/12/2025 Page 1 of 30 REQUEST FOR QUOTATION - GOODS (RFQG) Project Title: Health System Enhancement Project under the Ministry of Health & Mass Media (MOH & MM) Source of Funding: Asian Development Bank (ADB) Name of Procurement: Procurement of General Furniture, Computer Tables and Chairs to establish a Computer Training lab for MSD - G 36.4 (AF) Contract Ref: HSEP(AF)/PMU/PRO/G36.4/12/2025 Date of Issue of Request: 24L' September 2026 To:.................................... Sir/Madam: 1The Project Director of HSEP, MoH & MM (Purchaser) hereby requests you to submit price quotation(s) for the supply of the following items to establish a Computer Training lab for MSD, Lot No Item No Description of Items Quantity (Nos) 1 Executive Table 01 2 Executive Chair 01 3 Four-seater work station 01 4 High Back Chair 02 1 5 Low Back Chair 02 6 Visitors Chair 02 7 Glass Half Door cupboard 01 8 Office cupboard 02 9 Dinning suit 03 1 Computer Chair 32 2 2 Computer Table32 You may quote for one lot or multiple lots, or all lots. You must quote for all items of a lot of this request. Each lot shall be evaluated and a contract awarded separately to the firm (s) offering the lowest evaluated price for each lot. To assist you in the preparation of your price quotation we enclose the necessary Supply and Delivery Schedule, Technical Specifications, Form of Quotation, and draft Contract. 2If you/your firm, however, falls under any of the following conditions, your proposal shall not be considered you/your firm are/is not a citizen/national of an ADB member country [List of ADB member country attached as Annex 01], or you/your firm have/has been associated with the firm that prepared the design and specifications, or engaged in the preparation of the Project for which the contract that is subject of this request for quotations was identified, or Page 2 of 30• • • you/your firm are/is owned by the Purchaser, or you/your firm are/is currently sanctioned or temporarily suspended by the Asian Development Bank fora violation of its Anticorruption Policy (1998, as amended to date), or the importation of goods or services from your country or any payment to persons or entities in your country is prohibited in compliance with a decision of the United Nations Security Council under Chapter VII of the Charter of the United Nations. To be qualified, you must have experience as a manufacturer or authorized supplier of the items covered by this Request for Quotation and, as evidence, you must also attach a document of your experience as supplier in at least one contract in the last 3 years of a size and nature similar to the General Furniture. Your quotation should be submitted in accordance with the following instructions, procedures, and the terms and conditions of the Contract. Preparation of Quotations (a) Your price quotation/(s) shall be for all the items as described in attached documents and submitted only in the attached Form of Quotation with the priced Supply, Delivery and Price Schedule. The currency of quoted prices and payment shall be Sri Lankan Rupees. The prices should be quoted for supply and delivery to the locations indicated in the \"delivery schedule\". And should be accompanied by adequate technical documentation and catalogue(s) and other printed materials or pertinent information (in English language) for each item quoted, including names and addresses of firms providing after sales service facilities in Sri Lanka. You shall submit only one set of quotations for the above items. Your quotation must be typed or written in indelible ink and shall be signed by you or your authorized representative. Without a signature in your Form of Quotation, your quotation will not be considered further. You shall submit one original of the Form of Quotation, and clearly marked \"Original\". In addition, you shall also submit one copy marked as \"COPY\". In case of any discrepancy between the Original and Copy, the original shall prevail. Your quotation(s) should be valid for a period of 60 days from the deadline for submission of the quotation/(s) as indicated below. If you withdraw your quotation during the validity period and/or refuse to accept the award of a contract when and if awarded, then you will be excluded from the list of Suppliers for the project for two years Submission and Opening Your Form of Quotation with the Price Schedule, Supply and Delivery Schedule should be .submitted on or before 10th October 2026 at 11.30 Hrs. with the required documents that should be signed, sealed in an envelope, and addressed to and delivered to the following address: Purchasers Address Project Director Health System Enhancement Project 3/19, Kynsey Road, Colombo 08, Sri Lanka. Telephone (+94) 112 697 173 Web www.hsep.lk Quotation shall be opened in public, in the presence of participating suppliers' representatives who choose to attend on 1051 October 2026 at 1130 Hrs. and at the following address. Health System Enhancement Project 3/19, Kynsey Road, Colombo 08, Sri Lanka. 0 Page 3 of 30 Evaluation and Comparison (h) Quotations determined to be substantially responsive to this Request for Quotation will be evaluated by comparison of their offer prices. A quotation is not substantially responsive if it contains material deviations or reservations to the terms, conditions, and specifications in this Request for Quotation. (i) In evaluating the quotations, the Purchaser will adjust for any arithmetical errors as follows'. where there is a discrepancy between amounts in figures and in words, the amount in words will govern; and where there is a discrepancy between the unit rate and the line-item total resulting from multiplying the unit rate by the quantity, the unit rate as quoted will govern. If you refuse to accept the correction, your quotation will be rejected. Award of Contract (j) The Purchaser shall award the contract to the Supplier whose quotation has been determined to be substantially responsive to this Request for Quotation and who has offered the lowest price quotation. (k) The Supplier whose quotation has been accepted will be notified by the Purchaser within 60 days from the date of submission of quotation through the return of a copy of the Form of Quotation with Acceptance signed by the authorized representative of the Purchaser. The successful Supplier shall sign the Contract governed by the Contract Terms and Conditions Further information can be obtained from: Name: Project Director Address : Health System Enhancement Project 3/19, Kynsey Road, Colombo 08 Telephone : (+94) 112 697 173 FAX (+94) 112 697 163 Web : 'nvvw.hsep.lk Email muhsep.lk The Purchaser intends to apply funds from the Asian Development Bank (ADB) for eligible payments under the Contract resulting from this Request for Quotation. Under ADB s Anticorruption Policy (1998, as amended to date), suppliers shall observe the highest standard of ethics during the procurement and execution of such contracts. ADB may reject a proposal for award, and may impose sanctions or other remedial actions on parties involved, if it determines that the supplier recommended for award or any other party, directly or through an agent, has engaged in corrupt, fraudulent, collusive, coercive, or obstructive practices or other integrity violations in competing for, or in executing, the Contract. At the time of submission of your quotation, you should not be in ADB's sanctions list. A firm/individual shall not be eligible to participate in any procurement activities under an ADB-financed, -administered, or -supported project while under temporary suspension or debarment by ADS pursuant to its Anti-corruption Policy, whether such debarment was directly imposed by A",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 6,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/3ed492f9-ff09-4315-b3c5-29f21d55f48f": {
+      "url": "https://www.treasury.gov.lk/api/file/3ed492f9-ff09-4315-b3c5-29f21d55f48f",
+      "sha256": "b0f614e396c076aa568f",
+      "text": "1 | P a g e Obtaining a Building on Rent or Lease Basis for the Ministry of Finance, Planning and Economic Development Invitation for Bids No: MOF/NCB/04/81/2026 The Ministry of Finance, Planning and Economic Development, presently located at The Secretariat, Colombo 01, intends to obtain suitable office premises on a rental basis to meet its additional office space requirements. Accordingly, Chairman, Ministry Minor Procurement Committee now invites sealed Bids from Building Owners/Lease Holders of suitable office premises located in Colombo City, preferably within approximately 03 kilometers from the Ministry of Finance, Planning and Economic Development, The Secretariat, Colombo 01. The premises should be suitable, safe, convenient and easily accessible for use as office accommodation by the Ministry. The required premises will be taken on rent for a period of Three (03) years. The required office space shall comprise a total usable effective floor area of approximately 20,000 square feet, which may be accommodated either at a single location or separate locations, with each location providing a minimum usable effective floor area of 10,000 square feet. A complete set of Bidding Documents in English Language may be purchased by interested Building Owners/Lease Holders on submission of a written application and upon payment of a nonrefundable fee of Sri Lankan Rupees 35,000.00 during office hours from 9.00 a.m. to 3.00 p.m. on working days from 11.09.2026 to 01.10.2026 the office of the Account Branch, UG Floor, Treasury New Building, The Secretariat, Colombo 01. The method of payment will be by cash. Bidding documents are also available on Ministry of Finance, Planning and Economic Development website www.treasury.gov.lk only for inspection purposes. Interested Building Owners/Lease Holders may obtain further information from Account Branch, UG Floor, Treasury New Building, The Secretariat, Colombo 01. Telephone: 011-2484535/011-2484600 (Ext 1446/1430/4118), email: camof000@gmail.com 2 | P a g e Sealed Bids with all relevant details must be delivered to Chief Accountant, Ministry of Finance, Planning and Economic Development, Account Branch, UG Floor, Treasury New Building, The Secretariat, Colombo 01. to be received at or before 1400 Hrs (2.00 P.M) on 02.10.2026. All Bids must be accompanied by Bid Securities in the form of a Bank Guarantee using the format given with the Bidding Documents or Bank Drafts issued by Commercial Bank registered in Sri Lanka issued in favour Secretary, Ministry of Finance in the amount of Sri Lankan Rupees Five Hundred Thousand (LKR 500,000.00) as follows. The bid security shall be valid up to 150 days from the date of bid opening. No. Description Bid Security Value 01. Effective floor area 10,000 Rs. 250,000.00 02. Effective floor area 20,000 Rs. 500,000.00 Pre bid meeting will be held on 21.09.2026 at 2.00 p.m. at Ministry of Finance, Planning and Economic Development, Account Branch, UG Floor, Treasury New Building, The Secretariat, Colombo 01. Ministry of Finance, Planning and Economic Development has the right to accept or reject any Bid without adducing any reasons and Ministry of Finance, Planning and Economic Development will not be responsible for any costs or any expenses incurred by the prospective Building Owners/Lease Holders in connection with the preparation or delivery of Bids. Chairman Ministry Minor Procurement Committee Ministry of Finance, Planning and Economic Development, The Secretariat, Colombo 01. 11.09.2026",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.health.gov.lk/wp-content/uploads/2026/09/PDF889.pdf": {
+      "url": "https://www.health.gov.lk/wp-content/uploads/2026/09/PDF889.pdf",
+      "sha256": "ca6ddd3cb3db6431f8a2",
+      "text": "ச்‌ MINISTRY OF HEALTH & INDIGENOUS MEDICAL SERVICES WIJAYA KUMARATUNGA MEMORIAL HOSPITAL, SEEDUWA REGISTRATION OF SUPPLIERS FOR THE YEAR - 2027 Applications are here by invited from manufacturers, authorized dealers, registered cooperative societies, Govt. institutions, reputed commercial institutions and persons to be registered with this hospital for the supply of following goods and services for the year 2027. PROVISION OF GOODS 1. Medical Equipment 2. Eye (Ophthalmic) surgical equipment 3. Supply of Laboratory Equipment 4. Eye Surgery Accessories and Related Drugs 5.General Surgery Accessories and Related Drugs 6. Laboratory Chemicals and Lab consumables 7. Radiology Accessories 8. Dental surgical equipment and consumables 9. Drugs and surgical consumables 10. X —ray films and ECG Accessories 11. Repairing of surgical instruments (all models) 12. Stationery 13. Preparing Institutional Identity Cards 14, Printing X-ray covers, Medicinal (drug) covers, Cards & Books 15. Garbage bags 16. Consumables A (dry batteries, razor blades, distilled water, Toilet Paper, Cotton bud packet) 17. Consumables B (Soap, Hand Wash, Lysol, Vim Powder and Liquid, Teepol, Morten & Detergent Items etc. 18. Building Maintenance items (Hardware items) 19. Supply of hospital linen and curtain materials 20. Supply of electrical equipment 21. Supply and repairing of Furniture (wooden, steel and iron) 22. Supply of air-conditioners 23. Supply of computers and Accessories 24. Medical Gases ( O2, 14120, CO2,Com.Air ) 25. Supply of Ink, Toners, Cartridge, Ribbon 26. Supply of Vehicle Battery, Tyres & other vehicle parts 27. Supply of Plastic Items & Stencil Steel Items PROVISION OF SERVICES 28. Repairing & Servicing of Computers & related computer equipment 29. Vehicle air-conditioning repair 30. Vehicle electrical work 31. Vehicle engines Repair and other works 32. Vehicle tinkering & painting 33. Repairing of electrical equipment 34. Repair, Services & Maintenance of Air-Conditioners 35. Supply of suitable vehicle for transportation of drugs and passenger service on hire basis (lorry, car and van) 36. Gully Bowser supplying service for removal of sewerage 37. Provision of clinical and sanitary waste material removal services 38. Selling of discarded plastic, glass bottles, Cardboard & coconut Shells | ல்‌ t, Applications can be obtained on producing of the following documents and making a non-refundable fee of Rs.1,000/= for each above mentioned series to the hospital from 01.09.2026 up to 01.10.2026 from 9.00 a.m to 3.00 p.m (Except public holidays and weekends) 1. A written request to Chairman, Procurement Committee of the Wijaya Kumaratunga Memorial Hospital, Seeduwa. 2. Photo Copy of the Business Registration Certificate 3. Photo Copy of the VAT Active letter (Please note that this process should be followed by an authorized officer of the organization & not through courier person.) Duly perfected applications with Cash Receipt should be sent by registered post or by Hand to be received on or before 02.11.2026 to the following address, caption. “Registration of supplies for the year 2027 - Category No................” marked on the top left hand corner of the envelope. If you need any clarification, please contact Administrative Officer via Telephone Number 011-2258862 -- 64. Chairman. Regional Procurement Committee, Wijaya Kumaratunga Memorial Hospital, Seeduwa.",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/c3ad676d-56cc-45f1-88b9-c5395798e914": {
+      "url": "https://www.treasury.gov.lk/api/file/c3ad676d-56cc-45f1-88b9-c5395798e914",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf": {
+      "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf": {
+      "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf": {
+      "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://slpost.gov.lk/wp-content/uploads/2026/09/suuppluregistraion2027.pdf": {
+      "url": "https://slpost.gov.lk/wp-content/uploads/2026/09/suuppluregistraion2027.pdf",
+      "sha256": "e634bf0e844ccab7018a",
+      "text": "තැපැල් දෙපාර්තදේන්තුව සැපයුේකරුවන්ත ලියාපදිංචි කිරීම - 2027 තැපැල් දෙපාර්තදේන්තුදේ අවශ්‍යතා සඳහා භාණ්ඩ හා දසේවා ප්‍රසේපාෙනදේදී දවළඳදපාල මිල සැඳහුේ ක්‍රමය යටදේ මිල ගණන්ත කැඳවා එම අවශ්‍යතාවයන්ත සපුරා ගැනීම පිණිස සුදුසු සැපයුේකරුවන්ත පහත සෙහන්ත පළාේ වලින්ත ලියාපදිංචි කරනු ලැදේ. ලියාපදිංචි කරනු ලබන පළාත් : A. බසේනාහිර පළාත D. මධ්‍යම පළාත G. උුරු මැෙ පළාත B. ඌව පළාත E. උුරු පළාත H. ෙකුණු පළාත C. නැදගනහිර පළාත F. වයඹ පළාත I. සබරගමු පළාත ලියාපදිංචි කරනු ලබන භාණ්ඩ හා දසේවා අයිතම භාණ්ඩ අයිතමයන්ත 01. ලිපි ද්‍රවය 02. විදුලි උපාිංග 03. පරිගණක යන්තර (Desktop, Tab, Laptop) 04. පරිගණක අමතර දකාටසේ 05. පරිගණක මෘදුකාිංග 06. මුද්‍රණ යන්තර (Printer, Scanner, Photocopy machine) 07. කාර්යාල යන්තර උපකරණ සහ උපාිංග 08. කිරුේ මිණුේ උපකරණ 09. තැපැල් මළු වැසීම සඳහා අවශ්‍ය ද්‍රවය (දතල්ගාර ලණු, ටින්ත දඩාකට්, මුද්‍රා ලාකඩ ,ඊයේ මුද්‍රා සහ ආරක්ෂිත ප්ලාසේටික්ෂ මුද්‍රා) 10. විෂබීජ නාශ්‍ක දයර හා සනීපාරක්ෂෂක ද්‍රවය 11. දගාඩනැඟිලි ද්‍රවය 12. කාර්යාලීය ගෘහ භාණ්ඩ (Office Furniture) 13. වායු සමීකරණ යන්තර 14. රබර් මුද්‍රා, දන මුද්‍රා හා දපාලිමර් මුද්‍රා 15. පිේතල මුද්‍රා (තැපැල් මළු වැසීම සෙහා භාවිතා කරනු ලබන පිේතල මුද්‍රා) 16. තැපැල් මුද්‍රා යන්තර සෙහා තින්තත (Frama, FM-100 සහ Posmart යන්තර සඳහා) 17. කැන්තවසේ දරද සහ Polypropylene 18. මළු මහන මැින්ත 19. දපාලිසැක්ෂ මළු 20. කැන්තවසේ මළු/ සචල් මළු/සේ මළු ඇුළු සියලුම වර්ගදේ බෑග් 21. නිල ඇඳුේ සඳහා දරද 22. මසා නිම කල නිල ඇඳුේ 23. සපේු සහ දේසේ 24. කුඩ, වැහි කබා, දතාප්පි 25. සියළුම වර්ගදේ වාහන සඳහා ටයර්, ටියුේ හා බැටරි 26. සියලු වර්ගදේ දමෝටර් රථ අමතර දකාටසේ 27. තෑගි භාණ්ඩ හා ප්‍රවර්ධ්‍න භාණ්ඩ (ටී ෂර්ට්/ කැප්/ බෑග්/ සමරු ඵලක ආදය මුද්‍රණය කිරීම) 28. ඇුලත ඇසුරුේ සහිත කවර (Padded Envelop) සහ පාර්සල් ඇසුරුේ දපට්ටි සැපයීම ( Corrugated Boxes ඇුළුව) 29. මුද්ෙර සුරැකුේ දපාේ,මුල් දන කවර සුරැකුේ දපාේ, මුද්ෙර ඇසුරුේ පේ හා මුද්ෙර රඳවන 30. දපාලිතීන්ත ආශ්‍රිත නිශ්‍ේපාෙන/ දසදලෝද ේන්ත (මුද්ෙර හා සමරු පත්‍රිකා රඳවන) 31. දජනදර්ටර 32. දරද ලණු දබෝල 33. ලිහිසි දතල් 34. ෙැවි දතල් 35. දන මුද්‍රා තැටි හා දන මුද්‍රා දකාට්ට 36. දන මුද්‍රා තීන්තත 37. ඇඟිලි සලකුණු යන්තර 38. මුද්‍රිත අයිතම 39. ඉදකිරීේ ක්ෂදෂේරයට අොළ යන්තර සූර සහ දමවලේ (Tools) 40. පුද්ගලික ආරක්ෂෂණ උපකරණ (Personal Protection Equipment – PPE) 41. ගෘහ උපකරණ හා මුළුතැන්තදගයි උපකරණ (Home Appliances & Kitchen Appliances) දසේවා හා ඉදකිරීේ අයිතමයන්ත 1. දගාඩනැගිලි අළුේවැඩියාව,කාර්යාල දවන්ත කිරීම, ජල නල පද්ධ්‍තිය අළුේවැඩියාව, විදුලි පද්ධ්‍ති අළුේවැඩියා හා සුළු නඩේු කටයුු - රු.20,000,000.00 ක උපරිමයක්ෂ ෙක්ෂවා සහ ඉදකරීේ කර්මාන්තත සිංවර්ධ්‍න අධිකාරී විසින්ත නිකුේ කරනු ලබන සහතිකය (CIDA) සමඟ අයදුේපත ඉදරිපේ කළ යුුය 2. පරිගණක මෘදුකාිංග 3. නාම පුවරු සැකසීම/ මුද්ෙර පුවරු අළුේවැඩියා කිරීම 4. නිල ඇඳුේ මැසීම 5.වාහන අළුේවැඩියාව - යාන්තත්‍රික වැඩ, ඩීසල් දපාේප අළුේවැඩියා කිරීම හා දසේවා කිරීම 6.වාහන අළුේවැඩියාව - වාහන වායු සමීකරණ අළුේවැඩියා කිරීම හා දසේවා කිරීම 7. වාහන අළුේවැඩියාව - වාහන ටින්තකරින්ත හා දප්න්තට් වැඩ 8. වාහන අළුේවැඩියාව - වාහන කුෂන්ත වැඩ හා අප්දහාසේි වැඩ 9. වාහන දසේවා කිරීම හා දසේදීම 10. පාපැද, යුරුපැද සහ ත්‍රිදරෝෙ රථ අළුේවැඩියාව 11. පරිගණක අළුේවැඩියා කිරීම හා නඩේුව, ඡායා පිටපේ යන්තර/ යුරුලියන/ දරෝනිදයෝ යන්තර අළුේවැඩියා කිරීම හා නඩේුව හා දසේවා කිරීම. 12. වායු සමීකරණ යන්තර අළුේවැඩියා කිරීම හා දසේවා කිරීම 13.පුටු විවීම, කාර්යාලීය උපකරණ (ලී සහ වාදන්ත ඇුළුව) අළුේවැඩියාව හා නඩේුව කිරුේ මිණුේ උපකරණ අළුේවැඩියාව හා නඩේුව 14.ලී හා දකාන්තීට් ලියුේ දපට්ටි සැකසීම හා අළුේවැඩියා කිරීම 15. සිිංහල/ දෙමළ/ ඉිංග්‍රීසි භාෂා වලින්ත මුද්‍රණ කටයුු සිදුකිරීම ( විසිුරු තිළිණපේ. ලිපි කවර, මුල්දන කවර, විවිධ්‍ වර්ගදේ දපාේ, ෙැන්තවීේ, දපෝරම ආදය) 16. බාර්දකෝඩ් දල්බල් මුද්‍රණය 17. තැපැල් මළු සහ තැපැල් භාණ්ඩ ප්‍රවාහනය සඳහා අවශ්‍ය වාහන කුලී පෙනම මත සැපයීම 18. ප්‍රචාරක හා ප්‍රවර්ධ්‍න කටයුු/ නිර්මාණාේමක සැලසුේ හා ආකෘති ඉදකිරීම 19. ආහාරපාන හා දක්ෂටරින්ත පහසුකේ සැපයිම 20. තැපැල් මුද්‍රා යන්තර අළුේවැඩියාකිරිම (Frama, FM-100 සහ Posmart යන්තර සඳහා) 21. කාර්යාල සඳහා තිරදරද සැපයීම 22. මීයන්ත, දේයන්ත හා කෘමි පාලනය (Pest Control) 23. සේටිකර් මුද්‍රණය 24. සනීපාරක්ෂෂක දසේවා (තැපැල් මූලසේථාන කාර්යාලය සඳහා පමණි) 25. කුෂන්ත පුටු අළුේවැඩියාව (Cushion Works) 26. ආරක්ෂෂක දසේවා 27. මළු මත අකුරු මුද්‍රණයට Screen Printing සැපයීම 28. ඡායාපිටපේ යන්තර කුලී පෙනම මත සැපයීම 29. ගිනි නිවන උපකරණ සැපයීම හා නැවත පිරවීම. 30. අර්ධ්‍ වාදන්ත තනි දපාරව යුරු සපයා ගැනීම. 31. කටු ඇමුණුේ යන්තර සඳහා කේි දරෝල් සපයා ගැනීම. 32. CCTV පද්ධ්‍ති සැකසීම. 33. ඇඟිලි සලකුණු යන්තර සැපයීම. 34. කාර්යාල සහ දගාඩනැගිලි අභයන්තතර අලිංකරණය සඳහා වන උපදද්ශ්‍න දසේවා සහ එම කාර්යයන්ත (Interior Design & Supply) 35. දගාඩනැගිලි ඉදකිරීම (සෘජු දකාන්තරාේ දහෝ Design Build ක්‍රමදේෙය යටදේ) 36. දසෝලා පද්ධ්‍ති (Solar Systems) සවිකිරීම සහ නඩේු කිරීම. 37. ඩිජිටල් නාමපුවරු සැකසීම (Name Board) 38. ලයිට් දබෝඩ් (Light Boards) සහ විවෘත කිරීදේ ඵලක (Opening Plaques) සැකසීම. 39. උේසව කළමනාකරණය, ශ්‍රවය හා ෙෘශ්‍ය මාධ්‍ය උපකරණ දසේවා සැපයීම. ඉල්ුේ කිරීම සෙහා සුදුසුකේ - සැපයුේකරුවන්ත ලියාපදිංචි කිරීදේ දකාන්තදේසි - 1. වයාපාරය ශ්‍රී ලිංකාදේ ලියාපදිංචි කර තිිය යුුය. (අයදුේපත සමඟ ලියාපදිංචි කිරීේ සහතිකදේ පිටපතක්ෂ ඉදරිපේ කල යුුය.) 2. මිල ගණන්ත කැඳවීදේදී සලකා බලනු ලබන්තදන්ත ඒ ඒ ආයතන ලියාපදිංචි වූ පළාේ හා සැපයුේ කාණ්ඩය වන බැවින්ත ආයතනය ලියාපදිංචි වන කාණ්ඩය හා පළාේ පැහැදලිව සඳහන්ත කල යුුය. 3. අයදුේපේ ඉදරිපේ කල යුේදේ ඇමුණුම 01 හි ආකෘතියට අනුව සැකසූ ඉල්ලුේපේ මගින්ත පමණි. අසේූර්ණ අයදුේපේ ප්‍රතික්ෂදෂේප කරනු ලැදේ. 4. ලියාපදිංචිය සඳහා ඉදරිපේ දකදරන අයදුේපේ සලකා බලා අයදුේකරුවන්තදග් දයෝගයතාවය පිළිබඳ තහවුරු කිරීදමන්ත පසු දෙපාර්තදේන්තු සැපයුේකරුවකු දලස ලියාපදිංචි කරනු ලැදේ. 5. වයාජ ලියවිලි ඉදරිපේ කිරීදමන්ත සැපයුේකරුවන්ත දලස ලියාපදිංචි වන අයදුේකරුවන්ත සේබන්තධ්‍දයන්ත ෙැඩි නීතිමය පියවර ගනු ලැදේ. 6. යේ අයිතමයන්ත යටදේ ලියාපදිංචි වී සිටින සැපයුේකරුවන්ත අුරින්ත එක්ෂ සැපයුේකරුදවකුදගන්ත, සැපයුේකරුවන්ත කිහිප දෙදනකුදග් දහෝ සියලු ලියාපදිංචි සැපයුේකරුවන්තදගන්ත මිල ගණන්ත කැඳවා සැපයුේ ලබා ගැනීමට දහෝ අවශ්‍යතාවය පරිද ලියාපදිංචි සැපයුේකරුවන්තදග් නාමාල්ඛනදයන්ත බැහැර සැපයුේකරුවන්තදගන්ත මිල ගණන්ත කැඳවා සැපයුේ ලබා ගැනීමටෙ තැපැල්පතිවරයා දවත බලය පවතී. එම බලය තැපැල්පතිවරයා විසින්ත අවශ්‍යතාවය හා සුදුසුකම අනුව භාවිත කළ හැකි, අභිදයෝගයට ලක්ෂ කළ දනාහැකි දකාන්තදද්සි විරහිත බලයකි. 7. යේ සැපයුේකරුදවකුදග් සැපයීේ දුර්වල මට්ටමක පවතීනේෙ සැපයීේ කිරීදේදී යේ විංචා සහගත ක්‍රියාවක දහෝ යේ අක්‍රමිකතාවයක දයදුනා යැයි තැපැල්පතිවරයාට හැඟී යන්තදන්තනේෙ එවැනි සැපයුේකරුවන්ත අසාදු දල්ඛන ගතකර සැපයුේකරුවන්තදග් නාම දල්ඛනදයන්ත නම කපා හැරීදේ සේූර්ණ බලය තැපැල්පති සුදේ. 8. සැපයුේකරුවන්ත ලියාපදිංචි කිරීම හා ලියාපදිංචි කළ සැපයුේකරුවන්තදග් සැපයුම ලබා ගැනීම සේබන්තධ්‍දයන්ත රජය දේ ෙක්ෂවා නිකුේ කර ඇති හා ඉදරිදේදී නිකුේ කල හැකි නීති දරගුලාසි හා උපදෙසේවලට යටේව ලියාපදිංචි සැපයුේකරුවන්ත සේබන්තධ්‍දයන්ත කටයුු කරනු ලැදේ. තවෙ, සැපයුේකරුවන්තදග් නාම දල්ඛනදේ දහෝ ලියාපදිංචි සැපයුේකරුවන්තදග් සැපයුේ ලබාගැනීදේ දකාන්තදද්සි ක්‍රියාපටිපාටි වල දවනසේකේ සිදු කිරීදේ සේූර්ණ බලය දෙපාර්තදේන්තුව සුදේ. 9. යේ ඇණවුමක්ෂ ලබාදීදමන්ත පසු දන 30ක දගවීේ කාලයක්ෂ ලබා දය යුු අතර, අොල ඇණවුම සපයා දීදේ දී ෙැරීමට සිදුවන ප්‍රවාහන ආදී යේ අමතර වියෙමක්ෂ දේ නේ එය සැපයුේකරු විසින්ත ෙැරිය යුුය. 10. එක්ෂ පළාතක්ෂ සඳහා ලියාපදිංචි ගාසේුව රු.1000.00 (පළාේ එකක්ෂ දහෝ කිහිපයක්ෂ සෙහා ලියාපදිංචි විය හැක) එක්ෂ අයිතමයක්ෂ සඳහා ගාසේුව රු.500.00කි. (විෙුත් මුෙල් ඇනවුමක් තැපැල්පති නමින්ත මුලසේථාන තැපැල් කාර්යාලදයන්ත මාරුකර ගත හැකි හැකි වන පරිද දහෝ මුලසේථානදේ සරප් දවත මුෙලින්ත දගවීම සිදු කළ හැකිය). ඔබදග් අයදුේපේ ආෙර්ශ්‍ අයදුේපත අනුව සකසා 2026.10.23 දන ප.ව.2.00 ට දපර ලැදබන දසේ ගණකාධිකාරී(ප්‍රසේපාෙන), ප්‍රසේපාෙන අිංශ්‍ය, (06 වන මහල) තැපැල් මුලසේථානය, 310, ඩී.ආර්.විජයවර්ධ්‍න මාවත, දකාළඹ 01000 යන ලිපිනයට ලියාපදිංචි තැපෑදලන්ත එවීමට දහෝ එම ලිපිනදයහි තබා ඇති දටන්තඩර් දපට්ටියට බහාලීමට පිළිවන. අයදුේපේ බහාලන කවරදේ ඉහල වේ දකළවදර් \"සැපයුේකරුවන්ත ලියාපදිංචි කිරීම 2027 \" යනුදවන්ත සඳහන්ත කළ යුුය. දේ සේබන්තධ්‍දයන්ත වැඩි දතාරුරු 011 4927249 දුරකථනදයන්ත \"ගණකාධිකාරී (ප්‍රසේපාෙන) \" ඇමතීදමන්ත ලබා ගත හැක. තැපැල්පති, තැපැල් මුලසේථානය, 310,ඩී.ආර්.විජයවර්ධ්‍න මාවත, දකාළඹ 01000, 2026.09.22",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 6,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf": {
+      "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf": {
+      "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf": {
+      "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.health.gov.lk/wp-content/uploads/2026/08/IFB_Endoscope_G2.19-25.08.2026.pdf": {
+      "url": "https://www.health.gov.lk/wp-content/uploads/2026/08/IFB_Endoscope_G2.19-25.08.2026.pdf",
+      "sha256": "0fb037049026bad074fa",
+      "text": "Invitation for Bids GOVERNMENT OF THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA MINISTRY OF HEALTH AND MASS MEDIA Date 25 August 2026 Loan No. and Title of the Project L 4121-SRI: Health System Enhancement Project (Additional Financing) Contract No. and Title of the Procurement HSEP(AF)/PMU/PRO/G2.19/38/2022/RB Procurement of Medical Equipment for Bio Medical Engineering Service – Endoscope (Re-Bidding) - G 2.19 (AF) Deadline for Submission of Bids Before 1030 Hrs on 22 September 2026 1. The Democratic Socialist Republic of Sri Lanka has received financing from the Asian Development Bank (ADB) toward the cost of Health System Enhancement Project - Additional Financing, and it intends to apply part of the proceeds of this financing to payments under the contracts named above. Bidding is open to bidders from eligible source countries of ADB. 2. The Ministry of Health and Mass Media (the Purchaser) invites sealed bids from eligible bidders for the procurement of following Goods. A brief description of the types of good is below: Package No. Brief Description of Goods Quantity G-2.19 (AF) Endoscope 05 Nos 3. The Successful Bidder must deliver Goods to the locations mentioned in the delivery and completion schedule in the Bidding Document. Also, delivery, installation, and commissioning must be completed within 120 days from the signing of the contract and introductory training to the technical staff on the use of the equipment should be arranged before the commissioning. 4. Limited Competitive Bidding (LCB) will be conducted in accordance with ADB’s Single Stage: Single Envelope bidding procedure and is open to all bidders from eligible countries as described in the Bidding Document. The eligibility rules and procedures of ADB will govern the bidding process. 5. Only eligible bidders with the following key qualifications should participate in this bidding and the qualification criteria are more completely described in the Bidding Document: • Successful completion as the main supplier within the last 7 years of at least one Medical Equipment contract valued for LKR 175.00 Mn; • Minimum Average Annual Turnover of LKR 440.00 Mn. calculated as total payments received by the Bidder for contracts completed or under execution over the last 3 years. • Historical Financial Performance - Submission of audited financial statements for the last three years (2023/2024, 2024/2025 and 2025/2026) to demonstrate the current soundness of the Bidder’s financial position. As a minimum, the Bidder’s net worth for the last year calculated as the difference between total assets and total liabilities should be positive. 6. To obtain further information and inspect the Bidding Documents free of charge from 0900 Hrs to 1500 Hrs on working days, the bidders should contact: The Chairman - Project Procurement Committee, Health System Enhancement Project – Additional Financing, No.3/19, Kynsey Road, Colombo 8, Sri Lanka. Telephone Number: +94 112 697 173 Fax: +94 112 697 163 E-mail: pmu@hsep.lk 7. A pre-bid meeting shall take place at 1100 Hrs on 07 September 2026 at the above address conducted by the Employer. All bidders are strongly advised to attend this pre-bid meeting. 8. To purchase the Bidding Document in English, eligible bidders should submit a written request/- application to the address above requesting the Bidding Document for the Procurement of Medical Equipment for Bio Medical Engineering Service – Endoscope (Re-Bidding)- G 2.19 (AF) for the Health System Enhancement Project – Additional Financing and pay a nonrefundable fee of LKR 37,000.00 on or before 1500 Hrs on 21 September 2026. 9. The method of payment will be in cash, from 0900Hrs to 1500 Hrs on working days or pay by direct deposit to the bank account name: Health System Enhancement Project-Additional Financing (Counterpart), account number: 7040799 at Bank of Ceylon. 10. The Bidding Document may also be sent by airmail for overseas delivery and surface mail or courier for local delivery with an additional fee of US$ 100 and LKR 15,000.00 respectively in addition to the nonrefundable fee stated under para 8. No liability will be accepted for loss or late delivery. 11. Bids shall be delivered to the address given in para 6 above on or before 1030 Hrs on 22 September 2026 together with the Bid Security as specified in the bidding document. If the Bid Security is submitted in a form of a Bank Guarantee, it shall be issued using the format given in the Section 4 of Bidding forms by a Commercial Bank approved by the Central Bank of Sri Lanka in favor of “The Project Director - Health System Enhancement Project (Additional Financing)”. Late Bids will be rejected and returned unopened. 12. The Bids shall be valid for 120 days from the date of bid opening. The Bid Security shall be valid for 148 days from the date of bid opening. 13. Bids will be opened immediately after the deadline for bid submission in the presence of Bidder’s representatives who choose to attend. 14. The Ministry of Health & Mass Media or the Health System Enhancement Project - Additional Financing will not be responsible for any cost or expenses incurred by bidders in connection with the preparation or delivery of bids. Chairman, Project Procurement Committee, Health System Enhancement Project – Additional Financing, No.3/19, Kynsey Road, Colombo 8, Sri Lanka. Telephone No: +94 112 697 173 Fax: +94 112 697 163 E-mail: pmu@hsep.lk",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Invitation%20for%20Bid.pdf": {
+      "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Invitation%20for%20Bid.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/5fae97f3-237d-4458-8a0a-37d883a4ada3": {
+      "url": "https://www.treasury.gov.lk/api/file/5fae97f3-237d-4458-8a0a-37d883a4ada3",
+      "sha256": "bb496b5be3558ccc3264",
+      "text": "Ministry of Finance, Planning & Economic Development DEPARTMENT OF INFORMATION TECHNOLOGY MANAGEMENT Invitation For Bids (IFB) IFB No: ITMD/2/1/02/01/NCB/2026 1. The Chairman Departmental Procurement Committee on behalf of the Department of Information Technology Management now invites sealed bids from eligible and qualified bidders for the Procurement of supply, installation & Commissioning of 24-Port Layer 2, 48- Port Layer 2 Network Switches and One Distribution Switch to the Ministry of Finance, Planning and Economic Development as specified in the requirement schedule (Section V) of the bid document. Description of Goods or related services Qty 24-Port Layer 2 Switches 16 48-Port Layer 2 Switches 29 Distribution Switch 01 Delivery & Installation period: Within 02 months from the Date of Award. 2. Bidding will be conducted through National Competitive Bidding (NCB) procedures specified in the National Procurement Guidelines and are open to all eligible bidders as defined in the guidelines. 3. Interested eligible bidders may obtain further information from Mr. K.P. Panditha, Assistant Director (IT), Department of Information Technology Management, Ministry of Finance, Planning and Economic Development the Secretariat Colombo 01 Telephone no 0112 -034533, and inspect the Bidding Documents at the address given below from 9.00 to 15.00 hours on working days, Commencing from 17th August 2026. 4. Qualifications • Participation as a Supplier, in at least One (1) similar project such as Supply, installation & Commissioning, which valued at least LKR 10 million that have been successfully completed within the last 5 financial years (2020-2021, 2021-2022, 2022-2023, 2023- 2024, 2024-2025) • Minimum average annual turnover of LKR 100 million calculated as total certified payments received for the contracts in progress or completed, within the last 3 financial years (2022-2023, 2023-2024, 2024-2025). • The bidder must demonstrate access to or availability of financial resources such as liquid assets, un-encumbered real assets, line of credit and other financial means, other than any contractual advance payment to meet the cash flow requirement of not less than Sri Lanka Rupees Twenty Million (LKR 20 million) or equivalent, and net of the bidder’s other commitments for this project. • The bidder must have academically and technically qualified personnel for installation and support. 5. A complete set of Bidding Documents in English language may be purchased by interested bidders on the submission of a written application to the address below and upon payment of a non-refundable fee LKR 12,500.00. The method of payment will be Cash. 6. Bids must be delivered to the address below on or before 08 th September 2026 @ 2.30pm. Late bids will be rejected. Bids will be opened in the presence of the bidders’ representatives who choose to attend in person at the address below on 08 th September 2026 @ 2.30p.m. All bids must be accompanied by a “Bid-Security,” of LKR 800,000.00 7. A pre-bid meeting which potential Bidders may attend will be held at the Department Auditorium, Ground floor, Ministry of Finance, Planning and Economic Development at 02.00p.m. on 24th of August 2026. Chairman Departmental Procurement Committee Department Of Information Technology Management Ministry of Finance, Room No 27, The Secretariat, Colombo 01 August 17, 2026",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf": {
+      "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/3e0076ee-2661-4614-99aa-4908d9964d8a": {
+      "url": "https://www.treasury.gov.lk/api/file/3e0076ee-2661-4614-99aa-4908d9964d8a",
+      "sha256": "5b60ee433b92ec549349",
+      "text": "Invitation for Bids Procurement for the Supply 02 Nos. Motor Cars (SUV) Under Operational Leasing Method 01. The Chairman, Ministry Procurement Committee (Minor) on behalf of the Ministry of Finance, Planning and Economic Development, invites sealed bids from eligible and qualified bidders for the Supply of 02 Motor Cars (SUV) for 24 months under operational leasing method to the Ministry of Finance, Planning and Economic Development. 02. Interested eligible bidders may obtain further information from the Accountant (Supplies), Ministry of Finance, Planning and Economic Development, The Secretariat, Colombo 01, via the contact numbers 011-2484538 / 011-2484535/ 011-2484600 (Ext. 1430 / 4109) 03. Eligibility criteria include: i. Vehicle agents who are franchise holders of world-renowned vehicle brands available in Sri Lanka, financial institutes registered under the Central Bank of Sri Lanka or Motor cars (SUV) rental services (i.e. Rent a Car Companies) with at least 05 vehicle fleet and the business must be registered under the Companies Act No.7 of 2007 and subsequent amendments. ii. The bidder shall supply vehicles that have a mileage of less than 50,000 km at the point of hiring. iii. Documentary evidence of experience in supplying a minimum of five motor vehicles under operational leasing method within the last five (05) years. iv. In the Event of a breakdown of the vehicle, the supplier shall provide a similar replacement vehicle within 24 hours. v. All maintenance, licensing and insurance related to the vehicles shall be undertaken by the supplier. vi. The supplier shall be provide a vehicle condition report along with the bid and shall arrange a vehicle demonstration upon request. 04. Bidder shall enclose the original and the copy of the Bid in separate sealed envelopes, duly marking the envelope s as “ORIGINAL” and “COPY” These Envelopes containing the Original and the Copy shall be enclosed in one single envelope and write the procurement for the supply 02 Nos. Motor Cars (SUV) Under Operational Leasing Method and Bid Number MOF/Shopping/18/68/2026 on top of the left hand corner of the envelop. 05. Bids must be deposited in the tender box kept in the Accounts Division, Upper Ground Floor, New Building, Ministry of Finance, Planning and Economic Development, The Secretariat, Colombo 01 or dispatched by registered post to the address Chairman, Minor Procurement Committee, Ministry of Finance, Planning and Economic Development, The Secretariat, Colombo 01 to reach at on or before 2.00 pm on 24.08.2026 Additional details are provided in the bidding documents. Chairman Minor Procurement Committee Ministry of Finance, Planning and Economic Development The Secretariat Colombo 01.",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/695cc6f5-6874-454d-bec3-3c32c7fe9982": {
+      "url": "https://www.treasury.gov.lk/api/file/695cc6f5-6874-454d-bec3-3c32c7fe9982",
+      "sha256": "088191c8ce7cbcdfb242",
+      "text": "இடு [2-2 .] මුදල්‌, ක්‍රමසම්පාදන සහ ආර්ථික සංවරිධන අමාත්‍යාංශය (MOFPED) රාජ්‍ය ගිණුම දඳෙපාරතමෙන්තුව (DSA) උජ0ය්‌ ௫9௦ sem වැටුප්‌ QOca (Payroll System) සැලුසු්‌ 560, සංවර්ධනය 866 6௦ Fumio 866 66% ௦06 IFB අංකය: DSA/PROC/NCB/2026/02 ලංසු ඉදිරිපත්‌ HSS අවසන්‌ දිනය දීරිඝ කිරීම 01. ඉහත ප්‍රසම්පාදනය ගැනීම සම්බන්ධයෙන්‌ 2026 ජූලි 19 දින 869௯, ‘Sunday Observer' සහ Breads 639௦25! පුවත්පත්වල පළ කරත ලඳ 5888 හා බැඳේ, ලංසු ඉදිරිපත්‌ කිරීමේ අවසත්‌ දිනය දීර්ඝ කිරීමට අමාත්‍යාංශ ප්‍රසම්පාදන කමිටුව (MPC) තීරණය කර ඇත. 02. ඒ අනුව තව කාලසටහන පහත පරිදි චේ; ம்‌ අ) ලංසු ඉදිරිපත්‌ කිරීමේ 6622 දිතය සහ වේලාව, 2026 සැප්තැම්බර්‌ 04 Oa දින ප.ච. 2.00 ට. ආ) ලංසු විවෘත කිරීම. 2026 සැප්තැම්බර්‌ 04 වන දින ලංසු භාරගැනීම අවසන්‌ இ වහාම. ன்‌ 03. ලංසු ලේඛන කාර්යාල වේලාවත්‌ තුළ 2026 සැප්තැම්බර්‌ 04 වන දින ප.ව. 12.00 දක්වා තිකුත්‌ කරනු ලැබේ. 04. මුල්‌ ප්‍රසම්පාදන ලේඛනයේ සියලුම අවශ්‍ය සංශෝධන පරිපූරක (Addendums) හරහා නිසි ලෙස ඇතුළත්‌ කර 9263 ලෙස නිකුත්‌ කළ ane. තවද, අදාළ ප්‍රසම්පාදන පට්පාටිවලට අනුව, පැහැදිලි කිරීමේ ඉල්ලීම්‌ සඳහා වත ප්‍රතිචාර තම්‌ කරන ලද නිල නාලිකා හරහා BE ලෙස ඛෙදා හැරිය යුතුය. 05. ලංසු 696௦8 අනෙකුත්‌ වගත්ති නොවෙනස්ව පවතියි. සභාපති, අමාත්‍යාංශ ප්‍රසම්පාදන කමිටුව (MPC), රාජ්‍ය හිණුම්‌ දෙපාරිනමේන්තුව, කාමර අංකය 101, 1වන මහල, මහ ලේකම්‌ කාර්යාලය, කොළඹ 01. 2026 අගෝස්තු 16 BS, திட்டமிடல்‌ மற்றும்‌ பொருளாதார இபிவிருத்தி எமைச்சு (MOFPED) அரச கணக்குகள்‌ திணைக்களம்‌ (DSA) அரச நிறுவனங்களுக்காக Payroll System இன்றின்‌ வடிவமைப்பு, 8மம்பாடு மற்றும்‌ செயற்படுத்தலின்‌ பெறுக IFB No: DSA/PROC/NCB2026/02 | விலைமனுக்களைச்‌ சமீர்ப்பிப்பதற்கான இறுதித்‌ திகதியை நீடித்தல்‌ 1. மேலுள்ள பெறுகை தொடர்பில்‌ 2026 ஜுலை 19 ஆம்‌ திகதி சிலுமின, சன்டே ஒப்சவர்‌ மற்றும்‌ தி, , வாரமஞ்சரியில்‌ வெளியான விளம்பரத்தின்‌ விலைமனுக்களை ்‌ சமர்ப்பிப்பதற்கான இறுதித்‌ திகதியை நீடிப்பதற்கு அமைச்சு பெறுகைக்‌ குழு (MPC) தீர்மானித்துள்ளது. දී 2. அதன்படி புதிய கால அட்டவணை பின்வருமாறு a) விலைமனுக்களை சமர்ப்பிக்கும்‌ இறுதித்‌ திகதி மற்றும்‌ நேரம்‌: 2026 செப்டெம்பர்‌ 04. அன்று பி.ப. 2,00 9) விலைமனுக்களை திறப்பது: விலைமனுக்கள்‌ மூடப்பட்ட உடன்‌ 2026 செப்டெம்பர்‌ 04 அன்று i 3. விலைமனு ஆவணங்கள்‌ அலுவலக நேரங்களில்‌ 2026 செப்டெம்பர்‌ 04 ஆம்‌ திகதி ட்‌ me பி.ப. 12.00 வரை வழங்கப்படும்‌. க 4. அசல்‌ பெறுகை ஆவணத்திற்கு அனைத்து அவசியமான திருத்தங்களும்‌ முறையான உள்ளடக்கப்பட்டிருப்பதோடூ கூடுதல்‌ இணைப்புகள்‌ உத்தியோகபூர்வமாக வழங்கப்பட்டூுள்ளது. மேலும்‌, தெளிவுக்கான கோரிக்கை தொடர்பான பதில்கள்‌ பொருத்தமான பெறுகை நடைமுறைகளுக்கு அமைய நியமிக்கப்பட்ட அதிகாரபூர்வ வழிகள்‌ மூலம்‌ முறையாக வழங்கப்படும்‌. 5. விலைமனு ஆவணங்களின்‌ மற்ற உறுப்புரைகள்‌ மற்றமின்றி உள்ளன. தலைவர்‌, அமைச்சு பெறுகைக்‌ குழு (MPC), அரச கணக்குகள்‌ திணைக்களம்‌, அறை இலக்கம்‌ 101, 1ஆவது மாடி, செயலகம்‌. கொழும்பு 01, 2026 ஓகஸ்ட்‌ 16 | GES කා Ministry of Finance, Planning and Economic Development (MOFPED) Department of State Accounts (DSA) Procurement of Design, Development and Implementation of a Payroll System for Government Organizations \"* IEB_No: DSA/PROC/NCB/2026/02, ESSTENSION OF CLOSING DATE FOR SUBMISSION OF, BIDS) 1. Reference to the advertisement published in Silumina, Sunday Observer and T Varamanjari on July 19, 2026 on above Procurement, Ministry Procurement Committee (MPC) has decided to extend the Closing Date for Submission of Bids. 2. Accordingly, New Time Schedule is as follows; | a) Closing date 11141 time for submission of bids: September 04, 2026 at 2.00 p.m. b) Opening of Bids: September 04, 2026 immediately after Bid closing. 3. Bidding documents will be issued until 12.00 noon on September 04, 2026 during ‘ office hours. . 4. All necessary amendments to the original procurement document shall be duly incorporated and formally issued through Addendums. Furthermore, the responses to the clarification requests shall be duly disseminated through the designated official channels, in accordance with the applicable procurement procedures. 5. The other clauses of the bidding documents remain unchanged. Chairman, Ministry Procurement Committee (MPC), Department of State Accounts, Room Number 101, Ist Floor, The Secretariat, Colombo 01. දූ August 16, 2026 |",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 3,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Invitation%20for%20Bid.pdf": {
+      "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Invitation%20for%20Bid.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf": {
+      "url": "https://www.esn.ac.lk/%69%6E%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.treasury.gov.lk/api/file/2c909e22-bb01-4494-a0a0-a8da42700c9b": {
+      "url": "https://www.treasury.gov.lk/api/file/2c909e22-bb01-4494-a0a0-a8da42700c9b",
+      "sha256": "1fb49c4a88d5308ef2bd",
+      "text": "Department of Management Services PROCUREMENT DOCUMENT (National Competitive Bidding Procedure) Procurement of 02 Motor Car under Operational Leasing Method Contract No: DMS/AD/02/Vehicle Ope. Lea. /2026 Volume I Director General Department of Management Services Room No 343 The Secretariat Lotus Road, Colombo 01. AUGUST 2026 1 Section I. Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS), issues these Bidding Documents for the supply of Goods and Related Services incidental thereto as specified in Section V, Schedule of Requirements. The name and identification number of this procurement are specified in the BDS. The name, identification, and number of lots (individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bidding Documents: (a) The term “in writing” means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; (b) if the context so requires, “singular” means “plural” and vice versa; and (c) “Day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the bidders is drawn to the following guidelines of the Procurement Guidelines published by National Procurement Agency: ▪ Parties associated with Procurement Actions, namely, suppliers/contractors and officials shall ensure that they maintain strict confidentiality throughout the process; ▪ Officials shall refrain from receiving any personal gain from any Procurement Action. No gifts or inducement shall be accepted. Suppliers/contractors are liable to be disqualified from the bidding process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the objectivity of an official. 3.2 The Purchaser requires the bidders, suppliers, contractors, and consultants to observe the highest standard of ethics during the procurement and execution of such contracts. In pursuit of this policy: (a) “Corrupt practice” means the offering, giving, receiving, or soliciting, directly or indirectly, of anything of value to influence the action of a public 2 official in the procurement process or in contract execution; (b) “fraudulent practice” means a misrepresentation or omission of facts in order to influence a procurement process or the execution of a contract; (c) “collusive practice” means a scheme or arrangement between two or more bidders, with or without the knowledge of the Purchaser to establish bid prices at artificial, noncompetitive levels; and (d) “coercive practice” means harming or threatening to harm, directly or indirectly, persons or their property to influence their participation in the procurement process or affect the execution of a contract. 3.3 If the Purchaser found any unethical practices as stipulated under ITB Clause 3.2, the Purchaser will reject a bid, if it is found that a Bidder directly or through an agent, engaged in corrupt, fraudulent, collusive or coercive practices in competing for the Contract in question. 4. Eligible Bidders 4.1 All bidders shall possess legal rights to supply the Goods under this contract. 4.2 A Bidder shall not have a conflict of interest. All bidders found to have conflict of interest shall be disqualified. Bidders may be considered to have a conflict of interest with one or more parties in this bidding process, if they: (a) are or have been associated in the past, with a firm or any of its affiliates which have been engaged by the Purchaser to provide consulting services for the preparation of the design, specifications, and other documents to be used for the procurement of the goods to be purchased under these Bidding Documents ; or (b) submit more than one bid in this bidding process. However, this does not limit the participation of subcontractors in more than one bid. 4.3 A Bidder that is under a declaration of ineligibility by the National Procurement Agency (NPA), at the date of submission of bids or at the date of contract award, shall be disqualified. The list of debarred firms is available at the Website of NPA, www.npa.gov.lk . 4.4 Foreign Bidder may submit a bid only if so stated in the in the BDS. 3 5. Eligible Goods and Related Services 6. Sections of Bidding Documents All goods supplied under this contract shall be complied with applicable standards stipulated by the Sri Lanka Standards Institute (SLSI). In the absence of such standards, the Goods supplied shall be complied to other internationally accepted standards. Contents of Bidding Documents 6.1 The Bidding Documents consist of 2 Volumes, which include all the sections indicated below, and should be read in conjunction with any addendum issued in accordance with ITB Clause 8. Volume 1  Section I. Instructions to Bidders (ITB)  Section VI. Conditions of Contract (CC)  Section VIII. Contract Forms Volume 2  Section II. Bidding Data Sheet (BDS)  Section III. Evaluation and Qualification Criteria  Section IV. Bidding Forms  Section V. Schedule of Requirements  Section VII. Contract Data  Invitation For Bid",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 35,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
+    },
+    "https://www.health.gov.lk/wp-content/uploads/2026/08/SCANNE_1.pdf": {
+      "url": "https://www.health.gov.lk/wp-content/uploads/2026/08/SCANNE_1.pdf",
+      "sha256": "e067dd860900210fccbe",
+      "text": ", வட்ட. Request for Quotation for Goods (RFQG) ப்பான கு Document ~~ ரன Procurement of General Furniture, Computer Tables and Chairs to establish a Computer Training lab for MSD - G 36.4 (AF) Health System Enhancement Project - Additional Financing Contract reference: HSEP(AF)/PMU/PRO/G36.4/12/2025 Page 1 of 30 Vado පය ඇස රම REQUEST FOR QUOTATION - GOODS (13 කරු) பயல உடல + Project Title: Health System-Enhancement Project under the Ministry of Health & Mass Media | Source of Funding: Asian Development Bank (ADB) ்‌ | Name of Procurement: Procurement of General Furniture, Computer Tables and Chairs | to establish a Computer Training lab for MSD - G 36.4 (AF) | Contract Ref: HSEP(AF)/PMU/PRO/G36.4/12/2025 | Date of Issue of Request: 07\" August 2026 | To: අ෴෴෴ය෴ග෴ය෴යශයයී | Sir/Madam: | 4. The Project Director of HSEP, MoH & MM (Purchaser) hereby requests you to submit price quotation(s) | for the supply of the following items to establish a Computer Training lab for MSD; . | ன்‌ | . anti Quantity 23 வி Lot No Description of Items (Nos) | அணை | | | | ॥ [ආයා 2 | | [රය 2 | You may quote for one lot or multipie lots, or all lots. You must quote for all items of a lot of this request. Each | lot shall be evaluated and a contract awarded separately to the firm (5) offering the 104654 evaluated price for | each lot. | To assist you in. the preparation of -your price quotation we enclose the necessary Supply and Delivery ॥ Schedule, Technical Specifications, Form of Quotation, and draft Contract. i 2. If you/your firm, however, falls under any of the following conditions, your proposal shall not be considered: | (8) you/your firm are/is not a citizen/national of an ADB member country [List of ADB member country | attached as Annex 01), or | (5) you/your firm have/has been associated with the firm that prepared the design and specifications, or | engaged in the preparation of the Project for which the contract that is subject of this request for ! quotations was identified, or | Page 2 of 30 : a ය (6) you/your firm arefis owned by the Purchaser, or ப (8) you/your firm 86/16 currently sanctioned or temporarily suspended by the Asian Development Bank ்‌ ස 1 for.a violation of its Anticorruption Policy (1998, as-amended to date), Of: ... ௩ அ wed : (9) the importation of goods or sarvicés from your country or any payment to persons or entities in. your ‘ : ்‌ : > 2 *: country is. prohibited in-compliance witha ‘decision.of the United Natioris Security Council under. : So, . සී Chapter VII of the Charter of the United Nations. : . ர 3. To be qualified, you must have experience as a manufacturer or authorized supplier of the items covered by this Request for Quotation and, as evidence, you must also attach a document of your experience as supplier in at least one contract in the last 3 years of a size and nature simifar to the General Furniture. 4. Your quotation should be submitted in accordance with the following instructions, procedures, and the terms and conditions of the Contract. Preparation of Quotations (4) Your price quotation/(s) shall be for ail the items as described in attached documents and submitted only in the attached Form of Quotation with the priced Supply, Delivery and Price Schedule. The currency of quoted prices and payment shall be Sri Lankan Rupees. (6) . The prices should be quoted for supply and delivery to the locations indicated in the “delivery ட schedule”. And should.be accompanied by adequate technical documentation and catalogue(s) and other printed materials or pertinent information (in English language) for each item quoted, including names and addresses of firms providing after sales service facilities in Sri Lanka. (6) You shall submit only one set of quotations for the above items. Your quotation must be typed or written in indelible ink and shail be signed by you or your authorized representative. Without a signature in your Form of Quotation, your quotation will not be considered further. (0) You shail submit one original of the Form of Quotation, and cléarly marked “Original”. In addition, you shall also submit one copy marked as “COPY”. In case of any discrepancy between the Original ்‌ and Copy, the original shall prevail. (e) Your quotation(s) should be valid for a period of 60 days from the deadline for submission of the quotation/(s) as indicated below. If you withdraw your quotation during the validity period and/or refuse to accept the award of a contract when and if awarded, then you will be excluded from the list of Suppliers for the project for two years Submission and Opening (9 Your Férm of Quotation with the Price Schedule, Supply and Delivery Schedule should be submitted on or before 215 August 2026 at 11.30 Hrs. with the required documents that should be signed, sealed in an envelope, and addressed to and delivered to the following address: Purchaser's Address: Project Director Health System Enhancement Project 3/19, Kynsey Road, Colombo 08, Sri Lanka. Telephone ;: (#94) 112 697 173 Web , www.hsep.lk (9) Quotation shall be opened in public, in the presence of participating suppliers’ representatives who choose to attend on 21*t August 2026 at 1130 Hrs. and at the following address Health System Enhancement Project 3/19, Kynsey Road, ்‌ Colombo 08, Sri Lanka. Page 3 of 30",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 8,
+      "extractedAt": "2026-12-27T06:37:42.999Z",
+      "lastUsedAt": "2026-12-27T06:37:42.999Z"
     }
   }
 }
