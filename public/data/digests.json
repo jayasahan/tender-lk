@@ -4,29 +4,15 @@
     "slot": "morning",
     "slotLabel": "Morning Digest (08:00 LKT)",
     "dateColombo": "2026-12-27",
-    "generatedAt": "2026-12-27T01:03:19.880Z",
-    "summary": "Aggregated 506 recent/active notices across 9/9 provinces & 39 active connectors (43 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 33 newly discovered).",
+    "generatedAt": "2026-12-27T02:33:14.657Z",
+    "summary": "Aggregated 506 recent/active notices across 9/9 provinces & 39 active connectors (43 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 6 newly discovered).",
     "newTenderIds": [
       "wb-OP00437475",
-      "doa-gov-lk-1af8303660",
-      "doa-gov-lk-596ac2348f",
-      "eastern-univ-cfafa85739",
-      "eastern-univ-2a33105ed2",
-      "eastern-univ-9628516e38",
-      "eastern-univ-a8112f6425",
-      "eastern-univ-eeb2ac548e",
-      "eastern-univ-2ecfae85f3",
-      "eastern-univ-3aa3a72786",
-      "eastern-univ-bf8771a816",
-      "eastern-univ-453e75968c",
-      "eastern-univ-ed4a83f750",
-      "eastern-univ-3973bdcba5",
-      "eastern-univ-f7520b9b86",
-      "eastern-univ-5c240a0ff6",
-      "eastern-univ-ca6052c84c",
-      "eastern-univ-9055e00cd3",
-      "eastern-univ-2ac6be85f2",
-      "eastern-univ-0c932842c9"
+      "emb-tokyo-lk-c46514035c",
+      "emb-tokyo-lk-80071eb22b",
+      "emb-tokyo-lk-a85d946be9",
+      "emb-tokyo-lk-0a801c14fc",
+      "emb-tokyo-lk-e14e492b39"
     ],
     "closingSoonIds": [
       "emb-tokyo-lk-d7105b12fc",
@@ -69,7 +55,7 @@
     ],
     "stats": {
       "totalActive": 43,
-      "newCount": 33,
+      "newCount": 6,
       "closingSoonCount": 21,
       "amendedCount": 23
     }

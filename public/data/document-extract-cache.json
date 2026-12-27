@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "updatedAt": "2026-12-27T01:03:19.880Z",
+  "updatedAt": "2026-12-27T02:33:14.657Z",
   "entries": {
     "gdrive:1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG": {
       "url": "https://drive.google.com/file/d/1eTVHlKlbftP2-vfMnZ5sgzGtgGs_gdhG/view",
@@ -77,7 +77,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/DAILY_NEWS_ADD-02012016110442_2027.pdf",
@@ -93,7 +93,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Machinary_-Application_English.pdf",
@@ -107,7 +107,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/2027_-_English_Notice_for_Registration_of_Contractors.pdf",
@@ -121,7 +121,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Application-English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Application-English.pdf",
@@ -135,7 +135,7 @@
       "ocrUsed": false,
       "pageCount": 6,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Tender_eng_20261022161544.pdf",
@@ -151,7 +151,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Registration_Suppliers-_English_2027-2026-10-6.pdf",
@@ -165,7 +165,7 @@
       "ocrUsed": false,
       "pageCount": 7,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Application_-_English_2027.pdf",
@@ -179,7 +179,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/TOR__Paper_add_20250930.pdf",
@@ -195,7 +195,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/2026_08_21_eng.pdf",
@@ -211,7 +211,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Providing_Security_Services_eng_28072026.pdf",
@@ -227,7 +227,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Kapachchi_in_Muhathan_Kulam_Scheme_eng_27072026.pdf",
@@ -243,7 +243,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf",
@@ -257,7 +257,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:32:30.092Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/Downloads/Tender_Notices/Bid_03072026_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/Downloads/Tender_Notices/Bid_03072026_English.pdf",
@@ -273,7 +273,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Painting_of_external_wall-ENG_11052026.pdf",
@@ -289,7 +289,7 @@
       "extractedAt": "2026-12-26T16:32:30.092Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view": {
       "url": "https://drive.google.com/file/d/1YEXIu468zep4OOcBxCbp2kROYyvk4Gwn/view",
@@ -305,7 +305,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.ceb.lk/front_img/tender_pdf": {
       "url": "https://www.ceb.lk/front_img/tender_pdf",
@@ -321,7 +321,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/08/web-bidding-document-2nd-time.pdf",
@@ -336,7 +336,7 @@
       "ocrUsed": false,
       "pageCount": 12,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2026/06/first_floor_canteen_bid_document_for_web.pdf",
@@ -352,7 +352,7 @@
       "extractedAt": "2026-12-26T16:36:52.247Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2025/01/Staff-Canteen-Tender-Full-Document-Final-for-Web.pdf",
@@ -367,7 +367,7 @@
       "ocrUsed": false,
       "pageCount": 9,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf": {
       "url": "https://ucsc.cmb.ac.lk/wp-content/uploads/2024/04/Canteen-Tender-Full-Document-2024_2026_web.pdf",
@@ -382,7 +382,7 @@
       "ocrUsed": false,
       "pageCount": 11,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/def02cb8-069a-42f4-a074-de6ae2921498.pdf",
@@ -396,7 +396,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/a459369f-143f-430e-9912-1569a736a534.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/a459369f-143f-430e-9912-1569a736a534.pdf",
@@ -410,7 +410,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://kandy.mc.gov.lk/uploads/tenders/339efd7c-8180-421b-99a0-ba894922132e.pdf": {
       "url": "https://kandy.mc.gov.lk/uploads/tenders/339efd7c-8180-421b-99a0-ba894922132e.pdf",
@@ -424,7 +424,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.srilankan.com/download/tender/TN-Procurementforsupply-20261218121522709.pdf": {
       "url": "https://www.srilankan.com/download/tender/TN-Procurementforsupply-20261218121522709.pdf",
@@ -438,7 +438,7 @@
       "ocrUsed": false,
       "pageCount": 46,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf": {
       "url": "https://www.srilankan.com/download/tender/TN-Rfiforsrilankanairli-20261214135300905.pdf",
@@ -466,7 +466,7 @@
       "ocrUsed": false,
       "pageCount": 4,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/LK%20MOMDE%20539090%20Victoria%20BD.pdf",
@@ -480,7 +480,7 @@
       "ocrUsed": false,
       "pageCount": 128,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Web%20advertisment.pdf",
@@ -495,7 +495,7 @@
       "ocrUsed": false,
       "pageCount": 10,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20English.pdf",
@@ -509,7 +509,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:36:52.247Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "gdrive:1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7": {
       "url": "https://drive.google.com/file/d/1N75vTNVbPSXViqnmvFdnD4juoMGaZUT7/view",
@@ -584,7 +584,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Seed%20paddy%20cleaner%20for%20Sys%20H%20Reference%20only.pdf",
@@ -598,7 +598,7 @@
       "ocrUsed": false,
       "pageCount": 79,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paddy%20%20dryers%20for%20Sys%20H%20Reference%20only.pdf",
@@ -612,7 +612,7 @@
       "ocrUsed": false,
       "pageCount": 78,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20English%2017.11.2026.pdf",
@@ -626,7 +626,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%20Sinhala%2017.11..2026.pdf",
@@ -641,7 +641,7 @@
       "ocrUsed": false,
       "pageCount": 3,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20G%20B%2015.pdf",
@@ -655,7 +655,7 @@
       "ocrUsed": false,
       "pageCount": 41,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20doc%20DDG%20TS%20CON%20HW%20KOT%20RD%2049.pdf",
@@ -669,7 +669,7 @@
       "ocrUsed": false,
       "pageCount": 42,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20doc%20DDG%20TS%20CON%20MAPA%20Fence%2062.pdf",
@@ -683,7 +683,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bid%20Doc%20DDG%20TS%20CON%20B%20IRR%2090.pdf",
@@ -697,7 +697,7 @@
       "ocrUsed": false,
       "pageCount": 50,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RAND%20RD%2054.pdf",
@@ -711,7 +711,7 @@
       "ocrUsed": false,
       "pageCount": 130,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20DDG%20TS%20CON%20L%20RD%2062.pdf",
@@ -725,7 +725,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document_DDG-TS-CON-B-IRR_108.pdf",
@@ -739,7 +739,7 @@
       "ocrUsed": false,
       "pageCount": 47,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/BID%20NOTICE%20%28ENGLISH%29.pdf",
@@ -753,7 +753,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/BID%20%20NOTICE%20%28SINHALA%29.pdf",
@@ -768,7 +768,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/DDG_TS_CON_HW_BOW_DAM_58.pdf",
@@ -782,7 +782,7 @@
       "ocrUsed": false,
       "pageCount": 114,
       "extractedAt": "2026-12-26T16:54:33.213Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "gdrive:1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j": {
       "url": "https://drive.google.com/file/d/1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j/view",
@@ -861,7 +861,7 @@
       "extractedAt": "2026-12-27T01:03:19.880Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://drive.google.com/file/d/141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB/view": {
       "url": "https://drive.google.com/file/d/141yeP2xZL59d5Tpj98CaGKjBvEZcDUmB/view",
@@ -877,7 +877,7 @@
       "extractedAt": "2026-12-27T01:03:19.880Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.slhcaust.org/wp-content/uploads/2025/02/Lanka-Coal-Bid-No.-LCC24LT1-R1.pdf": {
       "url": "https://www.slhcaust.org/wp-content/uploads/2025/02/Lanka-Coal-Bid-No.-LCC24LT1-R1.pdf",
@@ -893,7 +893,7 @@
       "extractedAt": "2026-12-27T01:03:19.880Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.ntc.gov.lk/corporate/pdf/2026/notice/tenders/Paper_ad_SIN.pdf": {
       "url": "https://www.ntc.gov.lk/corporate/pdf/2026/notice/tenders/Paper_ad_SIN.pdf",
@@ -907,7 +907,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20English.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20English.pdf",
@@ -921,7 +921,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20Sinhala.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20ad%20-%20Sinhala.pdf",
@@ -936,7 +936,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20for%20Agriculture%20Drones.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Document%20for%20Agriculture%20Drones.pdf",
@@ -950,7 +950,7 @@
       "ocrUsed": false,
       "pageCount": 78,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%202%20English%2018.09.2026_MASL.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%202%20English%2018.09.2026_MASL.pdf",
@@ -964,7 +964,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%202%20Sinhala_18.09.2026_MASL.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Paper%20Ad%202%20Sinhala_18.09.2026_MASL.pdf",
@@ -979,7 +979,7 @@
       "ocrUsed": false,
       "pageCount": 1,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RD%2053.pdf": {
       "url": "https://mahaweli.gov.lk/PDF/tender/Bidding%20Doc%20DDG%20TS%20CON%20HW%20RD%2053.pdf",
@@ -993,7 +993,7 @@
       "ocrUsed": false,
       "pageCount": 117,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Cafeteria_Eng_20260310.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Cafeteria_Eng_20260310.pdf",
@@ -1009,7 +1009,7 @@
       "extractedAt": "2026-12-27T01:03:19.880Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Gamapolawela_Raja_Ela_Scheme_2026-03-05__ENG.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Gamapolawela_Raja_Ela_Scheme_2026-03-05__ENG.pdf",
@@ -1023,7 +1023,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Construction_of_Kelani_River_Left_Bank_Protection_at_Halmulla_ENG.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Construction_of_Kelani_River_Left_Bank_Protection_at_Halmulla_ENG.pdf",
@@ -1039,7 +1039,7 @@
       "extractedAt": "2026-12-27T01:03:19.880Z",
       "failed": true,
       "errorMessage": "Empty or non-PDF response",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Construction_of_Kelani_River_Left_Bank_-_EN_03022026.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Construction_of_Kelani_River_Left_Bank_-_EN_03022026.pdf",
@@ -1053,7 +1053,7 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     },
     "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Janitorial_Services_English.pdf": {
       "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Janitorial_Services_English.pdf",
@@ -1067,7 +1067,226 @@
       "ocrUsed": false,
       "pageCount": 2,
       "extractedAt": "2026-12-27T01:03:19.880Z",
-      "lastUsedAt": "2026-12-27T01:03:19.880Z"
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://drive.google.com/file/d/1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j/view": {
+      "url": "https://drive.google.com/file/d/1n8Rls-LOBde3LGMnSh6mmEEplF7hyZ8j/view",
+      "sha256": "",
+      "text": "",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "low",
+      "ocrUsed": false,
+      "pageCount": 0,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "failed": true,
+      "errorMessage": "Empty or non-PDF response",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Janitorial_Services_Sinhala.pdf": {
+      "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Janitorial_Services_Sinhala.pdf",
+      "sha256": "3fef747c27362924f066",
+      "text": "඼ංසු ව඲ශා ආරාධනයයි ශ්‍රී ඼ං ා ප්‍රජාාාා්ත්‍රි වජාජාලාී ජානරජාය ෘෂි ර්ජ, ඳශු වම්ඳත්, ඉඩම් ශා ලාරිජාර්ග අජාායං඾ය ලාරිජාර්ග දෙඳාර්ාදම්්තතුල ලාරිජාර්ග දෙඳාර්ාදම්්තතු ප්‍රධාන ාර්යා඼ය ශා එජ ඳරිශ්‍රදේ ිහිටි දගොඩනැගිලි ව඲ශා වනීඳාරක්඿ දවේලා වැඳයීජ - 2026/27 ද ෝතත්‍රාත් අං ය : ID/HO/CT/Janitorial/NCB/2025/08 1. සභාඳති, දදඳාර්තදේන්තු ප්‍රසේඳාදන මිටටු ිසිනන් ාිමාාර් දදඳාර්තදේන්තු ද නුද න් ඳහත දසේ ා න් ස඲හා මුද්‍රා ත න ද ු ක මව඲ නු වදේ. ලගුල - 01 ද ෝතත්‍රාත් අං ය ාර්ය විව්ාරය ඼ංසු ල඼ංගු ා඼ය ඼ංසු ඇඳ රය (ශ්‍රී ඼ං ා රුිහයල්) ඼ංසු ඇඳ රය ල඼ංගු ා඼ය ID/HO/CT/ Janitorial/NCB/20 25/08 ලාරිජාර්ග දෙඳාර්ාදම්්තතු ප්‍රධාන ාර්යා඼ය ශා එජ ඳරිශ්‍රදේ ිහිටි දගොඩනැගිලි ව඲ශා වනීඳාරක්඿ දවේලා වැඳයීජ - 2026/27 19.05.2026 රු. 180,000.00 16.06.2026 02. ඉහත සදහන් දසේ ා සවඳයීේ සදහා ු ක ඉදිිමඳත් කිරීාට අ ශ්‍ය ු ක ිපිලදඛනන අදා යතතනද ිපිල ශීර්ෂතක් ාගින් අතදුේ මර රු.4,000.00 යඳ ක දනොද න ාස්තු ද වීදාන් 2026-02-13 දින සිට 2026-02-27 දින ෙක්ලා රජද වඩ මරන දින දී දඳ. . 9.00 ිනට ඳ. . 2.00 දක් ා ද ොෂඹ 07, ද ෞද්ධාද඼ෝ ජාලදත්, අං 230 ෙරන ව්ථානදේ ිහිටි ලාරිජාර්ග දෙඳාර්ාදම්්තතුදේ, දෙලන ජශදල්, ාජර අං 221 ලිිහනදේ ලාරිජාර්ග අධයක්඿ (ද ෝතත්‍රාත් ශා ප්‍රවම්ඳාෙන ද තින් ා ත හවම. 03. දේ ස඲හා උනන්දු ක් දක් න ු කමරු න්ට ු ක දඛනන ිට දී වනීාට දඳර දනොිටදඛ ඳරීක්ෂා මර විපත හවකි අතර, ලාරිජාර්ග අධයක්඿ (ද ෝතත්‍රාත් වශ ප්‍රවම්ඳාෙන දලින්ත (දුර ථන අං ය: 011- 2582897) වඩිදුර දතොරතුරු ා ත හවම. 04. දේ සේ න්ධ දඳර ු ක හමු ක් හා වඩබිේ චාිමමා ක්, ඳහත ගුදේ ස඲හන් ඳිමදි ිනදු දමදර්. අදේක්ෂිත ු කමරු න් අදාළ නි ධාිමන්දේ සහදතන් එා වඩබිේ ඳිමක්ෂා දමොට න ද සට ඉඛලීාක් දමදර්. ලගුල - 02 ලැඩබිම් චාරි ාලට වශය ලන ප්‍රාදද්ය ය ලාරිජාර්ග ඉංනේද්තරු ලැඩබිම් චාරි ාල දිනය/ දේ඼ාල ශා ආරම්භ ව්ථානය දඳර ඼ංසු ශමුල ඳැලැත්දලන දිනය/ දේ඼ාල ශා ව්ථානය ප්‍රාදද්ය ය ලාරිජාර්ග ඉංනේද්තරු (දගොඩනැගිලි ශා දගොඩනැගිලි දවේලා දුර ථනය 011-2581802 ප්‍රාදද්ය ය ලාරිජාර්ග ඉංනේද්තරු ාර්යා඼ය (දගොඩනැගිලි ශා දගොඩනැගිලි දවේලා 2026-02.18 දින දඳරලරු 10.00 ට ද ොෂඹ 07, ද ෞද්ධාද඼ො ජාලා, ාජර අං 318, ලාරිජාර්ග අධයක්඿ (ලැඩ දඳොදු ශා දගොඩනැගිලි දවේලා ාර්යා඼ය - 2026-02-18 දින ඳව්ලරු 12.00 ට 05. ඉදිිමඳත් මරන ිනතළුා ු ක ඉහත ගු - 01 හි ස඲හන් ටිනාමා සහිත ු ක කරක්ෂණ සහතිමත සා (අදා යමෘතිත අනු ) ඉදිිමඳත් ම යුතු අතර, එදසේ ඉදිිමඳත් දනොමරන ු ක අසේපූර්ණ ද ස ස මා කිිනදු දවනුේ දීාකින් දතොර ප්‍රතික්දෂේඳ මරනු වදේ. 06. ු ක ට අදා ිනතළුා ිපිලදඛනන ු ක ඉදිිමඳත් මරන අත / යතතනද ත ත් අත අත්සන් මර යතතනද සහ දඳෞද් ිපම මුද්‍රා ද තවබිත යුතුත. 07. සේපූර්ණ මරන ද ු ක 2026-03-03 දින ඳැය 10.00 (දඳ.ල. 10.00 ට දහෝ ඊට දඳර වද න ඳිමදි ද ොෂඹ 07, ද ෞද්ධාද඼ෝ ජාලදත් අං 230 ිට ලාරිජාර්ග දෙඳාර්ාදම්්තතුදේ 3 ලන ජශදල් ාජර අං 311 ිට (ප්‍රධාන ූල඼ය ිල඼ධාීගද ාජරය දේ ස඲හා ත ා ඇති දට්තඩර් දඳට්ිදේ හාලීාට දහෝ “ප්‍රධාන ූල඼ය ිල඼ධාීග” ද ත ඉහත ිපිලනතට ලියාඳදිංචි ාැඳැල් ාගින් එවීාට හවකිත. ු ක භාර වනීා 2026-03-03 දින ඳැය 10.00 (දඳ.ල. 10.00 ට අ සාන න අතර, ඒ හාා ිස ෘත මරනු වදේ. ප්‍රාාද වී වද න ු ක ප්‍රතික්දෂේඳ මරනු වදේ. ු ක හා එ නු න ම රද ේ ඳස ඉහළ දමළ දර් ප්‍රවම්ඳාෙනදේ නජ වශ ප්‍රවම්ඳාෙන අං ය (IFB No.) ස඲හන් ම යුතුත. 08. ු ක ිස ෘත මරනු න අ ස්ථා ට ඳවිටණ ිනටීාට මවාවත්තක් දක් න ු කමරු න් දහෝ ඔවුන්දේ නිදතෝජිතතන් ඉදිිමද ු ක ිස ෘත මරනු වදේ. 09. එක් ු ක ක් දහෝ ු ක කීඳතක් දහෝ ිනතළුා ු ක ප්‍රතික්දෂේඳ කිරීදේ ත ාිමාාර් දදඳාර්තදේන්තු ප්‍රසේඳාදන මිටටු සතු න අතර ාිමාාර් දදඳාර්තදේන්තු ප්‍රසේඳාදන මිටටුදේ තීරණත අ සාන තීරණත දේ. ආචාර්ය (ඉංනේ.) කිත්සිරි ලැලිදගදඳො඼ද දිනය : 2026.02.13 ලාරිජාර්ග අධයක්඿ ජානරාල්, ලාරිජාර්ග දෙඳාර්ාදම්්තතුල, අං 230, ද ෞද්ධාද඼ෝ ජාලා, ද ොෂඹ 07.",
+      "method": "pdf-text",
+      "languages": [
+        "Sinhala",
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Guideline_for_Procurement_of_Works001.pdf": {
+      "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Guideline_for_Procurement_of_Works001.pdf",
+      "sha256": "31e1ba5732fffee872e2",
+      "text": "Department Circular - 02/2025 * My No : DI/CTPT/CT/Circulars/004/2023 Contract Branch Irrigation Department Colombo-07. 02/06/2025. To All, Add DGI/Add DG/CFO DI (HO/Region/Zonal/IT!)/DM PD/DPD/CRE Chief Accountant DIE/RE/ME Guideline for Procurement of Works, Goods & Services This circular is issued based on the Procurement Guideline 2024 and Procurement Manual 2024 issued by the National Procurement Commission. The Department Circulars No. 04/2024, 01/2023, and subsequent amendments made to it, and all other previous Departmental Circulars and letters issued about this matter are repealed. 3. Limits of Approving and Sanctioning of the Total Cost Estimates (TCE) (Relevant reference for Procurement Guidelines 4.2.D) TCE shall be approved and sanctioned by under mentioned authorized officers before commencing Procurement activities. 1.1 Procurement of Civil and other works/Goods or services except mechanical items Director General of Irrigation upto Rs. 400 million Additional Director General of Irrigation upto Rs. 300 million Director of Irrigation(HO/ Zonal/ ITI/Region) ] upto Rs. 100 million Project Director in Foreign/Local Funded Projects — Deputy Director (Umaoya D/S Dev. Project) Chief Resident Engineer upto Rs 20 million Divisional Irrigation Engineer (Approving only) upto Rs. 2million 1.2 Procurement of Mechanical works/Goods or services A. Fabrication of Radial Gates, Sluice gates, Electro-Mechanical Structures, and improving mechanical structures. a) Director General of Irrigation upto Rs. 400 million b) Add. Director General of Irrigation upto Rs. 300 million c) Director Mechanical upto Rs 100 million d) Mechanical Engineer upto % 1.0million B. Repairs to plant, machinery, vehicle, and equipment a) Director General of Irrigation upto Rs 700,000.00 b) Add. Director General of Irrigation upto Rs 600,000.00 c) Director Mechanical upto Rs 500,000.00 d) Mechanical Engineer(workshop in charge) upto Rs 300,000.00 However, the above DM/CEM/ME are authorized only to approve the TCE, subject to //16 respective DI/DM(HQ&S) sanctioning. . te ee ‘eral 0111 Page 01 of 09 ட பபவ்ன்ன்ற ப? 0. partms| 2.0 Appointment of Procurement Committees(PCs) and Bid Evaluation Committee(BEC) த்‌ (Relevant reference for Procurement Guidelines 2.7.4, 2.7.5 and 2.7.6) Procurement Committee Appointing Authority Department Procurement Committee (DPC) Secretary, Ministry of Irrigation Minor, Department Procurement Committee (Minor DPC) Bid Evaluation Committee to assist DPC/Minor DPC Regional Procurement Committee (RPC)/Zonal Procurement Committee (ZPC)/ Project Procurement Committee (PPC)/ ITI Procurement Committee (ITI PC)/ Specialized Services Branch Director General of Irrigation Procurement Committee (SSB PC)/Procurement Committee for Director Mechanical’s office(DMPC), Procurement Committee for Divisional Irrigation Engineers’ office, Resident Engineer’s office(DivPC) and Mechanical Workshop(MWPC), and Bid Evaluation Committees (BEC)to assist above PCs 3.0 Appointing Acceptance Committee(AC) (Relevant reference for Procurement Guidelines 2.5) The Acceptance Committee, which is appointed by the following authorities (under the delegated authority of 06) 15 the authorized committee to accept Goods, Works, and Non-Consultancy Services on behalf of the PE Acceptance Committee (AC) Appointing Authority AC for Head office DGI AC for Range offices, ITl-Galgamuwa, DM’s office AC for Projects Add DGI(C&D) AC for Zonal Offices, Specialized services branches, 00001, P&D) AC for DIE offices Range DI AC for RE office PD/CRE 4. Nomination of members to serve on the committee for recommending direct contract awards(up to Rs 2.0 Million) to Community-Based Organizations (CBOs) (Relevant reference for Procurement Guidelines 3.1.9) ෂූ Under the delegated authority of the DGI, the respective DI(Range) may nominate 02 suitable officers to serve on the aforementioned committee. 5. Authority Limits for Contract Awarding (Relevant reference for Procurement Guidelines 2.9) When Open Competitive Bidding Procedure (Guidelines 3.1.1, 3.1.2, 3.1.3, 3.1.4), Direct Contracting Procedure (Guideline 3.1.6) and Force Account (Guideline 3.1.7) for the procurement of Goods, Works and Non-consulting Services are followed. 1g பதக்க Pick. Page 02 of 09 rig atior ‘Department a. The Total Cost Estimate (TCE) including VAT of each procurement shall be considered in deciding the Procurement Authority; b. In the case of rentals and leases, the contract value for the entire rental or lease period shall be considered in deciding the Procurement Authority. 5.1 Level of Authority - Department Procurement Committee (DPC) (for Works, Goods and Services other than Consultancy services) Description GOSL Funded Projects Foreign Funded Projects Following the Open Competitive Bidding Up to Rs. 400 million Up to Rs. 800 procedure (ICB / LIB/NCB/LNB ), Direct million Contracting or Repeat Order procedure for Procurement of Work, Goods and Services other than Consultancy Services Following the Shopping Procedure for Upto Rs. 20 million | Up to Rs.30 million Works, Goods, or Services other than Consultancy Services by inviting not less than three sealed quotations, closing at the pre-disclosed deadline and public opening 5.2 Level of Authority — Director General of Irrigation (for Works, Goods and Services other than Consultancy services) Description GOSL Funded | Foreign Funded Projects Projects Following the Shopping Procedure for Works by inviting not less than three sealed quotations closing at the pre- disclosed deadline and public opening Up to Rs. 02 million (Relevant reference for Procurement Guidelines 2.9 &3.1.5) Following the Shopping Procedure for Goods or Services other than the consultancy services by inviting not less aii than three sealed quotations, closing at the pre-disclosed Up to Rs. 01 million deadline and public opening (Relevant reference for Procurement Guidelines 2.9 &3.1.5) * Works- Direct Contracting ்‌ Up to Rs. 01 million satisfying the requirements given under Guideline 3.1.6 Goods or Services (other than consultancy services) — Up to Rs.500,000.00 Direct Purchases satisfying the requirements given under Guideline 3.1.6 Plage 03 of 09 hearer",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 9,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Plan.pdf": {
+      "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Plan.pdf",
+      "sha256": "a8102eef0894b6ff0296",
+      "text": "௩. 01 9554 න Lo கலு (7 இட 7 LY RECEIVED ve (043!) |] & Also, please adhere to the instruction given in the circular No. 08/2019. regarding the electronic Wey i 19 SEP 2023 procurement as well (Copy attached) | ்‌ H ட, = Please take necessary approval before awarding the contract from the relevant authorities as වාරිමාර්ග අමාන්‍යාංශය வா Branch ‘stipulated in above referred letter. But the procurement committee decisions need not to be Je | ~ . submitted for my concurrence before awarding. However, please submit the copy of awarding letter Burs அமைச்சு 607 0850 - டு for each procurement for my information once the procurement process is finalized. ~— | inistry-of Irrigation nace nk sai mo டரா கதைக 10 கொழும்பு 10 பட்டார்‌ தி මගේ අංකය | ඔබේ අංකය . දිනය en. AGS: ය] எனது ஐல றகாணவனை 12ங202;56() உனது இல. } නු 2023 றி. C. Jayatal Minic ay ot ண்ட My No Your No Date Secretary රන Rate, | Ministry of Irrigation ன்‌. 01. Director General, Irrigation Department පය වය 40000 a lanka {wast} an Secretary(Admin/(T&P)- for your information and necessary action please 02. Chaleman/General Manager, Central Engineering Consultancy pie அடப்‌ 02. CFO/Chief Accountant-for your information and necessary action please, when preparing 04. Chairman, Mahaweli Consultancy Bureau (MCB) Delegation of Authority for the year 2023 please 05. Chairman, Engineering Council of Sri Lanka (ECSL) 03. Chief internal Auditor ~ for your information and necessary action please 06. Chairman, Central Engineering Services (pvt) Itd (CES) 07. Director, Irrigation Management Division (IMD) 08. Head, International Training Institute of irrigation & Water Management ~~ Kotmale (KITI) 09. Project Director, Uma Oya Multipurpose Development Project (UOMDP) | 30. Programme Director, Mahaweli Water Security Investment Programme (MWSIP) 11, Project Director, Climate Resilience Multi-phase Programmatic Approach Project (CResMPA) 12. Project Director, Climate Resilient Integrated Water Management Project (CRIWMP) . 33. Project Director, Thalpitigala Reservoir Project ச | 14, Project Director, Lower Malwathu Oya Multisector Development Project 15. Project Director, Maduru Oya Right Bank Development Project 16. Project Director, Integrated Watershed and water Resources Management Project {IWWRMP) 17. Project Director, Kiul Oya Reservoir Project 38. Project Director, Mundeni Aru River Basin Development Project 39. Project Director, Kubukkan Oya Reservoir Project Delegation of Financial Authority for the Year— 2023 ர | Financial Regulation -135 (as per Supplementary 35 to the Procurement Guideline under the Section of 2.14) 7 This has reference to my even Letter No. MiI/1S/Procurement Plan/2020/58{\\) dated 07.02.2023. (Copy - | attached) * Asper the above letter, my concurrence has to be obtained before publishing the paper advertisement. However, in order to expedite the procurement process, in future, while submitting the paper advertisement for publishing, submit a copy of the paper advertisement to my affice for my reference purposes ක්ෂණ අංයයා්‍ර ண னை * නි අ ෴෴ංශ*~\" ராரா தொதில்‌ acu Seay னத்‌ தொலைநகல்‌. : Technical Division Secretary Fax 011 - 2684395 011 - 2676844 011 - 2676846 ] இல்‌ According to the Delegation of Financial Authority in terms of Financial Regulation -135, you are hereby authorized to award contract up to Rs.SMn. The procurement Value above Rs.5Mn, (up to maximum වාරිමාර්ග අමාන්‍යාංශය PPC/DPC limits stated in the Supplementary 35 to the procurement Guideline Reference 2.14.1) it is ட்ட mandatory requirement to take approval from the relevant Additional Secretary of the Ministry of நீர்ப்பாசன அமைச்சு Irrigation as the authorizing officer mentioned in attachment ~ 1. However, you are hereby informed | Ministry of Irrigation to submit the relevant procurement Committee decisions for the Secretary's concurrence, before 500, 3.8,dxc9 ௬௦௧, 51, 1: 15 aru மாவக்கை, 500, T.B. Jayah Mawatha, awarding. කොළය 10 கொழும்பு 10) * \"0010010610 මගේ මු ඔබේ අංකය } ඇ෴ Fey | எனது இல. MUTS/Procurement 18௩2020560) உனது இல Qa (0102 2023 My No Your No Date on oa ° Secretary . 01. Director General, Irrigation Department . Ministry of Irrigation oe 02. Director General, Mahaweli Authority of Sri Lanka (MASL) ்‌ ෂූ 03. Chairman/General Manager, Central Engineering Consultancy Bureau(CECB) Copies: ලූ සූ 04. Chairmen, Mehawel (0120162505 0755011090). 01. Add. Secretary(Admin/(T&P}-for your information and necessary action please al abel cea i ன்‌ ட்‌ 02. CFO/Chief Accountant-for your information and necessary’ action please, when preparing 05. Chairman, Engineering Council of Sri Lanka (ECSL) . Delegation of Authority for the year 2023 please 06. Chairman, Central Engineering Services (pvt) Itd (CESL) 03. Chief internal Auditor - for your information and necessary action please 07. Director, Irrigation Management Division (IMD) 08. Head, International Training Institute of Irrigation & Water Management — Kotmale (KIT!) 09. Project Director, Climate Resilience Multi-phase Programmatic Approach Project (CResMIPA) 10. Project Director, Climate Resilient integrated Water Management Project (CRIWMP) 11. Project Director, Thalpitigala Reservoir Project , ்‌ 12. Project Director, Lower Malwathu Oya Multisector Development Project 13. Project Director, Maduru Oya Right Bank Development Project 14. Project Director, Integrated Watershed and water Resources Management Project (IWWRMP) 15. Project Director, Kit Oya Reservoir Project 16. Project Director, Mundeni Aru River Basin Development Project ட 17. Project Director, Kubukkan Oya Reservoir Project Delegation of Financial Authority for the Year — 2023 Financial Regulation -135 (as per Supplementary 35 to the Procurement Guideline under the Section of 2.14 This is further to my Letter No.MI/SEC/Pro.Progress/36 dated 27/10/2022. (Copy attached) | After the procurement plan is approved relevant procurement committees would start the . | procurement activities. As per the procurement guidelines the bidding document including paper * 3 notice has to be approved by the relevant PC, as the first step of procurement activity. However, relevant PC decision should be submitted for my concurrence as CAO, before publishing the advertisemente= | a, க னை “தை SSC 7 | தொில்‌நப்பப்‌ Bar செயலாளர்‌ கொலைநகல்‌ 3 | Technical Division Secretary Fax . 031 - 2684395, 011 - 2676844 011 ~ 2676846 | ” igh . Sea! * hr ர்‌ ்‌ ரய பு * වාරිමාර්ග අමාන්‍යාංශය ர்‌ நீர்ப்பாசனம்‌ அமைச்சு 7 Ministry of Irigation 500, ට.යු.යා පාචන, 500, மிமி ஜயம்‌ மமவக்ககை 5000, TJ, Jaya Mawar, a கை 10 கொழும்பு ம 7 Salsa Cs Department/Institutions Authorizing Officer by FR-136 | Contact Details a. ae Bed අංකය දිනය 1] මූ Irrigation Department எனது இல | MUSEC/Pro. Progress/ 36 உனது இல න |2022.10.2 UOMDP. Eng. W. K. 5. Wickramapala My No Your No මූ ය්‌ Date Additional Secretary Tel No: 0714468124 . tin®, වාරිමාර්‌6 _ ்‌ Maduru Oya RB (Technical & Procurement) Fax :0112-676845 7 ie ම ලේකමි. Sula 20 Development Project අධ්‍යක්ෂ ජනරාල්‌, චාරිමාර්ග மடி5 0 | Kiuloya Reservoir Project | Reservoir Project අධ්‍යක්ෂ ජනරාල්‌, ශ්‍රි ලංකා මහවැලි අධිකාරිය අධ්‍යක්ෂ, 8060 කළමනාකරණ අංශය ඈයනනාධිපති, කෞත්‌ මලේ ජානා්‍යාතර පුහුණු panna Authorizing Officer by FR-136 | Contact Details සාමානා්‍යාධිකාරි, ඉන්ජිනේරුමය කෘර්යයන්‌ පිළිබඳ මධ්‍යම උපදේශක mlionaa on 1 සාමාන්‍යාධිකාරී, සීමාසගින මධාංම ඉංජිනේරු සේවා (පුද්ගලික) සමාගම ட [Mwsip =i Additional Secretary Eng.(Ms.) P. 14. Jayadeera සභාපති, මහවැලි උපදේශක කාර්යයංශය Lower Malwathuoya (Water Resources Tel No: 071 - 6855709 සියලුම ව්‍යාපෘති qQuaieda த Multisector Development Management) Fax: 0112-550057 ප්‍රසම්පාදන ක්‍රියාවලිය යංචන්‌ කාලින කිරීම. * ட்‌ Project | Talpitigala Reservoir Project | වාරිමාර්ග අමානා්‍යා“ශයට අනුබද්ධින ආයනන වල ප්‍රතිපාදන උපයෝගි කර ගනිමින්‌ Hada ප්‍රසම්පාදන ක්‍රියාවලිය අනුගමනය කර ඉදිරියේදි සිදුකිරිමට ஆகி ව්‍ය්‍යපෘණි ක්‍රියාන්මක කිරිම හා BEF ගෑනීම පිළිබඳ සච්ස්නර චාර්නෘවන්‌ පහන චගුව පරිදි මා වේත ලබා දෙන ලෙස කෘරුණිකව දන්වා සිටිමි. is . Department/Institutions Authorizing Officer by FR-136 | Contact ",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 5,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Guideline.pdf": {
+      "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Procurement_Guideline.pdf",
+      "sha256": "b36fbf5acb7a8f1cbbc9",
+      "text": "Leos DEPARSN. My No: DICTPT/CT/Circulars/004/2023 கீ ஒர Contract Branch, A Irrigation Department, இன்‌! 0 FER 70) | LL ee Colombo 07. ICT Branch / ce 0180 27 2023-02- 6G Director of Irrigation (ICT & GIS) Sub: Request to Publish Department Circular 01/2023 in the Departmental Website Ref: Procurement Guideline — Department Circular 01/2023 Repairs to Motor Vehicles, Machinery, Gates_and Equipment Procurement of Goods and Services to Mechanica] Workshops Please be kind enough to publish the attached department circular 01/2023 in the Departmental website. Ann de Eng. A.N.P. De Zoysa Director of Irrigation (Contract & Procurement) M cont ௦2 _ —— fe. ம ப wy 029% psc pian? ச ட கல? ஷ்‌ 2 மரி ன a Department Circular — 01/2023 My No: DI/CTPT/CT/Circulars/04/2023 Contract Branch, Irrigation Department, Colombo 07. 24/01/2023 To All, Addl. DGII / CFO / Addl. DG (Admin.) DII (HO / Regional / Zonal / IT) / DMM PDD / CEE/ CREE / CEE (Mechanical) ‘ Chief Accountants DIEE / MEE / REE Procurement Guideline Repairs to Motor Vehicles, Machinery, Gates and Equipment Procurement of Goods and Services to Mechanical Workshops 1.0 Objective ofthe Circular 01/2023 These Circular Instructions are prepared to cater the current requirement of the Irrigation Department. It is based on the Procurement Guideline 2006 and the Procurement Manual 2006 issued by the National Procurement Agency and its Supplements. The Department Circular No. 04/2020 and subsequent amendments made to it on this matter are repealed with this Circular Instructions. 2.0 General 2.1 The workshop facilities of the Irrigation Department shall be fully utilized to fabricate Gates, mechanical Structures and repairs the machinery, vehicles, Gates and equipment in the Department as per provisions of FR 785. However in the case of, e Facilities for effecting all such repairs from the Departmental Main / Unit workshops are inadequate as at present உ An additional expenditure has to be incurred for sending vehicles, machinery and equipment to workshops in connection with minor repairs. உ Certain repairs have to be done without delay Under mentioned alternative methods shall be adopted. 2.2 Whatever the method used, the Total Cost Estimates (TCE) for fabricate Gates, mechanical Structures and repairs of machinery, equipment, vehicles or Gates inclusive of all expenses in connection with the fabricate Gates, mechanical Structures and repairs such _ as spare parts, materials and labour shall be approved by DIE / RE / ME (Workshop In charge / Head Office) / CEM / CRE / PD / DI (Regional / Zonal) / DM / DGI before commencing procurement procedure to effect repairs. last At 1 ae 3.0 Limits of Approving and Sanctioning of Total Cost Estimates (TCE) of Works for GOSL& foreign funded projects. TCE shall be approved and sanctioned by under mentioned authorized officers, before commencing work. 3.1 Fabrication of Radial Gates, Sluice Gates, Electro Mechanical Structures, improving Mechanical Structures and Repairs to Machinery & Vehicles. Director General of Irrigation, Approving and Sanctioning - up to Rs. 100.0 million The following category of officers are authorized only to approve the TCE, subject to sanctioning by the respective authorized DI/DM(HQ&S). A. Fabrication of Radial Gates, Sluice Gates, Electro Mechanical Structures and improving Mechanical Structures 1. DM - up to Rs. 20.0 million 112 CEM - up to Rs. 2.0 million 111. | ME(Workshop In charge) - up to Rs. 200,000.00 B. Repairs to Plants Machinery and Equipment (Except the repairs through Local Agent) I. DM - up to Rs. 5.0 million 11. CEM - up.to Rs. 1.0 million 111. | ME(Workshop In charge) —- up to Rs. 300,000.00 ලං Repairs to Vehicles (Except the repairs through Local Agent) 1. DM - up to Rs. 2,5 million 111 CEM - up to Rs. 500,000.00 . 111 ME (Workshop In charge) - up to Rs. 200,000.00 4. Procedures of approval of TCE for Effecting Repairs to Motor Vehicles and other Equipment. 4.1Repairs shall be made at, உ Departmental Main / Unit Work Shops in accordance with the specified reasons above 2.1 e With the consent by DM/CEM / ME (Workshop In charge) Local Accredited Agent of the Manufacture, e Registered Garages following competitive procurement procedure; * මා Approving limits of TCE for GOSL & foreign funded projects for Repairs to motor Vehicles (and other equipment) through Local Agent. 5.1 The maximum limit to DGI for the TCE of repairs is Rs.500,000.00. An approval shall be obtained-fron-the-secretary-to the Ministry all TCE of repairs-costing over-~-----~ + ்‌ Rs.500,000.00 before commencing the repair works. a",
+      "method": "ocr-tesseract",
+      "languages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+      ],
+      "confidence": "medium",
+      "ocrUsed": true,
+      "pageCount": 8,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Registration_of_Goods_Suppliers_and_Service_EN_19122025.pdf": {
+      "url": "https://www.irrigation.gov.lk/web/images/Procurement_Notices/Registration_of_Goods_Suppliers_and_Service_EN_19122025.pdf",
+      "sha256": "278067de163d01b68f9f",
+      "text": "Notice Irrigation Department (Ministry of Agriculture, Livestock, Lands & Irrigation) This refers to the Procurement Notices published in the “Daily News” Newspaper on 12.11.2025 and 13.11.2025. 1. Registration of Goods Suppliers and Service Providers - 2026 - Daily News - 12.11.2025 2. Registration of Construction Machinery & Vehicle Hiring Suppliers - 2026 - Daily News - 12.11.2025 3. Registration of Contractors - 2026 - Daily News - 13.11.2025 Please be informed that the Deadline for submission of applications for above registration has been extended as follows due to the recent adverse weather conditions. No Description Original Submission Deadline Extended Submission Deadline 01 Registration of Goods Suppliers and Service Providers - 2026. 12.12.2025 06.01.2026 02 Registration of Construction Machinery & Vehicle Hiring Suppliers - 2026. 12.12.2025 06.01.2026 03 Registration of Contractors - 2026. 11.12.2025 06.01.2026 All other terms and conditions stated in the original advertisements remain unchanged. For further information, please contact Director of Irrigation (Contracts & Procurement) / Irrigation Engineer (Contracts & Procurement) Contact Number: 011 – 258 2677 Eng. (Dr.) Kitsiri Weligepolage 22/12/2025 Director General of Irrigation, Irrigation Department, No. 230, Bauddhaloka Mawatha, Colombo 07.",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027-Advertisment.pdf": {
+      "url": "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027-Advertisment.pdf",
+      "sha256": "50f973b2f89d0298d8c6",
+      "text": "MINISTRY OF FOREIGN AFFAIRS, FOREIGN EMPLOYMENT & TOURISM SRILANKA TOURISM DEVELOPMENT AUTHORITY REGISTRATION OF SUPPLIERS FOR GOODS, SERVICES AND WORKS FOR YEAR 2027 Applications are invited from reputed Manufacturers, Distributors, Companies, Local Agents, Service Providers and Contractors who wish to register with the Sri Lanka Tourism Development Authority (SLTDA) for the supply of goods, provision of services and execution of works during the year 2027 under the following categories. Item Code Categories (1) Stationery (All kinds of Stationery) (2) Printing & Offsetting (3) Writing, Translation and Proofreading Services (4) Printer and Photocopier Toners and Cartridges (5) Textile Products (Uniform Materials and Fabrics / Office Shoes / Printing of Office T-shirts) (6) ICT Equipment/ ICT Accessories/ ICT Equipment Repairing / CCTV System/ Data Recovery/ Audio Visual Equipment / Telecommunication Equipment and Accessories / Rental of ICT Equipment (7) Computer Software (8) Office / Hotel Furniture & Mattresses (9) Linen Items (All types of linen items, including bed sheets, pillowcases, blankets, pillows, mosquito nets, tablecloths, napkins, towels etc.) (10) Crockery, Cutlery, Glassware & Kitchen Equipment (11) Hardware, Electrical & Building Materials (Hardware and Building Materials/Bathroom Fittings & Sanitaryware/ Electrical Fittings & Lighting Equipment/ Tools and Maintenance Items) (12) Building Construction & Maintenance (Aluminum works, Fabrication & Partitioning / Civil Engineering Works, Building Maintenance and Painting/ Plumbing, Electrical Wiring, Carpentry and Masonry Works) (13) Supply of Bottled Drinking Water and Water Dispensers (14) Designing & Art works (Advertisements, Leaflets, Banners, Logos, Letter Heads etc.) (15) Event Management Companies (16) Vehicle Repair and Maintenance Services (Vehicle Repair and Full Servicing/ Vehicle Tinkering and Painting/ Tyres and Tubes/ Vehicle Upholstery, Cushion and Carpet Works) (17) Air Conditioning Equipment and Services (18) Service & Maintenance of Generators (19) Insect, Rodent and Pest Control Services (20) Air Ticketing Services (International air ticketing services, including flight reservations, ticket issuance and related travel arrangements) (21) Supply and Installation of Office Window Blinds (Vertical, Roller and Other Types) (22) Supply of PVC Plastic Identity Cards, Printed Neck Straps (Lanyards), ID Card Holders and Related Identification Materials. General Conditions: ✓ Interested suppliers shall obtain application documents from 17 th December, 2026 to 07 th January, 2027 as follows, ▪ Download from the SLTDA Website (https://sltda.gov.lk/tender) ▪ From Procurement Division (4 th Floor) of Sri Lanka Tourism Development Authority ✓ A payment of non-refundable fee of Rs. 1,000.00 should be deposited for each main category (Item Code). ✓ The payment can be made through either of the following methods: a. To the Bank (AC No. 7119413 Bank of Ceylon Corporate Branch Sri Lanka Tourism Development Authority) (Note: Please Fill the Depositors Details and Purpose of Deposit in the Deposit Slip as “Non- Refundable Tender Fee” and it is mandatory to submit the aforesaid original cash deposit slip with the Application. The payment should be made in cash and other payments are not allowed.) b. To the Shroff of Sri Lanka Tourism Development Authority on any working date between 9.00 am to 12.00 pm and 1.00 pm to 2.30 pm at SLTDA (Cash Payments Only) ✓ Applications should be submitted with following documents. If you are failed to submit following required documents your registration will be rejected.  Copy of the Business Registration Certificate.  Company Profile.  Original Non-Refundable Payment Slip.  Documentary evidence of at least one (01) years’ experience in supplying goods, providing services or executing works relevant to the category applied for.  Valid CIDA registration, where applicable, in accordance with the prevailing requirements for construction contractors.  An Authorization Letter from the Manufacturer / Sole Agent / Authorized Distributor is mandatory for applicants applying under Item Code (4) – Printer and Photocopier Toners and Cartridges. ✓ Duly filled Applications may be dispatched either by register post or hand delivered to Chairman, Departmental Procurement Committee, Procurement Division (4 th Floor), Sri Lanka Tourism Development Authority, No.80. Galle Road, Colombo 03 on or before 2.00 p.m. on 07 th January, 2027. And it should be written on the left-hand corner of the envelop as “Supplier Registration (SLTDA) 2027” Chairman, Department Procurement Committee Sri Lanka Tourism Development Authority No. 80, Galle Road, Colombo 03.",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 2,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027Application.pdf": {
+      "url": "https://www.sltda.gov.lk/storage/common_media/SupplierRegistratiOn2027Application.pdf",
+      "sha256": "d5a7e4f5300ea1373f29",
+      "text": "S u p p l i e r R e g i s t r a t i o n 2 0 2 7 – S r i L a n k a T o u r i s m D e v e l o p m e n t A u t h o r i t y SRI LANKA TOURISM DEVELOPMENT AUTHORITY SUPPLIER REGISTRATION FORM – YEAR 2027 PART A – GENERAL INFORMATION 1. Name of the Organization / Business: .................................................................................................... 2. Business Address: .................................................................................................... 3. Name of the Owner / Director / Partners: .................................................................................................... 4. Company Details a. Telephone Number: .................................................................... b. Email Address: ........................................................................... c. Website: ..................................................................................... d. Business Registration Number: ................................................... e. CIDA (ICTAD) Registration Number (if applicable): ........................ f. VAT Registration Number (if applicable): .................................... 5. Contact Details of the Authorized Company Representative (for quotations and procurement -related communications) a. Name / Designation: ......................................................................................... c. Mobile Number / Email Address: .......................................................................... PART B – DOCUMENT CHECKLIST Please indicate whether the following documents are attached to the application by marking (✓) in the relevant column. No. Required Documents Yes No 1 Original non-refundable payment slip ☐ ☐ 2 Copy of Business Registration Certificate ☐ ☐ 3 Company Profile ☐ ☐ 4 Documentary evidence of at least one year of relevant experience ☐ ☐ 5 CIDA Registration Certificate (where applicable) ☐ ☐ 6 Authorization Letter from the Manufacturer / Sole Agent / Distributor (Mandatory requirement for Toner Cartlidge) ☐ ☐ Note: Applicants shall submit documentary evidence to establish their eligibility and experience in each category for which registration is requested. S u p p l i e r R e g i s t r a t i o n 2 0 2 7 – S r i L a n k a T o u r i s m D e v e l o p m e n t A u t h o r i t y PART C – SUPPLIER REGISTRATION CATEGORIES Please mark (✓) against the relevant category or categories for which you wish to register. Item Code Categories Item Code Categories (1) Stationery 7.4 Network Security Equipment and Software (Firewall, Load Balancer etc.) 1.1 All kinds of stationery 7.5 Mobile Development and Related Software (2) Printing & Offsetting 7.6 Any Other Software 2.1 Printing of Books - Soft Binding (Payment Vouchers / Receipts / Bill Books etc.) 7.7 Server Related Software 2.2 Printing of Visiting Cards, Business Cards (8) Office / Hotel Furniture & Mattresses 2.3 Pennants, Backdrops, Name Boards, Banners 8.1 Office furniture. 2.4 Letterheads and Envelopes 8.2 Hotel Furniture 2.5 Printing of File Covers, Certificates, Licences, Brochures and Leaflets 8.3 Hotel Mattresses 2.6 Printing on Pens, Souvenirs, Plaques and Other Promotional Items (9) Linen Items (3) Writing, Translation and Proofreading Services 9.1 All types of linen items, including bed sheets, pillowcases, blankets, pillows, mosquito nets, tablecloths, napkins, towels etc. 3.1 Report Writing, Concept Paper Writing, Press Release Writing, Translation (English/ Tamil/ Sinhala) and Proofreading Services (10) Crockery, Cutlery, Glassware & Kitchen Equipment (4) Printer and Photocopier Toners and Cartridges (11) Hardware, Electrical & Building Materials 4.1 Brother 11.1 Hardware and Building Materials. 4.2 Lexmark 11.2 Bathroom Fittings & Sanitaryware 4.3 Canon 11.3 Electrical Fittings & Lighting Equipment. 4.4 Samsung 11.4 Tools and Maintenance Items 4.5 Toshiba (12) Building Construction & Maintenance 4.6 HP 12.1 Aluminum works, Fabrication & Partitioning 4.7 Ricoh 12.2 Civil Engineering Works, Building Maintenance and Painting 4.8 Any other Brand 12.3 Plumbing, Electrical Wiring, Carpentry and Masonry Works. (5) Textile Products (13) Supply of Bottled Drinking Water and Water Dispensers 5.1 Uniform Materials and Fabrics (14) Designing & Art works Advertisements, Leaflets, Banners, Logos, Letter Heads etc. 5.2 Office Shoes (Leather Shoes, Ladies Shoes, Clogs/ Chef Shoes, Safety Shoes etc.) (15) Event Management Companies 5.3 Designing and Printing of Office T-shirts and Caps (16) Vehicle Repair and Maintenance Services (6) ICT Equipment 16.1 Vehicle Repair and Full Servicing 6.1 ICT Equipment 16.2 Vehicle Tinkering and Painting S u p p l i e r R e g i s t r a t i o n 2 0 2 7 – S r i L a n k a T o u r i s m D e v e l o p m e n t A u t h o r i t y (All types of desktop computers, laptop computers, servers, scanners, photocopiers, printers, fax machines, UPS units, projectors and other ICT equipment.) 6.2 ICT Accessories and Peripherals (Pen drives, USB flash drives, external and internal hard drives, keyboards, computer mice, cables, adapters, memory cards and other ICT accessories and peripherals.) 16.3 Tyres and Tubes 6.3 ICT Equipment Repair and Maintenance (Repairing and maintenance of desktop computers, laptop computers, printers, fax machines, UPS units, photocopiers and other ICT equipment.) 16.4 Vehicle Upholstery, Cushion and Carpet Works 6.4 Audio-Visual Equipment (17) Air Conditioning Equipment and Services 6.5 CCTV System (Supply, installation, configuration, maintenance and repair of CCTV cameras, recording systems and related security equipment.) 17.1 Supply and Installation of Air Conditioners 6.6 Data Recovery Services 17.2 Repair and Maintenance of Air Conditioning Systems 6.7 Telecommunication Equipment and Accessories (CLI telephones, corded and cordless landline telephones, telephone sets, telephone accessories) (18) Service & Maintenance of Generators 6.8 Rental of ICT Equipment Renting of laptop computers, photocopiers, printers, scanners and other ICT equipment, including maintenance and technical support where required. (19) Insect, Rodent and Pest Control Services (7) Computer Software (20) Air Ticketing Services International air ticketing services, including flight reservations, ticket issuance and related travel arrangements. 7.1 Enterprise Grade Application Software (21) Supply and Installation of Office Window Blinds (Vertical, Roller and Other Types) 7.2 Web Site Development and Related Software (22) Supply of PVC Plastic Identity Cards, Printed Neck Straps (Lanyards), ID Card Holders and Related Identification Materials. 7.3 Software Licenses (Operating System, Virus Guard, MS Office etc.) I wish to register as a supplier under the aforesaid marked category / categories. I will agree to supply the goods / services / works as per rules & regulations of the Sri Lanka Tourism Development Authority. Signature : Name of Applicant: Company Seal : Date :",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 4,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/Page%2033-%20Duplicate.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/Page%2033-%20Duplicate.pdf",
+      "sha256": "de89b4e9c904ce481e13",
+      "text": "Page 33 of 81 DUPLICATE Page 33 of 81 Section VI. Schedule of Requirements 1. List of Goods and Delivery Schedule [The Purchaser shall fill in this table, with the exception of the column “Bidder’s offered Delivery date” to be filled by the Bidder] Line Item N° Description of Goods Quantity unit Delivery Location Delivery Date 1 Earliest Delivery Date Latest Delivery Date Bidder’s offered Delivery date [to be provided by the bidder] After issuing PO 01- Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System One Unit Member’s room of CMC Within 90 days after the request by relevant officer (SK, TO, Engineer) in any day through email, fax, WhatsApp, SMS within the purchase order quantity. Within 90 days after the request by relevant officer (SK, TO, Engineer) through email, fax, WhatsApp, SMS within the purchase order quantity. Within ........ days after the request by relevant officer (SK, TO, Engineer) through email, fax, WhatsApp, SMS within the purchase order quantity. 1 applicable only if delivery is considered for evaluation. If not only one column “Delivery Date” duly filled by the Purchaser is required 2 Refer ITB 17.3 and list accordingly",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/Page%2050-%20Dulpicate.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/Page%2050-%20Dulpicate.pdf",
+      "sha256": "ff20a7abbcc349e38474",
+      "text": "Page 50 of 81 DUPLICATE Page 50 of 81  Labour charges.  Emergency call-out charges.  Spare-parts policy.  Refrigerant charging policy.  Response time.  Warranty/service conditions. 18.0 CONTRACTOR'S RESPONSIBILITY The contractor shall verify all dimensions, site conditions, equipment locations and installation requirements before commencing work. All equipment shall be capable of being installed in the locations indicated on the drawings. The contractor shall coordinate all AC works with architectural, structural, electrical, plumbing, fire- protection and other services. Any discrepancies between the drawings, specifications and actual site conditions shall be brought to the Engineer's attention before installation. No additional cost shall be accepted for items reasonably required to provide a complete and functional system where such items are within the contractor's normal scope of work. 19.0 BIDDER TECHNICAL COMPLIANCE SCHEDULE The bidder shall complete the following schedule and submit supporting manufacturer's documentation. No. Requirement Bidder's Offer / Details Comply / Not Comply Remarks 1 CIDA Grade EM1 or equivalent – MVAC 2 Minimum 5 years similar experience 3 Manufacturer minimum 15 years experience 4 Approved country of origin/manufacture 5 Indian origin/manufacture 6 VRV/VRF system 7 4-way cassette indoor units 8 Outdoor design temperature 35°C DB 9 Maximum operating temperature 43°C DB 10 Indoor temperature 24 ± 1°C 11 Indoor RH 45–65% 12 COP above 4 13 Inverter compressor 14 Capacity control 10–100% 15 Corrosion-resistant outdoor coil 16 Outdoor noise ≤65 dB(A) 17 380–415 V / 3 Ph / 50 Hz 18 Manufacturer REFNET/branch joints 19 Nitrogen brazing",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/Paper%20Notice(23).pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/Paper%20Notice(23).pdf",
+      "sha256": "373c028bf6983e201f6a",
+      "text": "COLOMBO MUNICIPAL COUNCIL INVITATION FOR BIDS Pre Bid meeting Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. Bid No- CPD/ 21/ 2681 / 2026 Bid Opening Date -29.12.2026 This regards the above bid which was published in the newspaper, Daily News, Dinamina and Thinakaran on 09 th of December 2026. A Pre Bid Meeting is this regard will be held on 18 th December 2026 at 10.00 a.m at Town Hall Building Office Colombo Municipal Council. All other information in the previously published notice remains unchanged. A.D.S ROHANA MUNICIPAL COMMISSIONER(A.D) COLOMBO MUNICIPAL COUNCIL",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20ORIGINAL.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20ORIGINAL.pdf",
+      "sha256": "b6a0a069cad70b9b13f8",
+      "text": "Page 1 of 81 ORIGINAL Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - ..................... MT’s Receipt No : ............................. ....................... Issuing Officer Date: -....................... PART II (To be filled by the Bidder) 1. Name of the Bidder: - ...................................................................... 2. Business Address: - ....................................................................... ........................................................................ 3. Telephone Numbers: - ........................................................................ 4. Fax Numbers: - ....................................................................... 5. Email Address : - ....................................................................... 6. VAT Registration No: - ........................................................................ 7. Bid Security No/ Receipt No - ............................................................ 8. Bid Security Amount: - ....................................................................... ORIGINAL Page 2 of 81 (To be filled by the Bidder) CPD/21/1283/2026 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 Invitation of Bids Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. CPD/21/2681/2026 List of Bid/Bid Documents  Section I- Instruction to bidders (ITB)  Section II. Bidding data Sheet (BDS)  Section III. Evaluation Criteria  Section IV. Bid Forms  Bid Submission Form  Price Schedule  Bid Security (Guarantee)  Section V. Schedule of Requirements  List of Goods and Delivery Schedule  Technical Specification  Required sample List  Inspections and Tests  Section VI. Conditions of Contract (CC)  Section VII. Contract Data  Section VIII. Contract Forms  Contract Agreement  Performance Security ORIGINAL Page 3 of 81 Section I Instructions to Bidders Section I. Instructions to Bidders (ITB) ITB shall be read in Conjunction with the Section ̧ Bidding Data Sheet (BDS)/Bid Data Sheet, Which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bid Data Sheet (BDS)/, issues these Bid Documents for the supply of Goods and Related Services incidental there to as specified in Section V, Schedule of Requirement. The name and identification number of this Bid are Specified in the BDS. The name, Identification, and number of lots (Individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bid Documents : a) the term “in writing “ means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; b) if the context so requires, “singular” means “plural” and vice versa; and c) “day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the Bidders is drawn to the following guidelines  Parties associated with Bid Actions, namely, suppliers contractors and officials shall ensure that they maintain strict confidentiality throughout the process;  Officials shall refrain from receiving any personal gain from any bid Action. No gifts or inducement shall be accepted. Suppliers / Contractors are liable to be disqualified from the Bid process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the if an official.",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 81,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20DUPLICATE.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/CPD-21-2681-2026%20DUPLICATE.pdf",
+      "sha256": "bb26ab4e68c40fb47f5d",
+      "text": "Page 1 of 81 DUPLICATE Page 1 of 81 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 BID FOR THE SUPPLY OF : Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. BID NO. : CPD/21/2681/2026 BID OPENING DATE AND TIME : 29. 12. 2026 @ 10.00 am PART I (For office use only) Name of the Bidder: .................................................................................... Department Receipt No : - ..................... MT’s Receipt No : ............................. ....................... Issuing Officer Date: -....................... PART II (To be filled by the Bidder) 1. Name of the Bidder: - ...................................................................... 2. Business Address: - ....................................................................... ........................................................................ 3. Telephone Numbers: - ........................................................................ 4. Fax Numbers: - ....................................................................... 5. Email Address : - ....................................................................... 6. VAT Registration No: - ........................................................................ 7. Bid Security No/ Receipt No - ............................................................ 8. Bid Security Amount: - ....................................................................... DUPLICATE Page 2 of 81 (To be filled by the Bidder) CPD/21/1283/2026 COLOMBO MUNICIPAL COUNCIL CENTRAL PROCUREMENT DEPARTMENT Tel.: 2686389 Fax: 2662329 Invitation of Bids Bid for Supply, Installation, Testing, Commissioning and maintenance of VRV/VRF Type Air Conditioning System. CPD/21/2681/2026 List of Bid/Bid Documents  Section I- Instruction to bidders (ITB)  Section II. Bidding data Sheet (BDS)  Section III. Evaluation Criteria  Section IV. Bid Forms  Bid Submission Form  Price Schedule  Bid Security (Guarantee)  Section V. Schedule of Requirements  List of Goods and Delivery Schedule  Technical Specification  Required sample List  Inspections and Tests  Section VI. Conditions of Contract (CC)  Section VII. Contract Data  Section VIII. Contract Forms  Contract Agreement  Performance Security DUPLICATE Page 3 of 81 Section I Instructions to Bidders Section I. Instructions to Bidders (ITB) ITB shall be read in Conjunction with the Section ̧ Bidding Data Sheet (BDS)/Bid Data Sheet, Which shall take precedence over ITB. General 1. Scope of Bid 1.1 The Purchaser indicated in the Bid Data Sheet (BDS)/, issues these Bid Documents for the supply of Goods and Related Services incidental there to as specified in Section V, Schedule of Requirement. The name and identification number of this Bid are Specified in the BDS. The name, Identification, and number of lots (Individual contracts), if any, are provided in the BDS. 1.2 Throughout these Bid Documents : a) the term “in writing “ means communicated in written form by mail (other than electronic mail) or hand delivered with proof of receipt; b) if the context so requires, “singular” means “plural” and vice versa; and c) “day” means calendar day. 2. Source of Funds 2.1 Payments under this contract will be financed by the source specified in the BDS. 3. Ethics, Fraud and Corruption 3.1 The attention of the Bidders is drawn to the following guidelines  Parties associated with Bid Actions, namely, suppliers contractors and officials shall ensure that they maintain strict confidentiality throughout the process;  Officials shall refrain from receiving any personal gain from any bid Action. No gifts or inducement shall be accepted. Suppliers / Contractors are liable to be disqualified from the Bid process if found offering any gift or inducement which may have an effect of influencing a decision or impairing the if an official.",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 81,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026.pdf",
+      "sha256": "c1e8d435ce9dc98f79f3",
+      "text": "Original Page 1 of 1 Amenmend to the Bid Document Procurement of Loaders for Solid waste Management Division and Works Division. (CPD/04/2514/2026) The Pre bid meeting held on 30.11.2026 with regards to the above procurement . The requests raised by prospective bidders, along with the accepted amendments, are detailed in the “Accepted Changes” row below: Item No. Queries and Request Accepted Changes 01 Page no 33 Bidders requested an extension of the delivery period, proposing an earliest delivery of 90 days and a latest delivery of up to 180 days. Accepted by the Bid Evaluation Committee (BEC) 02 Page no 33 /Page no 37 Bidders requested increasing the rated engine speed to 2,600 RPM to achieve an output of 60 HP Accepted by the Bid Evaluation Committee (BEC) 03 Page no 38 Bidders requested specifying an acceptable range for the following dimensions rather than fixed values:  Overall Length (with bucket on ground): 3,200 mm  Overall Width (with standard bucket): 1,450 mm  Overall, Height to Top of Cab: 1,900 mm  Height to Hinge Pin (Max Lift): 2,800 mm  Wheelbase on Ground: 1,050 mm  Ground Clearance: 170 mm Accepted by the Bid Evaluation Committee (BEC) And acceptable range defined as follows  Overall Length (with bucket on ground): 3,000 -3,400 mm  Overall Width (with standard bucket): 1,350- 1,550 mm  Overall, Height to Top of Cab: 1,800-2,000 mm  Height to Hinge Pin (Max Lift): 2,700-2,900 mm  Wheelbase on Ground: 1,950-1,150 mm  Ground Clearance: 160- 190 mm",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
+    },
+    "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026%20Duplicate.pdf": {
+      "url": "https://www.colombo.mc.gov.lk/postimages/files/Amendment%20Document%20loaders%20-%20CPD-%2004-2514-2026%20Duplicate.pdf",
+      "sha256": "16429581535cb160737a",
+      "text": "Duplicate Page 1 of 1 Amenmend to the Bid Document Procurement of Loaders for Solid waste Management Division and Works Division. (CPD/04/2514/2026) The Pre bid meeting held on 30.11.2026 with regards to the above procurement . The requests raised by prospective bidders, along with the accepted amendments, are detailed in the “Accepted Changes” row below: Item No. Queries and Request Accepted Changes 01 Page no 33 Bidders requested an extension of the delivery period, proposing an earliest delivery of 90 days and a latest delivery of up to 180 days. Accepted by the Bid Evaluation Committee (BEC) 02 Page no 33 /Page no 37 Bidders requested increasing the rated engine speed to 2,600 RPM to achieve an output of 60 HP Accepted by the Bid Evaluation Committee (BEC) 03 Page no 38 Bidders requested specifying an acceptable range for the following dimensions rather than fixed values:  Overall Length (with bucket on ground): 3,200 mm  Overall Width (with standard bucket): 1,450 mm  Overall, Height to Top of Cab: 1,900 mm  Height to Hinge Pin (Max Lift): 2,800 mm  Wheelbase on Ground: 1,050 mm  Ground Clearance: 170 mm Accepted by the Bid Evaluation Committee (BEC) And acceptable range defined as follows  Overall Length (with bucket on ground): 3,000 -3,400 mm  Overall Width (with standard bucket): 1,350- 1,550 mm  Overall, Height to Top of Cab: 1,800-2,000 mm  Height to Hinge Pin (Max Lift): 2,700-2,900 mm  Wheelbase on Ground: 1,950-1,150 mm  Ground Clearance: 160- 190 mm",
+      "method": "pdf-text",
+      "languages": [
+        "English"
+      ],
+      "confidence": "high",
+      "ocrUsed": false,
+      "pageCount": 1,
+      "extractedAt": "2026-12-27T02:33:14.657Z",
+      "lastUsedAt": "2026-12-27T02:33:14.657Z"
     }
   }
 }
