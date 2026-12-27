@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-26T16:54:33.213Z",
+  "generatedAt": "2026-12-27T01:03:19.880Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2026).",
-  "count": 119,
+  "count": 135,
   "tenders": [
     {
       "id": "emb-tokyo-lk-d2266de11b",
@@ -68,7 +68,7 @@
           "sourceLabel": "SL Embassy Tokyo",
           "sourceUrl": "https://www.emb-tokyo.gov.lk/en/tender-notice",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -102,8 +102,8 @@
       "isFixture": false,
       "contentHash": "e4fd473111e7bbd4",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -173,7 +173,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/design-construction-completion-hostel-building-200-female-students-university",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -198,8 +198,8 @@
       "isFixture": false,
       "contentHash": "5578673f41da407a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -298,7 +298,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-delivery-installation-testing-commissionning-and-maintenance-air",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -323,8 +323,8 @@
       "isFixture": false,
       "contentHash": "92aae6ba545b16e5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -423,7 +423,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/cleaning-and-maintaining-garden-area-university-moratuwa",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -448,8 +448,8 @@
       "isFixture": false,
       "contentHash": "6b474757b2980f03",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -548,7 +548,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/construction-and-completion-proposed-building-department-materials-science-0",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -573,8 +573,8 @@
       "isFixture": false,
       "contentHash": "cf59e78c5a689a96",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -673,7 +673,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-foods-and-related-services-following-food-outlets-sentra-court-premises",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -698,8 +698,8 @@
       "isFixture": false,
       "contentHash": "5e46c803cb87e89f",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -798,7 +798,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/amendment-invitation-expression-interest-eoi",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -823,8 +823,8 @@
       "isFixture": false,
       "contentHash": "f3b752c8af8ea56b",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -923,7 +923,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/invitation-expression-interest-eoi",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -948,8 +948,8 @@
       "isFixture": false,
       "contentHash": "32d1117c3e288ba9",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1048,7 +1048,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -1082,8 +1082,8 @@
       "isFixture": false,
       "contentHash": "ad6d7001b367dc6c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1181,7 +1181,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -1215,8 +1215,8 @@
       "isFixture": false,
       "contentHash": "febdad86d68029e8",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1315,7 +1315,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -1353,8 +1353,8 @@
       "isFixture": false,
       "contentHash": "95f76d413d252254",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1447,7 +1447,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -1485,8 +1485,8 @@
       "isFixture": false,
       "contentHash": "6cbe6dd0a654ae32",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1579,7 +1579,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -1617,8 +1617,8 @@
       "isFixture": false,
       "contentHash": "4451888747e70c51",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1712,7 +1712,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -1746,8 +1746,8 @@
       "isFixture": false,
       "contentHash": "6f80aa11f45d6572",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1846,7 +1846,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -1880,8 +1880,8 @@
       "isFixture": false,
       "contentHash": "546109033c14758f",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1980,7 +1980,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -2018,8 +2018,8 @@
       "isFixture": false,
       "contentHash": "bf6bc58ab7142640",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -2072,6 +2072,435 @@
             "date": "2026-02-16T08:30:00.000Z",
             "rawText": "2026-02-16T08:30:00.000Z",
             "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-ed4a83f750",
+      "sourceId": "ed4a83f750",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-08-20 - Invitation for Bids.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Aug 28, 2026 Rehabilitation and Improvement of Building and other Structures at Eastern University, Sri Lanka2026-08-20 - Invitation for Bids.pdf (36.88 KB) , 2026-08-20 - Procurement Document - Exam Hall.pdf (505.6 KB) , 2026-08-20 - Procurement Document - Study Hall.pdf (484.54 KB)",
+      "publishedAt": "2026-08-28T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-11-ed4a83f750",
+          "title": "2026-08-20 - Invitation for Bids.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "e0f989535a77817b",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Invitation for Bids.pdf\" (ID: ed4a83f750). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Invitation for Bids.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: ed4a83f750 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-08-20 - Invitation for Bids.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "e0f989535a77817b"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-28T08:30:00.000Z",
+            "rawText": "2026-08-28",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-3973bdcba5",
+      "sourceId": "3973bdcba5",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-08-20 - Procurement Document - Exam Hall.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Aug 28, 2026 Rehabilitation and Improvement of Building and other Structures at Eastern University, Sri Lanka2026-08-20 - Invitation for Bids.pdf (36.88 KB) , 2026-08-20 - Procurement Document - Exam Hall.pdf (505.6 KB) , 2026-08-20 - Procurement Document - Study Hall.pdf (484.54 KB)",
+      "publishedAt": "2026-08-28T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-12-3973bdcba5",
+          "title": "2026-08-20 - Procurement Document - Exam Hall.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "84d38016abb3b957",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Procurement Document - Exam Hall.pdf\" (ID: 3973bdcba5). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Procurement Document - Exam Hall.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 3973bdcba5 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-08-20 - Procurement Document - Exam Hall.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "84d38016abb3b957"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-28T08:30:00.000Z",
+            "rawText": "2026-08-28",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-f7520b9b86",
+      "sourceId": "f7520b9b86",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-08-20 - Procurement Document - Study Hall.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Aug 28, 2026 Rehabilitation and Improvement of Building and other Structures at Eastern University, Sri Lanka2026-08-20 - Invitation for Bids.pdf (36.88 KB) , 2026-08-20 - Procurement Document - Exam Hall.pdf (505.6 KB) , 2026-08-20 - Procurement Document - Study Hall.pdf (484.54 KB)",
+      "publishedAt": "2026-08-28T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-13-f7520b9b86",
+          "title": "2026-08-20 - Procurement Document - Study Hall.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "b694ef5af7a62c83",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Procurement Document - Study Hall.pdf\" (ID: f7520b9b86). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Procurement Document - Study Hall.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: f7520b9b86 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-08-20 - Procurement Document - Study Hall.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "b694ef5af7a62c83"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-28T08:30:00.000Z",
+            "rawText": "2026-08-28",
+            "mandatory": null
           }
         ]
       },
@@ -2565,8 +2994,8 @@
       "isFixture": false,
       "contentHash": "5963a4015959cea5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -2627,7 +3056,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -2693,7 +3122,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -2727,8 +3156,8 @@
       "isFixture": false,
       "contentHash": "95f5aa9facdebf5e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -2827,7 +3256,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -2861,8 +3290,8 @@
       "isFixture": false,
       "contentHash": "4ecf17b5a3724fd3",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -2977,8 +3406,8 @@
       "isFixture": false,
       "contentHash": "3504b561970a4db3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3039,7 +3468,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -3125,8 +3554,8 @@
       "isFixture": false,
       "contentHash": "2e5be9768843ea53",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3184,7 +3613,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -3269,8 +3698,8 @@
       "isFixture": false,
       "contentHash": "c88638aa933b1ad4",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3328,7 +3757,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -3353,6 +3782,292 @@
             "label": "Published",
             "date": "2026-08-18T22:13:00.000Z",
             "rawText": "2026-08-18",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-5c240a0ff6",
+      "sourceId": "5c240a0ff6",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "Invitation for Bid.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Aug 17, 2026 Selection of a Service Provider for the Photography and Videography Services With Online Streaming for the General Convocation 2026Invitation for Bid.pdf (277.08 KB) , Bidding Document - Selection of a Service Provider for the Photography and Videography Services with Online Streaming - 2026_V2 (1).pdf (293.62 KB)",
+      "publishedAt": "2026-08-17T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Invitation%20for%20Bid.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-14-5c240a0ff6",
+          "title": "Invitation for Bid.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Invitation%20for%20Bid.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "5d0c8748d422fdc4",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Invitation for Bid.pdf\" (ID: 5c240a0ff6). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Invitation for Bid.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 5c240a0ff6 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: Invitation for Bid.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Invitation%20for%20Bid.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "5d0c8748d422fdc4"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-17T08:30:00.000Z",
+            "rawText": "2026-08-17",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-ca6052c84c",
+      "sourceId": "ca6052c84c",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "Bidding Document - Selection of a Service Provider for the Photography and Videography Services with Online Streaming - 2026_V2 (1).pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Aug 17, 2026 Selection of a Service Provider for the Photography and Videography Services With Online Streaming for the General Convocation 2026Invitation for Bid.pdf (277.08 KB) , Bidding Document - Selection of a Service Provider for the Photography and Videography Services with Online Streaming - 2026_V2 (1).pdf (293.62 KB)",
+      "publishedAt": "2026-08-17T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-15-ca6052c84c",
+          "title": "Bidding Document - Selection of a Service Provider for the Photography and Videography Ser",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "3d8a9bd77351feab",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Bidding Document - Selection of a Service Provider for the Photography and Videography Services with Online Streaming - 2026_V2 (1).pdf\" (ID: ca6052c84c). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Bidding Document - Selection of a Service Provider for the Photography and Videography Ser.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: ca6052c84c (https://www.esn.ac.lk/bid)",
+          "Official Attachment: Bidding Document - Selection of a Service Provider for the Photography and Videography Ser (https://www.esn.ac.lk/index.php/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "3d8a9bd77351feab"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-17T08:30:00.000Z",
+            "rawText": "2026-08-17",
             "mandatory": null
           }
         ]
@@ -3704,8 +4419,8 @@
       "isFixture": false,
       "contentHash": "a4aaed6d80dd5dea",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3766,7 +4481,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -3869,8 +4584,8 @@
       "isFixture": false,
       "contentHash": "03d9a240f8e9b443",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -3926,7 +4641,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -3992,7 +4707,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -4026,8 +4741,8 @@
       "isFixture": false,
       "contentHash": "8c9a2f4e8a04f788",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4126,7 +4841,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -4160,8 +4875,8 @@
       "isFixture": false,
       "contentHash": "ec340b67e52b1bfe",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4278,8 +4993,8 @@
       "isFixture": false,
       "contentHash": "d1629424f42fcd08",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4335,7 +5050,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -4417,8 +5132,8 @@
       "isFixture": false,
       "contentHash": "0a411ea8cd55feca",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -4475,7 +5190,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -4508,6 +5223,147 @@
             "date": "2026-08-19T08:30:00.000Z",
             "rawText": "2026-08-19T08:30:00.000Z",
             "mandatory": true
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "slpost-gov-lk-5c551ed279",
+      "sourceId": "5c551ed279",
+      "sourceSystem": "slpost-gov-lk",
+      "sourceLabel": "SL Post",
+      "sourceUrl": "https://slpost.gov.lk/notice/procurement/",
+      "referenceNumber": null,
+      "title": "- Click here",
+      "procuringEntity": "Department of Posts (Sri Lanka Post)",
+      "description": "Department of Posts Invitation for Bids (IFB) Supplying and Installation and Commissioning of 04 Nos.of Stamp Cancelling Machines- Click here Updated on 20-08-2026",
+      "publishedAt": "2026-08-01T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Mixed / Unspecified",
+      "status": "closed",
+      "category": "General Public Procurement",
+      "cpvCodes": [],
+      "location": "All Island, Sri Lanka",
+      "district": null,
+      "province": "National / All Island",
+      "projectLocation": null,
+      "officeLocation": "Colombo, Western",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "slpost-gov-lk",
+          "sourceLabel": "SL Post",
+          "sourceUrl": "https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "slpost-gov-lk",
+          "sourceLabel": "SL Post",
+          "sourceUrl": "https://slpost.gov.lk/notice/procurement/",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Department of Posts (Sri Lanka Post)",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "slpost-gov-lk-att-5-5c551ed279",
+          "title": "- Click here",
+          "url": "https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "9c83519612b17971",
+      "firstSeenAt": "2026-12-26T16:32:30.092Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Department of Posts (Sri Lanka Post) invites bids for \"- Click here\" (ID: 5c551ed279). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Department of Posts (Sri Lanka Post) (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: - Click here.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "SL Post — ID: 5c551ed279 (https://slpost.gov.lk/notice/procurement/)",
+          "Official Attachment: - Click here (https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf)"
+        ],
+        "generatedAt": "2026-12-26T16:32:30.092Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "9c83519612b17971"
+      },
+      "districts": [],
+      "locationScope": "nationwide",
+      "geoConfidence": "unknown",
+      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-08-01T08:30:00.000Z",
+            "rawText": "2026-08-01",
+            "mandatory": null
           }
         ]
       },
@@ -4639,147 +5495,6 @@
       "hasMandatorySiteVisit": null
     },
     {
-      "id": "slpost-gov-lk-5c551ed279",
-      "sourceId": "5c551ed279",
-      "sourceSystem": "slpost-gov-lk",
-      "sourceLabel": "SL Post",
-      "sourceUrl": "https://slpost.gov.lk/notice/procurement/",
-      "referenceNumber": null,
-      "title": "- Click here",
-      "procuringEntity": "Department of Posts (Sri Lanka Post)",
-      "description": "Department of Posts Invitation for Bids (IFB) Supplying and Installation and Commissioning of 04 Nos.of Stamp Cancelling Machines- Click here Updated on 20-08-2026",
-      "publishedAt": "2026-08-01T08:30:00.000Z",
-      "openingAt": null,
-      "closingAt": null,
-      "procurementMethod": null,
-      "procurementGroup": "Mixed / Unspecified",
-      "status": "closed",
-      "category": "General Public Procurement",
-      "cpvCodes": [],
-      "location": "All Island, Sri Lanka",
-      "district": null,
-      "province": "National / All Island",
-      "projectLocation": null,
-      "officeLocation": "Colombo, Western",
-      "noticeType": "tender-ifb",
-      "languages": [
-        "English"
-      ],
-      "extractionMethod": "pdf-text",
-      "extractionConfidence": "medium",
-      "sourceCitations": [
-        {
-          "sourceId": "slpost-gov-lk",
-          "sourceLabel": "SL Post",
-          "sourceUrl": "https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf",
-          "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
-        },
-        {
-          "sourceId": "slpost-gov-lk",
-          "sourceLabel": "SL Post",
-          "sourceUrl": "https://slpost.gov.lk/notice/procurement/",
-          "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
-        }
-      ],
-      "fundingSource": null,
-      "estimatedValue": {
-        "amount": null,
-        "currency": null,
-        "raw": null
-      },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
-      "contactInfo": {
-        "name": null,
-        "organization": "Department of Posts (Sri Lanka Post)",
-        "email": null,
-        "phone": null,
-        "address": null
-      },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
-      "attachments": [
-        {
-          "id": "slpost-gov-lk-att-5-5c551ed279",
-          "title": "- Click here",
-          "url": "https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf",
-          "mimeType": "application/pdf",
-          "language": "English",
-          "extractedExcerpt": null
-        }
-      ],
-      "isFixture": false,
-      "contentHash": "9c83519612b17971",
-      "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
-      "isNew": true,
-      "isAmended": false,
-      "amendments": [],
-      "ai": {
-        "plainEnglishSummary": "Department of Posts (Sri Lanka Post) invites bids for \"- Click here\" (ID: 5c551ed279). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-        "executiveSummary": "Procuring Entity: Department of Posts (Sri Lanka Post) (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: - Click here.",
-        "keyCommercialRequirements": [
-          "Estimated Contract Value: Not disclosed in published notice",
-          "Bid Security: Verify exact amount/validity in official bidding document"
-        ],
-        "potentialRisks": [
-          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
-        ],
-        "documentChecklist": [
-          "Download and inspect complete official Bidding Document / RFP",
-          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-          "Verify Bid Security / Bid Bond requirements and validity window",
-          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
-        ],
-        "clarificationQuestions": [
-          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
-          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
-          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
-        ],
-        "citations": [
-          "SL Post — ID: 5c551ed279 (https://slpost.gov.lk/notice/procurement/)",
-          "Official Attachment: - Click here (https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf)"
-        ],
-        "generatedAt": "2026-12-26T16:32:30.092Z",
-        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-        "sourceContentHash": "9c83519612b17971"
-      },
-      "districts": [],
-      "locationScope": "nationwide",
-      "geoConfidence": "unknown",
-      "geoEvidence": "No project/delivery location stated (procuring office HQ: Colombo, Western)",
-      "deliveryLocation": null,
-      "submissionLocation": null,
-      "siteVisitLocation": null,
-      "criticalDates": {
-        "preBidMeetingAt": null,
-        "siteVisitAt": null,
-        "clarificationDeadlineAt": null,
-        "documentSaleEndAt": null,
-        "bidClosingAt": null,
-        "bidOpeningAt": null,
-        "validityDays": null,
-        "hasMandatorySiteVisit": null,
-        "entries": [
-          {
-            "kind": "published",
-            "label": "Published",
-            "date": "2026-08-01T08:30:00.000Z",
-            "rawText": "2026-08-01",
-            "mandatory": null
-          }
-        ]
-      },
-      "hasMandatorySiteVisit": null
-    },
-    {
       "id": "health-gov-lk-b5232e8eff",
       "sourceId": "b5232e8eff",
       "sourceSystem": "health-gov-lk",
@@ -4814,7 +5529,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -4848,8 +5563,8 @@
       "isFixture": false,
       "contentHash": "c505db4f3bbf15e9",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4948,7 +5663,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -4982,8 +5697,8 @@
       "isFixture": false,
       "contentHash": "741f382351d9b356",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5100,8 +5815,8 @@
       "isFixture": false,
       "contentHash": "b817ed761928f73b",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5145,7 +5860,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458474",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -5229,8 +5944,8 @@
       "isFixture": false,
       "contentHash": "95efb4def364132d",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5274,7 +5989,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458485",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -5359,8 +6074,8 @@
       "isFixture": false,
       "contentHash": "f70e39b114599e36",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5404,7 +6119,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458480",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -5477,7 +6192,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -5511,8 +6226,8 @@
       "isFixture": false,
       "contentHash": "55ce00f966bde655",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -5666,8 +6381,8 @@
       "isFixture": false,
       "contentHash": "7c54872fc4ee9111",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -5729,7 +6444,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -5920,7 +6635,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -5954,8 +6669,8 @@
       "isFixture": false,
       "contentHash": "34ea84465a4ff220",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6097,8 +6812,8 @@
       "isFixture": false,
       "contentHash": "9f90b63e4b72e624",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -6155,7 +6870,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -6234,8 +6949,8 @@
       "isFixture": false,
       "contentHash": "a3942a4005b7644a",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6279,7 +6994,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00455012",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -6375,8 +7090,8 @@
       "isFixture": false,
       "contentHash": "9d106d3ef7d2fbef",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -6430,7 +7145,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -6536,8 +7251,8 @@
       "isFixture": false,
       "contentHash": "df601c860b3c758e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -6598,14 +7313,14 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         },
         {
           "sourceId": "worldbank-lk",
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00437475",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "crossSourceMatchIds": [
@@ -6806,7 +7521,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -6840,8 +7555,8 @@
       "isFixture": false,
       "contentHash": "91452e567e05859c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6956,8 +7671,8 @@
       "isFixture": false,
       "contentHash": "78cdc49502d82389",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -7015,7 +7730,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -7089,7 +7804,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -7123,8 +7838,8 @@
       "isFixture": false,
       "contentHash": "7aed51302a90c59d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -7182,6 +7897,1436 @@
             "label": "Published",
             "date": "2026-06-24T08:30:00.000Z",
             "rawText": "2026-06-24",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-9055e00cd3",
+      "sourceId": "9055e00cd3",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Invitation for Bids.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Invitation%20for%20Bids.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-16-9055e00cd3",
+          "title": "2026-06-15 - Invitation for Bids.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Invitation%20for%20Bids.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "1e66b44e0af4c7bc",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Invitation for Bids.pdf\" (ID: 9055e00cd3). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Invitation for Bids.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 9055e00cd3 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Invitation for Bids.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Invitation%20for%20Bids.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "1e66b44e0af4c7bc"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-2ac6be85f2",
+      "sourceId": "2ac6be85f2",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BID%20DOC%20_%20SBD%2001%20GYM%20Renovation.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-17-2ac6be85f2",
+          "title": "2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BID%20DOC%20_%20SBD%2001%20GYM%20Renovation.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "29bfda36c678661e",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf\" (ID: 2ac6be85f2). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 2ac6be85f2 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BID%20DOC%20_%20SBD%2001%20GYM%20Renovation.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "29bfda36c678661e"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-0c932842c9",
+      "sourceId": "0c932842c9",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Bid Doc Establishing of Walking pathway.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Establishing%20of%20Walking%20pathway.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-18-0c932842c9",
+          "title": "2026-06-15 - Bid Doc Establishing of Walking pathway.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Establishing%20of%20Walking%20pathway.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "c60b96722611a888",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Establishing of Walking pathway.pdf\" (ID: 0c932842c9). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 0c932842c9 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Establishing%20of%20Walking%20pathway.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "c60b96722611a888"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-efc7abdf0e",
+      "sourceId": "efc7abdf0e",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Bid Doc Re Construction of Pathway.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Re%20Construction%20of%20Pathway.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-19-efc7abdf0e",
+          "title": "2026-06-15 - Bid Doc Re Construction of Pathway.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Re%20Construction%20of%20Pathway.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "01b821d739b11939",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Re Construction of Pathway.pdf\" (ID: efc7abdf0e). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Re Construction of Pathway.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: efc7abdf0e (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Re%20Construction%20of%20Pathway.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "01b821d739b11939"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-cb631437c9",
+      "sourceId": "cb631437c9",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Bid Doc Reno- Dean's Science.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Reno-%20Dean%27s%20Science.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-20-cb631437c9",
+          "title": "2026-06-15 - Bid Doc Reno- Dean's Science.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Reno-%20Dean%27s%20Science.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "6dd74d4d3fcd965e",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Reno- Dean's Science.pdf\" (ID: cb631437c9). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Reno- Dean's Science.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: cb631437c9 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Reno-%20Dean%27s%20Science.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "6dd74d4d3fcd965e"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-a6680d1fe0",
+      "sourceId": "a6680d1fe0",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Bid Doc Roof at the Entrance gate.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Roof%20at%20the%20Entrance%20gate.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-21-a6680d1fe0",
+          "title": "2026-06-15 - Bid Doc Roof at the Entrance gate.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Roof%20at%20the%20Entrance%20gate.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "48fa57df12052777",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Roof at the Entrance gate.pdf\" (ID: a6680d1fe0). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: a6680d1fe0 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Roof%20at%20the%20Entrance%20gate.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "48fa57df12052777"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-fda8181ea2",
+      "sourceId": "fda8181ea2",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - Bid Doc Toilet.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Toilet.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-22-fda8181ea2",
+          "title": "2026-06-15 - Bid Doc Toilet.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Toilet.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "5568c5cdeb16e5e1",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Toilet.pdf\" (ID: fda8181ea2). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Toilet.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: fda8181ea2 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - Bid Doc Toilet.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Toilet.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "5568c5cdeb16e5e1"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-6730bbcaa3",
+      "sourceId": "6730bbcaa3",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-15 - BidDocReno-DeanScience.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BidDocReno-DeanScience.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-23-6730bbcaa3",
+          "title": "2026-06-15 - BidDocReno-DeanScience.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BidDocReno-DeanScience.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "5717529a6c16fb15",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - BidDocReno-DeanScience.pdf\" (ID: 6730bbcaa3). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - BidDocReno-DeanScience.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 6730bbcaa3 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-15 - BidDocReno-DeanScience.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-15%20-%20BidDocReno-DeanScience.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "5717529a6c16fb15"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-25899cb466",
+      "sourceId": "25899cb466",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-19 - Pre Bid meeting minutes.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-19%20-%20Pre%20Bid%20meeting%20minutes.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-24-25899cb466",
+          "title": "2026-06-19 - Pre Bid meeting minutes.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-19%20-%20Pre%20Bid%20meeting%20minutes.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "f4bd05ed8a955817",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-19 - Pre Bid meeting minutes.pdf\" (ID: 25899cb466). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-19 - Pre Bid meeting minutes.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 25899cb466 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-19 - Pre Bid meeting minutes.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-19%20-%20Pre%20Bid%20meeting%20minutes.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "f4bd05ed8a955817"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-0a06a45d00",
+      "sourceId": "0a06a45d00",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-06-23 - 2nd Paper AD.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 23, 2026 Amendment to Invitation for Bids (IFB) 2026-06-15 - Invitation for Bids.pdf (44.55 KB) , 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (493.97 KB) , 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (286.75 KB) , 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (261.98 KB) , 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (279.58 KB) , 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (332.9 KB) , 2026-06-15 - Bid Doc Toilet.pdf (519.36 KB) , 2026-06-15 - BidDocReno-DeanScience.pdf (279.58 KB) , 2026-06-19 - Pre Bid meeting minutes.pdf (408.73 KB) , 2026-06-23 - 2nd Paper AD.pdf (23.33 KB)",
+      "publishedAt": "2026-06-23T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "amendment",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-23%20-%202nd%20Paper%20AD.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-25-0a06a45d00",
+          "title": "2026-06-23 - 2nd Paper AD.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-23%20-%202nd%20Paper%20AD.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "90aaec11daa2fda2",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-23 - 2nd Paper AD.pdf\" (ID: 0a06a45d00). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-23 - 2nd Paper AD.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 0a06a45d00 (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-06-23 - 2nd Paper AD.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-06-23%20-%202nd%20Paper%20AD.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "90aaec11daa2fda2"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-23T08:30:00.000Z",
+            "rawText": "2026-06-23",
             "mandatory": null
           }
         ]
@@ -8653,7 +10798,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -8687,8 +10832,8 @@
       "isFixture": false,
       "contentHash": "b049c35c2d1c4f63",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -8787,7 +10932,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -8821,8 +10966,8 @@
       "isFixture": false,
       "contentHash": "5759d7d45881a98c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -8934,8 +11079,8 @@
       "isFixture": false,
       "contentHash": "e43fc487419ebdab",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -8980,7 +11125,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00451161",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [
@@ -9071,8 +11216,8 @@
       "isFixture": false,
       "contentHash": "719aa4f5a42f4eae",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -9131,7 +11276,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -9210,8 +11355,8 @@
       "isFixture": false,
       "contentHash": "06cb6789171b9401",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -9255,7 +11400,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00450540",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -9344,8 +11489,8 @@
       "isFixture": false,
       "contentHash": "6f6f5a9a1a2b38a3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -9406,7 +11551,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -9490,8 +11635,8 @@
       "isFixture": false,
       "contentHash": "1eead315c85aae92",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -9550,7 +11695,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -9575,6 +11720,149 @@
             "label": "Published",
             "date": "2026-06-10T04:48:00.000Z",
             "rawText": "2026-06-10",
+            "mandatory": null
+          }
+        ]
+      },
+      "hasMandatorySiteVisit": null
+    },
+    {
+      "id": "eastern-univ-47712297be",
+      "sourceId": "47712297be",
+      "sourceSystem": "eastern-univ",
+      "sourceLabel": "EUSL",
+      "sourceUrl": "https://www.esn.ac.lk/bid",
+      "referenceNumber": null,
+      "title": "2026-05-29 - Invitation for Bids.pdf",
+      "procuringEntity": "Eastern University, Sri Lanka",
+      "description": "Jun 06, 2026 Re-Construction of Boundary Wall Girls Hostel Area2026-05-29 - Invitation for Bids.pdf (100.13 KB) , Bid Document.pdf (444.25 KB)",
+      "publishedAt": "2026-06-06T08:30:00.000Z",
+      "openingAt": null,
+      "closingAt": null,
+      "procurementMethod": null,
+      "procurementGroup": "Works",
+      "status": "closed",
+      "category": "Construction & Civil Works",
+      "cpvCodes": [],
+      "location": "Batticaloa, Sri Lanka",
+      "district": "Batticaloa",
+      "province": "Eastern",
+      "projectLocation": null,
+      "officeLocation": "Batticaloa, Eastern",
+      "noticeType": "tender-ifb",
+      "languages": [
+        "English"
+      ],
+      "extractionMethod": "pdf-text",
+      "extractionConfidence": "medium",
+      "sourceCitations": [
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-05-29%20-%20Invitation%20for%20Bids.pdf",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        },
+        {
+          "sourceId": "eastern-univ",
+          "sourceLabel": "EUSL",
+          "sourceUrl": "https://www.esn.ac.lk/bid",
+          "language": "English",
+          "seenAt": "2026-12-27T01:03:19.880Z"
+        }
+      ],
+      "fundingSource": null,
+      "estimatedValue": {
+        "amount": null,
+        "currency": null,
+        "raw": null
+      },
+      "bidSecurity": null,
+      "documentFee": null,
+      "eligibilityCriteria": [],
+      "contactInfo": {
+        "name": null,
+        "organization": "Eastern University, Sri Lanka",
+        "email": null,
+        "phone": null,
+        "address": null
+      },
+      "submissionRequirements": null,
+      "requiredDocuments": [],
+      "attachments": [
+        {
+          "id": "eastern-univ-att-26-47712297be",
+          "title": "2026-05-29 - Invitation for Bids.pdf",
+          "url": "https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-05-29%20-%20Invitation%20for%20Bids.pdf",
+          "mimeType": "application/pdf",
+          "language": "English",
+          "extractedExcerpt": null
+        }
+      ],
+      "isFixture": false,
+      "contentHash": "9473add56c95faf3",
+      "firstSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
+      "isNew": true,
+      "isAmended": false,
+      "amendments": [],
+      "ai": {
+        "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-05-29 - Invitation for Bids.pdf\" (ID: 47712297be). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+        "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-05-29 - Invitation for Bids.pdf.",
+        "keyCommercialRequirements": [
+          "Estimated Contract Value: Not disclosed in published notice",
+          "Bid Security: Verify exact amount/validity in official bidding document"
+        ],
+        "potentialRisks": [
+          "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+          "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+        ],
+        "documentChecklist": [
+          "Download and inspect complete official Bidding Document / RFP",
+          "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+          "Verify Bid Security / Bid Bond requirements and validity window",
+          "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+          "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+        ],
+        "clarificationQuestions": [
+          "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+          "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+          "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+          "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+        ],
+        "citations": [
+          "EUSL — ID: 47712297be (https://www.esn.ac.lk/bid)",
+          "Official Attachment: 2026-05-29 - Invitation for Bids.pdf (https://www.esn.ac.lk/index.php/sites/default/files/2026-06/2026-05-29%20-%20Invitation%20for%20Bids.pdf)"
+        ],
+        "generatedAt": "2026-12-27T01:03:19.880Z",
+        "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+        "sourceContentHash": "9473add56c95faf3"
+      },
+      "districts": [
+        "Batticaloa"
+      ],
+      "locationScope": "district",
+      "geoConfidence": "inferred-district",
+      "geoEvidence": "Regional source registry district (Batticaloa); no project district stated in text",
+      "deliveryLocation": null,
+      "submissionLocation": null,
+      "siteVisitLocation": null,
+      "criticalDates": {
+        "preBidMeetingAt": null,
+        "siteVisitAt": null,
+        "clarificationDeadlineAt": null,
+        "documentSaleEndAt": null,
+        "bidClosingAt": null,
+        "bidOpeningAt": null,
+        "validityDays": null,
+        "hasMandatorySiteVisit": null,
+        "entries": [
+          {
+            "kind": "published",
+            "label": "Published",
+            "date": "2026-06-06T08:30:00.000Z",
+            "rawText": "2026-06-06",
             "mandatory": null
           }
         ]
@@ -9815,8 +12103,8 @@
       "isFixture": false,
       "contentHash": "063cf2565112b105",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -9877,7 +12165,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -9944,7 +12232,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -9978,8 +12266,8 @@
       "isFixture": false,
       "contentHash": "a2633d7167719926",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -10089,8 +12377,8 @@
       "isFixture": false,
       "contentHash": "1ee46952622dcd5b",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -10137,7 +12425,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00446092",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -10210,7 +12498,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -10244,8 +12532,8 @@
       "isFixture": false,
       "contentHash": "44d17a9a99f3b18e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -10487,8 +12775,8 @@
       "isFixture": false,
       "contentHash": "8d410ab3a8dd3c85",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -10545,7 +12833,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -10637,8 +12925,8 @@
       "isFixture": false,
       "contentHash": "524823fe4f24715f",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -10697,7 +12985,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -10827,8 +13115,8 @@
       "isFixture": false,
       "contentHash": "871067d9d7b0fbff",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -10890,7 +13178,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -10983,8 +13271,8 @@
       "isFixture": false,
       "contentHash": "77493615a0cf2a67",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11043,7 +13331,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11143,8 +13431,8 @@
       "isFixture": false,
       "contentHash": "194a5ffca822a8e0",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11204,7 +13492,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11290,8 +13578,8 @@
       "isFixture": false,
       "contentHash": "e714d914cddef9d3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11349,7 +13637,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11431,8 +13719,8 @@
       "isFixture": false,
       "contentHash": "b37ea992b1c93ad7",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11492,7 +13780,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11582,8 +13870,8 @@
       "isFixture": false,
       "contentHash": "be76397a4204d211",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11644,7 +13932,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11734,8 +14022,8 @@
       "isFixture": false,
       "contentHash": "4f80467430db3c17",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -11797,7 +14085,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -11890,14 +14178,14 @@
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/front_img/tender_pdf/260305110336English.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         },
         {
           "sourceId": "ceb-lk",
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/tender-notice/en",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -11931,8 +14219,8 @@
       "isFixture": false,
       "contentHash": "7d0542fcbc1c613a",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12031,14 +14319,14 @@
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/front_img/tender_pdf/260305120324Sinhala.pdf",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         },
         {
           "sourceId": "ceb-lk",
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/tender-notice/en",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -12072,8 +14360,8 @@
       "isFixture": false,
       "contentHash": "cd3597cf9bbf17b7",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12169,8 +14457,8 @@
       "isFixture": false,
       "contentHash": "bee7d379d14d19fb",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -12231,7 +14519,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -12313,8 +14601,8 @@
       "isFixture": false,
       "contentHash": "fd821d17de2c5fe3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -12373,7 +14661,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -12455,8 +14743,8 @@
       "isFixture": false,
       "contentHash": "9146697e52da1a82",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12506,7 +14794,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -12595,8 +14883,8 @@
       "isFixture": false,
       "contentHash": "31cd250b7d768760",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -12656,7 +14944,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -12754,8 +15042,8 @@
       "isFixture": false,
       "contentHash": "34096ccfc992c9e2",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -12817,7 +15105,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [],
@@ -12899,8 +15187,8 @@
       "isFixture": false,
       "contentHash": "1a2137c2877e9ae1",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -12960,7 +15248,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "districts": [
@@ -13028,7 +15316,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13062,8 +15350,8 @@
       "isFixture": false,
       "contentHash": "3b03f9609b83bbeb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13162,7 +15450,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13196,8 +15484,8 @@
       "isFixture": false,
       "contentHash": "1c17a6690688b538",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13296,7 +15584,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13330,8 +15618,8 @@
       "isFixture": false,
       "contentHash": "444cd7dee566d82d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13430,7 +15718,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13464,8 +15752,8 @@
       "isFixture": false,
       "contentHash": "82cfd49efc5fc3cd",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13564,7 +15852,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13598,8 +15886,8 @@
       "isFixture": false,
       "contentHash": "4d4d4e3074c87d40",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13698,7 +15986,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13732,8 +16020,8 @@
       "isFixture": false,
       "contentHash": "56b95e69170fd1ae",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13832,7 +16120,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -13866,8 +16154,8 @@
       "isFixture": false,
       "contentHash": "fef6089f91544f8c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -13966,7 +16254,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14000,8 +16288,8 @@
       "isFixture": false,
       "contentHash": "994edd2bb2b6f3f5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14100,7 +16388,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14134,8 +16422,8 @@
       "isFixture": false,
       "contentHash": "ed6a84936aa2e667",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14234,7 +16522,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14268,8 +16556,8 @@
       "isFixture": false,
       "contentHash": "b54a7415fc90d84c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14368,7 +16656,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14402,8 +16690,8 @@
       "isFixture": false,
       "contentHash": "3c20f3751cea2149",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14502,7 +16790,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14536,8 +16824,8 @@
       "isFixture": false,
       "contentHash": "46d2c58e5ccf4172",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14636,7 +16924,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14670,8 +16958,8 @@
       "isFixture": false,
       "contentHash": "d0a29c3a72620f32",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14770,7 +17058,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14804,8 +17092,8 @@
       "isFixture": false,
       "contentHash": "1144c25504da1131",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -14904,7 +17192,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -14938,8 +17226,8 @@
       "isFixture": false,
       "contentHash": "0effcfcf1b0334bb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15038,7 +17326,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15072,8 +17360,8 @@
       "isFixture": false,
       "contentHash": "1a3e7b69d1bb6e96",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15172,7 +17460,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15206,8 +17494,8 @@
       "isFixture": false,
       "contentHash": "915ee4ee3b2e16b9",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15306,7 +17594,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15340,8 +17628,8 @@
       "isFixture": false,
       "contentHash": "74628150ca0741f2",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15440,7 +17728,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15474,8 +17762,8 @@
       "isFixture": false,
       "contentHash": "71d47764ffac6bd7",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15574,7 +17862,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15608,8 +17896,8 @@
       "isFixture": false,
       "contentHash": "22a8c36eef6f4eb2",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15708,7 +17996,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15742,8 +18030,8 @@
       "isFixture": false,
       "contentHash": "931c43d58bba29b8",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15842,7 +18130,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -15876,8 +18164,8 @@
       "isFixture": false,
       "contentHash": "fb5c63fc3000003a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -15976,7 +18264,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -16010,8 +18298,8 @@
       "isFixture": false,
       "contentHash": "9ad36c020c76ed58",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -16110,7 +18398,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -16144,8 +18432,8 @@
       "isFixture": false,
       "contentHash": "4862096d1b0aba76",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -16244,7 +18532,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -16278,8 +18566,8 @@
       "isFixture": false,
       "contentHash": "c6e1b07ec6bb91da",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -16378,7 +18666,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -16428,8 +18716,8 @@
       "isFixture": false,
       "contentHash": "cb82d4bf074509bb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -16530,7 +18818,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-26T16:54:33.213Z"
+          "seenAt": "2026-12-27T01:03:19.880Z"
         }
       ],
       "fundingSource": null,
@@ -16580,8 +18868,8 @@
       "isFixture": false,
       "contentHash": "b6debb81ce2b3e3d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-26T16:54:33.213Z",
-      "lastVerifiedAt": "2026-12-26T16:54:33.213Z",
+      "lastSeenAt": "2026-12-27T01:03:19.880Z",
+      "lastVerifiedAt": "2026-12-27T01:03:19.880Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
