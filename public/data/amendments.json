@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-28T06:48:23.392Z",
+  "updatedAt": "2026-12-28T12:39:38.820Z",
   "items": [
+    {
+      "detectedAt": "2026-12-28T12:39:38.820Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "rda-gov-lk-2337",
+      "tenderTitle": "Executive Engineer(Horana)-Supply of Backhoe Loader (JCB) (Maintenance Unit),Backhoe Loader (JCB) (Maintenance Unit),One cube Tipper (Madurawala Unit),one cube Tipper (Kalawellawa Unit),one cube Tipper (lngiriy",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/WP/EE/HO/CN/2027/04,05,06,07,08"
+    },
+    {
+      "detectedAt": "2026-12-28T12:39:38.820Z",
+      "field": "closingAt",
+      "previousValue": "2026-12-30T08:30:00.000Z",
+      "newValue": "2027-01-27T08:30:00.000Z",
+      "summary": "Closing deadline changed from \"2026-12-30T08:30:00.000Z\" to \"2027-01-27T08:30:00.000Z\".",
+      "tenderId": "rda-gov-lk-2293",
+      "tenderTitle": "Deputy Director General (Mechanical)-SUPPLY OF TWO (02) NUMBERS FIREFIGHTING AND RESCUE TRUCKS",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/EOM&M/PROC/2026/V&M/08"
+    },
+    {
+      "detectedAt": "2026-12-28T12:39:38.820Z",
+      "field": "closingAt",
+      "previousValue": "2026-12-29T08:30:00.000Z",
+      "newValue": "2027-01-26T08:30:00.000Z",
+      "summary": "Closing deadline changed from \"2026-12-29T08:30:00.000Z\" to \"2027-01-26T08:30:00.000Z\".",
+      "tenderId": "rda-gov-lk-2292",
+      "tenderTitle": "Deputy Director General (Mechanical)-SUPPLY OF TWO (02) NUMBERS HIGHWAY CLEANING HIGH-PRESSURE WATER JETTING TRUCKS",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/EOM&M/PROC/2026/V&M/07"
+    },
     {
       "detectedAt": "2026-12-27T04:24:57.986Z",
       "field": "status",
@@ -2166,39 +2199,6 @@
       "tenderId": "treasury-155",
       "tenderTitle": "Sealed bids are hereby called from qualified bidders for obtaining land on a leased basis for a period of three years from 01.07.2026 to 30.06.2029 for parking motor vehicles and c",
       "procuringEntity": "Invitation for Bids",
-      "referenceNumber": null
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-154",
-      "tenderTitle": "Procurement of Goods Under National Shopping Procedures Invitation of Quotations For Procurement of Design Printing of Annual Report for the Year 2025 Ministry of Finance, Planning",
-      "procuringEntity": "Ministry of Finance Planning and Economic Development",
-      "referenceNumber": "MOF/Shopping/2/34/2026 The Chairman of the Min"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-153",
-      "tenderTitle": "Procurement Reference No: LK-EGP SECRETARIAT -545908-GO-RFP",
-      "procuringEntity": "Department of Public Finance",
-      "referenceNumber": "LK-EGP SECRETARIAT -545908-GO-RFP"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-151",
-      "tenderTitle": "Power System Strengthening and Renewable Energy Integration Project: Package 6 - Integration of Renewable Energy Management System and NSCC SCADA/EMS Modernization.",
-      "procuringEntity": "NATIONAL SYSTEM OPERATOR PRIVATE LIMITED Sri Lanka",
       "referenceNumber": null
     }
   ]
