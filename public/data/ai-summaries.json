@@ -2652,36 +2652,30 @@
   },
   "treasury-108": {
     "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Bid Number: MOF/NCB/20/20/2025\" (Ref: MOF/NCB/20/20/2025) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Invitation for Bids.",
+    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Invitation for Bids.",
     "keyCommercialRequirements": [
       "Procurement Method: National Competitive Bidding (NCB)",
-      "Estimated Contract Value: Not disclosed in published notice",
+      "Published Value / Price: LKR 10 million",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
     ],
     "documentChecklist": [
-      "Download and inspect complete official Bidding Document / RFP",
-      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-      "Verify Bid Security / Bid Bond requirements and validity window",
-      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+      "Business Registration Certificate"
     ],
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
       "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
       "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
     ],
     "citations": [
       "Ministry of Finance Sri Lanka — Ref: MOF/NCB/20/20/2025 (https://www.treasury.gov.lk/procurement/procurement-notices)",
       "Official Attachment: Invitation for Bids (https://www.treasury.gov.lk/api/file/73b3ffc6-6287-4a09-84df-83ce5e72a6f1)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-28T06:48:23.392Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "2971582351fcf286"
+    "sourceContentHash": "e3f936807fddd190"
   },
   "treasury-107": {
     "plainEnglishSummary": "DEPARTMENT OF INFORMATION TECHNOLOGY MANAGEMENT -Ministry of Finance, Planning & Economic Development invites bids for \"Supply, Installation, Commissioning & Maintenance of Email Solution with Office Productivity Suite for Ministry of Finance — DEPARTMENT OF INFORMATION TECHNOLOGY MANAGEMENT -Ministry of Finance, Planning & Economic Development\" (Ref: ITM/2/1/02/03/2025/NCB/02) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-28T02:33:36.343Z",
+  "generatedAt": "2026-12-28T06:48:23.392Z",
   "totalRegistrySources": 222,
   "stateCounts": {
     "discovered": 143,
@@ -36,8 +36,8 @@
       ],
       "accessPolicy": "Public official portal; no robots.txt (404); polite rate limiting enforced.",
       "knownLimitations": "Deadlines often reside inside attached PDFs; Sinhala/Tamil PDFs require OCR or manual review.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -49,17 +49,17 @@
       "failureKind": "none",
       "diagnostic": null,
       "statusClassification": "healthy",
-      "extractedClosingRate": 0.23,
+      "extractedClosingRate": 0.25,
       "quality": {
-        "closingDateRate": 0.23,
+        "closingDateRate": 0.25,
         "publishedDateRate": 1,
-        "districtSpecificityRate": 0.2,
+        "districtSpecificityRate": 0.21,
         "attachmentRate": 0.99,
         "referenceNumberRate": 0.47,
         "activeRecordRatio": 0.01,
-        "overallScore": 48,
+        "overallScore": 49,
         "sampleSize": 100,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -81,8 +81,8 @@
       ],
       "accessPolicy": "Official open public JSON API provided by World Bank Group.",
       "knownLimitations": "Covers only World Bank-financed Sri Lankan projects.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -104,7 +104,7 @@
         "activeRecordRatio": 0.008,
         "overallScore": 54,
         "sampleSize": 121,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -126,8 +126,8 @@
       ],
       "accessPolicy": "Official open public JSON API provided by World Bank Group.",
       "knownLimitations": "Awarded supplier details may be embedded inside HTML notice_text.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -149,7 +149,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -171,8 +171,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty). Polite pagination cap applied.",
       "knownLimitations": "Full /procurements HTML page is ~20MB; only paginated /procurement-plans is enabled in cloud sync.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -194,7 +194,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -218,8 +218,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (only /wp-admin/ disallowed); WP REST returns 401 so HTML table used.",
       "knownLimitations": "Exact bid closing time often inside attached PDF notice.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -241,7 +241,7 @@
         "activeRecordRatio": 0.025,
         "overallScore": 42,
         "sampleSize": 40,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -263,8 +263,8 @@
       ],
       "accessPolicy": "Public Joomla portal; no robots.txt (404).",
       "knownLimitations": "Some items link to scanned newspaper advertisements.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -280,13 +280,13 @@
       "quality": {
         "closingDateRate": 0.12,
         "publishedDateRate": 0,
-        "districtSpecificityRate": 0.24,
+        "districtSpecificityRate": 0.32,
         "attachmentRate": 1,
-        "referenceNumberRate": 0.04,
+        "referenceNumberRate": 0.08,
         "activeRecordRatio": 0.04,
-        "overallScore": 23,
+        "overallScore": 25,
         "sampleSize": 25,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty).",
       "knownLimitations": "Container text groups multiple attachment buttons per tender.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -331,7 +331,7 @@
         "activeRecordRatio": 0,
         "overallScore": 14,
         "sampleSize": 2,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -353,7 +353,7 @@
       ],
       "accessPolicy": "robots.txt allows public pages; WP REST returns 403 so HTML listing page used.",
       "knownLimitations": "Full notice details sometimes live inside linked post pages or PDFs.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
       "lastSucceededAt": "2026-12-26T15:31:44.451Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
@@ -376,7 +376,7 @@
         "activeRecordRatio": 0,
         "overallScore": 36,
         "sampleSize": 1,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -421,7 +421,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -443,8 +443,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Mixes news posts with tender notices; filtered strictly by procurement keywords.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -466,7 +466,7 @@
         "activeRecordRatio": 0,
         "overallScore": 26,
         "sampleSize": 3,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -488,8 +488,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (disallows /demo, /includes, /lib, /admin).",
       "knownLimitations": "Standard bidding documents often lack individual closing dates on index page.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -511,7 +511,7 @@
         "activeRecordRatio": 0,
         "overallScore": 14,
         "sampleSize": 13,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -535,8 +535,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages (only /wp-admin/ disallowed).",
       "knownLimitations": "Older archive rows link to Google Drive PDFs; 2016 archive rows excluded from active status.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -558,7 +558,7 @@
         "activeRecordRatio": 0,
         "overallScore": 32,
         "sampleSize": 25,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -582,8 +582,8 @@
       ],
       "accessPolicy": "robots.txt sets Crawl-delay: 5 (strictly honored).",
       "knownLimitations": "HTML page lists generic 'Bid Notice Announcement' rows linking to Google Drive PDFs without inline tender titles or closing dates; requires Drive PDF download and OCR title extraction before production activation.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -593,7 +593,7 @@
       "recordsAwarded": 0,
       "httpStatus": 200,
       "failureKind": "none",
-      "diagnostic": "12 Drive links; 0 new OCR",
+      "diagnostic": "12 Drive links; 4 new OCR",
       "statusClassification": "healthy",
       "extractedClosingRate": 0.25,
       "quality": {
@@ -605,7 +605,7 @@
         "activeRecordRatio": 0,
         "overallScore": 29,
         "sampleSize": 8,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -627,8 +627,8 @@
       ],
       "accessPolicy": "robots.txt allows public /procurements notices.",
       "knownLimitations": "Detail pages host individual bidding PDFs.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -650,7 +650,7 @@
         "activeRecordRatio": 0.05,
         "overallScore": 44,
         "sampleSize": 20,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -672,8 +672,8 @@
       ],
       "accessPolicy": "No robots.txt (404); official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Embedded PDF viewers require following post attachment links.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -695,7 +695,7 @@
         "activeRecordRatio": 0,
         "overallScore": 3,
         "sampleSize": 23,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -718,8 +718,8 @@
       ],
       "accessPolicy": "robots.txt permits crawling (Disallow: empty).",
       "knownLimitations": "Some PDF titles use generic labels like 'Download'.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -737,11 +737,11 @@
         "publishedDateRate": 1,
         "districtSpecificityRate": 0.44,
         "attachmentRate": 1,
-        "referenceNumberRate": 0,
+        "referenceNumberRate": 0.12,
         "activeRecordRatio": 0,
-        "overallScore": 40,
+        "overallScore": 41,
         "sampleSize": 25,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -765,8 +765,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; official WP REST v2 JSON API returns HTTP 200.",
       "knownLimitations": "Also hosts non-tender announcements; strictly keyword-filtered.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -788,7 +788,7 @@
         "activeRecordRatio": 0,
         "overallScore": 14,
         "sampleSize": 1,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -811,8 +811,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; WP REST returned 500 so HTML category page used.",
       "knownLimitations": "WP REST API unstable; HTML category scrape used conservatively.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -834,7 +834,7 @@
         "activeRecordRatio": 0,
         "overallScore": 44,
         "sampleSize": 13,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -858,8 +858,8 @@
       ],
       "accessPolicy": "Public municipal website; no disallow rules for tender notices.",
       "knownLimitations": "PDF links sometimes share generic filenames like 'Paper Notice(24).pdf'; text context used for titles.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -881,7 +881,7 @@
         "activeRecordRatio": 0,
         "overallScore": 34,
         "sampleSize": 30,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -904,8 +904,8 @@
       ],
       "accessPolicy": "Public provincial authority site; no robots.txt (404).",
       "knownLimitations": "Attachments hosted on Google Drive view links (stored as reference links, not auto-scraped).",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -927,7 +927,7 @@
         "activeRecordRatio": 0,
         "overallScore": 67,
         "sampleSize": 11,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -973,7 +973,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -997,8 +997,8 @@
       ],
       "accessPolicy": "robots.txt explicitly allows crawling (Allow: /).",
       "knownLimitations": "Some attachments are multilingual PDFs.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -1020,7 +1020,7 @@
         "activeRecordRatio": 0,
         "overallScore": 25,
         "sampleSize": 21,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1044,8 +1044,8 @@
       ],
       "accessPolicy": "robots.txt allows crawling; public table loaded via POST to tender_view_1.php.",
       "knownLimitations": "Uses Drive/Docs links for full notice PDFs.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -1067,7 +1067,7 @@
         "activeRecordRatio": 0,
         "overallScore": 79,
         "sampleSize": 35,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1091,8 +1091,8 @@
       ],
       "accessPolicy": "Public provincial health site; no robots.txt (404).",
       "knownLimitations": "Contains historical closed notices alongside 2025-2026 bids.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -1108,13 +1108,13 @@
       "quality": {
         "closingDateRate": 0,
         "publishedDateRate": 0.85,
-        "districtSpecificityRate": 0.1,
+        "districtSpecificityRate": 0.15,
         "attachmentRate": 1,
         "referenceNumberRate": 0.2,
         "activeRecordRatio": 0,
-        "overallScore": 33,
+        "overallScore": 34,
         "sampleSize": 20,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1161,7 +1161,7 @@
         "activeRecordRatio": 0,
         "overallScore": 28,
         "sampleSize": 5,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1208,7 +1208,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1255,7 +1255,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1302,7 +1302,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1347,7 +1347,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1392,7 +1392,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1437,7 +1437,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1482,7 +1482,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1504,8 +1504,8 @@
       ],
       "accessPolicy": "robots.txt Crawl-delay: 30; page payload is ~32MB HTML (exceeds free runner memory guard).",
       "knownLimitations": "Electricity sector restructuring also routes new ADB tenders to EDL & NSO.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -1527,7 +1527,7 @@
         "activeRecordRatio": 0,
         "overallScore": 26,
         "sampleSize": 3,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1572,7 +1572,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1617,7 +1617,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1662,7 +1662,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1685,8 +1685,8 @@
       ],
       "accessPolicy": "Public Joomla portal; HTTP 200 confirmed.",
       "knownLimitations": "Static fetch returned shell without bid rows; inspect POST/filter parameters.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -1708,7 +1708,7 @@
         "activeRecordRatio": 1,
         "overallScore": 81,
         "sampleSize": 27,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1753,7 +1753,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1800,7 +1800,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1847,7 +1847,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1892,7 +1892,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1937,7 +1937,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -1984,7 +1984,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2031,7 +2031,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2076,7 +2076,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2099,8 +2099,8 @@
       ],
       "accessPolicy": "Pending discovery verification.",
       "knownLimitations": "Exact procurement page URL pending check.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -2122,7 +2122,7 @@
         "activeRecordRatio": 1,
         "overallScore": 72,
         "sampleSize": 2,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2167,7 +2167,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2213,7 +2213,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2259,7 +2259,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2281,8 +2281,8 @@
       ],
       "accessPolicy": "robots.txt allows public pages; HTTP 200 confirmed.",
       "knownLimitations": "Static fetch returned 4 general PDF links only.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -2304,7 +2304,7 @@
         "activeRecordRatio": 0,
         "overallScore": 23,
         "sampleSize": 11,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2349,7 +2349,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2394,7 +2394,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2439,7 +2439,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2484,7 +2484,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2506,8 +2506,8 @@
       ],
       "accessPolicy": "Homepage HTTP 200 verified.",
       "knownLimitations": "Listing URL pending verification.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -2529,7 +2529,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 1,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2574,7 +2574,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2620,7 +2620,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2666,7 +2666,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2713,7 +2713,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2759,7 +2759,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2805,7 +2805,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2851,7 +2851,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2897,7 +2897,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2943,7 +2943,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -2989,7 +2989,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3035,7 +3035,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3081,7 +3081,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3127,7 +3127,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3173,7 +3173,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3219,7 +3219,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3265,7 +3265,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3312,7 +3312,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3359,7 +3359,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3405,7 +3405,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3452,7 +3452,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3499,7 +3499,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3545,7 +3545,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3591,7 +3591,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3637,7 +3637,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3684,7 +3684,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3708,8 +3708,8 @@
       ],
       "accessPolicy": "HTTP 200 confirmed; no robots.txt (404).",
       "knownLimitations": "Requires JS rendering verification or API discovery.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -3731,7 +3731,7 @@
         "activeRecordRatio": 0,
         "overallScore": 64,
         "sampleSize": 3,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3778,7 +3778,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3825,7 +3825,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3872,7 +3872,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3918,7 +3918,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -3964,7 +3964,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4010,7 +4010,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4056,7 +4056,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4103,7 +4103,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4150,7 +4150,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4196,7 +4196,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4243,7 +4243,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4290,7 +4290,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4336,7 +4336,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4383,7 +4383,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4429,7 +4429,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4475,7 +4475,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4521,7 +4521,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4568,7 +4568,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4615,7 +4615,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4662,7 +4662,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4708,7 +4708,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4755,7 +4755,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4802,7 +4802,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4848,7 +4848,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4894,7 +4894,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4940,7 +4940,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -4986,7 +4986,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5032,7 +5032,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5078,7 +5078,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5125,7 +5125,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5171,7 +5171,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5218,7 +5218,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5265,7 +5265,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5311,7 +5311,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5357,7 +5357,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5404,7 +5404,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5451,7 +5451,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5497,7 +5497,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5543,7 +5543,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5589,7 +5589,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5636,7 +5636,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5681,7 +5681,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5728,7 +5728,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5773,7 +5773,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5818,7 +5818,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5863,7 +5863,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5908,7 +5908,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -5953,7 +5953,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6000,7 +6000,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6022,8 +6022,8 @@
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -6045,7 +6045,7 @@
         "activeRecordRatio": 0.5,
         "overallScore": 47,
         "sampleSize": 2,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6090,7 +6090,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6136,7 +6136,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6159,8 +6159,8 @@
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -6176,13 +6176,13 @@
       "quality": {
         "closingDateRate": 0,
         "publishedDateRate": 0,
-        "districtSpecificityRate": 0.36,
+        "districtSpecificityRate": 0.44,
         "attachmentRate": 1,
         "referenceNumberRate": 0.44,
         "activeRecordRatio": 0,
-        "overallScore": 25,
+        "overallScore": 26,
         "sampleSize": 25,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6206,8 +6206,8 @@
       ],
       "accessPolicy": "Pending verification.",
       "knownLimitations": "Listing URL verification pending.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -6229,7 +6229,7 @@
         "activeRecordRatio": 0,
         "overallScore": 32,
         "sampleSize": 2,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6274,7 +6274,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6321,7 +6321,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6366,7 +6366,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6411,7 +6411,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6457,7 +6457,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6503,7 +6503,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6549,7 +6549,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6595,7 +6595,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6641,7 +6641,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6687,7 +6687,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6734,7 +6734,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6780,7 +6780,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6825,7 +6825,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6870,7 +6870,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6915,7 +6915,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -6960,7 +6960,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7005,7 +7005,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7050,7 +7050,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7095,7 +7095,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7140,7 +7140,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7185,7 +7185,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7230,7 +7230,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7277,7 +7277,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7322,7 +7322,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7368,7 +7368,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7414,7 +7414,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7460,7 +7460,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7506,7 +7506,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7553,7 +7553,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7599,7 +7599,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7644,7 +7644,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7689,7 +7689,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7735,7 +7735,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7780,7 +7780,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7825,7 +7825,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7870,7 +7870,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7915,7 +7915,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -7960,7 +7960,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8006,7 +8006,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8052,7 +8052,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8098,7 +8098,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8121,8 +8121,8 @@
       ],
       "accessPolicy": "Pending discovery verification.",
       "knownLimitations": "Listing URL pending verification.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -8144,7 +8144,7 @@
         "activeRecordRatio": 0,
         "overallScore": 36,
         "sampleSize": 75,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8189,7 +8189,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8236,7 +8236,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8281,7 +8281,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8326,7 +8326,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8372,7 +8372,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8418,7 +8418,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8465,7 +8465,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8511,7 +8511,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8557,7 +8557,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8603,7 +8603,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8649,7 +8649,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8694,7 +8694,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8739,7 +8739,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8785,7 +8785,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8831,7 +8831,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8878,7 +8878,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8924,7 +8924,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -8970,7 +8970,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9016,7 +9016,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9062,7 +9062,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9108,7 +9108,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9154,7 +9154,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9201,7 +9201,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9247,7 +9247,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9294,7 +9294,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9340,7 +9340,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9386,7 +9386,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9432,7 +9432,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9479,7 +9479,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9525,7 +9525,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9571,7 +9571,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9617,7 +9617,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9663,7 +9663,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9709,7 +9709,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9756,7 +9756,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9803,7 +9803,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9849,7 +9849,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9895,7 +9895,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9941,7 +9941,7 @@
         "activeRecordRatio": 0,
         "overallScore": 0,
         "sampleSize": 0,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -9963,8 +9963,8 @@
       ],
       "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
       "knownLimitations": "Mirrors international/selected notices; always confirm amendments on the primary procuring entity notice.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -9986,7 +9986,7 @@
         "activeRecordRatio": 0.167,
         "overallScore": 59,
         "sampleSize": 36,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -10008,8 +10008,8 @@
       ],
       "accessPolicy": "Public WordPress REST API on official Sri Lanka High Commission site.",
       "knownLimitations": "Mirror of selected national tenders; original procuring entity notice remains authoritative.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -10031,7 +10031,7 @@
         "activeRecordRatio": 0,
         "overallScore": 12,
         "sampleSize": 15,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -10053,8 +10053,8 @@
       ],
       "accessPolicy": "Public diplomatic mission website; respectful automated sync allowed.",
       "knownLimitations": "Listing links lead to mission post summaries; verify original entity deadline.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -10076,7 +10076,7 @@
         "activeRecordRatio": 0,
         "overallScore": 29,
         "sampleSize": 5,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -10100,8 +10100,8 @@
       ],
       "accessPolicy": "Public WordPress REST API.",
       "knownLimitations": null,
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -10123,7 +10123,7 @@
         "activeRecordRatio": 0,
         "overallScore": 22,
         "sampleSize": 5,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -10145,8 +10145,8 @@
       ],
       "accessPolicy": "Public website.",
       "knownLimitations": null,
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -10168,7 +10168,7 @@
         "activeRecordRatio": 0,
         "overallScore": 32,
         "sampleSize": 1,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     },
     {
@@ -10192,8 +10192,8 @@
       ],
       "accessPolicy": "Public website.",
       "knownLimitations": "Notices are primarily scanned trilingual PDFs; relies on OCR cache for deeper fact extraction.",
-      "lastAttemptedAt": "2026-12-28T02:33:36.343Z",
-      "lastSucceededAt": "2026-12-28T02:33:36.343Z",
+      "lastAttemptedAt": "2026-12-28T06:48:23.392Z",
+      "lastSucceededAt": "2026-12-28T06:48:23.392Z",
       "consecutiveFailures": 0,
       "circuitState": "closed",
       "cooldownUntil": null,
@@ -10215,7 +10215,7 @@
         "activeRecordRatio": 0,
         "overallScore": 14,
         "sampleSize": 1,
-        "evaluatedAt": "2026-12-28T02:33:36.343Z"
+        "evaluatedAt": "2026-12-28T06:48:23.392Z"
       }
     }
   ],
@@ -10226,7 +10226,7 @@
       "priorityRegion": false,
       "registrySourcesCount": 27,
       "activeConnectorsCount": 6,
-      "liveTenderCount": 226,
+      "liveTenderCount": 230,
       "plannedCount": 21,
       "awardCount": 33,
       "districts": [
@@ -10235,7 +10235,7 @@
           "province": "Western",
           "registrySourcesCount": 78,
           "activeConnectorsCount": 19,
-          "liveTenderCount": 180,
+          "liveTenderCount": 185,
           "plannedCount": 20,
           "awardCount": 31
         },
@@ -10439,7 +10439,7 @@
       "priorityRegion": false,
       "registrySourcesCount": 11,
       "activeConnectorsCount": 1,
-      "liveTenderCount": 25,
+      "liveTenderCount": 26,
       "plannedCount": 2,
       "awardCount": 6,
       "districts": [
@@ -10448,7 +10448,7 @@
           "province": "North Western",
           "registrySourcesCount": 8,
           "activeConnectorsCount": 1,
-          "liveTenderCount": 15,
+          "liveTenderCount": 16,
           "plannedCount": 2,
           "awardCount": 2
         },

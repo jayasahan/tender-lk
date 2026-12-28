@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-28T02:33:36.343Z",
+  "generatedAt": "2026-12-28T06:48:23.392Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2024).",
   "count": 14,
   "tenders": [
@@ -10,10 +10,10 @@
       "sourceSystem": "sjp-ac-lk",
       "sourceLabel": "USJ",
       "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-      "referenceNumber": null,
+      "referenceNumber": "21C/2024/FMSC PURCHASER",
       "title": "Desktop Tender",
       "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
-      "description": "Desktop Tender — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "description": "Desktop Tender — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.\n\n[Extracted from official PDF]: Original UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF DESKTOP COMPUTERS FOR THE FAULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 21C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. November 2024 Copy UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF DESKTOP COMPUTERS FOR THE FACULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 21C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. November 2024 TABLE OF CONTENTS Section Contents Page Number Section I Instruction to Bidders (ITB) 1-14 Section II Bidding Data Sheet (BDS) 15-16 Section III Evaluation and Qualification Criteria 17 Section IV Bidding Forms 18-25 Section V Schedule of Requirement 26-31 Section VI Condition of Contract 32-46 Section VII Contract Data 47 Section VIII Contract Forms 48-51 Section I - Instructions to Bidders 1 Section I –Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1.Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS ), issues these Bidding Documents for the suppl",
       "publishedAt": "2024-11-01T08:30:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -39,14 +39,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/11/Desktop-Tender.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -74,14 +74,16 @@
           "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/11/Desktop-Tender.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": null
+          "extractedExcerpt": "Original UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF DESKTOP COMPUTERS FOR THE FAULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 21C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. November 2024 Copy UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF DESKTOP COMPUTERS F",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         }
       ],
       "isFixture": false,
       "contentHash": "283ff2247a23e8f2",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -150,9 +152,9 @@
       "closingDateEvidence": null,
       "extractionReviewFlags": [
         "missing-closing-date",
-        "generic-title",
-        "missing-reference"
-      ]
+        "generic-title"
+      ],
+      "ocrUsed": false
     },
     {
       "id": "sjp-ac-lk-08c34cf723",
@@ -189,14 +191,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/10/New-Building-Stage-V_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -230,8 +232,8 @@
       "isFixture": false,
       "contentHash": "804d5a6a4bfc51ab",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -342,8 +344,8 @@
       "isFixture": false,
       "contentHash": "21199808454df4d9",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -402,7 +404,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [],
@@ -497,8 +499,8 @@
       "isFixture": false,
       "contentHash": "6d30c8dfbf95aaad",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -559,7 +561,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [
@@ -646,8 +648,8 @@
       "isFixture": false,
       "contentHash": "17bc09ac3ebd6d3c",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -707,7 +709,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [],
@@ -796,8 +798,8 @@
       "isFixture": false,
       "contentHash": "5ac186be37f941a3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -857,7 +859,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [],
@@ -946,8 +948,8 @@
       "isFixture": false,
       "contentHash": "d5e3b8593959c8dc",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1014,7 +1016,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [
@@ -1059,10 +1061,10 @@
       "sourceSystem": "sjp-ac-lk",
       "sourceLabel": "USJ",
       "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-      "referenceNumber": null,
+      "referenceNumber": "05C/2024/FMSC PURCHASER",
       "title": "tender doc for laptop",
       "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
-      "description": "tender doc for laptop — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "description": "tender doc for laptop — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.\n\n[Extracted from official PDF]: Original UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF LAPTOP COMPUTERS FOR THE FAULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 05C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. February 2024 Copy UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF LAPTOP COMPUTERS FOR THE FACULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 05C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. February 2024 TABLE OF CONTENTS Section Contents Page Number Section I Instruction to Bidders (ITB) 1-14 Section II Bidding Data Sheet (BDS) 15-16 Section III Evaluation and Qualification Criteria 17 Section IV Bidding Forms 18-25 Section V Schedule of Requirement 26-31 Section VI Condition of Contract 32-46 Section VII Contract Data 47 Section VIII Contract Forms 48-51 Section I - Instructions to Bidders 1 Section I –Instructions to Bidders (ITB) ITB shall be read in conjunction with the Section II, Bidding Data Sheet (BDS), which shall take precedence over ITB. General 1.Scope of Bid 1.1 The Purchaser indicated in the Bidding Data Sheet (BDS ), issues these Bidding Documents for the supply ",
       "publishedAt": "2024-03-01T08:30:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -1088,14 +1090,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/tender-doc-for-laptop.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -1123,14 +1125,16 @@
           "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/tender-doc-for-laptop.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": null
+          "extractedExcerpt": "Original UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF LAPTOP COMPUTERS FOR THE FAULTY OF MANAGEMENT STUDIES AND COMMERCE OF THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NUMBER 05C/2024/FMSC PURCHASER: Vice Chancellor, University of Sri Jayewardenepura Gangodawila, Nugegoda. February 2024 Copy UNIVERSITY OF SRI JAYEWARDENEPURA FACULTY OF MANAGEMENT STUDIES AND COMMERCE BIDDING DOCUMENT SUPPLY AND DELIVERY OF LAPTOP COMPUTERS FOR",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         }
       ],
       "isFixture": false,
       "contentHash": "f9281e5d14952a08",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1198,9 +1202,9 @@
       "closingTimeExplicit": false,
       "closingDateEvidence": null,
       "extractionReviewFlags": [
-        "missing-closing-date",
-        "missing-reference"
-      ]
+        "missing-closing-date"
+      ],
+      "ocrUsed": false
     },
     {
       "id": "sjp-ac-lk-f7aee330e1",
@@ -1237,14 +1241,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/03/pre-bid-meeting-minutes-for-suppliers-laptops-fmsc.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -1278,8 +1282,8 @@
       "isFixture": false,
       "contentHash": "fd4e176fda7c8883",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1407,8 +1411,8 @@
       "isFixture": false,
       "contentHash": "9cc02a36ae8ffaf1",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1469,7 +1473,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [],
@@ -1511,10 +1515,10 @@
       "sourceSystem": "sjp-ac-lk",
       "sourceLabel": "USJ",
       "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
-      "referenceNumber": null,
+      "referenceNumber": "SJP/SD/NCB/2024/002 Single Stage",
       "title": "IFB SJP SD NCB 2024 002 EXAM MNG",
       "procuringEntity": "University of Sri Jayewardenepura — Tenders & Notices",
-      "description": "IFB SJP SD NCB 2024 002 EXAM MNG — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.",
+      "description": "IFB SJP SD NCB 2024 002 EXAM MNG — Official procurement document published by University of Sri Jayewardenepura — Tenders & Notices.\n\n[Extracted from official PDF]: DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA University of Sri Jayewardenepura Design, Development, Implementation, Commissioning and Maintenance of Examination Management System IFB NO: SJP/SD/NCB/2024/002 Single Stage – Two Envelope Bidding Document Deadline for the Submission of Bid 07 th March 2024 Bid Validity up to 06 th June 2024 Tender Document Fee (Non-Refundable) Rs. 2,000.00 Bid Security Rs. 150,000/-. As stated in the Bidding data Bid Security validity Period 04 th July 2024 Bid security addressed to (Beneficiary) Vice Chancellor Client University of Sri Jayewardenepura, Gangodawila, Nugegoda, Sri Lanka University of Sri Jayewardenepura INVITATION FOR BIDS (IFB) DESIGN, DEVELOPMENT, IMPLEMENTATION, COMMISSIONING AND MAINTENANCE OF EXAMINATION MANAGEMENT SYSTEM FOR THE UNIVERSITY OF SRI JAYEWARDENEPURA IFB NO: SJP/SD/NCB/2024/002 The Chairman, Department Procurement Committee, University of Sri Jayewardenepura, Nugegoda invites sealed bids from eligible bidders for the Design, Development, Implementation, Commissioning and Maintenance of Examination Management System for the University of Sri Jayewardenepura. 1. Bidding will be conducted through the National Competitive Bidding (NCB) procedure. 2. Interested eligible Bidders may obtain further information from the Deputy Bursar, Supplies Division (Contact No. 011-2758217) of the University of Sri Jayewardenepura, and i",
       "publishedAt": "2024-02-01T08:30:00.000Z",
       "openingAt": null,
       "closingAt": null,
@@ -1540,14 +1544,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/IFB-SJP-SD-NCB-2024-002-EXAM-MNG.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -1556,9 +1560,13 @@
         "currency": null,
         "raw": null
       },
-      "bidSecurity": null,
-      "documentFee": null,
-      "eligibilityCriteria": [],
+      "bidSecurity": "Rs. 150,000",
+      "documentFee": "Rs. 2,000",
+      "eligibilityCriteria": [
+        "eligible bidders for the Design, Development, Implementation, Commissioning and Maintenance of Examination Management System for the University of Sri Jayewardenepura.",
+        "eligible Bidders may obtain further information from the Deputy Bursar, Supplies Division (Contact No.",
+        "QUALIFICATION CRITERIA ."
+      ],
       "contactInfo": {
         "name": null,
         "organization": "University of Sri Jayewardenepura — Tenders & Notices",
@@ -1566,8 +1574,12 @@
         "phone": null,
         "address": null
       },
-      "submissionRequirements": null,
-      "requiredDocuments": [],
+      "submissionRequirements": "bids must be submitted in separate sealed envelopes inserted into a single sealed cover envelope and must be delivered in duplicate to the address below on or before 1.",
+      "requiredDocuments": [
+        "Bid Security / Bid Bond",
+        "Business Registration Certificate",
+        "Technical & Financial Proposal (Two-Envelope)"
+      ],
       "attachments": [
         {
           "id": "sjp-ac-lk-att-19-960d35c4b7",
@@ -1575,14 +1587,16 @@
           "url": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/IFB-SJP-SD-NCB-2024-002-EXAM-MNG.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": null
+          "extractedExcerpt": "DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA University of Sri Jayewardenepura Design, Development, Implementation, Commissioning and Maintenance of Examination Management System IFB NO: SJP/SD/NCB/2024/002 Single Stage – Two Envelope Bidding Document Deadline for the Submission of Bid 07 th March 2024 Bid Validity up to 06 th June 2024 Tender Document Fee (Non-Refundable) Rs. 2,000.00 Bid Security Rs. 150,000/-. As stated in the Bidding data Bid Security validity Period 04 th July 2024 Bid securi",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         }
       ],
       "isFixture": false,
       "contentHash": "7036fb051e6fe899",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1650,9 +1664,9 @@
       "closingTimeExplicit": false,
       "closingDateEvidence": null,
       "extractionReviewFlags": [
-        "missing-closing-date",
-        "missing-reference"
-      ]
+        "missing-closing-date"
+      ],
+      "ocrUsed": false
     },
     {
       "id": "sjp-ac-lk-c357b994a2",
@@ -1689,14 +1703,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/02/Pre-bid-meeting-minutes-Examination-Management-System.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -1730,8 +1744,8 @@
       "isFixture": false,
       "contentHash": "649dc2f774675649",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -1859,8 +1873,8 @@
       "isFixture": false,
       "contentHash": "26e3e756663eba81",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": true,
       "amendments": [
@@ -1921,7 +1935,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "districts": [],
@@ -1994,14 +2008,14 @@
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/wp-content/uploads/2024/01/pre-bid-meeting-minutes_compressed.pdf",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         },
         {
           "sourceId": "sjp-ac-lk",
           "sourceLabel": "USJ",
           "sourceUrl": "https://www.sjp.ac.lk/tenders-notices/",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -2035,8 +2049,8 @@
       "isFixture": false,
       "contentHash": "587c19547b1b149e",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],

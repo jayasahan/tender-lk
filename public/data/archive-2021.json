@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-28T02:33:36.343Z",
+  "generatedAt": "2026-12-28T06:48:23.392Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2021).",
   "count": 6,
   "tenders": [
@@ -39,7 +39,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -89,8 +89,8 @@
       "isFixture": false,
       "contentHash": "a2673adb244f9cef",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -197,7 +197,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -225,7 +225,9 @@
           "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Tender_Add_2021_3.pdf",
           "mimeType": "application/pdf",
           "language": "Sinhala",
-          "extractedExcerpt": null
+          "extractedExcerpt": "වයඹ පළාත් ස ෞඛ්‍ය ස වා සපපා්තමසන්තුව පළාත් නිශ්චිම ංව්තධන ප්‍රපාන හා ග්‍රාමිය ය ස ලහ ස ංව්තධන වයාපියය යටසත් වවපය පපර පපීම , ්ථාපනය කිරි 2021 ව්තෂය වෛද්‍ය පකරණ ැපකීම , ැ්ථාකනය හා නඩත්තු කිරි ැද්‍හා 2021 පයි 10 සවනි දින සප.ව. 9.00 සිට 2021 ජුනි 04 දින සප.ව 10.00 ද්‍ක්ෛා කහත වෛද්‍ය පකරණ ැපකීම දද්‍ා ුද්‍ා තපබු ංසු දයදුම්කත් ම යින් රපද්‍ෛනු පමේ. 02. කුරු ෑග , මිගුදකාණ, ෛයඹ කළාත් මැෞඛ්‍ය මැ ෛා දධ්‍යක් රා්යයා ම ුදද්‍් දයරපමි සවම 2021 පයි 10 වන දින සිට 2021 ජුනි 03 වන දින පක්වා ජසේ වපඩර න දිනවල සප.ව 9.0",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         },
         {
           "id": "health-nw-lk-att-17.-1",
@@ -233,7 +235,9 @@
           "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Tender_Add_2021_3.pdf",
           "mimeType": "application/pdf",
           "language": "Tamil",
-          "extractedExcerpt": null
+          "extractedExcerpt": "වයඹ පළාත් ස ෞඛ්‍ය ස වා සපපා්තමසන්තුව පළාත් නිශ්චිම ංව්තධන ප්‍රපාන හා ග්‍රාමිය ය ස ලහ ස ංව්තධන වයාපියය යටසත් වවපය පපර පපීම , ්ථාපනය කිරි 2021 ව්තෂය වෛද්‍ය පකරණ ැපකීම , ැ්ථාකනය හා නඩත්තු කිරි ැද්‍හා 2021 පයි 10 සවනි දින සප.ව. 9.00 සිට 2021 ජුනි 04 දින සප.ව 10.00 ද්‍ක්ෛා කහත වෛද්‍ය පකරණ ැපකීම දද්‍ා ුද්‍ා තපබු ංසු දයදුම්කත් ම යින් රපද්‍ෛනු පමේ. 02. කුරු ෑග , මිගුදකාණ, ෛයඹ කළාත් මැෞඛ්‍ය මැ ෛා දධ්‍යක් රා්යයා ම ුදද්‍් දයරපමි සවම 2021 පයි 10 වන දින සිට 2021 ජුනි 03 වන දින පක්වා ජසේ වපඩර න දිනවල සප.ව 9.0",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         },
         {
           "id": "health-nw-lk-att-17.-2",
@@ -241,14 +245,16 @@
           "url": "https://www.healthdept.nw.gov.lk/backend/file_upload_tenders/Tender_Add_2021_3.pdf",
           "mimeType": "application/pdf",
           "language": "English",
-          "extractedExcerpt": null
+          "extractedExcerpt": "වයඹ පළාත් ස ෞඛ්‍ය ස වා සපපා්තමසන්තුව පළාත් නිශ්චිම ංව්තධන ප්‍රපාන හා ග්‍රාමිය ය ස ලහ ස ංව්තධන වයාපියය යටසත් වවපය පපර පපීම , ්ථාපනය කිරි 2021 ව්තෂය වෛද්‍ය පකරණ ැපකීම , ැ්ථාකනය හා නඩත්තු කිරි ැද්‍හා 2021 පයි 10 සවනි දින සප.ව. 9.00 සිට 2021 ජුනි 04 දින සප.ව 10.00 ද්‍ක්ෛා කහත වෛද්‍ය පකරණ ැපකීම දද්‍ා ුද්‍ා තපබු ංසු දයදුම්කත් ම යින් රපද්‍ෛනු පමේ. 02. කුරු ෑග , මිගුදකාණ, ෛයඹ කළාත් මැෞඛ්‍ය මැ ෛා දධ්‍යක් රා්යයා ම ුදද්‍් දයරපමි සවම 2021 පයි 10 වන දින සිට 2021 ජුනි 03 වන දින පක්වා ජසේ වපඩර න දිනවල සප.ව 9.0",
+          "ocrUsed": false,
+          "extractionMethod": "pdf-text"
         }
       ],
       "isFixture": false,
       "contentHash": "a738037f1f1e46d7",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -319,7 +325,8 @@
         "missing-closing-date",
         "missing-reference",
         "uncertain-geography"
-      ]
+      ],
+      "ocrUsed": false
     },
     {
       "id": "health-nw-lk-a6be3562d8",
@@ -356,7 +363,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -406,8 +413,8 @@
       "isFixture": false,
       "contentHash": "661f75fa561bedec",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -513,7 +520,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -563,8 +570,8 @@
       "isFixture": false,
       "contentHash": "9c48ef70f6785736",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -670,7 +677,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -720,8 +727,8 @@
       "isFixture": false,
       "contentHash": "b28aac05d0e09baa",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -827,7 +834,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-28T02:33:36.343Z"
+          "seenAt": "2026-12-28T06:48:23.392Z"
         }
       ],
       "fundingSource": null,
@@ -877,8 +884,8 @@
       "isFixture": false,
       "contentHash": "ec8a46c101c0967e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-28T02:33:36.343Z",
-      "lastVerifiedAt": "2026-12-28T02:33:36.343Z",
+      "lastSeenAt": "2026-12-28T06:48:23.392Z",
+      "lastVerifiedAt": "2026-12-28T06:48:23.392Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
