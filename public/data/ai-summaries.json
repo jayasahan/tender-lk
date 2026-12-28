@@ -1034,10 +1034,10 @@
     "sourceContentHash": "83b77e208b53e762"
   },
   "treasury-169": {
-    "plainEnglishSummary": "Department of State Accounts invites bids for \"Procurement of Design, Development and Implementation of a Payroll System for Government Organizations — Department of State Accounts\" (ID: 169) via Procurement of Design, Development and Implementation of a Payroll System for Government Organizations. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Department of State Accounts (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Paper Notice_eGPS.pdf, Procurement Document_eGPS_2.pdf, SLA_eGPS_2.pdf, SOR_Volume II_eGPS_2.pdf, FRS_eGPS.pdf.",
+    "plainEnglishSummary": "Department of State Accounts invites bids for \"Procurement of Design, Development and Implementation of a Payroll System for Government Organizations — Department of State Accounts\" (ID: 169) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of State Accounts (General Public Procurement, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Paper Notice_eGPS.pdf, Procurement Document_eGPS_2.pdf, SLA_eGPS_2.pdf, SOR_Volume II_eGPS_2.pdf, FRS_eGPS.pdf.",
     "keyCommercialRequirements": [
-      "Procurement Method: Procurement of Design, Development and Implementation of a Payroll System for Government Organizations",
+      "Procurement Method: National Competitive Bidding (NCB)",
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
@@ -1064,9 +1064,9 @@
       "Official Attachment: Procurement Document_eGPS_2.pdf (https://www.treasury.gov.lk/api/file/a3c41be6-f716-4ec8-ba73-e1e95c84925b)",
       "Official Attachment: SLA_eGPS_2.pdf (https://www.treasury.gov.lk/api/file/9846d643-7b45-4bb5-b02c-8ef8d7114abc)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-28T02:33:36.343Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "7c54872fc4ee9111"
+    "sourceContentHash": "efa39b271c56bece"
   },
   "treasury-166": {
     "plainEnglishSummary": "Sri Lanka CERT (Pvt.) Ltd. invites bids for \"Procurement of Cyber Threat Intelligence and Attack Surface Management Solution for Malware Analysis and Threat Hunting Lab\" (Ref: CERT/GOSL/SER/ICB/2026/08) via International Competitive Bidding (ICB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -1096,23 +1096,28 @@
     "sourceContentHash": "9d106d3ef7d2fbef"
   },
   "treasury-165": {
-    "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Procurement for Maintenance of Garden Premises at Ministry of Finance, Planning & Economic Development - 2026/2027\" (Ref: MOF/Shopping/13/39/2026) via Shopping / Request for Quotation. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Funding Source: Government of Sri Lanka (GOSL). Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Bid Invitation .pdf, Landscaping Service - Annexure 1.pdf, Bid Invitation (Addendum).pdf.",
+    "plainEnglishSummary": "Ministry of Finance, Planning and Economic Development invites bids for \"Procurement for Maintenance of Garden Premises at Ministry of Finance, Planning & Economic Development - 2026/2027\" (Ref: MOF/Shopping/13/39/2026) via Invitation For Bids. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Ministry of Finance, Planning and Economic Development (Security, Insurance & General Services, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Bid Invitation .pdf, Landscaping Service - Annexure 1.pdf, Bid Invitation (Addendum).pdf.",
     "keyCommercialRequirements": [
-      "Procurement Method: Shopping / Request for Quotation",
-      "Published Value / Price: Rs. 3 million",
-      "Bid Security: Verify exact amount/validity in official bidding document",
-      "Submission: Bids must be deposited in the tender box kept in the Accounts Division, Upper Ground Floor, New Treasury Building, Ministry of Finance, Planning and Economic Development or dispatched by registered post to the address Chairman, Ministry Minor"
+      "Procurement Method: Invitation For Bids",
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
-      "Bid Security / Bid Bond"
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
     ],
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
       "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
       "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
     ],
     "citations": [
@@ -1121,9 +1126,9 @@
       "Official Attachment: Landscaping Service - Annexure 1.pdf (https://www.treasury.gov.lk/api/file/27a84103-0241-435b-b32f-b9acb7feda4e)",
       "Official Attachment: Bid Invitation (Addendum).pdf (https://www.treasury.gov.lk/api/file/2b217c97-1f68-42fc-9a90-e8e8e776bc82)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-28T02:33:36.343Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "9f90b63e4b72e624"
+    "sourceContentHash": "56e3ec96036729d4"
   },
   "treasury-164": {
     "plainEnglishSummary": "INVITATION FOR BIDS invites bids for \"INVITATION FOR BIDS FOR PROVISIONING AUTOMATED ROUTING CONNECTION SERVICE FOR SRILANKAN AIRLINES\" (Ref: CPIT/ICB/04/26 INVITATION FOR BIDS FOR PROVISI) via International Competitive Bidding (ICB). Submissions close on 06 Jul 2026, 11:15 am LKT.",
