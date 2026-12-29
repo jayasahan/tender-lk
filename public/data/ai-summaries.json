@@ -19691,13 +19691,12 @@
   },
   "emb-tokyo-lk-b8b610652a": {
     "plainEnglishSummary": "CEYLON PETROLEUM STORAGE TERMINALS LIMITED (CPSTL) invites bids for \"SUPPLY OF & COMMISSIONING OF 01 NO. DIESEL ENGINE DRIVEN DC WELDING GENERATOR MOUNTED ON FOUR-WHEELED STEERABLE YARD TRAILER\" (Ref: KPR/22A/2026). Submissions close on 29 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: CEYLON PETROLEUM STORAGE TERMINALS LIMITED (CPSTL) (Energy, Power & Utilities, Goods). Status: CLOSING SOON. Submissions close on 29 Dec 2026, 02:00 pm LKT. Official Documents Available: Download.",
+    "executiveSummary": "Procuring Entity: CEYLON PETROLEUM STORAGE TERMINALS LIMITED (CPSTL) (Energy, Power & Utilities, Goods). Status: CLOSED. Submissions close on 29 Dec 2026, 02:00 pm LKT. Official Documents Available: Download.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
@@ -19716,9 +19715,9 @@
       "SL Embassy Tokyo — Ref: KPR/22A/2026 (https://www.emb-tokyo.gov.lk/en/tender-notice)",
       "Official Attachment: Download (https://drive.google.com/file/d/1Mo9drFczV-pTv3lNV4mVTZBFWslnost1/view?usp=sharing)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-29T12:39:07.720Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "a26343beae48b5bc"
+    "sourceContentHash": "3d5475866421f932"
   },
   "emb-tokyo-lk-2230f4f99d": {
     "plainEnglishSummary": "CEYLON PETROLEUM CORPORATION invites bids for \"Bid for the purchase of Marine Breakaway Couplings with Floats\" (Ref: B/88/2026). Submissions close on 04 Jan 2027, 02:00 pm LKT.",

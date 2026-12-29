@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T06:40:06.896Z",
+  "updatedAt": "2026-12-29T12:39:07.720Z",
   "items": [
+    {
+      "detectedAt": "2026-12-29T12:39:07.720Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "emb-tokyo-lk-b8b610652a",
+      "tenderTitle": "SUPPLY OF & COMMISSIONING OF 01 NO. DIESEL ENGINE DRIVEN DC WELDING GENERATOR MOUNTED ON FOUR-WHEELED STEERABLE YARD TRAILER",
+      "procuringEntity": "CEYLON PETROLEUM STORAGE TERMINALS LIMITED (CPSTL)",
+      "referenceNumber": "KPR/22A/2026"
+    },
     {
       "detectedAt": "2026-12-28T12:39:38.820Z",
       "field": "status",
@@ -2189,17 +2200,6 @@
       "tenderTitle": "Procurement of Design, Development and Implementation of a Payroll System for Government Organizations",
       "procuringEntity": "Department of State Accounts",
       "referenceNumber": "DSA/PROC/NCB/2026/01 Employer"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-155",
-      "tenderTitle": "Sealed bids are hereby called from qualified bidders for obtaining land on a leased basis for a period of three years from 01.07.2026 to 30.06.2029 for parking motor vehicles and c",
-      "procuringEntity": "Invitation for Bids",
-      "referenceNumber": null
     }
   ]
 }
