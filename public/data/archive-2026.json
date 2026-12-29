@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2026-12-29T02:44:16.282Z",
+  "generatedAt": "2026-12-29T06:40:06.896Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2026).",
   "count": 161,
   "tenders": [
@@ -68,7 +68,7 @@
           "sourceLabel": "SL Embassy Tokyo",
           "sourceUrl": "https://www.emb-tokyo.gov.lk/en/tender-notice",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -102,8 +102,8 @@
       "isFixture": false,
       "contentHash": "e4fd473111e7bbd4",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -185,7 +185,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/invitation-for-bids-implementation-of-a-non-revenue-managed-print-services-mps-model/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -210,8 +210,8 @@
       "isFixture": false,
       "contentHash": "1faa7171d2617c29",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -285,7 +285,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -326,7 +326,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/supply-of-skilled-semiskilled-and-unskilled-workers-to-the-university-of-jaffna-2026-2027-2/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -351,8 +351,8 @@
       "isFixture": false,
       "contentHash": "ed0341438504c759",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -434,7 +434,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -475,7 +475,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/invites-bids-procurement-of-photocopy-papers-university-of-jaffna/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -500,8 +500,8 @@
       "isFixture": false,
       "contentHash": "b7be5dfa8954df1a",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -583,7 +583,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -624,7 +624,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/invitation-for-bids-design-construction-and-commissioning-of-four-storied-hostel-building/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -649,8 +649,8 @@
       "isFixture": false,
       "contentHash": "2037f9ebcf513b28",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -724,7 +724,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -765,7 +765,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/invitation-for-bids-procurement-of-shoes/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -790,8 +790,8 @@
       "isFixture": false,
       "contentHash": "b4b73d160ad8143e",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -873,7 +873,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -914,7 +914,7 @@
           "sourceLabel": "U. Jaffna",
           "sourceUrl": "https://jfn.ac.lk/supply-installation-and-testing-of-firewall-and-analyzer-university-of-jaffna/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -939,8 +939,8 @@
       "isFixture": false,
       "contentHash": "9895560c831782d6",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -1022,7 +1022,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
@@ -1063,14 +1063,14 @@
           "sourceLabel": "Irrigation Dept",
           "sourceUrl": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Bid_03072026_English.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "irrigation-gov-lk",
           "sourceLabel": "Irrigation Dept",
           "sourceUrl": "https://www.irrigation.gov.lk/web/index.php?option=com_content&view=category&id=10&Itemid=288&lang=en",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1104,8 +1104,8 @@
       "isFixture": false,
       "contentHash": "051f7072ff138442",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -1178,7 +1178,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -1220,14 +1220,14 @@
           "sourceLabel": "Irrigation Dept",
           "sourceUrl": "https://www.irrigation.gov.lk/web/images/Downloads/Tender_Notices/Gamapolawela_Raja_Ela_Scheme_2026-03-05__ENG.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "irrigation-gov-lk",
           "sourceLabel": "Irrigation Dept",
           "sourceUrl": "https://www.irrigation.gov.lk/web/index.php?option=com_content&view=category&id=10&Itemid=288&lang=en",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1261,8 +1261,8 @@
       "isFixture": false,
       "contentHash": "29370f5b6a88f8ba",
       "firstSeenAt": "2026-12-26T15:36:18.208Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -1336,7 +1336,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "ocrUsed": false,
       "extractionReviewFlags": [
@@ -1378,7 +1378,7 @@
           "sourceLabel": "Northern PC",
           "sourceUrl": "https://np.gov.lk/invitation-for-bid-ifb-2026-10-department-of-irrigation-northern-provincial-council/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1403,8 +1403,8 @@
       "isFixture": false,
       "contentHash": "a54c1c5a81045292",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -1476,7 +1476,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -1519,7 +1519,7 @@
           "sourceLabel": "Northern PC",
           "sourceUrl": "https://np.gov.lk/invitation-for-bid-ifb-2026-09-department-of-irrigation-northern-provincial-council/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1553,8 +1553,8 @@
       "isFixture": false,
       "contentHash": "20b8d96aef826f0c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -1626,7 +1626,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -1669,7 +1669,7 @@
           "sourceLabel": "Northern PC",
           "sourceUrl": "https://np.gov.lk/invitation-for-bid-ifb-2026-08-department-of-irrigation-northern-provincial-council/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1703,8 +1703,8 @@
       "isFixture": false,
       "contentHash": "18cbd01b25357a1e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -1776,7 +1776,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -1819,7 +1819,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/extension-deadline-submission-bids",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1844,8 +1844,8 @@
       "isFixture": false,
       "contentHash": "6fba537673edbfd4",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -1925,7 +1925,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -1966,7 +1966,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/design-construction-completion-hostel-building-200-female-students-university",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -1991,8 +1991,8 @@
       "isFixture": false,
       "contentHash": "8d417018f4615220",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2072,7 +2072,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2113,7 +2113,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-delivery-installation-testing-commissionning-and-maintenance-air",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2138,8 +2138,8 @@
       "isFixture": false,
       "contentHash": "1fc38463cb38f555",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2219,7 +2219,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2260,7 +2260,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/cleaning-and-maintaining-garden-area-university-moratuwa",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2285,8 +2285,8 @@
       "isFixture": false,
       "contentHash": "c7434081b1997144",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2366,7 +2366,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2407,7 +2407,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/construction-and-completion-proposed-building-department-materials-science-0",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2432,8 +2432,8 @@
       "isFixture": false,
       "contentHash": "7c5fbf2166da1185",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2513,7 +2513,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2554,7 +2554,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/supply-foods-and-related-services-following-food-outlets-sentra-court-premises",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2579,8 +2579,8 @@
       "isFixture": false,
       "contentHash": "0ee8ce80f32508b7",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2660,7 +2660,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2701,7 +2701,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/amendment-invitation-expression-interest-eoi",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2726,8 +2726,8 @@
       "isFixture": false,
       "contentHash": "13086459a7e5d740",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2807,7 +2807,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2848,7 +2848,7 @@
           "sourceLabel": "U. Moratuwa",
           "sourceUrl": "https://uom.lk/notices/procurements/invitation-expression-interest-eoi",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -2873,8 +2873,8 @@
       "isFixture": false,
       "contentHash": "e67c586f4e59e459",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -2954,7 +2954,7 @@
         "method": "html-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -2995,7 +2995,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -3029,8 +3029,8 @@
       "isFixture": false,
       "contentHash": "c42dcc5d85758ece",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3116,7 +3116,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -3155,7 +3155,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -3189,8 +3189,8 @@
       "isFixture": false,
       "contentHash": "85ab9997369d1ad4",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3277,7 +3277,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -3316,7 +3316,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -3354,8 +3354,8 @@
       "isFixture": false,
       "contentHash": "0f310cd158ee4e62",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3436,7 +3436,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -3475,7 +3475,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -3513,8 +3513,8 @@
       "isFixture": false,
       "contentHash": "cbb36a80e7b5cd11",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3588,7 +3588,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -3627,7 +3627,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -3665,8 +3665,8 @@
       "isFixture": false,
       "contentHash": "d587be1acffa420a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3741,7 +3741,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -3782,7 +3782,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -3816,8 +3816,8 @@
       "isFixture": false,
       "contentHash": "548e71f523f6ee0e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -3904,7 +3904,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -3945,7 +3945,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -3979,8 +3979,8 @@
       "isFixture": false,
       "contentHash": "def4f6f137e2247b",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -4067,7 +4067,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -4106,7 +4106,7 @@
           "sourceLabel": "PRDA Southern",
           "sourceUrl": "https://www.prda.sp.gov.lk/public/ourtender.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -4144,8 +4144,8 @@
       "isFixture": false,
       "contentHash": "825e79ebd8e5d508",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -4226,7 +4226,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": []
     },
@@ -4267,14 +4267,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -4316,8 +4316,8 @@
       "isFixture": false,
       "contentHash": "9d15ba7ef1884493",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4426,14 +4426,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -4474,8 +4474,8 @@
       "isFixture": false,
       "contentHash": "ffaf8f7a4d185a56",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4584,14 +4584,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -4632,8 +4632,8 @@
       "isFixture": false,
       "contentHash": "1ff15579045f0a7e",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -4785,7 +4785,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -4935,7 +4935,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -5085,7 +5085,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -5670,8 +5670,8 @@
       "isFixture": false,
       "contentHash": "5963a4015959cea5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -5732,7 +5732,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -5806,7 +5806,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -5840,8 +5840,8 @@
       "isFixture": false,
       "contentHash": "95f5aa9facdebf5e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -5961,8 +5961,8 @@
       "isFixture": false,
       "contentHash": "3504b561970a4db3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -6023,7 +6023,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -6116,8 +6116,8 @@
       "isFixture": false,
       "contentHash": "2e5be9768843ea53",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -6175,7 +6175,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -6267,8 +6267,8 @@
       "isFixture": false,
       "contentHash": "30cc217801459790",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -6326,7 +6326,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -6372,7 +6372,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -6417,14 +6417,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-08/Invitation%20for%20Bid.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -6465,8 +6465,8 @@
       "isFixture": false,
       "contentHash": "dfda561b3e9e174b",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6574,14 +6574,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -6622,8 +6622,8 @@
       "isFixture": false,
       "contentHash": "fa0ec51ce1157f70",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -6774,7 +6774,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -6924,7 +6924,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -7329,7 +7329,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "Asian Development Bank (ADB)",
@@ -7365,8 +7365,8 @@
       "isFixture": false,
       "contentHash": "8c9a2f4e8a04f788",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -7473,7 +7473,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -7509,8 +7509,8 @@
       "isFixture": false,
       "contentHash": "ec340b67e52b1bfe",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -7640,8 +7640,8 @@
       "isFixture": false,
       "contentHash": "d1629424f42fcd08",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -7697,7 +7697,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -7787,8 +7787,8 @@
       "isFixture": false,
       "contentHash": "83b77e208b53e762",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -7852,7 +7852,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -7898,7 +7898,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -7940,14 +7940,14 @@
           "sourceLabel": "SL Post",
           "sourceUrl": "https://slpost.gov.lk/wp-content/uploads/2026/08/proc_stampcanMachine2026.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "slpost-gov-lk",
           "sourceLabel": "SL Post",
           "sourceUrl": "https://slpost.gov.lk/notice/procurement/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -7990,8 +7990,8 @@
       "isFixture": false,
       "contentHash": "9c83519612b17971",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8099,7 +8099,7 @@
           "sourceLabel": "PDHS NCP",
           "sourceUrl": "https://healthdept.nc.gov.lk/en_us/other-downloads/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -8124,8 +8124,8 @@
       "isFixture": false,
       "contentHash": "4a2e07d5c4cc31f5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8229,7 +8229,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "Asian Development Bank (ADB)",
@@ -8265,8 +8265,8 @@
       "isFixture": false,
       "contentHash": "c505db4f3bbf15e9",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8373,7 +8373,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -8407,8 +8407,8 @@
       "isFixture": false,
       "contentHash": "7c818868f2161625",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -8494,7 +8494,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "closingTimeExplicit": false,
       "extractionReviewFlags": []
@@ -8545,8 +8545,8 @@
       "isFixture": false,
       "contentHash": "42de04d9c8c75aaa",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8590,7 +8590,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458474",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -8695,8 +8695,8 @@
       "isFixture": false,
       "contentHash": "a0cd32bac5221bfe",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8740,7 +8740,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458485",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -8846,8 +8846,8 @@
       "isFixture": false,
       "contentHash": "faf1b0546f729313",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -8891,7 +8891,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00458480",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -8985,7 +8985,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -9019,8 +9019,8 @@
       "isFixture": false,
       "contentHash": "090c423a76148a36",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -9106,7 +9106,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "closingTimeExplicit": false,
       "extractionReviewFlags": []
@@ -9196,8 +9196,8 @@
       "isFixture": false,
       "contentHash": "efa39b271c56bece",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -9261,7 +9261,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, Tamil, English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -9335,7 +9335,7 @@
           "sourceLabel": "PDHS NCP",
           "sourceUrl": "https://healthdept.nc.gov.lk/en_us/other-downloads/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -9360,8 +9360,8 @@
       "isFixture": false,
       "contentHash": "00e62ce1799fc7cb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -9465,7 +9465,7 @@
           "sourceLabel": "Eastern PC",
           "sourceUrl": "https://www.ep.gov.lk/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -9499,8 +9499,8 @@
       "isFixture": false,
       "contentHash": "4fd8c31e08b942ce",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -9586,7 +9586,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "closingTimeExplicit": false,
       "extractionReviewFlags": []
@@ -9664,8 +9664,8 @@
       "isFixture": false,
       "contentHash": "56e3ec96036729d4",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -9727,7 +9727,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -9813,8 +9813,8 @@
       "isFixture": false,
       "contentHash": "c0c647d588054070",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -9858,7 +9858,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00455012",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -9978,8 +9978,8 @@
       "isFixture": false,
       "contentHash": "9d106d3ef7d2fbef",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -10033,7 +10033,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -10146,8 +10146,8 @@
       "isFixture": false,
       "contentHash": "df601c860b3c758e",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -10208,14 +10208,14 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "worldbank-lk",
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00437475",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "crossSourceMatchIds": [
@@ -10264,7 +10264,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -10305,7 +10305,7 @@
           "sourceLabel": "PDHS NCP",
           "sourceUrl": "https://healthdept.nc.gov.lk/en_us/other-downloads/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -10330,8 +10330,8 @@
       "isFixture": false,
       "contentHash": "6d2dfb6a4b71092a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -10435,7 +10435,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -10469,8 +10469,8 @@
       "isFixture": false,
       "contentHash": "91452e567e05859c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -10549,7 +10549,7 @@
         "method": "html-table",
         "confidence": "high",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -10608,8 +10608,8 @@
       "isFixture": false,
       "contentHash": "38ab1b754f744a17",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -10674,7 +10674,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -10720,7 +10720,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "dateConflicts": [
         {
@@ -10781,7 +10781,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -10815,8 +10815,8 @@
       "isFixture": false,
       "contentHash": "7aed51302a90c59d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -10922,14 +10922,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Invitation%20for%20Bids.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -10971,8 +10971,8 @@
       "isFixture": false,
       "contentHash": "d6f18ab5d75d2d01",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11088,14 +11088,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20BID%20DOC%20_%20SBD%2001%20GYM%20Renovation.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11136,8 +11136,8 @@
       "isFixture": false,
       "contentHash": "576f49dd1843e71f",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11253,14 +11253,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Establishing%20of%20Walking%20pathway.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11301,8 +11301,8 @@
       "isFixture": false,
       "contentHash": "6a0a0ecebe8ace76",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11418,14 +11418,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Re%20Construction%20of%20Pathway.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11466,8 +11466,8 @@
       "isFixture": false,
       "contentHash": "99efe46ee2893c72",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11583,14 +11583,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Reno-%20Dean%27s%20Science.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11631,8 +11631,8 @@
       "isFixture": false,
       "contentHash": "fbee778b2033698e",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11748,14 +11748,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Roof%20at%20the%20Entrance%20gate.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11796,8 +11796,8 @@
       "isFixture": false,
       "contentHash": "aa196623eb2b7299",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -11913,14 +11913,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Toilet.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -11962,8 +11962,8 @@
       "isFixture": false,
       "contentHash": "ef9e90c576354cfa",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12079,14 +12079,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20BidDocReno-DeanScience.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -12127,8 +12127,8 @@
       "isFixture": false,
       "contentHash": "0d620c82c8d9ffe0",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12244,14 +12244,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-19%20-%20Pre%20Bid%20meeting%20minutes.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -12295,8 +12295,8 @@
       "isFixture": false,
       "contentHash": "91e5c7a671956470",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12412,14 +12412,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-06-23%20-%202nd%20Paper%20AD.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -12460,8 +12460,8 @@
       "isFixture": false,
       "contentHash": "fe8511fc13b2b537",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -12620,7 +12620,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -12777,7 +12777,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -12934,7 +12934,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13091,7 +13091,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13248,7 +13248,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13405,7 +13405,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13562,7 +13562,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13719,7 +13719,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -13876,7 +13876,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -14033,7 +14033,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -15715,7 +15715,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -15751,8 +15751,8 @@
       "isFixture": false,
       "contentHash": "b049c35c2d1c4f63",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -15859,7 +15859,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -15895,8 +15895,8 @@
       "isFixture": false,
       "contentHash": "5759d7d45881a98c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -16015,8 +16015,8 @@
       "isFixture": false,
       "contentHash": "29c75a67ec8566a8",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -16061,7 +16061,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00451161",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -16184,8 +16184,8 @@
       "isFixture": false,
       "contentHash": "719aa4f5a42f4eae",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -16244,7 +16244,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -16290,7 +16290,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "crossSourceMatchIds": [
         "wb-OP00437475"
@@ -16347,8 +16347,8 @@
       "isFixture": false,
       "contentHash": "5791edf3ee077899",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -16392,7 +16392,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00450540",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -16504,8 +16504,8 @@
       "isFixture": false,
       "contentHash": "e0d525ce61cde8e5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -16572,7 +16572,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -16663,8 +16663,8 @@
       "isFixture": false,
       "contentHash": "1eead315c85aae92",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -16723,7 +16723,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -16769,7 +16769,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -16812,14 +16812,14 @@
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/sites/default/files/2026-06/2026-05-29%20-%20Invitation%20for%20Bids.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "eastern-univ",
           "sourceLabel": "EUSL",
           "sourceUrl": "https://www.esn.ac.lk/bid",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": "World Bank (IBRD/IDA)",
@@ -16861,8 +16861,8 @@
       "isFixture": false,
       "contentHash": "e4cb47adc839cb1d",
       "firstSeenAt": "2026-12-27T12:37:15.413Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": true,
       "isAmended": false,
       "amendments": [],
@@ -17013,7 +17013,7 @@
       "firstSeenAt": "2026-12-27T04:19:39.052Z",
       "lastSeenAt": "2026-12-27T06:37:42.999Z",
       "lastVerifiedAt": "2026-12-27T06:37:42.999Z",
-      "isNew": true,
+      "isNew": false,
       "isAmended": false,
       "amendments": [],
       "ai": {
@@ -17324,8 +17324,8 @@
       "isFixture": false,
       "contentHash": "063cf2565112b105",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -17386,7 +17386,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -17432,7 +17432,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -17477,7 +17477,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -17511,8 +17511,8 @@
       "isFixture": false,
       "contentHash": "a2633d7167719926",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -17625,8 +17625,8 @@
       "isFixture": false,
       "contentHash": "182dcfb997ac61d5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -17673,7 +17673,7 @@
           "sourceLabel": "World Bank LK",
           "sourceUrl": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00446092",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -17760,7 +17760,7 @@
           "sourceLabel": "Health Ministry",
           "sourceUrl": "https://www.health.gov.lk/tenders-procuments/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -17794,8 +17794,8 @@
       "isFixture": false,
       "contentHash": "44d17a9a99f3b18e",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -17901,7 +17901,7 @@
           "sourceLabel": "PDHS NCP",
           "sourceUrl": "https://healthdept.nc.gov.lk/en_us/other-downloads/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -17926,8 +17926,8 @@
       "isFixture": false,
       "contentHash": "09ff4fa00a16584f",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -18049,8 +18049,8 @@
       "isFixture": false,
       "contentHash": "8d410ab3a8dd3c85",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18107,7 +18107,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -18153,7 +18153,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "uncertain-geography"
@@ -18223,8 +18223,8 @@
       "isFixture": false,
       "contentHash": "524823fe4f24715f",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18283,7 +18283,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -18421,8 +18421,8 @@
       "isFixture": false,
       "contentHash": "871067d9d7b0fbff",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18484,7 +18484,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -18585,8 +18585,8 @@
       "isFixture": false,
       "contentHash": "77493615a0cf2a67",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18645,7 +18645,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -18755,8 +18755,8 @@
       "isFixture": false,
       "contentHash": "194a5ffca822a8e0",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18816,7 +18816,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -18914,8 +18914,8 @@
       "isFixture": false,
       "contentHash": "e714d914cddef9d3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -18973,7 +18973,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -19019,7 +19019,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference",
@@ -19078,8 +19078,8 @@
       "isFixture": false,
       "contentHash": "b37ea992b1c93ad7",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -19139,7 +19139,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -19234,8 +19234,8 @@
       "isFixture": false,
       "contentHash": "be76397a4204d211",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -19296,7 +19296,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -19393,8 +19393,8 @@
       "isFixture": false,
       "contentHash": "4f80467430db3c17",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -19456,7 +19456,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "Sinhala, English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -19556,14 +19556,14 @@
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/front_img/tender_pdf/260305110336English.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "ceb-lk",
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/tender-notice/en",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -19597,8 +19597,8 @@
       "isFixture": false,
       "contentHash": "7d0542fcbc1c613a",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -19702,14 +19702,14 @@
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/front_img/tender_pdf/260305120324Sinhala.pdf",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         },
         {
           "sourceId": "ceb-lk",
           "sourceLabel": "CEB",
           "sourceUrl": "https://www.ceb.lk/tender-notice/en",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -19743,8 +19743,8 @@
       "isFixture": false,
       "contentHash": "cd3597cf9bbf17b7",
       "firstSeenAt": "2026-12-26T16:32:30.092Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -19845,8 +19845,8 @@
       "isFixture": false,
       "contentHash": "bee7d379d14d19fb",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -19907,7 +19907,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -19996,8 +19996,8 @@
       "isFixture": false,
       "contentHash": "fd821d17de2c5fe3",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -20056,7 +20056,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -20143,8 +20143,8 @@
       "isFixture": false,
       "contentHash": "12fc7ab0e5447ca5",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -20201,7 +20201,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -20247,7 +20247,7 @@
         "method": "pdf-text",
         "confidence": "high",
         "hasExplicitTime": false,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "dateConflicts": [
         {
@@ -20324,8 +20324,8 @@
       "isFixture": false,
       "contentHash": "31cd250b7d768760",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -20385,7 +20385,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -20490,8 +20490,8 @@
       "isFixture": false,
       "contentHash": "34096ccfc992c9e2",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -20553,7 +20553,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [],
@@ -20642,8 +20642,8 @@
       "isFixture": false,
       "contentHash": "1a2137c2877e9ae1",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -20703,7 +20703,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -20777,7 +20777,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -20811,8 +20811,8 @@
       "isFixture": false,
       "contentHash": "fef6089f91544f8c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -20918,7 +20918,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -20970,8 +20970,8 @@
       "isFixture": false,
       "contentHash": "cb82d4bf074509bb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21081,7 +21081,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21131,8 +21131,8 @@
       "isFixture": false,
       "contentHash": "b6debb81ce2b3e3d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21240,7 +21240,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21274,8 +21274,8 @@
       "isFixture": false,
       "contentHash": "3b03f9609b83bbeb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21379,7 +21379,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21413,8 +21413,8 @@
       "isFixture": false,
       "contentHash": "1c17a6690688b538",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21518,7 +21518,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21552,8 +21552,8 @@
       "isFixture": false,
       "contentHash": "444cd7dee566d82d",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21657,7 +21657,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21691,8 +21691,8 @@
       "isFixture": false,
       "contentHash": "82cfd49efc5fc3cd",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21796,7 +21796,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21830,8 +21830,8 @@
       "isFixture": false,
       "contentHash": "4d4d4e3074c87d40",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -21935,7 +21935,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -21969,8 +21969,8 @@
       "isFixture": false,
       "contentHash": "56b95e69170fd1ae",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22074,7 +22074,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22108,8 +22108,8 @@
       "isFixture": false,
       "contentHash": "994edd2bb2b6f3f5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22213,7 +22213,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22247,8 +22247,8 @@
       "isFixture": false,
       "contentHash": "ed6a84936aa2e667",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22352,7 +22352,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22386,8 +22386,8 @@
       "isFixture": false,
       "contentHash": "b54a7415fc90d84c",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22491,7 +22491,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22525,8 +22525,8 @@
       "isFixture": false,
       "contentHash": "3c20f3751cea2149",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22630,7 +22630,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22664,8 +22664,8 @@
       "isFixture": false,
       "contentHash": "46d2c58e5ccf4172",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22769,7 +22769,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22803,8 +22803,8 @@
       "isFixture": false,
       "contentHash": "d0a29c3a72620f32",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -22908,7 +22908,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -22942,8 +22942,8 @@
       "isFixture": false,
       "contentHash": "1144c25504da1131",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23047,7 +23047,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23081,8 +23081,8 @@
       "isFixture": false,
       "contentHash": "0effcfcf1b0334bb",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23186,7 +23186,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23220,8 +23220,8 @@
       "isFixture": false,
       "contentHash": "1a3e7b69d1bb6e96",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23325,7 +23325,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23359,8 +23359,8 @@
       "isFixture": false,
       "contentHash": "915ee4ee3b2e16b9",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23464,7 +23464,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23498,8 +23498,8 @@
       "isFixture": false,
       "contentHash": "74628150ca0741f2",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23603,7 +23603,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23637,8 +23637,8 @@
       "isFixture": false,
       "contentHash": "71d47764ffac6bd7",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23742,7 +23742,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23776,8 +23776,8 @@
       "isFixture": false,
       "contentHash": "22a8c36eef6f4eb2",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -23881,7 +23881,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -23915,8 +23915,8 @@
       "isFixture": false,
       "contentHash": "931c43d58bba29b8",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -24020,7 +24020,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -24054,8 +24054,8 @@
       "isFixture": false,
       "contentHash": "fb5c63fc3000003a",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -24159,7 +24159,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -24193,8 +24193,8 @@
       "isFixture": false,
       "contentHash": "9ad36c020c76ed58",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -24298,7 +24298,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -24332,8 +24332,8 @@
       "isFixture": false,
       "contentHash": "4862096d1b0aba76",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -24437,7 +24437,7 @@
           "sourceLabel": "Water Board",
           "sourceUrl": "https://www.waterboard.lk/tenders/",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "fundingSource": null,
@@ -24471,8 +24471,8 @@
       "isFixture": false,
       "contentHash": "c6e1b07ec6bb91da",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
@@ -24602,8 +24602,8 @@
       "isFixture": false,
       "contentHash": "a11df72050a81b1a",
       "firstSeenAt": "2026-12-26T08:27:58.310Z",
-      "lastSeenAt": "2026-12-29T02:44:16.282Z",
-      "lastVerifiedAt": "2026-12-29T02:44:16.282Z",
+      "lastSeenAt": "2026-12-29T06:40:06.896Z",
+      "lastVerifiedAt": "2026-12-29T06:40:06.896Z",
       "isNew": false,
       "isAmended": true,
       "amendments": [
@@ -24657,7 +24657,7 @@
           "sourceLabel": "Treasury LK",
           "sourceUrl": "https://www.treasury.gov.lk/procurement/procurement-notices",
           "language": "English",
-          "seenAt": "2026-12-29T02:44:16.282Z"
+          "seenAt": "2026-12-29T06:40:06.896Z"
         }
       ],
       "districts": [
@@ -24705,7 +24705,7 @@
         "method": "pdf-text",
         "confidence": "medium",
         "hasExplicitTime": true,
-        "verifiedAt": "2026-12-29T02:44:16.282Z"
+        "verifiedAt": "2026-12-29T06:40:06.896Z"
       },
       "extractionReviewFlags": [
         "missing-reference"
