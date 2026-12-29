@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-29-morning",
+    "slot": "morning",
+    "slotLabel": "Morning Digest (08:00 LKT)",
+    "dateColombo": "2026-12-29",
+    "generatedAt": "2026-12-29T02:44:16.282Z",
+    "summary": "Aggregated 507 recent/active notices across 9/9 provinces & 39 active connectors (45 open, 21 closing ≤7d, 60 Radar plans, 101 contract awards, 7 newly discovered).",
+    "newTenderIds": [
+      "wb-OP00437475",
+      "doa-gov-lk-596ac2348f",
+      "emb-tokyo-lk-c46514035c",
+      "emb-tokyo-lk-80071eb22b",
+      "emb-tokyo-lk-a85d946be9",
+      "emb-tokyo-lk-0a801c14fc",
+      "emb-tokyo-lk-e14e492b39"
+    ],
+    "closingSoonIds": [
+      "rda-gov-lk-2373",
+      "rda-gov-lk-2372",
+      "emb-tokyo-lk-d7105b12fc",
+      "emb-tokyo-lk-b8b610652a",
+      "emb-tokyo-lk-2230f4f99d",
+      "emb-tokyo-lk-4593b50d87",
+      "rda-gov-lk-2367",
+      "rda-gov-lk-2362",
+      "rda-gov-lk-2361",
+      "rda-gov-lk-2360",
+      "rda-gov-lk-2341",
+      "rda-gov-lk-2359",
+      "rda-gov-lk-2339",
+      "rda-gov-lk-2335",
+      "rda-gov-lk-2336"
+    ],
+    "amendedTenderIds": [
+      "ucsc-cmb-lk-15132",
+      "ucsc-cmb-lk-15062",
+      "ucsc-cmb-lk-14020",
+      "ucsc-cmb-lk-13045",
+      "ucsc-cmb-lk-11742",
+      "ucsc-cmb-lk-3973",
+      "ucsc-cmb-lk-5033",
+      "slhc-canberra-lk-11689",
+      "slhc-canberra-lk-11685",
+      "slhc-canberra-lk-11644",
+      "slhc-canberra-lk-11602",
+      "slhc-canberra-lk-11573",
+      "slhc-canberra-lk-11558",
+      "slhc-canberra-lk-11515",
+      "slhc-canberra-lk-11396",
+      "agrimin-gov-lk-5819",
+      "agrimin-gov-lk-5696",
+      "doa-gov-lk-ef79eda12a",
+      "slhc-canberra-lk-12177",
+      "slhc-canberra-lk-12152"
+    ],
+    "stats": {
+      "totalActive": 45,
+      "newCount": 7,
+      "closingSoonCount": 21,
+      "amendedCount": 114
+    }
+  },
+  {
     "id": "2026-12-28-evening",
     "slot": "evening",
     "slotLabel": "Evening Digest (18:00 LKT)",

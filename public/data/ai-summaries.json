@@ -23486,5 +23486,37 @@
     "generatedAt": "2026-12-28T12:39:38.820Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "6d1aa02045883dac"
+  },
+  "doa-gov-lk-596ac2348f": {
+    "plainEnglishSummary": "Department of Agriculture — Procurement invites bids for \"කෘෂිකර්ම 6௨௦5௨66759 4 උද්‍යාන බොග පර්යේෂණ භා සංවර්ධන ආයතනය, ගන්නෝරුව _ ලංසු කැඳවිමයි_ රසායනාගාර උපකරණ මිලදී ගැනිම ~ පාංශු හා ශාක පෝෂක අංශය /රසායනාගාර රසායනික ද්‍රව්‍ය සහ වෙනත්‌ රසායනාගා\" (ID: 19m_1OaQhrTY0WMHAvZ5ftDkE2Ryhqcau). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of Agriculture — Procurement (Medical & Pharmaceuticals, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Official Notice (OCR).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "Agriculture Dept — ID: 19m_1OaQhrTY0WMHAvZ5ftDkE2Ryhqcau (https://doa.gov.lk/procurement/)",
+      "Official Attachment: Official Notice (OCR) (https://drive.google.com/file/d/19m_1OaQhrTY0WMHAvZ5ftDkE2Ryhqcau/view)"
+    ],
+    "generatedAt": "2026-12-29T02:44:16.282Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "4d6b3bc4fe8f8013"
   }
 }
