@@ -23517,5 +23517,65 @@
     "generatedAt": "2026-12-29T02:44:16.282Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "4d6b3bc4fe8f8013"
+  },
+  "rda-gov-lk-2378": {
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General (Procurement Management)-REHABILITATION OF ROADS DAMAGED DUE TO CYCLONE “DITWAH” – BATCH NO-16\" (Ref: RDA/DRP/WP/COL/COL/08R2,RDA/DRP/WP/GAM/GAM/14R2,RDA/DRP/SAB/KEG/KEG/15R2,RDA/DRP/CEN/MTL/MTL/39R2,RDA/DRP/WP/GAM/NEG/17R2,RDA/DRP/WP/GAM/NIT/24R2,RDA/DRP/SAB/KEG/RUW/27R2,RDA/DRP/SAB/KEG/RUW/32R2,RDA/DRP/SAB/KEG/RUW/36R2). Submissions close on 08 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 08 Jan 2027, 02:00 pm LKT.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "RDA — Ref: RDA/DRP/WP/COL/COL/08R2,RDA/DRP/WP/GAM/GAM/14R2,RDA/DRP/SAB/KEG/KEG/15R2,RDA/DRP/CEN/MTL/MTL/39R2,RDA/DRP/WP/GAM/NEG/17R2,RDA/DRP/WP/GAM/NIT/24R2,RDA/DRP/SAB/KEG/RUW/27R2,RDA/DRP/SAB/KEG/RUW/32R2,RDA/DRP/SAB/KEG/RUW/36R2 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
+    ],
+    "generatedAt": "2026-12-30T06:40:32.428Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "1694c1e90680ddcc"
+  },
+  "rda-gov-lk-2377": {
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General (Procurement Management)-RECONSTRUCTION OF BRIDGE NEAR THE CHURCH AT KONDAGAMMULLA, DIVULAPITIYA (NON RDA)\" (Ref: RDA/PM/SMRR/RBP/RDA/WP/GMP/03/R1). Submissions close on 15 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 15 Jan 2027, 02:00 pm LKT. Identified Location/District: Gampaha, Sri Lanka.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "RDA — Ref: RDA/PM/SMRR/RBP/RDA/WP/GMP/03/R1 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
+    ],
+    "generatedAt": "2026-12-30T06:40:32.428Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "c174ca3003b1043e"
   }
 }
