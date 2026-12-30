@@ -7164,7 +7164,7 @@
   },
   "health-gov-lk-063304e608": {
     "plainEnglishSummary": "Ministry of Health — Tenders & Procurements invites bids for \"Registration of suppliers for the Year - 2027 - Wijaya Kumarathunga Memorial Hospital, Seeduwa\" (ID: 063304e608) via Supplier Registration. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Ministry of Health — Tenders & Procurements (Medical & Pharmaceuticals, Mixed / Unspecified). Status: ACTIVE. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Gampaha, Sri Lanka. Official Documents Available: Official Tender Notice PDF.",
+    "executiveSummary": "Procuring Entity: Ministry of Health — Tenders & Procurements (Medical & Pharmaceuticals, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Gampaha, Sri Lanka. Official Documents Available: Official Tender Notice PDF.",
     "keyCommercialRequirements": [
       "Procurement Method: Supplier Registration",
       "Estimated Contract Value: Not disclosed in published notice",
@@ -7191,9 +7191,9 @@
       "Health Ministry — ID: 063304e608 (https://www.health.gov.lk/tenders-procuments/)",
       "Official Attachment: Official Tender Notice PDF (https://www.health.gov.lk/wp-content/uploads/2026/09/PDF889.pdf)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "76590172e88d6eda"
+    "sourceContentHash": "34f4726adb22e139"
   },
   "health-gov-lk-3f9c9c638e": {
     "plainEnglishSummary": "Ministry of Health — Tenders & Procurements invites bids for \"Registration of Local Manufactures of Medical Supplies\" (ID: 3f9c9c638e). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -16954,13 +16954,12 @@
   },
   "rda-gov-lk-2324": {
     "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"DDG (Procurement Management)-CONSULTANCY SERVICE TO CARRY OUT A FEASIBILITY STUDY FOR EXTENSION OF COLOMBO-KATUNAYAKE EXPRESSWAY TO CHILAW\" (Ref: RDA/PM/CNSL/NCB/CSP/FS/2026/165). Submissions close on 30 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Consulting Services). Status: CLOSING SOON. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Colombo, Sri Lanka.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Consulting Services). Status: CLOSED. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Colombo, Sri Lanka.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
       "No direct PDF attachment was indexed — download full specifications directly from the official notice link.",
       "Notice has 0 recorded update(s)/amendment(s) — ensure latest addendum is incorporated."
@@ -16980,19 +16979,18 @@
     "citations": [
       "RDA — Ref: RDA/PM/CNSL/NCB/CSP/FS/2026/165 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "9886f9a8591307f0"
+    "sourceContentHash": "c6644064cf1760e2"
   },
   "rda-gov-lk-2323": {
     "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"DDG (Procurement Management)-CONSULTANCY SERVICE TO CARRY OUT A FEASIBILITY STUDY TO IDENTIFY ROAD AND EXPRESSWAY CONNECTIVITY NEEDS CENTRED ON ANURADHAPURA CITY\" (Ref: RDA/PM/CNSL/NCB/CSP/FS/2026/164). Submissions close on 30 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Consulting Services). Status: CLOSING SOON. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Anuradhapura, Sri Lanka.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Consulting Services). Status: CLOSED. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Anuradhapura, Sri Lanka.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
       "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
     ],
@@ -17011,9 +17009,9 @@
     "citations": [
       "RDA — Ref: RDA/PM/CNSL/NCB/CSP/FS/2026/164 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "bca4b9a780daf7e7"
+    "sourceContentHash": "790a9efe04fa3e71"
   },
   "rda-gov-lk-2319": {
     "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General (Procurement Management)-SUPPLY AND DELIVERY OF GUARDRAIL MATERIALS AND ACCESSORIES TO EXPRESSWAY OPERATION, MAINTENANCE & MANAGEMENT DIVISION\" (Ref: RDA/PM/WK/NCB/EOM&M/GR/2026/119). Submissions close on 29 Dec 2026, 02:00 pm LKT.",
@@ -18613,7 +18611,7 @@
   },
   "slpost-gov-lk-4a482ba9fc": {
     "plainEnglishSummary": "Department of Posts (Sri Lanka Post) invites bids for \"- Click here\" (ID: 4a482ba9fc) via Supplier Registration. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Department of Posts (Sri Lanka Post) (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: - Click here.",
+    "executiveSummary": "Procuring Entity: Department of Posts (Sri Lanka Post) (General Public Procurement, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: - Click here.",
     "keyCommercialRequirements": [
       "Procurement Method: Supplier Registration",
       "Estimated Contract Value: Not disclosed in published notice",
@@ -18640,9 +18638,9 @@
       "SL Post — ID: 4a482ba9fc (https://slpost.gov.lk/notice/procurement/)",
       "Official Attachment: - Click here (https://slpost.gov.lk/wp-content/uploads/2026/09/suuppluregistraion2027.pdf)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "fbfc00080aed5837"
+    "sourceContentHash": "cffe81c74b406b2b"
   },
   "slpost-gov-lk-5c551ed279": {
     "plainEnglishSummary": "Department of Posts (Sri Lanka Post) invites bids for \"- Click here\" (ID: 5c551ed279). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -19570,13 +19568,12 @@
   },
   "emb-tokyo-lk-d7105b12fc": {
     "plainEnglishSummary": "Ministry of Agriculture, Livestock, Land and Irrigation invites bids for \"Invitation for Bids (IFB) for the Design, Manufacturing, Supply, Delivery, Installation, Testing, Commissioning and Maintenance of a Complete Fertilizer Mixing Plant with a Capacity of 20TPH at Warehouse No. 01\" (Ref: Bid No.: SFC/PROC/ICB/MP/2026/01). Submissions close on 30 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Ministry of Agriculture, Livestock, Land and Irrigation (Construction & Civil Works, Goods). Status: CLOSING SOON. Submissions close on 30 Dec 2026, 02:00 pm LKT. Official Documents Available: Download.",
+    "executiveSummary": "Procuring Entity: Ministry of Agriculture, Livestock, Land and Irrigation (Construction & Civil Works, Goods). Status: CLOSED. Submissions close on 30 Dec 2026, 02:00 pm LKT. Official Documents Available: Download.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
@@ -19595,9 +19592,9 @@
       "SL Embassy Tokyo — Ref: Bid No.: SFC/PROC/ICB/MP/2026/01 (https://www.emb-tokyo.gov.lk/en/tender-notice)",
       "Official Attachment: Download (https://drive.google.com/file/d/1PTwfACeWGadZvJilXk8D3uiAhhteoM4a/view?usp=sharing)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "479208b84c54e3e9"
+    "sourceContentHash": "c45fc053247388f7"
   },
   "emb-tokyo-lk-d0b6d75890": {
     "plainEnglishSummary": "S R I L A N K A R A I L W A Y S invites bids for \"PROCUREMENT FOR THE SUPPLY, INSTALLATION, COMMISSIONING AND HANDING OVER OF 02 NOS. OF WHEEL BORING MACHINE FOR RAILWAYS\" (Ref: SRS/F. 8151). Submissions close on 15 Dec 2026, 02:00 pm LKT.",
@@ -19751,13 +19748,12 @@
   },
   "emb-tokyo-lk-4593b50d87": {
     "plainEnglishSummary": "Ceylon Petroleum Corporation (Ministry of Energy) invites bids for \"Inspection of Subsea Pipeline from PLEM to Land fall Point at Colombo Port\" (Ref: B/53/2026). Submissions close on 30 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Ceylon Petroleum Corporation (Ministry of Energy) (Transport, Aviation & Fleet, Mixed / Unspecified). Status: CLOSING SOON. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Download.",
+    "executiveSummary": "Procuring Entity: Ceylon Petroleum Corporation (Ministry of Energy) (Transport, Aviation & Fleet, Mixed / Unspecified). Status: CLOSED. Submissions close on 30 Dec 2026, 02:00 pm LKT. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Download.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
     ],
     "documentChecklist": [
@@ -19776,9 +19772,9 @@
       "SL Embassy Tokyo — Ref: B/53/2026 (https://www.emb-tokyo.gov.lk/en/tender-notice)",
       "Official Attachment: Download (https://drive.google.com/file/d/1tUpzMR47185ohE4bLBT_Zt3X5E-3dsJT/view?usp=sharing)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "e4e0d1515b830e61"
+    "sourceContentHash": "5086629b589af84c"
   },
   "emb-tokyo-lk-b07cb1c9d2": {
     "plainEnglishSummary": "Ministry of Transport, Highways and Urban Development / Sri Lanka Railways invites bids for \"Railway Infrastructure Development Projects in Sri Lanka\" (ID: b07cb1c9d2). Submissions close on 30 Nov 2026, 02:00 pm LKT.",
@@ -23577,5 +23573,127 @@
     "generatedAt": "2026-12-30T06:40:32.428Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "c174ca3003b1043e"
+  },
+  "waterboard-lk-f9c3705893": {
+    "plainEnglishSummary": "National Water Supply & Drainage Board (NWSDB) invites bids for \"Bid Notice Published on ‘Daily News’ on 30th December 2026 (English) |\" (ID: f9c3705893). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: National Water Supply & Drainage Board (NWSDB) (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Official Notice PDF.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "Water Board — ID: f9c3705893 (https://www.waterboard.lk/tenders/)",
+      "Official Attachment: Official Notice PDF (https://drive.google.com/file/d/1gcJ-8akVCOwSVu9gwCzXawxaD4UYvcSi/view?usp=sharing)"
+    ],
+    "generatedAt": "2026-12-30T12:39:45.855Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "59b317c7696f5024"
+  },
+  "rda-gov-lk-2381": {
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"EXECUTIVE ENGINEER (Jaffna)-Construction of Maadukaalai 1st Lane,Construction of West beach Road\" (Ref: RR/RDA/10/26/04,06). Submissions close on 12 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 12 Jan 2027, 02:00 pm LKT. Identified Location/District: Jaffna, Sri Lanka.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "RDA — Ref: RR/RDA/10/26/04,06 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
+    ],
+    "generatedAt": "2026-12-30T12:39:45.855Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "adeeadc59eebc7ee"
+  },
+  "rda-gov-lk-2380": {
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Chief Engineer (Colombo)-REFUBISHMENT OF SOLAR AND ROAD LIGHTING SYSTEM IN MARINE DRIVE ROAD, COLOMBO\" (Ref: RDA/CE/COL/TEN/2026/126). Submissions close on 13 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 13 Jan 2027, 02:00 pm LKT. Identified Location/District: Colombo, Sri Lanka.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "RDA — Ref: RDA/CE/COL/TEN/2026/126 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
+    ],
+    "generatedAt": "2026-12-30T12:39:45.855Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "c5fd304a03d29ed2"
+  },
+  "rda-gov-lk-2379": {
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Inclusive Connectivity & Development Project (ICDP) -Procurement of Computers and Office Equipment for PMU/PIU Offices and Engineering Division, Ministry of Transport, Highways and Urban Development\" (Ref: RDA/ICDP/001/GO/RFB). Submissions close on 18 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 18 Jan 2027, 02:00 pm LKT. Funding Source: World Bank (ICDP).",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "RDA — Ref: RDA/ICDP/001/GO/RFB (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
+    ],
+    "generatedAt": "2026-12-30T12:39:45.855Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "a010f7b677b41603"
   }
 }

@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-30T06:40:32.428Z",
+  "updatedAt": "2026-12-30T12:39:45.855Z",
   "items": [
+    {
+      "detectedAt": "2026-12-30T12:39:45.855Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "rda-gov-lk-2324",
+      "tenderTitle": "DDG (Procurement Management)-CONSULTANCY SERVICE TO CARRY OUT A FEASIBILITY STUDY FOR EXTENSION OF COLOMBO-KATUNAYAKE EXPRESSWAY TO CHILAW",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/PM/CNSL/NCB/CSP/FS/2026/165"
+    },
+    {
+      "detectedAt": "2026-12-30T12:39:45.855Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "rda-gov-lk-2323",
+      "tenderTitle": "DDG (Procurement Management)-CONSULTANCY SERVICE TO CARRY OUT A FEASIBILITY STUDY TO IDENTIFY ROAD AND EXPRESSWAY CONNECTIVITY NEEDS CENTRED ON ANURADHAPURA CITY",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/PM/CNSL/NCB/CSP/FS/2026/164"
+    },
+    {
+      "detectedAt": "2026-12-30T12:39:45.855Z",
+      "field": "status",
+      "previousValue": "unknown",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"unknown\" to \"closed\".",
+      "tenderId": "slpost-gov-lk-4a482ba9fc",
+      "tenderTitle": "- Click here",
+      "procuringEntity": "Department of Posts (Sri Lanka Post)",
+      "referenceNumber": null
+    },
+    {
+      "detectedAt": "2026-12-30T12:39:45.855Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "emb-tokyo-lk-d7105b12fc",
+      "tenderTitle": "Invitation for Bids (IFB) for the Design, Manufacturing, Supply, Delivery, Installation, Testing, Commissioning and Maintenance of a Complete Fertilizer Mixing Plant with a Capacity of 20TPH at Warehouse No. 01",
+      "procuringEntity": "Ministry of Agriculture, Livestock, Land and Irrigation",
+      "referenceNumber": "Bid No.: SFC/PROC/ICB/MP/2026/01"
+    },
+    {
+      "detectedAt": "2026-12-30T12:39:45.855Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "emb-tokyo-lk-4593b50d87",
+      "tenderTitle": "Inspection of Subsea Pipeline from PLEM to Land fall Point at Colombo Port",
+      "procuringEntity": "Ceylon Petroleum Corporation (Ministry of Energy)",
+      "referenceNumber": "B/53/2026"
+    },
     {
       "detectedAt": "2026-12-29T12:39:07.720Z",
       "field": "status",
@@ -2145,61 +2200,6 @@
       "tenderTitle": "Procurement Title: Procurement of System Implementation Partner (SIP) for Design, Development, Implementation, Rollout, and Maintenance of the Electronic Government Procurement (e-",
       "procuringEntity": "Department of Public Finance",
       "referenceNumber": "LK-EGP SECRETARIAT-545908-GO-RFP"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-162",
-      "tenderTitle": "Contract Title : Procurement of System Implementation Partner (SIP) for Design, Development, Implementation, Rollout and Maintenance of electronic Government Procurement (e-GP) Sys",
-      "procuringEntity": "Department of Public Finance",
-      "referenceNumber": "LK-EGP SECRETARIAT -545908-GO-RFP"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-161",
-      "tenderTitle": "මුදල්, ක්&zwj;රමසම්පාදන සහ ආර්ථික සංවර්ධන අමාත්&zwj;යාංශය හා අදාළ අනෙකුත් දෙපාර්තමේන්තු වෙත පවිත්&zwj;රතා සේවාව සැපයීමට සුදුසු ආයතනයක් තෝරාගැනීම සඳහා ලංසු කැඳවීම - 2026/2027",
-      "procuringEntity": "ලංසු ආරාධනය",
-      "referenceNumber": "MOF/NCB/13/15/2026 01"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-160",
-      "tenderTitle": "Selection of Consultancy Services for develop an E-Learning Management System (E-LMS) Consultancy/ Developer firm for DFAR",
-      "procuringEntity": "REQUEST FOR PROPOSAL",
-      "referenceNumber": "DFAR-DCPC-2026-02-01"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-159",
-      "tenderTitle": "Contract Title : Procurement of System Implementation Partner (SIP) for Design, Development, Implementation, Rollout and Maintenance of electronic Government Procurement (e-GP) Sys",
-      "procuringEntity": "Department of Public Finance",
-      "referenceNumber": "LK-EGP SECRETARIAT -545908-GO-RFP"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-156",
-      "tenderTitle": "Procurement of Design, Development and Implementation of a Payroll System for Government Organizations",
-      "procuringEntity": "Department of State Accounts",
-      "referenceNumber": "DSA/PROC/NCB/2026/01 Employer"
     }
   ]
 }
