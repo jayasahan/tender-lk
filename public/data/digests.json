@@ -1,5 +1,46 @@
 [
   {
+    "id": "2026-12-31-midday",
+    "slot": "midday",
+    "slotLabel": "Midday Digest (12:00 LKT)",
+    "dateColombo": "2026-12-31",
+    "generatedAt": "2026-12-31T06:41:05.458Z",
+    "summary": "Aggregated 507 recent/active notices across 9/9 provinces & 39 active connectors (37 open, 14 closing ≤7d, 63 Radar plans, 101 contract awards, 6 newly discovered).",
+    "newTenderIds": [
+      "wb-OP00437475",
+      "emb-tokyo-lk-c46514035c",
+      "emb-tokyo-lk-80071eb22b",
+      "emb-tokyo-lk-a85d946be9",
+      "emb-tokyo-lk-0a801c14fc",
+      "emb-tokyo-lk-e14e492b39"
+    ],
+    "closingSoonIds": [
+      "rda-gov-lk-2373",
+      "emb-tokyo-lk-2230f4f99d",
+      "buildingsdept-gov-lk-98af8a165e",
+      "buildingsdept-gov-lk-484d6a6576",
+      "uom-lk-f74a782201",
+      "rda-gov-lk-2371",
+      "rda-gov-lk-2365",
+      "rda-gov-lk-2362",
+      "rda-gov-lk-2364",
+      "rda-gov-lk-2361",
+      "rda-gov-lk-2360",
+      "rda-gov-lk-2341",
+      "rda-gov-lk-2338",
+      "rda-gov-lk-2110"
+    ],
+    "amendedTenderIds": [
+      "rda-gov-lk-2367"
+    ],
+    "stats": {
+      "totalActive": 37,
+      "newCount": 6,
+      "closingSoonCount": 14,
+      "amendedCount": 117
+    }
+  },
+  {
     "id": "2026-12-31-morning",
     "slot": "morning",
     "slotLabel": "Morning Digest (08:00 LKT)",

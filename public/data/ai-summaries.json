@@ -16493,16 +16493,16 @@
     "sourceContentHash": "0fa8fdef48815294"
   },
   "rda-gov-lk-2367": {
-    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General,Procurement Management Division-Supply of Uniform Items (T-Shirts, Trouser Bottoms & Overalls) to Employees of Road Development Authority - 2026\" (Ref: RDA/PM/G/NCB/ADMA/UF/2026/53-C). Submissions close on 31 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: CLOSING SOON. Submissions close on 31 Dec 2026, 02:00 pm LKT.",
+    "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General,Procurement Management Division-Supply of Uniform Items (T-Shirts, Trouser Bottoms & Overalls) to Employees of Road Development Authority - 2026\" (Ref: RDA/PM/G/NCB/ADMA/UF/2026/53-C). Submissions close on 14 Jan 2027, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: ACTIVE. Submissions close on 14 Jan 2027, 02:00 pm LKT.",
     "keyCommercialRequirements": [
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
-      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link.",
+      "Notice has 0 recorded update(s)/amendment(s) — ensure latest addendum is incorporated."
     ],
     "documentChecklist": [
       "Download and inspect complete official Bidding Document / RFP",
@@ -16519,9 +16519,9 @@
     "citations": [
       "RDA — Ref: RDA/PM/G/NCB/ADMA/UF/2026/53-C (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-31T06:41:05.458Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "2422af1e6c4aa083"
+    "sourceContentHash": "f269378ea3c91ac0"
   },
   "rda-gov-lk-2365": {
     "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General, Procurement Management Division-PROVIDING BUS SERVICE FOR TRANSPORT OF RDA EMPLOYEES FROM MATARA TO BATTARAMULLA FOR THE YEARS 2027/2028\" (Ref: RDA/DPR/SE/NCB/ADMA/BUS/2026/122). Submissions close on 06 Jan 2027, 02:00 pm LKT.",

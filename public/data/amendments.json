@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T02:33:21.594Z",
+  "updatedAt": "2026-12-31T06:41:05.458Z",
   "items": [
+    {
+      "detectedAt": "2026-12-31T06:41:05.458Z",
+      "field": "closingAt",
+      "previousValue": "2026-12-31T08:30:00.000Z",
+      "newValue": "2027-01-14T08:30:00.000Z",
+      "summary": "Closing deadline changed from \"2026-12-31T08:30:00.000Z\" to \"2027-01-14T08:30:00.000Z\".",
+      "tenderId": "rda-gov-lk-2367",
+      "tenderTitle": "Deputy Director General,Procurement Management Division-Supply of Uniform Items (T-Shirts, Trouser Bottoms & Overalls) to Employees of Road Development Authority - 2026",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/PM/G/NCB/ADMA/UF/2026/53-C"
+    },
     {
       "detectedAt": "2026-12-30T12:39:45.855Z",
       "field": "status",
@@ -2189,17 +2200,6 @@
       "tenderTitle": "Procurement for Maintenance of Garden Premises at Ministry of Finance, Planning & Economic Development - 2026/2027",
       "procuringEntity": "Ministry of Finance, Planning and Economic Development",
       "referenceNumber": "MOF/Shopping/13/39/2026"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-163",
-      "tenderTitle": "Procurement Title: Procurement of System Implementation Partner (SIP) for Design, Development, Implementation, Rollout, and Maintenance of the Electronic Government Procurement (e-",
-      "procuringEntity": "Department of Public Finance",
-      "referenceNumber": "LK-EGP SECRETARIAT-545908-GO-RFP"
     }
   ]
 }
