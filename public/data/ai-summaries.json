@@ -17170,14 +17170,13 @@
   },
   "rda-gov-lk-2110": {
     "plainEnglishSummary": "Road Development Authority (RDA) invites bids for \"Deputy Director General (Procurement Management Division)-REGISTRATION OF CONTRACTORS, SUB CONTRACTORS AND SUPPLIERS (LABOUR / CONSTRUCTION MATERIAL / EQUIPMENT & MACHINERY/ VEHICLES / GOODS & SERVICES) FOR THE\" (Ref: RDA/PM/GEN/RS/SHP/PRO/2026/97) via Supplier Registration. Submissions close on 31 Dec 2026, 02:00 pm LKT.",
-    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: CLOSING SOON. Submissions close on 31 Dec 2026, 02:00 pm LKT.",
+    "executiveSummary": "Procuring Entity: Road Development Authority (RDA) (Construction & Civil Works, Works). Status: CLOSED. Submissions close on 31 Dec 2026, 02:00 pm LKT.",
     "keyCommercialRequirements": [
       "Procurement Method: Supplier Registration",
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
     "potentialRisks": [
-      "Short lead time: submission deadline falls within 7 days — confirm bid security issuance and physical/online delivery feasibility immediately.",
       "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
       "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
     ],
@@ -17196,9 +17195,9 @@
     "citations": [
       "RDA — Ref: RDA/PM/GEN/RS/SHP/PRO/2026/97 (https://rda.gov.lk/index.php?option=com_inquiries&view=biddetail&Itemid=130&lang=en)"
     ],
-    "generatedAt": "2026-12-26T16:32:30.092Z",
+    "generatedAt": "2026-12-31T12:39:06.664Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "9fab9586a0bfdc36"
+    "sourceContentHash": "52c889b1869ea0d0"
   },
   "buildingsdept-gov-lk-98af8a165e": {
     "plainEnglishSummary": "Department of Buildings invites bids for \"Supply & Laying of Interlocking Paving around SHO Building, District General Hospital- Matara\" (ID: 98af8a165e). Submissions close on 05 Jan 2027, 05:30 am LKT.",
@@ -23695,5 +23694,805 @@
     "generatedAt": "2026-12-30T12:39:45.855Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "a010f7b677b41603"
+  },
+  "eastern-univ-06ec3b595b": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Architectural & Mechanical Professorial.pdf\" (ID: 06ec3b595b). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Architectural & Mechanical Professorial.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 06ec3b595b (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Architectural & Mechanical Professorial.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/Architectural%20%26%20Mechanical%20Professorial.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "ad960892d915a85f"
+  },
+  "eastern-univ-f6919a6ee4": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Electrical Professorial.pdf\" (ID: f6919a6ee4). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Electrical Professorial.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: f6919a6ee4 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Electrical Professorial.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/Electrical%20Professorial.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "2bebdcb5c6c6eda4"
+  },
+  "eastern-univ-a08943b80a": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Plumbing Professorial.pdf\" (ID: a08943b80a). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Plumbing Professorial.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: a08943b80a (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Plumbing Professorial.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/Plumbing%20Professorial.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "ad914fe7263589c6"
+  },
+  "eastern-univ-5b561a080e": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Structural Professorial-1.pdf\" (ID: 5b561a080e). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Structural Professorial-1.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 5b561a080e (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Structural Professorial-1.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/Structural%20Professorial-1.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "531077337bfff729"
+  },
+  "eastern-univ-f5ac362caa": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Structural Professorial.pdf\" (ID: f5ac362caa). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Medical & Pharmaceuticals, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Structural Professorial.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: f5ac362caa (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Structural Professorial.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/Structural%20Professorial.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "675eb01f4b967247"
+  },
+  "eastern-univ-97ba85b96b": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-11-28 - Bidding Document.pdf\" (ID: 97ba85b96b). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-11-28 - Bidding Document.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 97ba85b96b (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-11-28 - Bidding Document.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-12/2026-11-28%20-%20Bidding%20Document.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "c82faf14781f9783"
+  },
+  "eastern-univ-ca6271ee4b": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf\" (ID: ca6271ee4b). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: ca6271ee4b (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 23.09.2026 Bid Doc - Boundary Wall Old Premises.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Boundary%20Wall%20Old%20Premises.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "5e356b31d3e3a616"
+  },
+  "eastern-univ-dce1cf8f26": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"23.09.2026 Bid Doc - Poulty Unit.pdf\" (ID: dce1cf8f26). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 23.09.2026 Bid Doc - Poulty Unit.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: dce1cf8f26 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 23.09.2026 Bid Doc - Poulty Unit.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-09/23.09.2026%20Bid%20Doc%20-%20Poulty%20Unit.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "afcc06919de1bdcc"
+  },
+  "eastern-univ-816235acb6": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"photocopyService.pdf\" (ID: 816235acb6). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: photocopyService.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 816235acb6 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: photocopyService.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-09/photocopyService.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "70a878528cf4d1d0"
+  },
+  "eastern-univ-5338d4555d": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Invitation for Bids.pdf\" (ID: 5338d4555d). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Invitation for Bids.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 5338d4555d (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-08-20 - Invitation for Bids.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20%20-%20Invitation%20for%20Bids.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "0d86d3c1c8963e9c"
+  },
+  "eastern-univ-47d5393673": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Procurement Document - Exam Hall.pdf\" (ID: 47d5393673). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Procurement Document - Exam Hall.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 47d5393673 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-08-20 - Procurement Document - Exam Hall.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Exam%20Hall.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "8ca781cdcb63c2a3"
+  },
+  "eastern-univ-8e92d85a0a": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-08-20 - Procurement Document - Study Hall.pdf\" (ID: 8e92d85a0a). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-08-20 - Procurement Document - Study Hall.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 8e92d85a0a (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-08-20 - Procurement Document - Study Hall.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/2026-08-20%20-%20Procurement%20Document%20-%20Study%20Hall.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "32a4d7f775be2ec7"
+  },
+  "eastern-univ-25bff0ab66": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Invitation for Bid.pdf\" (ID: 25bff0ab66). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Invitation for Bid.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 25bff0ab66 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Invitation for Bid.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Invitation%20for%20Bid.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "990bccaa16106875"
+  },
+  "eastern-univ-0cd75375ed": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"Bidding Document - Selection of a Service Provider for the Photography and Videography Services with Online Streaming - 2026_V2 (1).pdf\" (ID: 0cd75375ed). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (General Public Procurement, Mixed / Unspecified). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: Bidding Document - Selection of a Service Provider for the Photography and Videography Ser.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 0cd75375ed (https://www.esn.ac.lk/bid)",
+      "Official Attachment: Bidding Document - Selection of a Service Provider for the Photography and Videography Ser (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-08/Bidding%20Document%20-%20Selection%20of%20a%20Service%20Provider%20for%20the%20Photography%20and%20Videography%20Services%20with%20Online%20Streaming%20-%202026_V2%20%281%29.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "314df8a46ca7dfb8"
+  },
+  "eastern-univ-00772a1c85": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Invitation for Bids.pdf\" (ID: 00772a1c85). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Invitation for Bids.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 00772a1c85 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Invitation for Bids.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Invitation%20for%20Bids.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "5a3b8394cc8bf136"
+  },
+  "eastern-univ-baeb62ff74": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf\" (ID: baeb62ff74). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: baeb62ff74 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - BID DOC _ SBD 01 GYM Renovation.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20BID%20DOC%20_%20SBD%2001%20GYM%20Renovation.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "68f556310008c502"
+  },
+  "eastern-univ-bd4289970a": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Establishing of Walking pathway.pdf\" (ID: bd4289970a). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: bd4289970a (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Bid Doc Establishing of Walking pathway.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Establishing%20of%20Walking%20pathway.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "731a88ecf44ba537"
+  },
+  "eastern-univ-5d6303ef9d": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Re Construction of Pathway.pdf\" (ID: 5d6303ef9d). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Re Construction of Pathway.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 5d6303ef9d (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Bid Doc Re Construction of Pathway.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Re%20Construction%20of%20Pathway.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "c5db305005edf2b1"
+  },
+  "eastern-univ-7dae86dd27": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Reno- Dean's Science.pdf\" (ID: 7dae86dd27). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Reno- Dean's Science.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 7dae86dd27 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Bid Doc Reno- Dean's Science.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Reno-%20Dean%27s%20Science.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "2aea0f130f6ce3fa"
+  },
+  "eastern-univ-5b3092c6f6": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Roof at the Entrance gate.pdf\" (ID: 5b3092c6f6). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 5b3092c6f6 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Bid Doc Roof at the Entrance gate.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Roof%20at%20the%20Entrance%20gate.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "3d2518a0d34ace60"
+  },
+  "eastern-univ-7114f5d997": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - Bid Doc Toilet.pdf\" (ID: 7114f5d997). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - Bid Doc Toilet.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 7114f5d997 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - Bid Doc Toilet.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20Bid%20Doc%20Toilet.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "b7a1bf4104afcb13"
+  },
+  "eastern-univ-e64c0d7c0f": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-15 - BidDocReno-DeanScience.pdf\" (ID: e64c0d7c0f). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-15 - BidDocReno-DeanScience.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: e64c0d7c0f (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-15 - BidDocReno-DeanScience.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-15%20-%20BidDocReno-DeanScience.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "4110f15e5afe99fc"
+  },
+  "eastern-univ-0150ac99a5": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-19 - Pre Bid meeting minutes.pdf\" (ID: 0150ac99a5). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-19 - Pre Bid meeting minutes.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 0150ac99a5 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-19 - Pre Bid meeting minutes.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-19%20-%20Pre%20Bid%20meeting%20minutes.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "f30f94f4024696f2"
+  },
+  "eastern-univ-5ecfeca18f": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-06-23 - 2nd Paper AD.pdf\" (ID: 5ecfeca18f). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-06-23 - 2nd Paper AD.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: 5ecfeca18f (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-06-23 - 2nd Paper AD.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-06-23%20-%202nd%20Paper%20AD.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "c9f9249928e8e921"
+  },
+  "eastern-univ-bf398d11a3": {
+    "plainEnglishSummary": "Eastern University, Sri Lanka invites bids for \"2026-05-29 - Invitation for Bids.pdf\" (ID: bf398d11a3). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Eastern University, Sri Lanka (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Batticaloa, Sri Lanka. Official Documents Available: 2026-05-29 - Invitation for Bids.pdf.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "EUSL — ID: bf398d11a3 (https://www.esn.ac.lk/bid)",
+      "Official Attachment: 2026-05-29 - Invitation for Bids.pdf (https://www.esn.ac.lk/%69%6e%64%65%78.%70%68%70/https%3A//www.esn.ac.lk/sites/default/files/2026-06/2026-05-29%20-%20Invitation%20for%20Bids.pdf)"
+    ],
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "617d9f31e79f1145"
   }
 }

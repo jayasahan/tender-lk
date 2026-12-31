@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-31-evening",
+    "slot": "evening",
+    "slotLabel": "Evening Digest (18:00 LKT)",
+    "dateColombo": "2026-12-31",
+    "generatedAt": "2026-12-31T12:39:06.664Z",
+    "summary": "Aggregated 516 recent/active notices across 9/9 provinces & 39 active connectors (32 open, 9 closing ≤7d, 63 Radar plans, 101 contract awards, 31 newly discovered).",
+    "newTenderIds": [
+      "wb-OP00437475",
+      "eastern-univ-06ec3b595b",
+      "eastern-univ-f6919a6ee4",
+      "eastern-univ-a08943b80a",
+      "eastern-univ-5b561a080e",
+      "eastern-univ-f5ac362caa",
+      "eastern-univ-97ba85b96b",
+      "eastern-univ-ca6271ee4b",
+      "eastern-univ-dce1cf8f26",
+      "eastern-univ-816235acb6",
+      "eastern-univ-5338d4555d",
+      "eastern-univ-47d5393673",
+      "eastern-univ-8e92d85a0a",
+      "eastern-univ-25bff0ab66",
+      "eastern-univ-0cd75375ed",
+      "eastern-univ-00772a1c85",
+      "eastern-univ-baeb62ff74",
+      "eastern-univ-bd4289970a",
+      "eastern-univ-5d6303ef9d",
+      "eastern-univ-7dae86dd27"
+    ],
+    "closingSoonIds": [
+      "emb-tokyo-lk-2230f4f99d",
+      "buildingsdept-gov-lk-98af8a165e",
+      "buildingsdept-gov-lk-484d6a6576",
+      "uom-lk-f74a782201",
+      "rda-gov-lk-2371",
+      "rda-gov-lk-2365",
+      "rda-gov-lk-2362",
+      "rda-gov-lk-2364",
+      "rda-gov-lk-2338"
+    ],
+    "amendedTenderIds": [
+      "rda-gov-lk-2110"
+    ],
+    "stats": {
+      "totalActive": 32,
+      "newCount": 31,
+      "closingSoonCount": 9,
+      "amendedCount": 118
+    }
+  },
+  {
     "id": "2026-12-31-midday",
     "slot": "midday",
     "slotLabel": "Midday Digest (12:00 LKT)",

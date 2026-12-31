@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-31T06:41:05.458Z",
+  "updatedAt": "2026-12-31T12:39:06.664Z",
   "items": [
+    {
+      "detectedAt": "2026-12-31T12:39:06.664Z",
+      "field": "status",
+      "previousValue": "closing-soon",
+      "newValue": "closed",
+      "summary": "Procurement status updated from \"closing-soon\" to \"closed\".",
+      "tenderId": "rda-gov-lk-2110",
+      "tenderTitle": "Deputy Director General (Procurement Management Division)-REGISTRATION OF CONTRACTORS, SUB CONTRACTORS AND SUPPLIERS (LABOUR / CONSTRUCTION MATERIAL / EQUIPMENT & MACHINERY/ VEHICLES / GOODS & SERVICES) FOR THE",
+      "procuringEntity": "Road Development Authority (RDA)",
+      "referenceNumber": "RDA/PM/GEN/RS/SHP/PRO/2026/97"
+    },
     {
       "detectedAt": "2026-12-31T06:41:05.458Z",
       "field": "closingAt",
@@ -2189,17 +2200,6 @@
       "tenderTitle": "Procurement of Cyber Threat Intelligence and Attack Surface Management Solution for Malware Analysis and Threat Hunting Lab",
       "procuringEntity": "Sri Lanka CERT (Pvt.) Ltd.",
       "referenceNumber": "CERT/GOSL/SER/ICB/2026/08"
-    },
-    {
-      "detectedAt": "2026-12-26T15:25:34.003Z",
-      "field": "status",
-      "previousValue": "active",
-      "newValue": "unknown",
-      "summary": "Procurement status updated from \"active\" to \"unknown\".",
-      "tenderId": "treasury-165",
-      "tenderTitle": "Procurement for Maintenance of Garden Premises at Ministry of Finance, Planning & Economic Development - 2026/2027",
-      "procuringEntity": "Ministry of Finance, Planning and Economic Development",
-      "referenceNumber": "MOF/Shopping/13/39/2026"
     }
   ]
 }
