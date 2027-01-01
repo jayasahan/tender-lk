@@ -1485,10 +1485,10 @@
     "sourceContentHash": "e714d914cddef9d3"
   },
   "treasury-150": {
-    "plainEnglishSummary": "Department of State Accounts invites bids for \"Procurement of Design, Development and Implementation of a Payroll System for Government Organizations. — Department of State Accounts\" (ID: 150) via Procurement of Design, Development and Implementation of a Payroll System for Government Organizations.. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: Department of State Accounts (General Public Procurement, Goods). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Paper Notice.pdf, PROCUREMENT DOCUMENT Volume I & III, PROCUREMENT DOCUMENT Volume II, ANNEXURE I (FRS), ANNEXURE II (SLA)_eGPS, Extension of Closing Date for Submission of Bids_eGPS.pdf, Paper Notice_Extension of Closing Date for Submission of Bids_eGPS.pdf.",
+    "plainEnglishSummary": "Department of State Accounts invites bids for \"Procurement of Design, Development and Implementation of a Payroll System for Government Organizations. — Department of State Accounts\" (ID: 150) via National Competitive Bidding (NCB). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Department of State Accounts (General Public Procurement, Goods). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Official Documents Available: Paper Notice.pdf, PROCUREMENT DOCUMENT Volume I & III, PROCUREMENT DOCUMENT Volume II, ANNEXURE I (FRS), ANNEXURE II (SLA)_eGPS, Extension of Closing Date for Submission of Bids_eGPS.pdf, Paper Notice_Extension of Closing Date for Submission of Bids_eGPS.pdf.",
     "keyCommercialRequirements": [
-      "Procurement Method: Procurement of Design, Development and Implementation of a Payroll System for Government Organizations.",
+      "Procurement Method: National Competitive Bidding (NCB)",
       "Estimated Contract Value: Not disclosed in published notice",
       "Bid Security: Verify exact amount/validity in official bidding document"
     ],
@@ -1515,9 +1515,9 @@
       "Official Attachment: PROCUREMENT DOCUMENT Volume I & III (https://www.treasury.gov.lk/api/file/578510f9-4160-4842-8e62-00f806c44d4b)",
       "Official Attachment: PROCUREMENT DOCUMENT Volume II (https://www.treasury.gov.lk/api/file/812efb43-aeff-458a-aac8-be6091706373)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2027-01-01T09:58:23.776Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "871067d9d7b0fbff"
+    "sourceContentHash": "51cd4779d1ca0218"
   },
   "treasury-149": {
     "plainEnglishSummary": "මුදල්,ක්‍රමසම්පාදන සහ ආර්ථික සංවර්ධන අමාත්‍යාංශය invites bids for \"ආරක්ෂක සේවාව පවත්වාගෙන යාම සඳහා සුදුසු ආයතනයක් තෝරා ගැනීමට ලංසු කැඳවීම 2026/2027 — මුදල්,ක්‍රමසම්පාදන සහ ආර්ථික සංවර්ධන අමාත්‍යාංශය\" (ID: 149) via ආරක්ෂක සේවාව පවත්වාගෙන යාම සඳහා සුදුසු ආයතනයක් තෝරා ගැනීමට ලංසු කැඳවීම 2026/2027. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
