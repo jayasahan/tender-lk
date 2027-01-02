@@ -1,5 +1,63 @@
 [
   {
+    "id": "2027-01-02-evening",
+    "slot": "evening",
+    "slotLabel": "Evening Digest (18:00 LKT)",
+    "dateColombo": "2027-01-02",
+    "generatedAt": "2027-01-02T13:56:59.862Z",
+    "summary": "Aggregated 509 recent/active notices across 9/9 provinces & 39 active connectors (31 open, 12 closing ≤7d, 63 Radar plans, 101 contract awards, 6 newly discovered).",
+    "newTenderIds": [
+      "wb-OP00437475",
+      "emb-tokyo-lk-c46514035c",
+      "emb-tokyo-lk-80071eb22b",
+      "emb-tokyo-lk-a85d946be9",
+      "emb-tokyo-lk-0a801c14fc",
+      "emb-tokyo-lk-e14e492b39"
+    ],
+    "closingSoonIds": [
+      "rda-gov-lk-2378",
+      "emb-tokyo-lk-2230f4f99d",
+      "buildingsdept-gov-lk-98af8a165e",
+      "buildingsdept-gov-lk-484d6a6576",
+      "uom-lk-f74a782201",
+      "rda-gov-lk-2369",
+      "rda-gov-lk-2371",
+      "rda-gov-lk-2365",
+      "rda-gov-lk-2364",
+      "rda-gov-lk-2368",
+      "rda-gov-lk-2340",
+      "rda-gov-lk-2338"
+    ],
+    "amendedTenderIds": [
+      "slhc-canberra-lk-11689",
+      "slhc-canberra-lk-11685",
+      "slhc-canberra-lk-11644",
+      "slhc-canberra-lk-11602",
+      "slhc-canberra-lk-11573",
+      "slhc-canberra-lk-11558",
+      "slhc-canberra-lk-11515",
+      "slhc-canberra-lk-11396",
+      "agrimin-gov-lk-5819",
+      "agrimin-gov-lk-5696",
+      "ucsc-cmb-lk-15132",
+      "ucsc-cmb-lk-15062",
+      "ucsc-cmb-lk-14020",
+      "ucsc-cmb-lk-13045",
+      "ucsc-cmb-lk-11742",
+      "ucsc-cmb-lk-3973",
+      "ucsc-cmb-lk-5033",
+      "doa-gov-lk-ef79eda12a",
+      "emb-tokyo-lk-d7105b12fc",
+      "emb-tokyo-lk-b8b610652a"
+    ],
+    "stats": {
+      "totalActive": 31,
+      "newCount": 6,
+      "closingSoonCount": 12,
+      "amendedCount": 113
+    }
+  },
+  {
     "id": "2027-01-02-midday",
     "slot": "midday",
     "slotLabel": "Midday Digest (12:00 LKT)",
@@ -1118,48 +1176,6 @@
       "newCount": 10,
       "closingSoonCount": 21,
       "amendedCount": 23
-    }
-  },
-  {
-    "id": "2026-12-26-midday",
-    "slot": "midday",
-    "slotLabel": "Midday Digest (12:00 LKT)",
-    "dateColombo": "2026-12-26",
-    "generatedAt": "2026-12-26T08:48:37.376Z",
-    "summary": "Indexed 222 official Sri Lankan procurement records (91 active, 0 closing within 7 days, 0 newly discovered in this run, 3 amended).",
-    "newTenderIds": [
-      "wb-OP00487789",
-      "wb-OP00487797",
-      "wb-OP00487824",
-      "wb-OP00487841",
-      "wb-OP00487787",
-      "wb-OP00487848",
-      "wb-OP00487588",
-      "wb-OP00487784",
-      "wb-OP00487514",
-      "wb-OP00487779",
-      "wb-OP00487491",
-      "treasury-208",
-      "wb-OP00487364",
-      "wb-OP00487374",
-      "wb-OP00487340",
-      "wb-OP00487351",
-      "wb-OP00487377",
-      "wb-OP00487369",
-      "wb-OP00487471",
-      "wb-OP00487111"
-    ],
-    "closingSoonIds": [],
-    "amendedTenderIds": [
-      "treasury-178",
-      "treasury-170",
-      "treasury-164"
-    ],
-    "stats": {
-      "totalActive": 91,
-      "newCount": 222,
-      "closingSoonCount": 0,
-      "amendedCount": 3
     }
   }
 ]

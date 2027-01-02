@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.5.0",
-  "generatedAt": "2027-01-02T09:26:21.802Z",
+  "generatedAt": "2027-01-02T13:56:59.862Z",
   "sourceNotice": "Archived historical Sri Lankan procurement notices (2020).",
   "count": 1,
   "tenders": [
@@ -39,7 +39,7 @@
           "sourceLabel": "PDHS NWP",
           "sourceUrl": "https://www.healthdept.nw.gov.lk/main_eng/tenders_advertisements_information.php",
           "language": "English",
-          "seenAt": "2027-01-02T09:26:21.802Z"
+          "seenAt": "2027-01-02T13:56:59.862Z"
         }
       ],
       "fundingSource": null,
@@ -89,8 +89,8 @@
       "isFixture": false,
       "contentHash": "a4fcf2c234eb19d5",
       "firstSeenAt": "2026-12-26T15:25:34.003Z",
-      "lastSeenAt": "2027-01-02T09:26:21.802Z",
-      "lastVerifiedAt": "2027-01-02T09:26:21.802Z",
+      "lastSeenAt": "2027-01-02T13:56:59.862Z",
+      "lastVerifiedAt": "2027-01-02T13:56:59.862Z",
       "isNew": false,
       "isAmended": false,
       "amendments": [],
