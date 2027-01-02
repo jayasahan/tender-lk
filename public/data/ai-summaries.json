@@ -2780,37 +2780,33 @@
     "sourceContentHash": "8e6f0d01ab083e8b"
   },
   "treasury-104": {
-    "plainEnglishSummary": "MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT invites bids for \"Invitation of Quotations For Maintains of Garden Premises 2025/2026 — MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT\" (ID: 104) via Shopping / Request for Quotation. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
-    "executiveSummary": "Procuring Entity: MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT (General Public Procurement, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Identified Location/District: Colombo, Sri Lanka. Official Documents Available: Procurement Notice.",
+    "plainEnglishSummary": "MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT invites bids for \"Invitation of Quotations For Maintains of Garden Premises 2025/2026 — MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT\" (Ref: MOF/Shopping/13/45/2025 ) via Shopping / Request for Quotation. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: MINISTRY OF FINANCE, PLANNING AND ECONOMIC DEVELOPMENT (Construction & Civil Works, Works). Status: CLOSED. Exact closing deadline is not specified in the summary notice — verify inside official attachments. Funding Source: Government of Sri Lanka (GOSL). Official Documents Available: Procurement Notice.",
     "keyCommercialRequirements": [
       "Procurement Method: Shopping / Request for Quotation",
-      "Estimated Contract Value: Not disclosed in published notice",
-      "Bid Security: Verify exact amount/validity in official bidding document"
+      "Published Value / Price: Rs.3 million",
+      "Bid Security: Verify exact amount/validity in official bidding document",
+      "Submission: Bids must be deposited in the tender box kept in the Finance Division, Upper Ground Floor, New Building, Ministry of Finance, Planning and Economic Development or dispatched by registered post to the address Chairman, Ministry (Minor) Procure"
     ],
     "potentialRisks": [
-      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
-      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document."
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort."
     ],
     "documentChecklist": [
-      "Download and inspect complete official Bidding Document / RFP",
-      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
-      "Verify Bid Security / Bid Bond requirements and validity window",
-      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
-      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+      "Bid Security / Bid Bond",
+      "Business Registration Certificate"
     ],
     "clarificationQuestions": [
       "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
       "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
-      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
       "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
     ],
     "citations": [
-      "Ministry of Finance Sri Lanka — ID: 104 (https://www.treasury.gov.lk/procurement/procurement-notices)",
+      "Ministry of Finance Sri Lanka — Ref: MOF/Shopping/13/45/2025  (https://www.treasury.gov.lk/procurement/procurement-notices)",
       "Official Attachment: Procurement Notice (https://www.treasury.gov.lk/api/file/2acd0fac-a602-4763-a64a-cde2d5305158)"
     ],
-    "generatedAt": "2026-12-26T15:25:34.003Z",
+    "generatedAt": "2027-01-02T18:40:44.199Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
-    "sourceContentHash": "887afcb871a6c8b0"
+    "sourceContentHash": "eb4cc31314bd57eb"
   },
   "treasury-103": {
     "plainEnglishSummary": "Procurement of Issuance System and Relevant Public Key Infrastructure Components for Personalization of e-Passports to the Department of Immigration and Emigration (PKI) invites bids for \"Second Notice of Extension of Bid Submission Deadline\" (ID: 103) via Department of Immigration and Emigration DeadlineNotice of Extention of Bid Submission Deadline. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
@@ -24494,5 +24490,37 @@
     "generatedAt": "2026-12-31T12:39:06.664Z",
     "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
     "sourceContentHash": "617d9f31e79f1145"
+  },
+  "emb-doha-lk-5b8ab68a04": {
+    "plainEnglishSummary": "Embassy of Sri Lanka in Qatar (Tender Mirror) invites bids for \"Electricity Distribution Lanka Private Limited (EDL)\" (ID: 5b8ab68a04). Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "executiveSummary": "Procuring Entity: Embassy of Sri Lanka in Qatar (Tender Mirror) (Energy, Power & Utilities, Mixed / Unspecified). Status: UNKNOWN. Exact closing deadline is not specified in the summary notice — verify inside official attachments.",
+    "keyCommercialRequirements": [
+      "Estimated Contract Value: Not disclosed in published notice",
+      "Bid Security: Verify exact amount/validity in official bidding document"
+    ],
+    "potentialRisks": [
+      "Closing date/time was not explicitly parsed from the notice summary — inspect the official PDF/portal before committing preparation effort.",
+      "Detailed qualification criteria (turnover, CIDA/ICTAD grade, past experience) are not listed in the summary text and must be verified in the full bidding document.",
+      "No direct PDF attachment was indexed — download full specifications directly from the official notice link."
+    ],
+    "documentChecklist": [
+      "Download and inspect complete official Bidding Document / RFP",
+      "Valid Sri Lanka Business Registration & Tax/VAT Certificates",
+      "Verify Bid Security / Bid Bond requirements and validity window",
+      "Confirm eligibility proof (past similar contracts, audited accounts, certifications)",
+      "Authorized signatory letter / Power of Attorney & sealed submission compliance"
+    ],
+    "clarificationQuestions": [
+      "What is the exact closing date, local time (LKT), and physical/e-GP submission channel?",
+      "Is a Bid Security required, and what bank guarantee format and validity duration apply?",
+      "What minimum annual turnover, CIDA/ICTAD grading, or prior similar contract references are mandatory?",
+      "Who is the designated procurement contact officer for pre-bid queries and clarifications?"
+    ],
+    "citations": [
+      "SL Embassy Doha — ID: 5b8ab68a04 (https://www.emb-doha.gov.lk/posts/6b3893b96993a8ea22d1b573)"
+    ],
+    "generatedAt": "2027-01-02T18:40:44.199Z",
+    "generatedBy": "Tender LK Grounded Analyzer (Deterministic)",
+    "sourceContentHash": "fcda5d95a1899a73"
   }
 }
